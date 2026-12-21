@@ -1,0 +1,14 @@
+@startuml
+' Partial diagram
+  start
+  repeat
+    :Receive the invoice;
+    :Check the invoice for mismatches;
+  repeat while (Is there a need to re-send the invoice to the customer?) is (yes) not (no)
+  if (Post the invoice) then (yes)
+    :Park the invoice;
+  else (no)
+  endif
+  note right: Other extracted nodes: n5: Block the invoice, repair-node-1: Block the invoice (optional)\nOther extracted transitions: n5 -> n6, repair-node-1 -> n6
+  stop
+@enduml

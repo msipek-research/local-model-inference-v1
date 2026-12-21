@@ -1,0 +1,10 @@
+@startuml
+' Partial diagram
+  start
+  :Place an Order;
+  :Check Customer's Credit Limit;
+  :Check Availability of Article (first check);
+  :Produce Goods;
+  note right: Other extracted transitions: n7 -> n4
+  stop
+@enduml

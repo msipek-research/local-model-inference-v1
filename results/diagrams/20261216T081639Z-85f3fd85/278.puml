@@ -1,0 +1,19 @@
+@startuml
+' Partial diagram
+  start
+  :Student records;
+  :Mailing lists;
+  :Accounting;
+  :MYOB AccountRight Premier;
+  :Program planning;
+  :Pricing;
+  :Booking;
+  :Annual Planning;
+  :MS Project;
+  :Materials Lists;
+  :MS Word;
+  :Email;
+  :Outlook;
+  :Student records and mailing lists (managed using MS Access);
+  stop
+@enduml

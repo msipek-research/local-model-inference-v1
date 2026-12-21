@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  :Review the application;
+  :Load the case data;
+  :Review the case;
+  :Recalculate the refund;
+  :Recalculate the refund;
+  note right: Other extracted nodes: n4: Check for new findings, n6: Send a letter of denial, n9: Send another letter of denial\nOther extracted transitions: n4 -> n6, n6 -> n9, n8 -> n5, n9 -> n6
+  stop
+@enduml

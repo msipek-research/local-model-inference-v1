@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  :Invoice arrives;
+  if (Is payment possible?) then (payment answer)
+    :Add relevant costs center to invoice;
+  else (invoice status after n3)
+    :Return invoice to client;
+  endif
+  stop
+@enduml

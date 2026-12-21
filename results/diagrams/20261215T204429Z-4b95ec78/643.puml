@@ -1,0 +1,18 @@
+@startuml
+  start
+  :Choose your destination;
+  :Calculate the distance;
+  if (Do you need to book a train or a flight?) then (need_train)
+    :Book a train;
+  else (need_flight)
+    :Book a flight;
+  endif
+  if (Is a code available within 24 hours?) then (code_available)
+    :End the process;
+  else (no_code_available)
+    :Call a travel agency;
+    :Cancel your journey;
+  endif
+  :End the process;
+  stop
+@enduml

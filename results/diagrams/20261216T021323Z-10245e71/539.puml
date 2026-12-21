@@ -1,0 +1,24 @@
+@startuml
+' Partial diagram
+  start
+  :Trigger the Resupply Cycle;
+  :Check the Inventory Level;
+  if (Is the Inventory greater than the Minimum Level?) then (Inventory is greater than Minimum Level)
+    :End the process;
+  else (Inventory is not greater than Minimum Level)
+    :Create a Purchase Order;
+    repeat
+      :Review the Purchase Order;
+      backward:Rework the Purchase Order;
+    repeat while (Is the Purchase Order rejected?) is (Purchase Order is rejected) not (Purchase Order is accepted)
+    :Reserve funds for payment;
+    :Send the Purchase Order to the Supplier;
+    :Receive the Invoice;
+    :Record the Invoice;
+    :Release funds for payment;
+    :Issue payment to the Supplier;
+    :End the process;
+  endif
+  note right: Other extracted nodes: n9: fork, n13: Receive the Packing Slip, n14: Record the Packing Slip\nOther extracted transitions: n9 -> n11, n9 -> n13, n13 -> n14, n14 -> n16
+  stop
+@enduml

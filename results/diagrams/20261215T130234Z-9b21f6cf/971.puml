@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  if (Is the answer 'no'?) then (answer == 'no')
+    :Acquire pricing;
+  else (answer == 'yes')
+  endif
+  :Calculate margin;
+  :Prepare offer;
+  :Calculate transport rate;
+  note right: Other extracted nodes: n3: fork, n4: Is the answer 'no'?\nOther extracted transitions: n3 -> n4, n4 -> n2
+  stop
+@enduml

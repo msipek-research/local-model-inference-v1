@@ -1,0 +1,12 @@
+@startuml
+' Partial diagram
+  start
+  :Record registration information;
+  if (Verify student's good standing) then (fee payment verified?)
+  else (none needed)
+  endif
+  :Record the student as registered;
+  :End process;
+  note right: Other extracted nodes: n2: Check prerequisites, n4: Issue the bill for tuition and fees, n5: Verify payment of fees\nOther extracted transitions: n2 -> n4, n4 -> n5
+  stop
+@enduml

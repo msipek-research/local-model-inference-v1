@@ -1,0 +1,25 @@
+@startuml
+start
+:Start with the rector's final year in current position;
+:Launch acceptance of proposals for candidates;
+:Rector can nominate themselves as a candidate;
+:Stop acceptance of proposals;
+if (Does the candidate meet required criteria?) then (yes)
+  :Include candidate in the list of candidates;
+else (no)
+  :Inform candidate of refusal and end process;
+stop
+:Make the list of candidates public;
+fork
+  :Candidates promote their ideas to the public;
+  :Organize a public meeting of the Academic Senate;
+end fork
+:Commence the public meeting, ensuring all members can vote for a new rector;
+if (Voting fails?) then (yes)
+  :Conduct another election;
+else (no)
+  :Announce the result of the election;
+stop
+:Inform the candidate of the election results;
+stop
+@enduml

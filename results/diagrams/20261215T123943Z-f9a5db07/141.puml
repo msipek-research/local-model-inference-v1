@@ -1,0 +1,9 @@
+@startuml
+start
+:Sales order;
+:Outbound Delivery;
+:Picking and Post goods issue;
+:Billing;
+:Payment;
+stop
+@enduml

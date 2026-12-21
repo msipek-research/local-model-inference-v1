@@ -1,0 +1,13 @@
+@startuml
+start
+:Receive a sealed shipment;
+:Register the spare parts;
+if (Are the spare parts registered?) then (yes)
+  :Use barcode scanners;
+else (no)
+  :Resolve registration issue;
+endif
+:Clear customs;
+:Enter information into the IT system;
+stop
+@enduml

@@ -1,0 +1,16 @@
+@startuml
+start
+:Food Preparation;
+fork
+  :Employee Checks Food for Any Problems;
+  :Employee Readies Ovens/Stoves;
+end fork
+if (Is Food OK for Trays?) then (yes)
+  :Employee Places Food Into Appropriate Trays;
+else (no)
+  :Contaminated/Out of Date Food is Composted;
+  stop
+endif
+:Service Processing;
+stop
+@enduml

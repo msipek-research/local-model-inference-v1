@@ -1,0 +1,12 @@
+@startuml
+' Partial diagram
+  start
+  :Supply the requirement and document it;
+  if (Is the order incorrect?) then (order is incorrect)
+    :Send order for sign off;
+    :Contact client and release order;
+  else (issue cannot be solved)
+  endif
+  note right: Other extracted nodes: n2: Is the order received via fax?, n3: Input order into Excel, n4: Is the order received via mail or phone?, n5: Send Excel list to the student, n6: Type orders into MS-Access database, n7: Ensure database is completed, n8: Control incoming order, n9: Is the order correct?, n15: Can issue be solved?, n16: Is issue solvable?\nOther extracted transitions: n2 -> n3, n3 -> n5, n4 -> n5, n5 -> n6, n6 -> n7, n7 -> n8, n8 -> n9, n9 -> n14, n9 -> n10, n15 -> n16, n16 -> n15, n16 -> end
+  stop
+@enduml

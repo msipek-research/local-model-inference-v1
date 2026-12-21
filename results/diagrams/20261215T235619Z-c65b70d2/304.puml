@@ -1,0 +1,8 @@
+@startuml
+' Partial diagram
+  start
+  :Pick up the order;
+  :Request stock check;
+  :Check inventory;
+  stop
+@enduml

@@ -1,0 +1,8 @@
+@startuml
+  start
+  :Make a payment through the L2 bpmn process;
+  :Receive an invoice;
+  :Receive the book;
+  :Leave Seller a feedback;
+  stop
+@enduml

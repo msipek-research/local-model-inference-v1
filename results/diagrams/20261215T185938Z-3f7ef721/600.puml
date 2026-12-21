@@ -1,0 +1,18 @@
+@startuml
+' Partial diagram
+  start
+  :Begin rector's final year;
+  :Launch proposal acceptance;
+  :Rector nominates self;
+  if (Stop proposal acceptance) then (eligible)
+    :Include eligible candidates;
+    :Make candidate list public;
+    :Candidates promote and organize public meeting;
+    :Conduct public meeting;
+    :Announce election result;
+    :Conclude meeting and inform candidate;
+  else (ineligible)
+  endif
+  note right: Other extracted nodes: n10: Conduct re-election if voting fails\nOther extracted transitions: n10 -> n2
+  stop
+@enduml

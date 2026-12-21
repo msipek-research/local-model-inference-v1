@@ -1,0 +1,12 @@
+@startuml
+' Partial diagram
+  start
+  :Send Course Packet Information Received;
+  :Send Design to Faculty;
+  :Calculate Course Packet Cost;
+  :Add Bookstore margin to retail price;
+  :Notify Bookstore of Packet information;
+  :Process ends;
+  note right: Other extracted nodes: n3: Faculty chooses the design?, n4: Contact Faculty for denial and content addition?, n8: Faculty wants to reconsider content?, n9: Price of Course Packet finalized?\nOther extracted transitions: n3 -> n4, n4 -> n2, n8 -> n3, n9 -> n3
+  stop
+@enduml

@@ -1,0 +1,7 @@
+@startuml
+' Partial diagram
+  start
+  :Check inventory;
+  :Compare inventory and sales;
+  stop
+@enduml

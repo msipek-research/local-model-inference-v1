@@ -1,0 +1,14 @@
+@startuml
+start
+:Receive a Ministerial enquiry;
+assign Enquiry to Minister;
+investigate Enquiry;
+prepare Ministerial Response;
+if (Response Approved?) then (yes)
+  :Continue process;
+else (no)
+  :Address Ministerial Correspondence;
+  stop
+endif
+:Continue process;
+@enduml

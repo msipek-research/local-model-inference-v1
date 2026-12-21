@@ -1,0 +1,17 @@
+@startuml
+' Partial diagram
+  start
+  :Choose destination and calculate distance;
+  :Book a train;
+  if (Check flight availability (24h)) then (code_not_available)
+    :Call travel agency;
+    if (Check hotel code availability) then (code_available)
+      :Confirm hotel reservation;
+    else (code_not_available)
+      :Cancel journey;
+    endif
+  else (code_available)
+  endif
+  note right: Other extracted nodes: n2: Check if booking (train/flight) is needed, n5: Book flight\nOther extracted transitions: n2 -> n5, n5 -> n7
+  stop
+@enduml

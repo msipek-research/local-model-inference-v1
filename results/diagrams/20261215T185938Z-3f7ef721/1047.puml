@@ -1,0 +1,21 @@
+@startuml
+' Partial diagram
+  start
+  :Return Rental Items to the Store;
+  if (Is the Customer returning items to the store?) then (Delivery Crew picks-up items at the event site)
+  else (Customer returns items to the store)
+  endif
+  :Count and compare items to the original contract;
+  if (Is the Order complete and all items returned?) then (Order is complete and all items were returned)
+    if (Is the Order incomplete and items missing?) then (Order is complete and all items were returned)
+    else (Order is incomplete and items are missing)
+    endif
+  else (Order is incomplete and items are missing)
+    if (Are items damaged and causing additional charges?) then (Items are damaged and causing additional charges)
+    else (Items are damaged and causing additional charges)
+    endif
+  endif
+  :Process complete;
+  note right: Other extracted nodes: n3: Is the Delivery Crew picking up items at the event site?, n8: Are items packed for an existing order?, n9: Are items stored for future orders?, n10: Does the Customer return missing items?, n11: Does the Customer not return missing items?
+  stop
+@enduml

@@ -1,0 +1,16 @@
+@startuml
+' Partial diagram
+  start
+  :Identify the business need;
+  :Gather business requirements;
+  :Create RFP;
+  :Submit RFP to vendors;
+  :Request vendor response by deadline;
+  :Receive proposals;
+  :Rescore proposals after presentations;
+  :Review and rescore updated proposals;
+  :Final score proposals;
+  :Notify vendors of selection;
+  note right: Other extracted nodes: n12: Request adjustments if necessary
+  stop
+@enduml

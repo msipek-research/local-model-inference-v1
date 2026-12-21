@@ -1,0 +1,18 @@
+@startuml
+' Partial diagram
+  start
+  :Start with Insurance emergency;
+  :Analyze the insurance agreement;
+  if (Is there coverage?) then (coverage_exists)
+    :Offer immediate help;
+  else (coverage_absent)
+    :Send offer for emergency help;
+    if (Is the offer rejected?) then (offer_rejected)
+      :Ask for rejection notification;
+    else (offer_accepted)
+      :Proceed with internal accounting;
+    endif
+  endif
+  note right: Other extracted nodes: n10: join
+  stop
+@enduml

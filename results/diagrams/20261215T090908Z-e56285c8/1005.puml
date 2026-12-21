@@ -1,0 +1,7 @@
+@startuml
+  start
+  :MyStart;
+  :MyTask1;
+  :MyTimer;
+  stop
+@enduml

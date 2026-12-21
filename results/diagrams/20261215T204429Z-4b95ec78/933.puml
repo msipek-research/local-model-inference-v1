@@ -1,0 +1,37 @@
+@startuml
+' Partial diagram
+  start
+  :Receive the order;
+  if (Check the order) then (order_okay)
+    :Send a refusal;
+    :Release the order;
+    :Transfer the data in the database;
+    if (Check the worth of the order) then (worth_greater_than_10000)
+      :Sign off on the order;
+    else (worth_not_greater_than_10000)
+    endif
+    :Forward the order to production;
+    if (Check the product quality) then (product_quality_okay)
+      :Start production;
+    else (product_quality_not_okay)
+    endif
+    :Produce the product;
+    :Send the report to the warehouse;
+    :Create a quality report;
+    :Send the product to shipment;
+    :Send the order to accounting;
+    if (Check the payment) then (payment_received)
+      :Close the order;
+      :Acquire a lawyer;
+      :Complete the court proceedings;
+    else (payment_not_received)
+    endif
+    :Send a reminder;
+    :Archive the report;
+    :End the process;
+  else (order_not_okay)
+    :Send a refusal;
+  endif
+  note right: Other extracted nodes: n20: Check if a reminder has been sent more than three times\nOther extracted transitions: n20 -> n21
+  stop
+@enduml

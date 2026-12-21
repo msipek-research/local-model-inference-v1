@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-275A293B-CE2C-438B-BE1A-31F27FE643DB">
+  <data key="d0">decision</data>
+  <data key="d1">OR</data>
+</node>
+<node id="sid-4EC79CDC-2CAB-4734-B168-DEE1AE6AA10A">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-CAA4D85D-561A-4F07-83C4-3F2A9A4EAACF">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">go to the hairdresser</data>
+</node>
+<node id="sid-D802023A-F89A-4AE0-8962-5DF3826654BC">
+  <data key="d0">decision</data>
+  <data key="d1">OR</data>
+</node>
+<node id="sid-F226E5CF-21B7-4E1C-82B3-C4BD129F126B">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<edge source="sid-275A293B-CE2C-438B-BE1A-31F27FE643DB" target="sid-D802023A-F89A-4AE0-8962-5DF3826654BC">
+  <data key="d3">Hair cut | Hair dyed | Hair washed</data>
+</edge>
+<edge source="sid-4EC79CDC-2CAB-4734-B168-DEE1AE6AA10A" target="sid-CAA4D85D-561A-4F07-83C4-3F2A9A4EAACF"/>
+<edge source="sid-CAA4D85D-561A-4F07-83C4-3F2A9A4EAACF" target="sid-275A293B-CE2C-438B-BE1A-31F27FE643DB"/>
+<edge source="sid-D802023A-F89A-4AE0-8962-5DF3826654BC" target="sid-F226E5CF-21B7-4E1C-82B3-C4BD129F126B"/>
+</graph></graphml>

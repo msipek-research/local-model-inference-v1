@@ -1,0 +1,18 @@
+@startuml
+  start
+  while (Check if process has started) is (process_not_started)
+  endwhile (process_started)
+  :Verify completeness of the invoices;
+  if (Are the invoices marked as 'Uncompleted') then (invoices_uncompleted)
+    :Return the invoices to the client via postal mail;
+  else (invoices_completed)
+    while (Are the invoices marked as 'Completed') is (invoices_not_completed)
+    endwhile (invoices_completed)
+    :Continue the process;
+  endif
+  :Receive the completed invoices;
+  :Mark the relevant box on the invoice entry form;
+  :Check if the process has been completed;
+  :Process ends;
+  stop
+@enduml

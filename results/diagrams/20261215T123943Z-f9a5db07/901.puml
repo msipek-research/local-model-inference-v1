@@ -1,0 +1,26 @@
+@startuml
+start
+:Trigger Resupply Cycle;
+:Check Inventory Level;
+:Create Purchase Order;
+if (Is Purchase Order good?) then (yes)
+  :Approve Purchase Order;
+  :Reserve Funds for Purchase;
+  :Send Purchase Order to Supplier;
+else (no)
+  :Reject Purchase Order;
+  :Rework Purchase Order;
+  :Review Purchase Order;
+endif
+
+fork
+  :Receive Packing Slip;
+  :Receive Invoice;
+end fork
+
+:Record Packing Slip;
+:Record Invoice;
+:Release Funds for Payment;
+:Issue Payment;
+stop
+@enduml

@@ -1,0 +1,12 @@
+@startuml
+start
+:Write a letter;
+:Obtain the letter;
+if (Are you a member?) then (yes)
+  :Obtain a second letter;
+  :Pay the fee;
+  :Receive a card;
+else (no)
+endif
+stop
+@enduml

@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-072A031F-E7E7-4776-A9F0-5D954DFE6076">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">MPC adds Bookstore margin to calculate retail price</data>
+</node>
+<node id="sid-2297C790-1FC4-462C-9BFE-492936A5E2DE">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Identify content that needs copyright clearance</data>
+</node>
+<node id="sid-38CC0E4C-E00B-4A0A-A82F-B282B8A3D457">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-7264A150-6577-47D5-BB7F-4D586C1388F5">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-7845EFDD-36A7-46F8-B9BB-1E402A36E8E1">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-7F982462-ACE4-4347-92A5-26B23029C1BB">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Contact publisher to get clearance</data>
+</node>
+<node id="sid-AC885A24-2AE8-456F-A545-CD12F703D00D">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-B0FF1527-0E79-4A8D-BD88-BF8A7BC6E99C">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Send Design to Faculty</data>
+</node>
+<node id="sid-C71A2E32-D37A-4E08-B2C2-241EE4B1DCD6">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Faculty Chooses design</data>
+</node>
+<node id="sid-CD61A6DA-EBD3-425B-8698-5C20D940E5F7">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">MPC Calculates Course Packet Cost</data>
+</node>
+<node id="sid-E456BDBA-E3C4-4B60-89B8-37DB5447BD5E">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-FF50EB00-17E7-46CC-B9A0-8A1A5A180A1B">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-FFE51AAB-84A4-48FA-9562-125B1FEC4144">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">MPC to notify Bookstore of Course packet, Course number, Faculty name and sections</data>
+</node>
+<edge source="sid-072A031F-E7E7-4776-A9F0-5D954DFE6076" target="sid-7264A150-6577-47D5-BB7F-4D586C1388F5"/>
+<edge source="sid-2297C790-1FC4-462C-9BFE-492936A5E2DE" target="sid-7F982462-ACE4-4347-92A5-26B23029C1BB"/>
+<edge source="sid-38CC0E4C-E00B-4A0A-A82F-B282B8A3D457" target="sid-AC885A24-2AE8-456F-A545-CD12F703D00D"/>
+<edge source="sid-7264A150-6577-47D5-BB7F-4D586C1388F5" target="sid-38CC0E4C-E00B-4A0A-A82F-B282B8A3D457">
+  <data key="d3">Faculty to reconsider course packet content to decrease price</data>
+</edge>
+<edge source="sid-7264A150-6577-47D5-BB7F-4D586C1388F5" target="sid-FFE51AAB-84A4-48FA-9562-125B1FEC4144">
+  <data key="d3">Price of Course Packet finalized</data>
+</edge>
+<edge source="sid-7845EFDD-36A7-46F8-B9BB-1E402A36E8E1" target="sid-B0FF1527-0E79-4A8D-BD88-BF8A7BC6E99C"/>
+<edge source="sid-7F982462-ACE4-4347-92A5-26B23029C1BB" target="sid-E456BDBA-E3C4-4B60-89B8-37DB5447BD5E"/>
+<edge source="sid-AC885A24-2AE8-456F-A545-CD12F703D00D" target="sid-2297C790-1FC4-462C-9BFE-492936A5E2DE"/>
+<edge source="sid-B0FF1527-0E79-4A8D-BD88-BF8A7BC6E99C" target="sid-C71A2E32-D37A-4E08-B2C2-241EE4B1DCD6"/>
+<edge source="sid-C71A2E32-D37A-4E08-B2C2-241EE4B1DCD6" target="sid-38CC0E4C-E00B-4A0A-A82F-B282B8A3D457"/>
+<edge source="sid-CD61A6DA-EBD3-425B-8698-5C20D940E5F7" target="sid-072A031F-E7E7-4776-A9F0-5D954DFE6076"/>
+<edge source="sid-E456BDBA-E3C4-4B60-89B8-37DB5447BD5E" target="sid-AC885A24-2AE8-456F-A545-CD12F703D00D">
+  <data key="d3">Contact Faculty to inform of denial and ask if new content should be added</data>
+</edge>
+<edge source="sid-E456BDBA-E3C4-4B60-89B8-37DB5447BD5E" target="sid-CD61A6DA-EBD3-425B-8698-5C20D940E5F7">
+  <data key="d3">Entire Course Packet Copyright Cleared</data>
+</edge>
+<edge source="sid-FFE51AAB-84A4-48FA-9562-125B1FEC4144" target="sid-FF50EB00-17E7-46CC-B9A0-8A1A5A180A1B"/>
+</graph></graphml>

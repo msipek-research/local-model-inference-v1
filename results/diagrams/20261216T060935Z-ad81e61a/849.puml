@@ -1,0 +1,10 @@
+@startuml
+' Partial diagram
+  start
+  :Receive the loan application;
+  :Assess loan risk and check credit history;
+  :Assess applicant eligibility;
+  :Prepare the acceptance pack;
+  :Reject the application;
+  stop
+@enduml

@@ -1,0 +1,23 @@
+@startuml
+' Partial diagram
+  start
+  :Start with Orders Required;
+  :Place a Bulk order;
+  if (Is the condition 'Order with prior internal credit allowance'?) then (order_with_prior_internal_credit_allowance)
+    :Process the order for delivery;
+    :There will be an Outstanding Balance;
+    :Record the new order in Accounts Receivable;
+    :The process ends at the Warehouse;
+  else (order_without_prior_internal_credit_allowance)
+    :Place a new order;
+    :Identify the order for installation;
+    if (Is the installation needing to be scheduled?) then (installation_needs_scheduling)
+      :Assign an Installer;
+    else (installation_does_not_need_scheduling)
+      :If the order does not require installation, pack for delivery;
+    endif
+    :The order is dropped;
+  endif
+  note right: Other extracted nodes: n5: Is the order exceeding the purchaser's credit allowance?, n15: Is there no payments received?\nOther extracted transitions: n5 -> n6, n15 -> n11
+  stop
+@enduml

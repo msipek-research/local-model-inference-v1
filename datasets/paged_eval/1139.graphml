@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-165412A1-DC6C-4964-AEF0-F1A599198BA5">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-3DE72800-D278-4113-99A0-B8AD3AB1FB2B">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">go back for 2 week</data>
+</node>
+<node id="sid-4704C6B7-DCB7-41EB-9A73-AF49DEC8841B">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Appointment</data>
+</node>
+<node id="sid-52F1500C-E301-45D8-9D33-CB604C1A99C0">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Control and measurement</data>
+</node>
+<node id="sid-6C0510FD-DBDF-433B-9651-EC6D6B3B4835">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-9F43B832-3105-4EBA-8C65-FF4267CA8CFA">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-C9FC2D90-C6A7-4FA1-93BF-8758C8BA64AA">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-DC72B1A4-F5AD-4C42-9306-DF295BE722A0">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-EA426487-1DA1-4291-8762-DA9F13BD2E27">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<edge source="sid-165412A1-DC6C-4964-AEF0-F1A599198BA5" target="sid-DC72B1A4-F5AD-4C42-9306-DF295BE722A0">
+  <data key="d3">Dissatisfied or other reason</data>
+</edge>
+<edge source="sid-165412A1-DC6C-4964-AEF0-F1A599198BA5" target="sid-EA426487-1DA1-4291-8762-DA9F13BD2E27">
+  <data key="d3">Reached target</data>
+</edge>
+<edge source="sid-3DE72800-D278-4113-99A0-B8AD3AB1FB2B" target="sid-165412A1-DC6C-4964-AEF0-F1A599198BA5"/>
+<edge source="sid-4704C6B7-DCB7-41EB-9A73-AF49DEC8841B" target="sid-9F43B832-3105-4EBA-8C65-FF4267CA8CFA"/>
+<edge source="sid-52F1500C-E301-45D8-9D33-CB604C1A99C0" target="sid-3DE72800-D278-4113-99A0-B8AD3AB1FB2B"/>
+<edge source="sid-6C0510FD-DBDF-433B-9651-EC6D6B3B4835" target="sid-4704C6B7-DCB7-41EB-9A73-AF49DEC8841B"/>
+<edge source="sid-9F43B832-3105-4EBA-8C65-FF4267CA8CFA" target="sid-52F1500C-E301-45D8-9D33-CB604C1A99C0">
+  <data key="d3">Intake;;</data>
+</edge>
+<edge source="sid-9F43B832-3105-4EBA-8C65-FF4267CA8CFA" target="sid-C9FC2D90-C6A7-4FA1-93BF-8758C8BA64AA">
+  <data key="d3">Potential client</data>
+</edge>
+</graph></graphml>

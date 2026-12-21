@@ -1,0 +1,16 @@
+@startuml
+' Partial diagram
+  start
+  :Send the appointment approval form;
+  :Receive the approval;
+  :Contact TS to clarify timing;
+  if (Check the approval) then (Resource is internal)
+  else (Resource is external)
+  endif
+  :Send documentation to HR services;
+  :Scan and record form in GovSource;
+  :Send approval with documentation to HR services;
+  :Process ends at HR services;
+  note right: Other extracted nodes: n5: Resource is internal, n6: Resource is external, n11: Handle variations: complete business case\nOther extracted transitions: n5 -> n11, n6 -> n11, n11 -> n3
+  stop
+@enduml

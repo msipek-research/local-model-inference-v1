@@ -1,0 +1,6 @@
+@startuml
+start
+:Write a monthly report;
+:Verify the financial report;
+stop
+@enduml

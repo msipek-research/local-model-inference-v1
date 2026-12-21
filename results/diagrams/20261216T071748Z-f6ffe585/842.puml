@@ -1,0 +1,12 @@
+@startuml
+' Partial diagram
+  start
+  :Examine the hardware;
+  :Repair the issues;
+  :Conclude the hardware inspection;
+  :Test the functionality;
+  while (All tests pass) is (test result indicates issues remain)
+    :Make additional repairs;
+  endwhile (test result indicates proper function)
+  stop
+@enduml

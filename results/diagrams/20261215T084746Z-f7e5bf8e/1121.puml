@@ -1,0 +1,10 @@
+@startuml
+start
+:Fill in the passenger information;
+if (Passenger information filled?) then (yes)
+  :Proceed to the payment page;
+  :Conclude with INN320-Assignment 1-Payment V.1;
+else (no)
+endif
+stop
+@enduml

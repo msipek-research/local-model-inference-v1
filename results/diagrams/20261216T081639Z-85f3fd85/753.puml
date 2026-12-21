@@ -1,0 +1,12 @@
+@startuml
+  start
+  :Buyers choose a book;
+  :View the book details;
+  :See a list of new copies;
+  :View a list of used copies;
+  :Select a copy (new);
+  :End the process;
+  :Evaluate the list of used copies;
+  :Select preferred copy (used);
+  stop
+@enduml

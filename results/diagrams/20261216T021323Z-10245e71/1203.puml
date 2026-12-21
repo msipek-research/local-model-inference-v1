@@ -1,0 +1,9 @@
+@startuml
+  start
+  :Check stock levels;
+  if (Is stock below threshold?) then (stock_below_threshold)
+    :Replenish stock (all products);
+  else (stock_above_threshold)
+  endif
+  stop
+@enduml

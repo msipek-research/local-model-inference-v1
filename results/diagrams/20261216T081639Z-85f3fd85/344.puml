@@ -1,0 +1,38 @@
+@startuml
+' Partial diagram
+  start
+  if (Check if the applicant wishes to discuss the terms and conditions.) then (Yes/No)
+    :Discuss the terms and conditions with the candidate (if Yes).;
+  else (No)
+    :Continue with the process (if No).;
+  endif
+  if (Check if the applicant wants to modify the terms and conditions.) then (Yes/No)
+    :Modify the terms and conditions within client limits (if Yes).;
+  else (No)
+    :Relay the applicant's changes (if outside limits).;
+  endif
+  if (Check if the change is within client limits (if Yes).) then (Yes/No)
+    :Proceed after confirming limits (if Yes).;
+  else (No)
+  endif
+  :Relay the applicant's changes and continue with the process.;
+  :Seek approval for the offer.;
+  :Continue with the process after approval.;
+  :Modify the terms and conditions accordingly.;
+  :Send the appointment approval and mandatory documentation to HR Services.;
+  :Scan and upload the completed approval form to Cloud Source.;
+  :Make a formal offer.;
+  if (Check if the changes are acceptable.) then (Acceptable/Not Acceptable)
+    :If acceptable, continue with the process.;
+  else (No)
+  endif
+  :Select a new applicant from the list (if not acceptable).;
+  if (Check if the client accepts the changes.) then (Yes/No)
+    :Process ends (if yes).;
+    :Process ends (if yes).;
+  else (No)
+    :Select a new candidate from the list (if no).;
+  endif
+  :Select a new candidate from the list (if no).;
+  stop
+@enduml

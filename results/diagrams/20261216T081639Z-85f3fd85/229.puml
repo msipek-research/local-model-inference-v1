@@ -1,0 +1,18 @@
+@startuml
+' Partial diagram
+  start
+  :Check the customer's information;
+  if (Is the customer exists?) then (exists)
+    :Check their payment history;
+  else (not exists)
+    :If the customer does not exist, verify their customer status;
+  endif
+  :Payment history is good;
+  :Customer is a private customer;
+  :Send them a declining message;
+  :In the case of a wholesaler, create a new customer;
+  :Check for product availability;
+  :Products available, continue process and send order confirmation;
+  :After packing the goods and writing the invoice, goods ready for delivery and invoice sent;
+  stop
+@enduml

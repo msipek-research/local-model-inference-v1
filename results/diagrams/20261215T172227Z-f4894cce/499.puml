@@ -1,0 +1,10 @@
+@startuml
+' Partial diagram
+  start
+  :Select a filter;
+  :Apply the selected filter;
+  :Click Submit button;
+  :Apply another filter;
+  note right: Other extracted nodes: n7: Is there another filter to apply?, n9: Is submit option 'true?'\nOther extracted transitions: n4 -> n9, n5 -> n7, n7 -> n7, n7 -> n9, n9 -> n4
+  stop
+@enduml

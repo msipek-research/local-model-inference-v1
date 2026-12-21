@@ -1,0 +1,15 @@
+@startuml
+' Partial diagram
+  start
+  :Feel really stressed;
+  if (Decide yes (travel method)) then (book tickets)
+    :Book tickets;
+    :Pack luggage;
+    :Take luggage to car;
+  else (skip)
+    :Resign from job;
+  endif
+  :Process ends;
+  note right: Other extracted nodes: n2: Decide to go on vacation, n7: Decide no (travel method), n8: Choose car, n9: Book hotel\nOther extracted transitions: n2 -> n7, n7 -> n8, n7 -> n12, n8 -> n9, n9 -> n10
+  stop
+@enduml

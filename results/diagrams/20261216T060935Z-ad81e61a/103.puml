@@ -1,0 +1,9 @@
+@startuml
+' Partial diagram
+  start
+  :Trigger the resupply cycle;
+  :Create the purchase order;
+  :Review the purchase order;
+  note right: Other extracted nodes: n7: If purchase status rejected → rework PO\nOther extracted transitions: n7 -> n7, n6 -> n7
+  stop
+@enduml

@@ -1,0 +1,108 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-05CEEF5F-D769-4E94-8C5B-B976A05E39A6">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Reject claim</data>
+</node>
+<node id="sid-09CFEAE1-9A43-401B-BC33-19FEDCCD6B0C">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-1077C1B9-9A15-4699-A932-233F0FDD270A">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-33AA46BE-2948-43CA-BC4C-BCCD7FFF79EE">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Inform claimant to complete</data>
+</node>
+<node id="sid-368E052A-C51E-426C-874A-2F22DAF9E75E">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Evaluate claim</data>
+</node>
+<node id="sid-3B526874-EF4F-40DD-82CC-B2DB73520439">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Register claim</data>
+</node>
+<node id="sid-4640F2FC-3779-436A-936B-EF11E6947FFA">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Check claimant's insured status</data>
+</node>
+<node id="sid-4B3B8973-1743-493C-8BE2-790E36934E68">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-723BA4AB-0EB1-47D8-A92A-5313AA834C09">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-743C3965-466A-480B-A9D7-174AEBB3E5FE">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Send relevant forms</data>
+</node>
+<node id="sid-7A5048FD-95BC-4433-BE45-4F55653C2FFB">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-8130007C-1795-4A3C-BEEA-B79175A5C042">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Send relevant forms</data>
+</node>
+<node id="sid-97B9E299-CF67-435B-8887-38FB89305CB0">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-A5CC1A1A-B6BE-4964-9D15-BD1972CCA0D5">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Check forms for completeness</data>
+</node>
+<node id="sid-DB977F81-751E-4617-ACC1-52A82DB3FB5D">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Forms returned</data>
+</node>
+<node id="sid-E34B58EB-712D-4984-A16A-1C60C5087F58">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<edge source="sid-05CEEF5F-D769-4E94-8C5B-B976A05E39A6" target="sid-E34B58EB-712D-4984-A16A-1C60C5087F58"/>
+<edge source="sid-09CFEAE1-9A43-401B-BC33-19FEDCCD6B0C" target="sid-743C3965-466A-480B-A9D7-174AEBB3E5FE">
+  <data key="d3">Complex claim</data>
+</edge>
+<edge source="sid-09CFEAE1-9A43-401B-BC33-19FEDCCD6B0C" target="sid-8130007C-1795-4A3C-BEEA-B79175A5C042">
+  <data key="d3">Simple claim</data>
+</edge>
+<edge source="sid-33AA46BE-2948-43CA-BC4C-BCCD7FFF79EE" target="sid-723BA4AB-0EB1-47D8-A92A-5313AA834C09"/>
+<edge source="sid-368E052A-C51E-426C-874A-2F22DAF9E75E" target="sid-09CFEAE1-9A43-401B-BC33-19FEDCCD6B0C"/>
+<edge source="sid-3B526874-EF4F-40DD-82CC-B2DB73520439" target="sid-1077C1B9-9A15-4699-A932-233F0FDD270A"/>
+<edge source="sid-4640F2FC-3779-436A-936B-EF11E6947FFA" target="sid-7A5048FD-95BC-4433-BE45-4F55653C2FFB"/>
+<edge source="sid-4B3B8973-1743-493C-8BE2-790E36934E68" target="sid-4640F2FC-3779-436A-936B-EF11E6947FFA"/>
+<edge source="sid-723BA4AB-0EB1-47D8-A92A-5313AA834C09" target="sid-DB977F81-751E-4617-ACC1-52A82DB3FB5D"/>
+<edge source="sid-743C3965-466A-480B-A9D7-174AEBB3E5FE" target="sid-723BA4AB-0EB1-47D8-A92A-5313AA834C09"/>
+<edge source="sid-7A5048FD-95BC-4433-BE45-4F55653C2FFB" target="sid-05CEEF5F-D769-4E94-8C5B-B976A05E39A6">
+  <data key="d3">Claimant not insured</data>
+</edge>
+<edge source="sid-7A5048FD-95BC-4433-BE45-4F55653C2FFB" target="sid-368E052A-C51E-426C-874A-2F22DAF9E75E">
+  <data key="d3">Claimant insured</data>
+</edge>
+<edge source="sid-8130007C-1795-4A3C-BEEA-B79175A5C042" target="sid-723BA4AB-0EB1-47D8-A92A-5313AA834C09"/>
+<edge source="sid-97B9E299-CF67-435B-8887-38FB89305CB0" target="sid-33AA46BE-2948-43CA-BC4C-BCCD7FFF79EE">
+  <data key="d3">Not all relevant details provided</data>
+</edge>
+<edge source="sid-97B9E299-CF67-435B-8887-38FB89305CB0" target="sid-3B526874-EF4F-40DD-82CC-B2DB73520439">
+  <data key="d3">All relevant details provided</data>
+</edge>
+<edge source="sid-A5CC1A1A-B6BE-4964-9D15-BD1972CCA0D5" target="sid-97B9E299-CF67-435B-8887-38FB89305CB0"/>
+<edge source="sid-DB977F81-751E-4617-ACC1-52A82DB3FB5D" target="sid-A5CC1A1A-B6BE-4964-9D15-BD1972CCA0D5"/>
+</graph></graphml>

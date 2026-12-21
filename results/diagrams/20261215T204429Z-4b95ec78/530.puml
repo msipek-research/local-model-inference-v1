@@ -1,0 +1,10 @@
+@startuml
+  start
+  :Visit the Amazon.com Marketplace;
+  :Search for a book;
+  :Find the desired book;
+  :Add a used copy to the cart;
+  :Proceed to complete the purchase;
+  :Process ends;
+  stop
+@enduml

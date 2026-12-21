@@ -1,0 +1,18 @@
+@startuml
+' Partial diagram
+  start
+  :Ask 1st Level Support about an issue;
+  while (Is the issue resolved?) is (issue_resolved)
+    :Provide feedback for account manager;
+  endwhile (issue_not_resolved)
+  :Ask developer for assistance;
+  if (Check if issue is resolved after developer help) then (issue_resolved_after_developer)
+    :Provide feedback for account manager;
+  else (issue_not_resolved_after_developer)
+    :Ask developer for help;
+    :Provide feedback for account manager and end;
+    :Provide feedback for 1st Level Support;
+    :Provide feedback for account manager;
+  endif
+  stop
+@enduml

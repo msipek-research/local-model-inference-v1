@@ -1,0 +1,40 @@
+@startuml
+start
+:Customer enters the website;
+:Searches for the desired item;
+:Finds the desired item;
+:Clicks on it and enters the desired item page;
+:Chooses an action;
+if (View quantity?) then (yes)
+  :Displays quantity amount;
+else (no)
+  if (Enter quantity?) then (yes)
+    :Inputs quantity amount;
+  endif
+endif
+:Returns to the desired item page;
+:Adds the item to the cart;
+:Chooses another action;
+if (Continue shopping?) then (yes)
+  :Returns to the desired item page;
+else (no)
+  if (Check out current item?) then (yes)
+    :Proceeds to checkout;
+    :Confirms item;
+    :Chooses another action;
+    if (Proceed to checkout?) then (yes)
+      :Goes to check-out page;
+    else (no)
+      if (Recalculate shipping?) then (yes)
+        :Recalculates shipping;
+      else (no)
+        if (Enter coupon code?) then (yes)
+          :Enters coupon code;
+        endif
+      endif
+    endif
+  endif
+endif
+:Enters billing information;
+stop
+@enduml

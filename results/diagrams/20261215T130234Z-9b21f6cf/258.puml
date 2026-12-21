@@ -1,0 +1,14 @@
+@startuml
+  start
+  :Understand BPMN Model;
+  :Write a failing test;
+  :Extend BPMN/mocks;
+  if (Check requirements (first pass)) then (requirements_not_met)
+    :Upgrade test level (first attempt);
+    while (Check requirements (second pass)) is (requirements_not_met)
+      :Upgrade test level (second attempt);
+    endwhile (requirements_met)
+  else (requirements_met)
+  endif
+  stop
+@enduml

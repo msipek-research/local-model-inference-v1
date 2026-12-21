@@ -1,0 +1,25 @@
+@startuml
+start
+:Enter and ask for the menu;
+if (Are the offers checked?) then (yes)
+  :Order a glass of red wine;
+  :Order a salad;
+else (no)
+endif
+:Wait for the order to arrive;
+:Enjoy the salad and wine;
+if (Would you like a dessert?) then (yes)
+  if (Do you want tiramisu?) then (yes)
+    :Order tiramisu;
+    :Wait for tiramisu to be served;
+    :Enjoy tiramisu;
+  else (no)
+    :Decline any dessert;
+  endif
+else (no)
+  :Decline any dessert;
+endif
+:Ask for the bill;
+:Proceed to pay the bill;
+stop
+@enduml

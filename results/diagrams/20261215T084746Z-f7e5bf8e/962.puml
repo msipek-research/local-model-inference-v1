@@ -1,0 +1,32 @@
+@startuml
+start
+:Course registration;
+if (Is an exception needed?) then (yes)
+  :Request for the exception;
+  :Exception is approved;
+  :Course enrollment;
+  :Seminar group enrollment;
+  :Start homework assignment;
+  :Turn in homework;
+  :Homework is evaluated;
+  if (Is this the last homework?) then (yes)
+    :Continue process;
+  else (no)
+    :Another homework assignment;
+  endif
+  :Grant accreditation;
+  :Announce exam date;
+  :Sign up for the exam;
+  :Exam is attended;
+  :Exam is evaluated;
+  if (Exam is passed?) then (yes)
+    :Course is considered passed;
+    :Continue process;
+  else (no)
+    :Another sign-up for the exam;
+  endif
+else (no)
+  :Continue process;
+endif
+stop
+@enduml

@@ -1,0 +1,12 @@
+@startuml
+start
+:Register for classes;
+:Obtain an invoice;
+if (Is the invoice obtained?) then (yes)
+  :Fill out and submit the Educational Assistance Form;
+  :Process is complete;
+else (no)
+  :Request invoice again;
+endif
+stop
+@enduml

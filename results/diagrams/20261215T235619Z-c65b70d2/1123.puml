@@ -1,0 +1,17 @@
+@startuml
+' Partial diagram
+  start
+  :Place an Order;
+  if (Check Customer's Availabilities?) then (End Customer?)
+    if (Verify End Customer?) then (End Customer confirmed)
+      :Verify Customer Availability;
+    else (End Customer not confirmed)
+    endif
+  else (Check Credit)
+  endif
+  repeat
+    :Check Credit;
+    :Enroll Customer;
+  repeat while (Reject) is (Credit passes) not (Reject)
+  stop
+@enduml

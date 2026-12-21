@@ -1,0 +1,14 @@
+@startuml
+' Partial diagram
+  start
+  :Start and enter metadata;
+  :Proceed to IN-Patient step;
+  :Confirm GOP;
+  :Register the case and handle the claim;
+  :Receive payment;
+  :Confirm IN-Patient status;
+  :Enter data on patient's record;
+  :Send data back to suppliers;
+  :Receive payment;
+  stop
+@enduml

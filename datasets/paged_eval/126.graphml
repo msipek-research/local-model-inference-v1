@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-0681C69D-5A42-4E96-AFCB-A22A1045C54D">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Send to Archive Applications</data>
+</node>
+<node id="sid-0DB86432-41EA-4158-8AB9-35EA4700B352">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-89F1777D-2F5B-4E4D-B37F-68DBC754B6E9">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Check Applicants Referees</data>
+</node>
+<node id="sid-C5B0485A-0E48-4D4F-ABC2-415291422A5C">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-C73AC14C-1246-4B90-B6CA-5E59ADA166D4">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-FE732332-EDFD-4D33-A11F-A7FC7B900F16">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<edge source="sid-0681C69D-5A42-4E96-AFCB-A22A1045C54D" target="sid-C5B0485A-0E48-4D4F-ABC2-415291422A5C"/>
+<edge source="sid-89F1777D-2F5B-4E4D-B37F-68DBC754B6E9" target="sid-C73AC14C-1246-4B90-B6CA-5E59ADA166D4"/>
+<edge source="sid-C73AC14C-1246-4B90-B6CA-5E59ADA166D4" target="sid-0681C69D-5A42-4E96-AFCB-A22A1045C54D">
+  <data key="d3">Complete Referee Report</data>
+</edge>
+<edge source="sid-C73AC14C-1246-4B90-B6CA-5E59ADA166D4" target="sid-0DB86432-41EA-4158-8AB9-35EA4700B352">
+  <data key="d3">Incomplete Referee Report</data>
+</edge>
+<edge source="sid-FE732332-EDFD-4D33-A11F-A7FC7B900F16" target="sid-89F1777D-2F5B-4E4D-B37F-68DBC754B6E9"/>
+</graph></graphml>

@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-3E265145-47DF-4328-B0AD-44EB39CD2864">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-3E73A3FE-F269-4247-874E-5ABC9ECE5431">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-3F7434DD-C900-43E9-A1AF-23F6B29E8540">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Identify parts</data>
+</node>
+<node id="sid-5D5DBD90-635C-4435-9C42-0F953020D9BE">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Order and receive part from Disuki</data>
+</node>
+<node id="sid-64001DF2-15A2-4302-A180-C79256A27C9C">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-6F5D785C-71EC-461D-92C1-96C65E4F2180">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Contract customer</data>
+</node>
+<node id="sid-973A1841-7646-4D75-A59D-68573B90EBD1">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-994CFE89-03F1-4DE2-AEA0-1D3F7FF8127F">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-B42011B3-6D91-4D3F-9AB6-BC9129175ED1">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Payment</data>
+</node>
+<node id="sid-D4CE0D1C-11AB-40A6-89E7-A50D216EA4CD">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Parts Collected</data>
+</node>
+<edge source="sid-3E265145-47DF-4328-B0AD-44EB39CD2864" target="sid-3F7434DD-C900-43E9-A1AF-23F6B29E8540"/>
+<edge source="sid-3E73A3FE-F269-4247-874E-5ABC9ECE5431" target="sid-5D5DBD90-635C-4435-9C42-0F953020D9BE">
+  <data key="d3">Record customer detail</data>
+</edge>
+<edge source="sid-3E73A3FE-F269-4247-874E-5ABC9ECE5431" target="sid-994CFE89-03F1-4DE2-AEA0-1D3F7FF8127F">
+  <data key="d3">supplied to customer</data>
+</edge>
+<edge source="sid-3F7434DD-C900-43E9-A1AF-23F6B29E8540" target="sid-973A1841-7646-4D75-A59D-68573B90EBD1"/>
+<edge source="sid-5D5DBD90-635C-4435-9C42-0F953020D9BE" target="sid-6F5D785C-71EC-461D-92C1-96C65E4F2180"/>
+<edge source="sid-6F5D785C-71EC-461D-92C1-96C65E4F2180" target="sid-994CFE89-03F1-4DE2-AEA0-1D3F7FF8127F"/>
+<edge source="sid-973A1841-7646-4D75-A59D-68573B90EBD1" target="sid-3E73A3FE-F269-4247-874E-5ABC9ECE5431">
+  <data key="d3">Check availability</data>
+</edge>
+<edge source="sid-994CFE89-03F1-4DE2-AEA0-1D3F7FF8127F" target="sid-D4CE0D1C-11AB-40A6-89E7-A50D216EA4CD"/>
+<edge source="sid-B42011B3-6D91-4D3F-9AB6-BC9129175ED1" target="sid-64001DF2-15A2-4302-A180-C79256A27C9C"/>
+<edge source="sid-D4CE0D1C-11AB-40A6-89E7-A50D216EA4CD" target="sid-B42011B3-6D91-4D3F-9AB6-BC9129175ED1"/>
+</graph></graphml>

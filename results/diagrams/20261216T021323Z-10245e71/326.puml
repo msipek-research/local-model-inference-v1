@@ -1,0 +1,10 @@
+@startuml
+  start
+  :Check the SLA;
+  if (Are SLA details known from memory?) then (SLA details not known from memory)
+    :Look up SLA details;
+  else (SLA details known from memory)
+  endif
+  :Enter the required processing date;
+  stop
+@enduml

@@ -1,0 +1,9 @@
+@startuml
+' Partial diagram
+  start
+  :Hold informal meeting;
+  while (Is the meeting successful?) is (successful)
+    :Schedule another meeting;
+  endwhile (not_successful)
+  stop
+@enduml

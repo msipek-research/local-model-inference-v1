@@ -1,0 +1,25 @@
+@startuml
+' Partial diagram
+  start
+  :Receive the contract for the marketing campaign;
+  :Take the contract to the department;
+  :Input the customer's details into NKE;
+  if (Are the customer's details missing?) then (details_missing)
+    :Contact the customers;
+    :Receive additional customer details;
+  else (details_ready)
+    :Create a suitable team;
+  endif
+  :Create the team;
+  :Check previous campaigns for reusable material;
+  repeat
+    :Create a new concept;
+    :Integrate new ideas and add further points;
+    :Integrate the revised campaign into the database;
+    :Present the concept to the relevant party for consideration;
+    backward:Rework the concept;
+  repeat while (Is the concept declined?) is (concept_declined) not (concept_accepted)
+  :Proceed to present the concept to the customer;
+  note right: Other extracted nodes: n6: Are the customer's details ready?\nOther extracted transitions: n6 -> n5
+  stop
+@enduml

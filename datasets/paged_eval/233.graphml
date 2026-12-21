@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="0a953dc0-5da9-4e8a-a3ee-aa90ad9b99c0">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="2cc24865-316e-4cb3-8a0c-209f6acaed5c">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="3a1b4b7d-403d-4f87-8a38-79fee25af9ef">
+  <data key="d0">decision</data>
+  <data key="d1">OR</data>
+</node>
+<node id="5514dc68-3172-43fd-b705-3437987aaf81">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Task 1</data>
+</node>
+<edge source="0a953dc0-5da9-4e8a-a3ee-aa90ad9b99c0" target="5514dc68-3172-43fd-b705-3437987aaf81"/>
+<edge source="3a1b4b7d-403d-4f87-8a38-79fee25af9ef" target="2cc24865-316e-4cb3-8a0c-209f6acaed5c"/>
+<edge source="5514dc68-3172-43fd-b705-3437987aaf81" target="3a1b4b7d-403d-4f87-8a38-79fee25af9ef"/>
+</graph></graphml>

@@ -1,0 +1,14 @@
+@startuml
+' Partial diagram
+  start
+  :Request material;
+  if (Is material in stock?) then (material_not_in_stock)
+    :Place orders to suppliers;
+    :Place orders to suppliers;
+    :Monitor purchase order progress;
+  else (material_in_stock)
+    :Manage material transfers;
+  endif
+  :Manage material transfers and receive incoming supplies;
+  stop
+@enduml

@@ -1,0 +1,15 @@
+@startuml
+' Partial diagram
+  start
+  :Send Course Packet Information;
+  :Send Design to Faculty;
+  :Identify copyright clearance needs;
+  :Contact publisher for clearance;
+  while (Contact Faculty for reconsideration) is (Publisher denies clearance)
+  endwhile (Entire Course Packet Copyright Cleared)
+  :Calculate Course Packet Cost;
+  :Notify Bookstore of final price;
+  :Notify Bookstore of Packet info;
+  note right: Other extracted nodes: n3: Faculty chooses the design, n7: fork, n9: Add Bookstore margin, n10: Faculty reconsider price\nOther extracted transitions: n7 -> n8, n7 -> n9, n9 -> n10, n10 -> n7
+  stop
+@enduml

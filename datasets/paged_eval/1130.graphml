@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-07AE8AAD-734E-4BE5-A3C6-86B4649B4A07">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">???</data>
+</node>
+<node id="sid-3294EE5A-E757-448B-B9E7-0B4BA97BAF58">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">receive answer</data>
+</node>
+<node id="sid-3599865D-BD45-47B5-AD40-BE1EC33EE65D">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-495A4FE8-C278-4767-90F0-4DDAAE93A8EF">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">request address</data>
+</node>
+<node id="sid-560E2C65-BCA5-454A-AFEE-A768063D3EB5">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-5BE9D5FA-7C33-45A3-A4CF-742FA2023C65">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-6D01C672-9FA3-4732-8B1D-EB1F61E50A62">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-E9F261CE-3341-4A2F-BC74-CDA3FD06D8DA">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-F1A623B2-E5C0-44C0-9F14-6CBF5F20D6B1">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">prepare message</data>
+</node>
+<node id="sid-FA6A4B61-3B04-4996-BF76-BA81576A2DBB">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<edge source="sid-07AE8AAD-734E-4BE5-A3C6-86B4649B4A07" target="sid-E9F261CE-3341-4A2F-BC74-CDA3FD06D8DA"/>
+<edge source="sid-3294EE5A-E757-448B-B9E7-0B4BA97BAF58" target="sid-560E2C65-BCA5-454A-AFEE-A768063D3EB5"/>
+<edge source="sid-3599865D-BD45-47B5-AD40-BE1EC33EE65D" target="sid-F1A623B2-E5C0-44C0-9F14-6CBF5F20D6B1"/>
+<edge source="sid-495A4FE8-C278-4767-90F0-4DDAAE93A8EF" target="sid-FA6A4B61-3B04-4996-BF76-BA81576A2DBB"/>
+<edge source="sid-5BE9D5FA-7C33-45A3-A4CF-742FA2023C65" target="sid-495A4FE8-C278-4767-90F0-4DDAAE93A8EF">
+  <data key="d3">address nok</data>
+</edge>
+<edge source="sid-5BE9D5FA-7C33-45A3-A4CF-742FA2023C65" target="sid-6D01C672-9FA3-4732-8B1D-EB1F61E50A62">
+  <data key="d3">address ok</data>
+</edge>
+<edge source="sid-F1A623B2-E5C0-44C0-9F14-6CBF5F20D6B1" target="sid-5BE9D5FA-7C33-45A3-A4CF-742FA2023C65"/>
+<edge source="sid-FA6A4B61-3B04-4996-BF76-BA81576A2DBB" target="sid-07AE8AAD-734E-4BE5-A3C6-86B4649B4A07"/>
+<edge source="sid-FA6A4B61-3B04-4996-BF76-BA81576A2DBB" target="sid-3294EE5A-E757-448B-B9E7-0B4BA97BAF58">
+  <data key="d3">response</data>
+</edge>
+</graph></graphml>

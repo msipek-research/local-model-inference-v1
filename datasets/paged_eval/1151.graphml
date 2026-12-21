@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d2" for="edge" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-4E484D58-1457-4688-BCC5-D974F3CAE652">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-679AE25D-A0FD-4E77-ABFE-23763AFF8B8A">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-E0D455C0-869D-49BB-8B8C-BF7AF1AC7F71">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<edge source="sid-679AE25D-A0FD-4E77-ABFE-23763AFF8B8A" target="sid-4E484D58-1457-4688-BCC5-D974F3CAE652">
+  <data key="d2">x&lt;2 | x&gt;2</data>
+</edge>
+<edge source="sid-E0D455C0-869D-49BB-8B8C-BF7AF1AC7F71" target="sid-679AE25D-A0FD-4E77-ABFE-23763AFF8B8A"/>
+</graph></graphml>

@@ -1,0 +1,139 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-1D4ECF1A-A71E-44F0-B910-F41B73243786">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">PO Printed and released in system.</data>
+</node>
+<node id="sid-1F1FF9B7-D2AD-4901-8AC8-9D7F0920FF7E">
+  <data key="d0">fork</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-2290E16A-7C50-4795-BB48-651A8AEF75C4">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Receive Packing Slip</data>
+</node>
+<node id="sid-2468F8E0-3980-49BF-B84A-847A1CA8CB0D">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Funds Reserved for released POs.</data>
+</node>
+<node id="sid-44DBFF61-7677-42CF-B8FE-3547DBA6BF93">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Above Minimum Report</data>
+</node>
+<node id="sid-462CA146-7905-46DA-99BA-A559367B775C">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">PO reworked</data>
+</node>
+<node id="sid-4D8ECC08-ACBD-48ED-801B-C05CBFDB10F6">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Check Levels of Inventory</data>
+</node>
+<node id="sid-50A4E912-628C-4668-AD86-611675C30D58">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Inventory received.</data>
+</node>
+<node id="sid-5437608B-10A5-454F-914A-BE33825C7457">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Three way match</data>
+</node>
+<node id="sid-5AAF7393-A8C8-4DF6-BF7F-B07135D9813E">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-6DA46B4F-28A9-43F5-B9CE-84517F9C7B82">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-81F8EC52-C00E-47F3-8A01-1EEBA5D11BD3">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">POs mailed to supplier.</data>
+</node>
+<node id="sid-82035DB0-C10A-4C30-926C-E87A7D3D8A3B">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-91634A2D-8D63-4C30-9EAD-E938F3067F7C">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Funds released</data>
+</node>
+<node id="sid-A65F94D1-522E-4E38-855A-C1B1236CE2E6">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Payment Issued.</data>
+</node>
+<node id="sid-A7F3B8C3-DC9B-4556-9EC7-57C1F53DC5D3">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Receive Invoice</data>
+</node>
+<node id="sid-A9400AA1-2470-464D-98E2-2276B763D57D">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Equal to or below minimum Report</data>
+</node>
+<node id="sid-C3E65ECF-476A-4D29-B120-C82B869D4C32">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-D1DFE39E-8A5C-4DD4-B2BA-7EC84958DDB7">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">POs Review</data>
+</node>
+<node id="sid-D8F6C481-C83B-468D-AC92-A28F432B9DF2">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-F617A9A8-59DE-4D5D-BC19-ADDA1BF9B892">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">POs Created</data>
+</node>
+<edge source="sid-1D4ECF1A-A71E-44F0-B910-F41B73243786" target="sid-1F1FF9B7-D2AD-4901-8AC8-9D7F0920FF7E"/>
+<edge source="sid-1F1FF9B7-D2AD-4901-8AC8-9D7F0920FF7E" target="sid-2468F8E0-3980-49BF-B84A-847A1CA8CB0D"/>
+<edge source="sid-1F1FF9B7-D2AD-4901-8AC8-9D7F0920FF7E" target="sid-81F8EC52-C00E-47F3-8A01-1EEBA5D11BD3"/>
+<edge source="sid-2290E16A-7C50-4795-BB48-651A8AEF75C4" target="sid-A7F3B8C3-DC9B-4556-9EC7-57C1F53DC5D3"/>
+<edge source="sid-2468F8E0-3980-49BF-B84A-847A1CA8CB0D" target="sid-2290E16A-7C50-4795-BB48-651A8AEF75C4"/>
+<edge source="sid-44DBFF61-7677-42CF-B8FE-3547DBA6BF93" target="sid-5AAF7393-A8C8-4DF6-BF7F-B07135D9813E">
+  <data key="d3">Email confirming Resupply Cycle Complete</data>
+</edge>
+<edge source="sid-462CA146-7905-46DA-99BA-A559367B775C" target="sid-F617A9A8-59DE-4D5D-BC19-ADDA1BF9B892"/>
+<edge source="sid-4D8ECC08-ACBD-48ED-801B-C05CBFDB10F6" target="sid-6DA46B4F-28A9-43F5-B9CE-84517F9C7B82"/>
+<edge source="sid-50A4E912-628C-4668-AD86-611675C30D58" target="sid-2290E16A-7C50-4795-BB48-651A8AEF75C4"/>
+<edge source="sid-5437608B-10A5-454F-914A-BE33825C7457" target="sid-91634A2D-8D63-4C30-9EAD-E938F3067F7C"/>
+<edge source="sid-6DA46B4F-28A9-43F5-B9CE-84517F9C7B82" target="sid-44DBFF61-7677-42CF-B8FE-3547DBA6BF93">
+  <data key="d3">greater than</data>
+</edge>
+<edge source="sid-6DA46B4F-28A9-43F5-B9CE-84517F9C7B82" target="sid-A9400AA1-2470-464D-98E2-2276B763D57D">
+  <data key="d3">below or =</data>
+</edge>
+<edge source="sid-81F8EC52-C00E-47F3-8A01-1EEBA5D11BD3" target="sid-50A4E912-628C-4668-AD86-611675C30D58"/>
+<edge source="sid-82035DB0-C10A-4C30-926C-E87A7D3D8A3B" target="sid-1D4ECF1A-A71E-44F0-B910-F41B73243786">
+  <data key="d3">approved</data>
+</edge>
+<edge source="sid-82035DB0-C10A-4C30-926C-E87A7D3D8A3B" target="sid-462CA146-7905-46DA-99BA-A559367B775C">
+  <data key="d3">rejected</data>
+</edge>
+<edge source="sid-91634A2D-8D63-4C30-9EAD-E938F3067F7C" target="sid-A65F94D1-522E-4E38-855A-C1B1236CE2E6"/>
+<edge source="sid-A65F94D1-522E-4E38-855A-C1B1236CE2E6" target="sid-C3E65ECF-476A-4D29-B120-C82B869D4C32"/>
+<edge source="sid-A7F3B8C3-DC9B-4556-9EC7-57C1F53DC5D3" target="sid-5437608B-10A5-454F-914A-BE33825C7457"/>
+<edge source="sid-A9400AA1-2470-464D-98E2-2276B763D57D" target="sid-F617A9A8-59DE-4D5D-BC19-ADDA1BF9B892"/>
+<edge source="sid-D1DFE39E-8A5C-4DD4-B2BA-7EC84958DDB7" target="sid-82035DB0-C10A-4C30-926C-E87A7D3D8A3B"/>
+<edge source="sid-D8F6C481-C83B-468D-AC92-A28F432B9DF2" target="sid-4D8ECC08-ACBD-48ED-801B-C05CBFDB10F6">
+  <data key="d3">Email to Warehouse to start new resupply cycle.</data>
+</edge>
+<edge source="sid-F617A9A8-59DE-4D5D-BC19-ADDA1BF9B892" target="sid-D1DFE39E-8A5C-4DD4-B2BA-7EC84958DDB7"/>
+</graph></graphml>

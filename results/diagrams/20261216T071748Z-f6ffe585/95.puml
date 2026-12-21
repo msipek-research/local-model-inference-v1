@@ -1,0 +1,17 @@
+@startuml
+' Partial diagram
+  start
+  :Send the appointment approval form;
+  :Receive the approval;
+  :Contact TS to clarify timing;
+  if (Check the approval) then (resource type (internal vs external))
+    :Resource is internal → authorize appointment;
+  else (resource type)
+    :Resource is external → authorize appointment;
+  endif
+  :Send mandatory documentation + approval to HR services;
+  :Scan and record form in GovSource;
+  :Send approval + mandatory documentation to HR services;
+  :HR services receive docs (end);
+  stop
+@enduml

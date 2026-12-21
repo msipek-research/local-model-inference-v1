@@ -1,0 +1,15 @@
+@startuml
+' Partial diagram
+  start
+  :Supply the requirement and document it;
+  :Input the order into an Excel file (via fax);
+  :Input the order into an Excel file (via mail/phone);
+  :Send the Excel list to the student;
+  :Type the orders into the MS-Access database;
+  :Ensure the MS-Access database is completed;
+  :Control the incoming order;
+  :Release the order (if correct);
+  :Release the order (if <5k EUR);
+  note right: Other extracted nodes: n8: Perform the check\nOther extracted transitions: n12 -> n6
+  stop
+@enduml

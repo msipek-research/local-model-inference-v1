@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-031EFF74-C2C6-406E-A738-5A08459C36BF">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-0F1C8046-8520-4A25-A5F5-2F882628BD59">
+  <data key="d0">decision</data>
+  <data key="d1">OR</data>
+</node>
+<node id="sid-12810FE3-D636-4D82-B700-FCE2CFB49AEC">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">go to the hair dresser</data>
+</node>
+<node id="sid-3A7BCA10-6A63-41C5-94A3-126B26BEF7DE">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">wash them</data>
+</node>
+<node id="sid-5933997B-D11A-45A1-9B80-9A7FFBF62A8D">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-67571BFC-D62F-42F5-A63D-A15A2702BD56">
+  <data key="d0">merge</data>
+  <data key="d1">OR</data>
+</node>
+<node id="sid-AF7CEF04-A8BE-4B34-B0FB-A09669825B03">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">dry them</data>
+</node>
+<node id="sid-FE13E629-036B-4884-BF74-319E6F1B299D">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">cut them</data>
+</node>
+<edge source="sid-0F1C8046-8520-4A25-A5F5-2F882628BD59" target="sid-3A7BCA10-6A63-41C5-94A3-126B26BEF7DE">
+  <data key="d3">hair washed</data>
+</edge>
+<edge source="sid-0F1C8046-8520-4A25-A5F5-2F882628BD59" target="sid-AF7CEF04-A8BE-4B34-B0FB-A09669825B03">
+  <data key="d3">hair dried</data>
+</edge>
+<edge source="sid-0F1C8046-8520-4A25-A5F5-2F882628BD59" target="sid-FE13E629-036B-4884-BF74-319E6F1B299D">
+  <data key="d3">hair cut</data>
+</edge>
+<edge source="sid-12810FE3-D636-4D82-B700-FCE2CFB49AEC" target="sid-0F1C8046-8520-4A25-A5F5-2F882628BD59"/>
+<edge source="sid-3A7BCA10-6A63-41C5-94A3-126B26BEF7DE" target="sid-67571BFC-D62F-42F5-A63D-A15A2702BD56"/>
+<edge source="sid-5933997B-D11A-45A1-9B80-9A7FFBF62A8D" target="sid-12810FE3-D636-4D82-B700-FCE2CFB49AEC"/>
+<edge source="sid-67571BFC-D62F-42F5-A63D-A15A2702BD56" target="sid-031EFF74-C2C6-406E-A738-5A08459C36BF"/>
+<edge source="sid-AF7CEF04-A8BE-4B34-B0FB-A09669825B03" target="sid-67571BFC-D62F-42F5-A63D-A15A2702BD56"/>
+<edge source="sid-FE13E629-036B-4884-BF74-319E6F1B299D" target="sid-67571BFC-D62F-42F5-A63D-A15A2702BD56"/>
+</graph></graphml>

@@ -1,0 +1,7 @@
+@startuml
+  start
+  :Write the monthly report;
+  :Verify the financial report;
+  :Process ends;
+  stop
+@enduml

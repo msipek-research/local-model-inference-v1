@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-2D18FF3E-02AB-404B-B851-A1DC2CE4E68A">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Employee Readies Ovens/Stoves</data>
+</node>
+<node id="sid-38FC435C-DE8A-450A-A4DE-B3EB3686C94F">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-508C3C3D-4BF4-49EC-8285-B0064B5D52D0">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-63520D00-5F39-4CBE-BCE9-E3AAF01F6F1E">
+  <data key="d0">fork</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-A0C1D465-7AB7-4469-B9FB-A399C5D34E56">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Employee Checks Food for Any Problems</data>
+</node>
+<node id="sid-B2616454-520C-4D31-89AB-85372D0C2EAB">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Employee Places Food Into Appropriate Trays</data>
+</node>
+<node id="sid-B94081B6-BD7D-4CB6-84FF-1F2E98B2A254">
+  <data key="d0">join</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-CE9D61A8-57F9-4B6D-8931-E5A4BED726B2">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-DA85F2D6-FBF3-4332-8C47-2BE5CFF6CD03">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<edge source="sid-2D18FF3E-02AB-404B-B851-A1DC2CE4E68A" target="sid-B94081B6-BD7D-4CB6-84FF-1F2E98B2A254"/>
+<edge source="sid-38FC435C-DE8A-450A-A4DE-B3EB3686C94F" target="sid-63520D00-5F39-4CBE-BCE9-E3AAF01F6F1E"/>
+<edge source="sid-63520D00-5F39-4CBE-BCE9-E3AAF01F6F1E" target="sid-2D18FF3E-02AB-404B-B851-A1DC2CE4E68A"/>
+<edge source="sid-63520D00-5F39-4CBE-BCE9-E3AAF01F6F1E" target="sid-A0C1D465-7AB7-4469-B9FB-A399C5D34E56"/>
+<edge source="sid-A0C1D465-7AB7-4469-B9FB-A399C5D34E56" target="sid-B94081B6-BD7D-4CB6-84FF-1F2E98B2A254"/>
+<edge source="sid-B2616454-520C-4D31-89AB-85372D0C2EAB" target="sid-DA85F2D6-FBF3-4332-8C47-2BE5CFF6CD03"/>
+<edge source="sid-B94081B6-BD7D-4CB6-84FF-1F2E98B2A254" target="sid-CE9D61A8-57F9-4B6D-8931-E5A4BED726B2"/>
+<edge source="sid-CE9D61A8-57F9-4B6D-8931-E5A4BED726B2" target="sid-508C3C3D-4BF4-49EC-8285-B0064B5D52D0">
+  <data key="d3">Food Has Some Type of Problem</data>
+</edge>
+<edge source="sid-CE9D61A8-57F9-4B6D-8931-E5A4BED726B2" target="sid-B2616454-520C-4D31-89AB-85372D0C2EAB">
+  <data key="d3">Food is OK for Trays</data>
+</edge>
+</graph></graphml>

@@ -1,0 +1,18 @@
+@startuml
+' Partial diagram
+  start
+  :Start with Insurance 'emergency';
+  :Analyze the insurance agreement;
+  if (Is there coverage?) then (coverage)
+    :Offer immediate help;
+    :Proceed with internal accounting;
+  else (no_coverage)
+    :Send out an offer for emergency help;
+    :Send out an offer for emergency help;
+    repeat
+    repeat while (Is the offer accepted?) is (not_accepted) not (accepted)
+    :Proceed with internal accounting;
+  endif
+  note right: Other extracted nodes: n7: Ask for a rejection notification, n16: Is the offer rejected?, n17: Ask for a rejection notification, n20: join\nOther extracted transitions: n7 -> n17, n16 -> n17, n17 -> n7
+  stop
+@enduml

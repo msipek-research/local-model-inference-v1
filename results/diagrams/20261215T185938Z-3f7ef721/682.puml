@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  :Calculate Insurance;
+  :Present Insurance Conditions;
+  if (Do you want insurance?) then (no_answer)
+  else (yes_answer)
+    :Proceed to Book Insurance;
+  endif
+  :Book Insurance;
+  note right: Other extracted nodes: n4: fork\nOther extracted transitions: n4 -> n5
+  stop
+@enduml

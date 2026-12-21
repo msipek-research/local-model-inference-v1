@@ -1,0 +1,9 @@
+@startuml
+' Partial diagram
+  start
+  :Start with Insurance 'emergency';
+  :Analyze the insurance agreement;
+  :Offer immediate help;
+  note right: Other extracted nodes: n3: Is there coverage?, n5: No coverage detected, n7: Is the offer rejected?, n8: Ask for rejection notification, n9: Is the offer accepted?\nOther extracted transitions: n3 -> n5, n5 -> n7, n5 -> n9, n7 -> n5, n7 -> n8, n8 -> n7, n9 -> n3, n9 -> end
+  stop
+@enduml

@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-171B1F16-0CA3-4B82-B39D-6CC962A59FD0">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">. Preparation of the offer</data>
+</node>
+<node id="sid-3E3A4F3F-162C-4D09-886F-0AA7B6D0BC2E">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-63ED21AC-B580-4CA5-8A6A-E03990EDFF54">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-7D320062-0C5C-4354-8818-74B3ADA7878B">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">. Acqusition of the pricing</data>
+</node>
+<node id="sid-AE38E645-DD56-42EF-B2D7-725682149BC0">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-AFE27C8A-D7A8-4BA0-B607-C7560473198C">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">. Margin calculation</data>
+</node>
+<node id="sid-B8F9A6F8-6CC5-401A-AF25-8A1B4C3A6FDF">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<edge source="sid-171B1F16-0CA3-4B82-B39D-6CC962A59FD0" target="sid-3E3A4F3F-162C-4D09-886F-0AA7B6D0BC2E"/>
+<edge source="sid-63ED21AC-B580-4CA5-8A6A-E03990EDFF54" target="sid-AFE27C8A-D7A8-4BA0-B607-C7560473198C"/>
+<edge source="sid-7D320062-0C5C-4354-8818-74B3ADA7878B" target="sid-63ED21AC-B580-4CA5-8A6A-E03990EDFF54"/>
+<edge source="sid-AE38E645-DD56-42EF-B2D7-725682149BC0" target="sid-B8F9A6F8-6CC5-401A-AF25-8A1B4C3A6FDF"/>
+<edge source="sid-AFE27C8A-D7A8-4BA0-B607-C7560473198C" target="sid-171B1F16-0CA3-4B82-B39D-6CC962A59FD0"/>
+<edge source="sid-B8F9A6F8-6CC5-401A-AF25-8A1B4C3A6FDF" target="sid-63ED21AC-B580-4CA5-8A6A-E03990EDFF54">
+  <data key="d3">yes</data>
+</edge>
+<edge source="sid-B8F9A6F8-6CC5-401A-AF25-8A1B4C3A6FDF" target="sid-7D320062-0C5C-4354-8818-74B3ADA7878B">
+  <data key="d3">no</data>
+</edge>
+</graph></graphml>

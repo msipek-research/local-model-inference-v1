@@ -1,0 +1,10 @@
+@startuml
+  start
+  :Client requests a form;
+  :Receptionist takes the form from the Client;
+  :Client signs their name on the form;
+  :Receptionist processes the form;
+  :Receptionist finishes processing the form;
+  :Process ends;
+  stop
+@enduml

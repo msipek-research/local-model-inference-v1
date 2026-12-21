@@ -1,0 +1,26 @@
+@startuml
+start
+:Place an Order;
+if (Is the task "Check Customer's Availabilities?") then (yes)
+  :Check the End Customer?;
+  if (Is the End Customer available?) then (yes)
+    :Proceed with the check;
+  else (no)
+    :End the process;
+  endif
+else (no)
+  :Proceed with the "Check Credit" process;
+  if (Next step is "Enroll Customer?") then (yes)
+    :Check the Credit;
+    if (Credit is approved?) then (yes)
+      :Proceed with Enroll Customer;
+    else (no)
+      :Reject;
+      :End the process;
+    endif
+  else (no)
+    :End the process;
+  endif
+endif
+stop
+@enduml

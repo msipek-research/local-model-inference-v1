@@ -1,0 +1,24 @@
+@startuml
+' Partial diagram
+  start
+  :Ensure the Invoice is ready for verification;
+  repeat
+    :Check for invoice completeness;
+  repeat while (Confirm invoice completeness) is (Invoice completeness not confirmed) not (Invoice completeness confirmed)
+  repeat
+    :Check for SLA;
+  repeat while (Confirm SLA) is (SLA not confirmed) not (SLA confirmed)
+  :Check for invoice compliance;
+  fork
+    :Allocate invoices to Data Entry Officer;
+  fork again
+    repeat
+      :Process invoice batch;
+    repeat while (Repeat until all invoices are processed) is (Not all invoices processed) not (All invoices processed)
+  end fork
+  :Take batch to outbox;
+  repeat
+    :Clear outbox every hour;
+  repeat while (Repeat until outbox is cleared) is (Outbox not cleared) not (Outbox cleared)
+  stop
+@enduml

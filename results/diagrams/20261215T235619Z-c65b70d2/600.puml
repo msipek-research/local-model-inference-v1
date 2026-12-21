@@ -1,0 +1,27 @@
+@startuml
+' Partial diagram
+  start
+  if (Check rector's final year) then (Rector's final year is confirmed)
+    :Accept candidate proposals;
+    :Rector nominates self;
+    :Stop accepting candidate proposals;
+    if (Check candidate criteria) then (Candidate is valid)
+      if (Include/Refuse candidate) then (Candidate meets criteria)
+        :Form and publish candidate list;
+        fork
+          :Voting begins;
+        fork again
+        end fork
+        repeat
+          :Conduct election and count votes;
+        repeat while (Check voting success) is (Voting failed) not (Voting successful)
+        :Announce election result;
+        :Inform candidate of results;
+      else (Candidate does not meet criteria)
+      endif
+    else (Candidate is invalid (no criteria check needed))
+    endif
+  else (Rector's final year is not confirmed)
+  endif
+  stop
+@enduml

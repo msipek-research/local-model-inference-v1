@@ -1,0 +1,10 @@
+@startuml
+' Partial diagram
+  start
+  repeat
+    :Fill in passenger information;
+  repeat while (Is passenger information filled?) is (Passenger information not filled) not (Passenger information filled)
+  :Proceed to payment page;
+  :Complete payment;
+  stop
+@enduml

@@ -1,0 +1,17 @@
+@startuml
+' Partial diagram
+  start
+  :Proceed to checkout;
+  :Verify the login details;
+  :Select the shipping option;
+  :Choose the payment method;
+  :Continue with credit card payment method;
+  :Enter payment details;
+  :Click Confirm;
+  :Review the order;
+  :Confirm the order;
+  :Receive confirmation email;
+  :Send results to Amazon;
+  :End process;
+  stop
+@enduml

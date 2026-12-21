@@ -1,0 +1,7 @@
+@startuml
+start
+:Fill in the passenger information;
+:Proceed to the payment page;
+:Conclude with INN320-Assignment 1-Payment V.1;
+stop
+@enduml

@@ -1,0 +1,51 @@
+@startuml
+start
+:Prioritize orders based on reception time;
+:Check customer information;
+if (Customer exists?) then (yes)
+  :Check payment history;
+  if (Payment history is good?) then (yes)
+    :Continue with the process;
+  else (no)
+    :End process;
+  endif
+else (no)
+  :Verify customer status;
+  if (Customer is private?) then (yes)
+    :Send declining message;
+    :End process;
+  else (no)
+    :Create new customer;
+    :Check product availability;
+    if (Products available?) then (yes)
+      :Continue with the process;
+      :Send order confirmation;
+      :Inform stock and accounting departments;
+    else (no)
+      :Produce missing goods;
+      :Send decline message;
+      :End process;
+    endif
+  endif
+endif
+
+:Pack goods;
+:Write invoice;
+:Send invoice;
+:Prepare for delivery;
+
+if (Payment received?) then (yes)
+  :Close order;
+else (no)
+  :Check outstanding payment quantity;
+  if (Reminders < 3) then (yes)
+    :Continue with the process;
+  else (no)
+    :Activate donning process;
+    :End process;
+  endif
+endif
+
+:Deliver goods and invoice;
+stop
+@enduml

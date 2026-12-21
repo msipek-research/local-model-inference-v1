@@ -1,0 +1,14 @@
+@startuml
+' Partial diagram
+  start
+  :Emergency Determined;
+  :Measuring Severity;
+  fork
+    :Quick Payment;
+  fork again
+    :Approval of operation;
+  end fork
+  :Standard Process;
+  note right: Other extracted nodes: n3: Is Quick Payment or Approval needed?
+  stop
+@enduml

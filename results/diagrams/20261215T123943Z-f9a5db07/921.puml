@@ -1,0 +1,22 @@
+@startuml
+start
+:New Resupply Cycle;
+:Check Levels of Inventory;
+if (Is inventory "greater than" minimum?) then (yes)
+  :Generate "Above Minimum Report";
+  :End Resupply Cycle;
+else (no)
+  :Generate "Equal to or below minimum Report";
+  :POs Created;
+  if (POs are "rejected") then (yes)
+    :POs Reworked;
+    :POs Created;
+  else (no)
+    if (POs are "approved") then (yes)
+      :Print and Release POs in System;
+      :End Resupply Cycle;
+    endif
+  endif
+endif
+stop
+@enduml

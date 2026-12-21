@@ -1,0 +1,108 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-0EEB3C0F-C905-4099-B717-2FA065AD1D18">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Reject merchandise return</data>
+</node>
+<node id="sid-11419999-4CF1-4DEC-842C-CFCB6013049B">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Accept merchandise return</data>
+</node>
+<node id="sid-14D7DB22-7E00-4C20-91A5-EA90F0D5C788">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-21F98978-6B16-411F-9FFC-6278A3753416">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Notify delivery</data>
+</node>
+<node id="sid-25F240F9-343F-494D-86CE-AA59C4EDFC5F">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-471BFE6C-2F01-4C2B-83C7-F31F308C8C87">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Ship freight</data>
+</node>
+<node id="sid-56367D4F-E63A-42CF-95D4-329C3892D659">
+  <data key="d0">join</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-71D4DF8E-B130-42E0-B48B-D4EE275AE345">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-72DF8C61-B345-4944-982D-7EB5CA3CE807">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-734450CC-E2B8-47E1-BD45-4D58CA978021">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Invoice customer</data>
+</node>
+<node id="sid-73DB5C64-7306-4EFF-937B-7F731CB9E149">
+  <data key="d0">fork</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-75B0CDC0-E89D-46AD-A7D7-F5AB55550D0D">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-947935DB-0BA8-454E-8143-201C1D84FBDA">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-AB3DF9F0-A578-4680-BF00-552AC1FB5776">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-B4E1D963-8155-420F-B24B-FA2727934C6D">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Return merchandise</data>
+</node>
+<node id="sid-C90A4A7F-FBC9-45D0-AD1E-D4A71F6016A4">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Deliver freight</data>
+</node>
+<node id="sid-E147EA11-9B5F-4F4E-9C5E-3080A5E5B69F">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<edge source="sid-0EEB3C0F-C905-4099-B717-2FA065AD1D18" target="sid-72DF8C61-B345-4944-982D-7EB5CA3CE807"/>
+<edge source="sid-11419999-4CF1-4DEC-842C-CFCB6013049B" target="sid-B4E1D963-8155-420F-B24B-FA2727934C6D"/>
+<edge source="sid-21F98978-6B16-411F-9FFC-6278A3753416" target="sid-56367D4F-E63A-42CF-95D4-329C3892D659"/>
+<edge source="sid-471BFE6C-2F01-4C2B-83C7-F31F308C8C87" target="sid-73DB5C64-7306-4EFF-937B-7F731CB9E149"/>
+<edge source="sid-56367D4F-E63A-42CF-95D4-329C3892D659" target="sid-AB3DF9F0-A578-4680-BF00-552AC1FB5776"/>
+<edge source="sid-734450CC-E2B8-47E1-BD45-4D58CA978021" target="sid-25F240F9-343F-494D-86CE-AA59C4EDFC5F"/>
+<edge source="sid-73DB5C64-7306-4EFF-937B-7F731CB9E149" target="sid-21F98978-6B16-411F-9FFC-6278A3753416"/>
+<edge source="sid-73DB5C64-7306-4EFF-937B-7F731CB9E149" target="sid-C90A4A7F-FBC9-45D0-AD1E-D4A71F6016A4"/>
+<edge source="sid-75B0CDC0-E89D-46AD-A7D7-F5AB55550D0D" target="sid-471BFE6C-2F01-4C2B-83C7-F31F308C8C87"/>
+<edge source="sid-AB3DF9F0-A578-4680-BF00-552AC1FB5776" target="sid-71D4DF8E-B130-42E0-B48B-D4EE275AE345">
+  <data key="d3">Lodge loss claim report</data>
+</edge>
+<edge source="sid-AB3DF9F0-A578-4680-BF00-552AC1FB5776" target="sid-734450CC-E2B8-47E1-BD45-4D58CA978021">
+  <data key="d3">5 days</data>
+</edge>
+<edge source="sid-AB3DF9F0-A578-4680-BF00-552AC1FB5776" target="sid-947935DB-0BA8-454E-8143-201C1D84FBDA"/>
+<edge source="sid-AB3DF9F0-A578-4680-BF00-552AC1FB5776" target="sid-E147EA11-9B5F-4F4E-9C5E-3080A5E5B69F">
+  <data key="d3">Lodge request for merchandise return</data>
+</edge>
+<edge source="sid-B4E1D963-8155-420F-B24B-FA2727934C6D" target="sid-14D7DB22-7E00-4C20-91A5-EA90F0D5C788"/>
+<edge source="sid-C90A4A7F-FBC9-45D0-AD1E-D4A71F6016A4" target="sid-56367D4F-E63A-42CF-95D4-329C3892D659"/>
+<edge source="sid-E147EA11-9B5F-4F4E-9C5E-3080A5E5B69F" target="sid-0EEB3C0F-C905-4099-B717-2FA065AD1D18">
+  <data key="d3">reject return</data>
+</edge>
+<edge source="sid-E147EA11-9B5F-4F4E-9C5E-3080A5E5B69F" target="sid-11419999-4CF1-4DEC-842C-CFCB6013049B">
+  <data key="d3">accept return</data>
+</edge>
+</graph></graphml>

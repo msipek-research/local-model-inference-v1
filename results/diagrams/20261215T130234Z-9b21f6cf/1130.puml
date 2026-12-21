@@ -1,0 +1,9 @@
+@startuml
+' Partial diagram
+  start
+  :Create the offer;
+  :Prepare a message;
+  :Send offer (on answer);
+  note right: Other extracted nodes: n3: Is address okay?, n14: End with unknown outcomes\nOther extracted transitions: n3 -> n14, n3 -> n2, n14 -> end
+  stop
+@enduml

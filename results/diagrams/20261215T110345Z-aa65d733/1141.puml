@@ -1,0 +1,26 @@
+@startuml
+start
+:Undergo immigration checks;
+:Select exit control method? (biometrics / ID documents);
+if (Choose biometrics) then (yes)
+  :Undergo biometric check;
+else (ID documents)
+  :Undergo identity document check;
+endif
+:Exit control checks;
+if (Denied permission?) then (yes)
+  :Leave the area;
+  stop
+else (Allowed to continue?)
+  :Proceed to next step;
+  stop
+endif
+:Outcome unsuccessful?
+if (Yes) then (no)
+  :Leave the area;
+  stop
+else (Successful?)
+  :Continue to next step;
+  stop
+endif
+@enduml

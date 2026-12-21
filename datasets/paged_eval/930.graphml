@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-121AFE28-B161-43E1-AE7C-1A276042091F">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-7554E05E-E564-4597-9389-A7AF103A5644">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-921CC356-60BA-4931-A3A8-F5434389A2F4">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-92BB9779-CF27-4D86-91E2-188909783BA5">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Select supplier</data>
+</node>
+<node id="sid-C9DA423D-0537-4E18-8EA5-CBBFF06160D0">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Send material PO</data>
+</node>
+<edge source="sid-121AFE28-B161-43E1-AE7C-1A276042091F" target="sid-7554E05E-E564-4597-9389-A7AF103A5644">
+  <data key="d3">raw material is available on stock</data>
+</edge>
+<edge source="sid-121AFE28-B161-43E1-AE7C-1A276042091F" target="sid-92BB9779-CF27-4D86-91E2-188909783BA5">
+  <data key="d3">raw material is not available on stock</data>
+</edge>
+<edge source="sid-921CC356-60BA-4931-A3A8-F5434389A2F4" target="sid-121AFE28-B161-43E1-AE7C-1A276042091F"/>
+<edge source="sid-92BB9779-CF27-4D86-91E2-188909783BA5" target="sid-C9DA423D-0537-4E18-8EA5-CBBFF06160D0"/>
+<edge source="sid-C9DA423D-0537-4E18-8EA5-CBBFF06160D0" target="sid-7554E05E-E564-4597-9389-A7AF103A5644"/>
+</graph></graphml>

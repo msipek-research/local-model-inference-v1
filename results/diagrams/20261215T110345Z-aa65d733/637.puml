@@ -1,0 +1,40 @@
+@startuml
+start
+:Begin with an informal meeting;
+if (Was the meeting successful?)
+  then (Yes)
+    :Schedule another meeting;
+    :Web site design;
+    :Prepare contents and initial draft;
+    :Marketing review for contents and initial draft;
+    :Prepare final version;
+    :Web site development;
+    :Building phase;
+    :Finalize by preparing final version;
+    :Review activity;
+    :Approval;
+    stop
+  else (No)
+    :End process;
+    stop
+  endif
+if (Web site development successful?)
+  then (Yes)
+    :Move to building phase;
+    :Build phase;
+    :Review activity;
+    :Check if site approved;
+    if (Approved?)
+      then (Yes)
+        :Process done;
+        stop
+      else (No)
+        :Continue building phase;
+        :Repeat building phase until approved?;
+    end
+  else (No)
+    :Process done;
+    stop
+  end
+endif
+@enduml

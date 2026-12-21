@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  :Conduct Quality control;
+  :Seal the script in a bag;
+  :Store the bags in alphabetical order;
+  :Wait for the customer to arrive;
+  :Search for the correct bag;
+  note right: Other extracted nodes: n5: fork, n7: Verify the customer's identity\nOther extracted transitions: n5 -> n7, n6 -> n4, n7 -> n4
+  stop
+@enduml

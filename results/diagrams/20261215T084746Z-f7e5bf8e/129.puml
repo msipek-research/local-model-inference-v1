@@ -1,0 +1,37 @@
+@startuml
+start
+:Receive advertised vacant position profile;
+:Start recruitment process;
+while (Recruitment process is not completed)
+  :Receive online applications;
+  :Receive referee reports;
+  :Archive received information into the system;
+  :Compile information online;
+  :Send compiled documents to panelists;
+  :Begin candidate selection process;
+  if (Client decides on terms and conditions?) then (yes)
+    :Inform client to finalize terms;
+    if (Client agrees to terms?) then (yes)
+      :Make formal verbal offer to candidate;
+      :Issue formal written offer;
+      :Close vacancy;
+      :Refer willing candidate to client's next level management;
+      :Close vacancy and complete recruitment process;
+    else (no)
+      :Renegotiate terms and conditions;
+      if (Client agrees after renegotiation?) then (yes)
+        :Issue formal written offer;
+        :Close vacancy;
+        :Refer willing candidate to client's next level management;
+        :Close vacancy and complete recruitment process;
+      else (no)
+        :Send commencement package via online;
+        :Close vacancy;
+      endif
+    endif
+  else (no)
+    :Request client to decide on terms and conditions;
+  endif
+endif
+stop
+@enduml

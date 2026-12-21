@@ -1,0 +1,15 @@
+@startuml
+  start
+  :Begin process;
+  if (Is x > 2?) then (x > 2)
+    :Continue process;
+    :Continue process;
+  else (x < 2)
+    if (Is x < 2?) then (x < 2)
+      :Continue process;
+      :Continue process;
+    else (x >= 2)
+    endif
+  endif
+  stop
+@enduml

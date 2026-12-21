@@ -1,0 +1,12 @@
+@startuml
+  start
+  :Receive the customer order;
+  :Send confirmation;
+  :Send the bill;
+  :Await payment;
+  if (Is payment received?) then (payment_received)
+    :Mark payment as received;
+  else (payment_not_received)
+  endif
+  stop
+@enduml

@@ -1,0 +1,14 @@
+@startuml
+' Partial diagram
+  start
+  :Inform customer about canceling the order;
+  if (Has the order been fulfilled?) then (Yes)
+    :Mark bag as returned in IS;
+    :Mark script bag as returned;
+  else (No)
+    :Mark script(s) as declined in IS;
+  endif
+  :Process customer notification;
+  note right: Other extracted nodes: n9: join
+  stop
+@enduml

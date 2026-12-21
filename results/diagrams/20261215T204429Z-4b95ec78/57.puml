@@ -1,0 +1,9 @@
+@startuml
+  start
+  :Write a monthly report;
+  while (Is the financial report verified?) is (not verified)
+    :Verify the financial report;
+  endwhile (verified)
+  :Process comes to an end;
+  stop
+@enduml

@@ -1,0 +1,14 @@
+@startuml
+  start
+  :Provide requested shipping info;
+  :Determine shipping details;
+  if (Is saved shipping address selected?) then (saved_shipping_selected_or_new_input)
+    :Continue with saved address process;
+  else (not_saved_address)
+    :Continue with new address process;
+  endif
+  :Confirm shipping address;
+  :Select shipping speed;
+  :End process;
+  stop
+@enduml

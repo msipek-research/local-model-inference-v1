@@ -1,0 +1,14 @@
+@startuml
+  start
+  :Gather the required items;
+  :Inquire about the availability of products;
+  :Send the inquiry;
+  :Wait for the invoice;
+  :Review the pricing and terms of the items;
+  :Send a purchase requisition;
+  :Wait for the purchase invoice and shipment;
+  :Receive the invoice;
+  :Make the payment;
+  :Transaction is complete;
+  stop
+@enduml

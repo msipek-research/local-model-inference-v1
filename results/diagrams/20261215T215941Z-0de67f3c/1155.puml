@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  if (Check if order received) then (order_received)
+    :Compute 4% discount (loop);
+    :Create the bill;
+  else (order_not_received)
+  endif
+  note right: Other extracted nodes: n6: Check sum of order, n7: Continue if sum < 500 (loop), n9: Compute 3% discount (loop), n10: Compute 2% discount (loop), n11: Continue if sum < 500 (end loop)\nOther extracted transitions: n6 -> n6, n7 -> n7, n7 -> n9, n7 -> n10, n9 -> n11, n10 -> n11, n11 -> n6
+  stop
+@enduml

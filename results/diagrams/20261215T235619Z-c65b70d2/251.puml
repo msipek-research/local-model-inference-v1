@@ -1,0 +1,22 @@
+@startuml
+  start
+  :Receive the invoice;
+  :Check for mismatches;
+  if (Re-send invoice?) then (Re-send invoice)
+    :Re-send invoice;
+  else (No re-send)
+  endif
+  :Continue;
+  if (Post invoice?) then (Post invoice)
+    :Post invoice;
+  else (No post)
+  endif
+  :Continue;
+  if (Block invoice?) then (Block invoice)
+    :Block invoice;
+  else (No block)
+    :Continue;
+  endif
+  :Park the invoice;
+  stop
+@enduml

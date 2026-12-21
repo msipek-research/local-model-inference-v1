@@ -1,0 +1,22 @@
+@startuml
+' Partial diagram
+  start
+  :Make purchase and connect to website;
+  repeat
+    :Search for an item;
+  repeat while (Choose action (Add item to cart or Continue Shopping)) is (continue_shopping) not (add_to_cart)
+  fork
+    :Enter checkout details;
+  fork again
+  end fork
+  :Authorize credit card and check inventory;
+  if (Check approval and inventory status) then (card_approved_and_in_stock)
+    fork
+      :Display order confirmation;
+    fork again
+    end fork
+    :Confirm order and email;
+  else (card_denied_or_out_of_stock)
+  endif
+  stop
+@enduml

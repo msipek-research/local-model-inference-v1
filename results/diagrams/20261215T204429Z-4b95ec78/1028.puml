@@ -1,0 +1,20 @@
+@startuml
+  start
+  :Receive the form;
+  if (Is the form complete?) then (form_complete)
+    :Send the form back;
+  else (form_incomplete)
+    fork
+      :Check the income;
+    fork again
+      :Check deductibles;
+    fork again
+      :Check the house;
+    end fork
+    if (Is a declaration needed?) then (declaration_needed)
+      :Invite the declarant;
+    else (no_declaration_needed)
+    endif
+  endif
+  stop
+@enduml

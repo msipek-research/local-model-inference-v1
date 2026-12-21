@@ -1,0 +1,16 @@
+@startuml
+  start
+  if (Check if Knows SLA) then (Knows SLA)
+    :continue the process;
+  else (Not Knows SLA)
+    :Look up;
+  endif
+  :Enter the date;
+  if (Check if task is Urgent) then (Urgent)
+    :Red Stamp;
+  else (Non Urgent)
+  endif
+  :continue the process;
+  :End the process;
+  stop
+@enduml

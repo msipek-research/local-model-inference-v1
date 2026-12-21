@@ -1,0 +1,15 @@
+@startuml
+start
+:Receive the invoice;
+if (Is there a mismatch?) then (yes)
+  :Re-send the invoice to the customer;
+endif
+if (Decision: Post the invoice?) then (yes)
+  :Continue the process;
+endif
+if (Decision: Block the invoice?) then (yes)
+  :Continue the process;
+endif
+:Park the invoice;
+stop
+@enduml

@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  if (Is automatic handling chosen?) then (Automatic handling chosen)
+    :Automatic handling;
+    if (Is booking confirmed as OK?) then (OK)
+    else (NOK)
+    endif
+  else (Manual handling chosen)
+  endif
+  note right: Other extracted nodes: n4: Is manual handling chosen?, n5: Manual handling, n7: Book the attraction, n8: Is attraction confirmed as OK?, n9: Receive answer as OK, n10: Receive answer as NOK, fork1: fork, fork2: fork, join1: join, join2: join\nOther extracted transitions: n4 -> n6, n5 -> fork1, n7 -> fork2, n8 -> n9, n8 -> n10, n9 -> join1, n10 -> join1, fork1 -> n7, fork1 -> n5, fork2 -> join2, fork2 -> n9, fork2 -> n10, join1 -> n8
+  stop
+@enduml

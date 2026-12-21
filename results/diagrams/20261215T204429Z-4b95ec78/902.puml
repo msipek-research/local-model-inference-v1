@@ -1,0 +1,16 @@
+@startuml
+' Partial diagram
+  start
+  if (Select 'research schedule directly') then (research schedule directly)
+    :Research schedule;
+  else (not research schedule directly)
+    if (Select not 'research schedule directly') then (provide indications)
+      :Provide indications;
+    else (Research schedule)
+      :Research schedule;
+    endif
+  endif
+  :Process ends;
+  note right: Other extracted nodes: n6: Validate the schedule, n7: Schedule is satisfactory, n8: Research schedule, n11: Write a ticket order to SNCF, n12: Validate the ticket order, n13: Ticket order is approved, n15: Ticket order is not approved, n16: Process ends\nOther extracted transitions: n6 -> n8, n7 -> n11, n8 -> n5, n11 -> n12, n12 -> n13, n12 -> n15, n13 -> n14, n13 -> n12, n15 -> n16, n15 -> n12, n16 -> end
+  stop
+@enduml

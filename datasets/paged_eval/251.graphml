@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-3B85958F-89CD-48AB-BE86-0B8BF5E99623">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-96358129-A4DA-4693-8741-5C54EFB7D5B7">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-A68F39DC-DC0C-441B-8CA1-5C0A599AA51C">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Check Invoice for mismatches</data>
+</node>
+<node id="sid-ABEF3E24-E35F-4E77-9806-9DD1C1AD04FD">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-AEFA6A02-5568-4669-9C40-EE334FBADFBF">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Park invoice</data>
+</node>
+<node id="sid-FA58B57F-5832-4849-820A-C0B22944591F">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<edge source="sid-3B85958F-89CD-48AB-BE86-0B8BF5E99623" target="sid-96358129-A4DA-4693-8741-5C54EFB7D5B7">
+  <data key="d3">Block invoice | Post invoice | Re-send invoice to customer</data>
+</edge>
+<edge source="sid-96358129-A4DA-4693-8741-5C54EFB7D5B7" target="sid-AEFA6A02-5568-4669-9C40-EE334FBADFBF"/>
+<edge source="sid-A68F39DC-DC0C-441B-8CA1-5C0A599AA51C" target="sid-3B85958F-89CD-48AB-BE86-0B8BF5E99623"/>
+<edge source="sid-AEFA6A02-5568-4669-9C40-EE334FBADFBF" target="sid-ABEF3E24-E35F-4E77-9806-9DD1C1AD04FD"/>
+<edge source="sid-FA58B57F-5832-4849-820A-C0B22944591F" target="sid-A68F39DC-DC0C-441B-8CA1-5C0A599AA51C"/>
+</graph></graphml>

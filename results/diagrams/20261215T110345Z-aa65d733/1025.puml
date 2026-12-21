@@ -1,0 +1,58 @@
+@startuml
+start
+:Check the customer's order;
+if (Customer is registered?) then (yes)
+  :Check their payment morale;
+  if (Payment is good?) then (yes)
+    :Continue with the process;
+  else (no)
+    :Reject the order and end;
+  endif
+else (new customer?)
+  :Check their status;
+  if (Status is end customer?) then (yes)
+    :Reject the order and end;
+  else
+    :Check payment morale;
+    if (Payment is good?) then (yes)
+      :Continue with the process;
+    else
+      :Send reminders;
+      if (Number of reminders > 3?) then (yes)
+        :Engage a lawyer;
+      else
+        :Send a reminder;
+      endif
+    endif
+  endif
+end if
+
+:Enter the wholesaler's data and take the order;
+check (Availability of items?);
+if (Out of stock?) then (yes)
+  :Start production;
+  :Produce the article;
+  :Send the order confirmation;
+else (in stock?)
+  :Continue with the process;
+  :Send the order confirmation;
+endif
+
+:Send the invoice and deliver the product;
+send (Invoice);
+deliver (Product);
+
+check (Payment status?);
+if (Received?) then (yes)
+  :Close the order;
+else (no)
+  :Check number of reminders;
+  if (Reminders > 3?) then (yes)
+    :Engage a lawyer;
+  else
+    :Send a reminder;
+  endif
+end if
+
+stop
+@enduml

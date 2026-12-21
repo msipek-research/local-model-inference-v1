@@ -1,0 +1,15 @@
+@startuml
+' Partial diagram
+  start
+  :Check the Customer's Credit Limit;
+  while (Is the response 'Okay'?) is (Is the response 'Okay'?)
+    :Check the Availability of the Article;
+  endwhile (Is the response 'No'?)
+  repeat
+    :If 'No', send a Denial to the Customer;
+    backward:If 'No', send a Denial to the Customer;
+  repeat while (If 'Yes', proceed to Check the Availability of the Article again) is (Proceed to send a Denial to the Customer.) not (Proceed to Check the Availability of the Article again?)
+  :Check the Availability of the Article (again);
+  note right: Other extracted transitions: n7 -> n4
+  stop
+@enduml

@@ -1,0 +1,18 @@
+@startuml
+start
+:Feel hungry;
+go to A
+if (Choose salad?) then (yes)
+  :Go shopping for salad;
+else (no)
+  :Go shopping for sausages/meat;
+endif
+:Pay for the products;
+:Have enough to eat?
+if (Yes) then (yes)
+  :End process;
+else (no)
+  :Continue? (implied no further steps)
+endif
+stop
+@enduml

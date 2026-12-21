@@ -1,0 +1,7 @@
+@startuml
+  start
+  :Use the Risk Index;
+  :Evaluate the Calculated Risk Index;
+  :Request contract options;
+  stop
+@enduml

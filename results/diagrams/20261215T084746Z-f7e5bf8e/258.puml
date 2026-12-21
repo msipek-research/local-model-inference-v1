@@ -1,0 +1,21 @@
+@startuml
+start
+:Understand the BPMN Model;
+if (Is the test green?) then (yes)
+  :Check if the level satisfies the project requirements;
+  if (Yes) then (yes)
+    stop
+  else (no)
+    :Upgrade the test level;
+  endif
+else (no)
+  :Upgrade the test level;
+  :Check if the level satisfies the project requirements;
+  if (Yes) then (yes)
+    stop
+  else (no)
+    :Upgrade the test level;
+  endif
+endif
+stop
+@enduml

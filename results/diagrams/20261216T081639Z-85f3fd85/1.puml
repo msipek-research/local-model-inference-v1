@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  :Make sure the Freights are ready to be shipped;
+  :Ship the freight;
+  :Deliver the freight;
+  repeat
+    :Notify the delivery;
+  repeat while (If the request for merchandise return is lodged, continue with the process.) is (notify delivery?) not (continue with process?)
+  :Continue with the process (return handling);
+  note right: Other extracted transitions: n7 -> n6
+  stop
+@enduml

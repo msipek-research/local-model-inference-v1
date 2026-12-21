@@ -1,0 +1,36 @@
+@startuml
+start
+:Receive advertised vacant position profile;
+:Start recruitment process;
+:Receive online applications and referee reports;
+:Archive received information into the system;
+:Compile documents online;
+:Archive applications and referee reports;
+:Send compiled documents to panelists;
+:Distribute documents to panelists;
+:Begin candidate selection process;
+fork
+  :Scan interview notes and documents into the system;
+  :Inform candidates;
+end fork
+:Inform client to decide on terms and conditions;
+:Make formal verbal offer to candidate;
+if (Client agrees?) then (yes)
+  :Issue formal written offer;
+else (no)
+  :Renegotiate terms and conditions;
+  if (Client agrees after renegotiation?) then (yes)
+    :Issue formal written offer;
+  else (no)
+    :Send commencement package via online;
+  endif
+endif
+:Close vacancy;
+if (Candidate willing to refer?) then (yes)
+  :Refer to client's next level management;
+  :Close vacancy;
+else (no)
+  :Identify next best candidate;
+endif
+stop
+@enduml

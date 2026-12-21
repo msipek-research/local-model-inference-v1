@@ -1,0 +1,14 @@
+@startuml
+' Partial diagram
+  start
+  :Sell cars;
+  if (Is a bonus received?) then (bonus_received)
+  else (no_bonus)
+  endif
+  if (Is a paycheck received?) then (paycheck_received)
+  else (no_paycheck)
+  endif
+  :Pay the bill;
+  note right: Other extracted nodes: n3: join, n5: join
+  stop
+@enduml

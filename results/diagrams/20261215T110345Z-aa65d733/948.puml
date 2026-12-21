@@ -1,0 +1,29 @@
+@startuml
+start
+:Customer enters website;
+:Search for desired item;
+:Click on desired item page;
+:View quantity amount?;
+if (Yes) then
+  :Quantity amount visible;
+else
+  :Enter quantity amount;
+endif
+:Add item to cart;
+:Choose another action;
+if (Continue shopping) then
+  :Return to desired item page;
+else
+  :Check out current item;
+  :Confirm checkout;
+  if (Proceed to checkout) then
+    :Go to checkout page;
+  else
+    :Recalculate shipping;
+  endif;
+  if (Enter coupon code) then
+    :Enter coupon code;
+  endif;
+  :Enter billing info;
+  stop
+@enduml

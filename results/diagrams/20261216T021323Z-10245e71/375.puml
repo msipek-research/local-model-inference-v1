@@ -1,0 +1,9 @@
+@startuml
+  start
+  :Perform the Once a Week task;
+  :Run the Automated Payment Process;
+  :Generate the Payment Reports;
+  :Pay attention to the SAP System;
+  :Pay the Invoices;
+  stop
+@enduml

@@ -1,0 +1,30 @@
+@startuml
+' Partial diagram
+  start
+  :Advise unsuccessful candidates;
+  if (No more candidates?) then (optional work: skip outcome goes to shared continuation or end; but here we have specific branches based on acceptance)
+  else (decision n4 vs n5)
+  endif
+  if (Candidate accepted redundancy?) then (next activity n6)
+    :Send Appointment Approval form;
+  else (next activity n7)
+    :Receive form from next manager;
+  endif
+  :Send form & docs to client HR;
+  :Scan form & record position;
+  :Carry forward Appointment Approval;
+  :Arrange medical assessment (max 21 days);
+  :Inform HR coordinator & liaise with HR rep;
+  if (Assessment fine?) then (next activity n19)
+    :Make formal verbal offer;
+  else (after verbal offer)
+  endif
+  :Create formal written offer;
+  :Send commencement pack & letter of appointment;
+  if (Documents received & 40% rate?) then (else)
+  else (yes -> renegotiate (n29); no -> candidate accepts (n24))
+  endif
+  :End process;
+  note right: Other extracted nodes: n4: Candidate hasn't accepted redundancy?, n8: Manager authorization?, n11: Any variations?, n12: No variations?, n14: Medical assessment needed? (12% rate?), n17: Assessment unsatisfactory?, n21: Candidate declined?, n24: Candidate accepts?, n25: Renegotiation successful?, n26: Renegotiation failed?, n29: Renegotiate at 40%?\nOther extracted transitions: n25 -> n29, n29 -> n25, n29 -> n27
+  stop
+@enduml

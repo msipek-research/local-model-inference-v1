@@ -1,0 +1,27 @@
+@startuml
+' Partial diagram
+  start
+  :Prioritize orders by reception time;
+  :Check customer's information;
+  :Check payment history;
+  if (Payment history good?) then (Payment history good)
+    fork
+      :Create new customer;
+    fork again
+    end fork
+    :Check product availability;
+    if (Products available?) then (Products not available)
+      :Send declining message (private customer);
+    else (Products available)
+      :Send order confirmation;
+      :Inform stock and accounting departments;
+      :Pack goods;
+      :Write invoice;
+      :Deliver goods and invoice;
+      :Close order if payment received;
+    endif
+  else (Payment history not good)
+  endif
+  note right: Other extracted nodes: n3: Customer exists?\nOther extracted transitions: n3 -> n7
+  stop
+@enduml

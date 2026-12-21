@@ -1,0 +1,22 @@
+@startuml
+  start
+  :Start the process for ACME;
+  :Begin with the New Resupply Cycle;
+  if (Check Levels of Inventory) then (inventory_below_min)
+    :Generate an Equal to or below minimum Report;
+    :Create Purchase Orders (POs);
+    :Review the PO;
+    :Reserve funds for the released POs;
+    :Mail the POs to the supplier;
+    :Receive the Packing Slip;
+    :Receive the Invoice;
+    :Proceed to the Three-way match;
+    :Release the funds;
+    :Issue the payment;
+    :Resupply Cycle is complete;
+  else (inventory_above_min)
+    :Generate an Above Minimum Report;
+    :Process ends;
+  endif
+  stop
+@enduml

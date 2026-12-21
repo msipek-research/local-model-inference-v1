@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  while (Check answer) is (answer is 'Yes')
+    :Give it priority;
+    :Look up the Vendor on SAP;
+  endwhile (answer is 'No')
+  :Continue the process;
+  :End process;
+  stop
+@enduml

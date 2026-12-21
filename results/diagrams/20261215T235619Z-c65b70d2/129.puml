@@ -1,0 +1,18 @@
+@startuml
+' Partial diagram
+  start
+  :Receive position profile;
+  :Start recruitment process;
+  :Archive applications & referee reports;
+  :Scan interview notes & inform candidates;
+  :Inform client about terms;
+  if (Client agrees?) then (client_agrees)
+    :Issue formal written offer;
+  else (client_does_not_agree)
+    :Renegotiate terms;
+    :Issue formal written offer (after renegotiation);
+  endif
+  :Send commencement package;
+  :Close vacancy;
+  stop
+@enduml

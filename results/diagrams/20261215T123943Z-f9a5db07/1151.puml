@@ -1,0 +1,18 @@
+@startuml
+start
+:Initialize process;
+loop
+  :Check if x > 2?;
+  if (yes) then (continue)
+    :Continue process from beginning;
+  else (no)
+    :Check if x < 2?;
+    if (yes) then (continue)
+      :Continue process from beginning;
+    else (equal to 2)
+      :Continue process from beginning;
+    endif
+  endif
+end loop
+stop
+@enduml

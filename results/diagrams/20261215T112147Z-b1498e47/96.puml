@@ -1,0 +1,18 @@
+@startuml
+' Partial diagram
+  start
+  :Start and enter metadata;
+  :Proceed to IN-Patient step;
+  fork
+    :Extract data from suppliers and transfer to doctor's phone;
+  fork again
+  end fork
+  :Confirm the GOP;
+  :Register the case and handle the claim;
+  :Create a claim and handle the claim;
+  :Enter data on patient's record or confirm IN-Patient status;
+  :Receive the payment;
+  :Send data back to the suppliers;
+  :Receive the payment and conclude the process;
+  stop
+@enduml

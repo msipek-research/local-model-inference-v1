@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  :Verify the account;
+  :Review the report;
+  if (Report is accepted?) then (accepted)
+    :Process the reimbursement;
+    :Pay the reimbursement;
+  else (rejected)
+    :Send an Expense Rejection Notification;
+  endif
+  stop
+@enduml

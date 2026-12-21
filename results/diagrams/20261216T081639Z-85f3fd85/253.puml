@@ -1,0 +1,9 @@
+@startuml
+' Partial diagram
+  start
+  :List the P&E Court;
+  :Receive the Court Calendar;
+  :Make any necessary changes to the P&E Schedules;
+  note right: Other extracted nodes: n3: Check the Availability of the P&E Judge (all judges), n4: Resolve any issues with the P&E Judge Availability\nOther extracted transitions: n3 -> n4, n3 -> n3, n4 -> n5
+  stop
+@enduml

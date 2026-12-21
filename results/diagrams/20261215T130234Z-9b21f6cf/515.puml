@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  :Provide detailed service;
+  :Add additional notes;
+  :Record materials used;
+  :Record hours worked;
+  :Record travel times;
+  :Record job finished;
+  stop
+@enduml

@@ -1,0 +1,18 @@
+@startuml
+  start
+  :Ensure Invoice is ready;
+  if (Check invoice completeness) then (Invoice completeness confirmed)
+    :Check SLA;
+    :Check invoice compliance;
+    :Allocate invoices to Data Entry Officer;
+    repeat
+      :Process invoice batch;
+    repeat while (Is all invoices processed?) is (Not all invoices processed) not (All invoices processed)
+    :Take batch to outbox;
+    repeat
+      :Clear outbox;
+    repeat while (Is outbox cleared?) is (Outbox not cleared) not (Outbox cleared)
+  else (Invoice completeness not confirmed)
+  endif
+  stop
+@enduml

@@ -1,0 +1,16 @@
+@startuml
+' Partial diagram
+  start
+  if (Know SLA?) then (Know SLA)
+    :Continue the process;
+  else (Don't Know SLA)
+    :Look up;
+  endif
+  :Enter the date;
+  if (Urgent?) then (Urgent)
+  else (Non Urgent)
+  endif
+  :Red Stamp;
+  note right: Other extracted nodes: n7: Non Urgent\nOther extracted transitions: n6 -> n7, n7 -> n3, n7 -> n4
+  stop
+@enduml

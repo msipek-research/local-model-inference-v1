@@ -1,0 +1,17 @@
+@startuml
+  start
+  :Receive the application;
+  :Record candidate's name;
+  if (Check application information) then (information is incorrect)
+    :Inform of non-acceptance;
+  else (information is correct)
+    :Proceed to qualifications check;
+    if (Check qualifications) then (qualifications are not met)
+      :Inform of non-acceptance;
+    else (qualifications are met)
+      :Enter data into central lecturer database;
+    endif
+  endif
+  :Confirm candidate and end process;
+  stop
+@enduml

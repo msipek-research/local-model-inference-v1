@@ -1,0 +1,168 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-0197914E-DC22-4A39-94ED-96B01CBD5C13">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Return Invoice</data>
+</node>
+<node id="sid-05A8DEED-D165-47D5-A12F-571FFF40E56E">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">10 Days</data>
+</node>
+<node id="sid-130C2EDA-2138-450B-8603-78A0116D94CF">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-130C2EDA-2138-450B-8603-78A0116D94CF:split">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-2DD04E75-7F93-4A2C-AA70-21903F284A8D">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Pay Invoice</data>
+</node>
+<node id="sid-31307154-DC59-49A5-BAC9-BFEF4FBE0E2B">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-38BD18D9-655B-4424-A153-E692C07FD182">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Resolve Payment Discrepency</data>
+</node>
+<node id="sid-5C0FF18E-C9FD-4177-9702-465E1C67EA1A">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Bill for Purchased Goods/Services</data>
+</node>
+<node id="sid-69497702-12B4-4E5B-80D3-7A6F1027E55B">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-718439BF-2880-4045-9536-E1BD94C629C2">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Bill Client</data>
+</node>
+<node id="sid-8A02CA29-E9E4-49D0-9CEF-F1D222B3092B">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Receive Invoice</data>
+</node>
+<node id="sid-97DC63E0-7A1F-4104-8ABC-159F9755DE8A">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Non Compliance Resolved</data>
+</node>
+<node id="sid-A082B31C-5BAB-43A3-8634-F3142FA6079A">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-A7E4DEEB-5C15-4F38-8EE5-95CB33DE9F08">
+  <data key="d0">join</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-B159E6A9-EA2D-415B-ADFC-E6432BE7678D">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-B4968352-8EEB-416B-BFB0-09A85B6EDF57">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-D4460211-7A9E-4548-A65F-2CF29908FAEB">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Return Invoice</data>
+</node>
+<node id="sid-D4A927B0-17CA-4C8B-8A80-43F946E99681">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Send Reminder</data>
+</node>
+<node id="sid-D5553B22-E408-4E94-A754-65E4066418FD">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-DD47191C-70EE-4ACF-9D1F-72409879A7E8">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-EDB48F9E-B1BF-4BE7-BD9D-C7C0F4837FE8">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-F55361D4-B5F1-4561-B3C4-C9F30DABA663">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Notify Client of Payment</data>
+</node>
+<node id="sid-F63A46F3-54E1-497D-AA4B-89BC612F000C">
+  <data key="d0">fork</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-F6AA714A-240D-49AB-B0E2-0C964CC1D9FE">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Resolve Non Compliance</data>
+</node>
+<node id="sid-F8E63C86-FDF0-4EE8-8928-E5CF11D98345">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<edge source="sid-0197914E-DC22-4A39-94ED-96B01CBD5C13" target="sid-130C2EDA-2138-450B-8603-78A0116D94CF"/>
+<edge source="sid-05A8DEED-D165-47D5-A12F-571FFF40E56E" target="sid-D4A927B0-17CA-4C8B-8A80-43F946E99681"/>
+<edge source="sid-130C2EDA-2138-450B-8603-78A0116D94CF" target="sid-130C2EDA-2138-450B-8603-78A0116D94CF:split"/>
+<edge source="sid-130C2EDA-2138-450B-8603-78A0116D94CF:split" target="sid-05A8DEED-D165-47D5-A12F-571FFF40E56E">
+  <data key="d3">No Response</data>
+</edge>
+<edge source="sid-130C2EDA-2138-450B-8603-78A0116D94CF:split" target="sid-97DC63E0-7A1F-4104-8ABC-159F9755DE8A">
+  <data key="d3">Invoice Returned</data>
+</edge>
+<edge source="sid-2DD04E75-7F93-4A2C-AA70-21903F284A8D" target="sid-F55361D4-B5F1-4561-B3C4-C9F30DABA663"/>
+<edge source="sid-31307154-DC59-49A5-BAC9-BFEF4FBE0E2B" target="sid-A7E4DEEB-5C15-4F38-8EE5-95CB33DE9F08"/>
+<edge source="sid-38BD18D9-655B-4424-A153-E692C07FD182" target="sid-31307154-DC59-49A5-BAC9-BFEF4FBE0E2B"/>
+<edge source="sid-5C0FF18E-C9FD-4177-9702-465E1C67EA1A" target="sid-8A02CA29-E9E4-49D0-9CEF-F1D222B3092B"/>
+<edge source="sid-69497702-12B4-4E5B-80D3-7A6F1027E55B" target="sid-D5553B22-E408-4E94-A754-65E4066418FD"/>
+<edge source="sid-718439BF-2880-4045-9536-E1BD94C629C2" target="sid-A7E4DEEB-5C15-4F38-8EE5-95CB33DE9F08"/>
+<edge source="sid-8A02CA29-E9E4-49D0-9CEF-F1D222B3092B" target="sid-A082B31C-5BAB-43A3-8634-F3142FA6079A"/>
+<edge source="sid-97DC63E0-7A1F-4104-8ABC-159F9755DE8A" target="sid-B4968352-8EEB-416B-BFB0-09A85B6EDF57"/>
+<edge source="sid-A082B31C-5BAB-43A3-8634-F3142FA6079A" target="sid-69497702-12B4-4E5B-80D3-7A6F1027E55B">
+  <data key="d3">Invoice Complete</data>
+</edge>
+<edge source="sid-A082B31C-5BAB-43A3-8634-F3142FA6079A" target="sid-D4460211-7A9E-4548-A65F-2CF29908FAEB">
+  <data key="d3">Invoice Incomplete</data>
+</edge>
+<edge source="sid-A7E4DEEB-5C15-4F38-8EE5-95CB33DE9F08" target="sid-F8E63C86-FDF0-4EE8-8928-E5CF11D98345"/>
+<edge source="sid-B159E6A9-EA2D-415B-ADFC-E6432BE7678D" target="sid-5C0FF18E-C9FD-4177-9702-465E1C67EA1A"/>
+<edge source="sid-B4968352-8EEB-416B-BFB0-09A85B6EDF57" target="sid-F63A46F3-54E1-497D-AA4B-89BC612F000C"/>
+<edge source="sid-D4460211-7A9E-4548-A65F-2CF29908FAEB" target="sid-69497702-12B4-4E5B-80D3-7A6F1027E55B"/>
+<edge source="sid-D4A927B0-17CA-4C8B-8A80-43F946E99681" target="sid-130C2EDA-2138-450B-8603-78A0116D94CF"/>
+<edge source="sid-D5553B22-E408-4E94-A754-65E4066418FD" target="sid-B4968352-8EEB-416B-BFB0-09A85B6EDF57">
+  <data key="d3">Invoice Compliant</data>
+</edge>
+<edge source="sid-D5553B22-E408-4E94-A754-65E4066418FD" target="sid-EDB48F9E-B1BF-4BE7-BD9D-C7C0F4837FE8">
+  <data key="d3">Invoice Non Compliant</data>
+</edge>
+<edge source="sid-DD47191C-70EE-4ACF-9D1F-72409879A7E8" target="sid-31307154-DC59-49A5-BAC9-BFEF4FBE0E2B">
+  <data key="d3">Client Satisfied</data>
+</edge>
+<edge source="sid-DD47191C-70EE-4ACF-9D1F-72409879A7E8" target="sid-38BD18D9-655B-4424-A153-E692C07FD182">
+  <data key="d3">Client Unsatisfied</data>
+</edge>
+<edge source="sid-EDB48F9E-B1BF-4BE7-BD9D-C7C0F4837FE8" target="sid-0197914E-DC22-4A39-94ED-96B01CBD5C13">
+  <data key="d3">Issue Requires Mail Back</data>
+</edge>
+<edge source="sid-EDB48F9E-B1BF-4BE7-BD9D-C7C0F4837FE8" target="sid-F6AA714A-240D-49AB-B0E2-0C964CC1D9FE">
+  <data key="d3">Issue Can Be Resolved with Phone Call</data>
+</edge>
+<edge source="sid-F55361D4-B5F1-4561-B3C4-C9F30DABA663" target="sid-DD47191C-70EE-4ACF-9D1F-72409879A7E8"/>
+<edge source="sid-F63A46F3-54E1-497D-AA4B-89BC612F000C" target="sid-2DD04E75-7F93-4A2C-AA70-21903F284A8D"/>
+<edge source="sid-F63A46F3-54E1-497D-AA4B-89BC612F000C" target="sid-718439BF-2880-4045-9536-E1BD94C629C2"/>
+<edge source="sid-F6AA714A-240D-49AB-B0E2-0C964CC1D9FE" target="sid-B4968352-8EEB-416B-BFB0-09A85B6EDF57"/>
+</graph></graphml>

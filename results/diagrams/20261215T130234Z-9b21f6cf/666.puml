@@ -1,0 +1,21 @@
+@startuml
+' Partial diagram
+  start
+  :Claim the requested item;
+  if (Check insured status) then (insured)
+    :Evaluate the claim;
+    fork
+      :Send relevant forms;
+    fork again
+    end fork
+    if (Check forms completeness) then (complete_details)
+      :Register the claim;
+    else (incomplete_details)
+      :Inform to complete details;
+    endif
+  else (not_insured)
+    :Reject the claim;
+    :Notify claimant;
+  endif
+  stop
+@enduml

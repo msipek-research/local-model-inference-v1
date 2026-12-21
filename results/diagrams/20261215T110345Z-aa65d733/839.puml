@@ -1,0 +1,10 @@
+@startuml
+start
+:Initiate the Start command;
+receive the sealed shipment;
+once received, register the spare parts using barcode scanners;
+after registration, clear customs;
+once cleared, enter info into IT system;
+when entered, product becomes available in central warehouse;
+stop
+@enduml

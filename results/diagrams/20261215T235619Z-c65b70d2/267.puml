@@ -1,0 +1,8 @@
+@startuml
+' Partial diagram
+  start
+  :Receive request for information;
+  :Complete referee report;
+  :Forward referee report;
+  stop
+@enduml

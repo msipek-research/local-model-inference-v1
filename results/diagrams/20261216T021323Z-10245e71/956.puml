@@ -1,0 +1,9 @@
+@startuml
+' Partial diagram
+  start
+  :New Resupply Cycle;
+  :Check Levels of Inventory;
+  :End process;
+  note right: Other extracted nodes: n3: Is inventory equal to or below minimum?, n4: Generate Equal to or below minimum Report, n5: Is inventory above minimum?, n7: Report indicates equal to or below minimum, n8: Create Purchase Orders (POs), n11: PO rejected, n12: Rework PO, n17: Recreate PO if reworked, n20: Mail POs to supplier, n21: Funds reserved, n22: Receive Packing Slip, n25: Packing Slip received, n26: Receive Invoice, n29: Invoice received, n30: Three-way match successful, n31: Release funds, n32: Payment issued\nOther extracted transitions: n3 -> n4, n4 -> n7, n7 -> n8, n7 -> n10, n8 -> n11, n11 -> n12, n12 -> n17, n17 -> n20, n20 -> n21, n21 -> n22, n21 -> end, n22 -> n25, n25 -> n26, n25 -> end, n26 -> n29, n29 -> n30, n29 -> end, n30 -> n31, n30 -> end, n31 -> n32, n32 -> end
+  stop
+@enduml

@@ -1,0 +1,15 @@
+@startuml
+' Partial diagram
+  start
+  :Examine the hardware;
+  :Repair issues;
+  :Conclude inspection;
+  :Test system functionality;
+  if (Everything is functioning properly?) then (Issues remain)
+    :Repair additional issues;
+    :Conclude inspection;
+  else (Everything is functioning properly)
+  endif
+  note right: Other extracted nodes: n10: join
+  stop
+@enduml

@@ -1,0 +1,26 @@
+@startuml
+' Partial diagram
+  start
+  :Receive the advertised vacant position profile;
+  :Start the recruitment process;
+  :Receive online applications;
+  :Receive referee reports;
+  :Archive the received information into the system;
+  :Compile it online;
+  :Archive the applications;
+  :Archive the referee reports;
+  :Send the compiled documents to the panelists;
+  :Distribute the compiled documents to the panelists;
+  :Begin the candidate selection process;
+  :Scan the interview notes and documents into the system;
+  :Inform the candidates;
+  while (Client decides on the terms and conditions) is (client_does_not_agree)
+    :Send the commencement package via online (if client still does not agree);
+  endwhile (client_agrees)
+  :Make a formal verbal offer to the candidate;
+  :Issue a formal written offer (if client agrees);
+  :Issue a formal written offer (if client agrees after renegotiation);
+  :Close the vacancy;
+  note right: Other extracted transitions: n20 -> n15
+  stop
+@enduml

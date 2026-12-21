@@ -1,0 +1,35 @@
+@startuml
+' Partial diagram
+  start
+  :Prioritize orders;
+  :Check customer info;
+  if (Is customer exists?) then (customer_exists)
+    :Check payment history;
+    :Create new customer;
+    :Check product availability;
+    if (Are products available?) then (products_not_available)
+      :End process;
+    else (products_available)
+      :Send order confirmation;
+      :Inform departments;
+      fork
+        :Pack goods;
+        :Write invoice;
+      fork again
+      end fork
+      :Deliver goods;
+      if (Has payment been received?) then (payment_received)
+        :Close order (payment received);
+        :Continue process;
+      else (payment_not_received)
+        :Check reminders count;
+        :End process (donning);
+      endif
+    endif
+  else (customer_does_not_exist)
+    :Verify customer status;
+    :Send declining message;
+  endif
+  note right: Other extracted nodes: n6: Is payment good?, n10: Is customer private?, n12: fork, n28: fork, n30: Are reminders < 3?\nOther extracted transitions: n10 -> n13, n12 -> n19, n28 -> n33, n30 -> n31
+  stop
+@enduml

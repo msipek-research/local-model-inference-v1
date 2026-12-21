@@ -1,0 +1,12 @@
+@startuml
+start
+:Once a Week task;
+:Automated Payment Process;
+:Generate Payment Reports;
+if (Is SAP System attention required?) then (yes)
+  :Review SAP System;
+else (no)
+endif
+:Invoices are paid;
+stop
+@enduml

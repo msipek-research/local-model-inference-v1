@@ -1,0 +1,35 @@
+@startuml
+start
+:Place an Order;
+:Check the Customer's Credit Limit;
+if (Credit Limit == "Okay") then
+  :Check the Availability of the Article;
+  if (Availability == "Okay") then
+    :Check the Availability of the Article again;
+    if (Availability == "No") then
+      :Send a Denial to the Customer;
+    else
+      :Collect the Goods;
+      :Send an Order Confirmation;
+    endif
+  else
+    :Send a Denial to the Customer;
+  endif
+:Ship the Goods;
+:Send the Invoice;
+:Check the Payment status;
+if (Payment Received == true) then
+  :Close the Order;
+  stop
+else
+  :Check if the Reminder count >= 3;
+  if (Reminder Count >= 3) then
+    :Write off the Order;
+    :Send a Reminder;
+    :Close the Order;
+  else
+    ; No action needed here? but continue...
+  endif
+end if
+:After writing off the Order, close the Order and end the process.
+@enduml

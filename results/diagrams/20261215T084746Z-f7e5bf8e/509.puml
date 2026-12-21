@@ -1,0 +1,12 @@
+@startuml
+start
+:Create the board;
+if (Is the board created?) then (yes)
+  :Place the monsters in the designated area;
+  :Place various items (chests, glyphs, doors);
+  :Give conquest tokens to the HeroParty;
+  :Draw three overlord cards;
+else (no)
+endif
+stop
+@enduml

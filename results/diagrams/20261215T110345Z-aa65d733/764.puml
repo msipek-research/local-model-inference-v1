@@ -1,0 +1,14 @@
+@startuml
+start
+:Identify the vacancy;
+:Consider options;
+:Develop or update the position profile;
+:Determine terms and conditions;
+if (Position is "required") then (yes)
+  :Complete the requisition for staff and business case;
+else (no)
+  :Continue with the process;
+endif
+:End when steps are completed;
+stop
+@enduml

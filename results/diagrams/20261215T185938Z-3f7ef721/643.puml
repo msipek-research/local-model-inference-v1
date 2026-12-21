@@ -1,0 +1,16 @@
+@startuml
+' Partial diagram
+  start
+  :Choose destination and calculate distance;
+  if (Do you need to book a train or flight?) then (yes)
+    :Book a flight;
+  else (no)
+    :Book a train;
+  endif
+  if (Code available within 24 hours) then (yes)
+  else (no)
+    :Call travel agency;
+  endif
+  :Complete hotel reservation;
+  stop
+@enduml

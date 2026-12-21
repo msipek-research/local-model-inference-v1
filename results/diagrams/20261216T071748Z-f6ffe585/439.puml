@@ -1,0 +1,20 @@
+@startuml
+' Partial diagram
+  start
+  :Join the team and agree on domain;
+  :Create the process model and check it;
+  if (Assign negative points (condition)) then (process still NOT OK after n3)
+    if (Assign negative points again (condition)) then (still NOT OK)
+    else (if previous steps didn't resolve)
+    endif
+  else (fix issues and extend to levels 2 and 3 (n6) then check)
+  endif
+  :Fix issues and extend to levels 2 and 3 (condition);
+  :Check process and assign points;
+  :Analyze field of study and assign roles;
+  :Check progress and consult problems;
+  :Project accepted → present;
+  :Present again (re-acceptance);
+  note right: Other extracted nodes: n5: Process is okay → continue, n9: Continue with assigned role (condition)
+  stop
+@enduml

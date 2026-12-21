@@ -1,0 +1,9 @@
+@startuml
+' Partial diagram
+  start
+  :Trigger the resupply cycle;
+  :Inventory level is above minimum;
+  :Process ends;
+  note right: Other extracted nodes: n2: Check the current inventory level, n4: Inventory level is below minimum, n5: Review the purchase order, n6: Purchase order is rejected, n7: Purchase order is accepted, n8: Reworked purchase order review, n9: fork, n10: Reserve funds for the purchase, n11: Send purchase order to supplier\nOther extracted transitions: n2 -> n4, n4 -> n5, n5 -> n6, n6 -> n8, n6 -> n7, n7 -> n9, n8 -> n5, n9 -> n10, n9 -> n11, n10 -> n11, n11 -> n4
+  stop
+@enduml

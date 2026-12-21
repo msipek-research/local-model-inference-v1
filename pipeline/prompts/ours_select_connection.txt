@@ -1,0 +1,19 @@
+Compare the current flow with each proposed change using the process description. Which immediate successor does the text support for the source and its guard? A redirection keeps the guard. Node IDs do not imply order.
+
+Process:
+$description
+
+Nodes:
+$nodes
+
+Current transitions by ID [source, target, guard]:
+$edges
+
+Connectivity problem:
+$finding
+
+Options:
+none: Keep the current flow.
+$candidates
+
+Choose a change only if the text supports it more clearly than the current flow. Connecting every node is not evidence. If the order is unclear or tied, choose "none". Return only JSON with the field candidate_id.

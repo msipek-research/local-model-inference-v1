@@ -1,0 +1,12 @@
+@startuml
+' Partial diagram
+  start
+  :Understand the BPMN model;
+  :Write a failing test;
+  :Extend BPMN/mocks;
+  while (Check if the level satisfies the project requirements.) is (If yes -> end (n9); if no -> n6 (continue))
+    :End process;
+  endwhile (only)
+  note right: Other extracted nodes: n6: Continue the process, n7: Upgrade the test level, n8: Check if the level satisfies the project requirements again., n9: End process, n10: Upgrade the test level once more\nOther extracted transitions: n4 -> n7, n4 -> n8, n4 -> n10, n6 -> n7, n7 -> n8, n8 -> n9, n8 -> n10, n9 -> n6, n10 -> n9
+  stop
+@enduml

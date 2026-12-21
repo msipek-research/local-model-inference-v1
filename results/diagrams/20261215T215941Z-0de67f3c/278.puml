@@ -1,0 +1,22 @@
+@startuml
+' Partial diagram
+  start
+  :Application Architecture;
+  :Student records;
+  fork
+    :Accounting (MYOB);
+  fork again
+    :Program planning, pricing, booking (Excel);
+  end fork
+  fork
+    :Annual Planning (MS Project);
+  fork again
+    :Materials Lists (MS Word);
+  end fork
+  fork
+    :Email (Outlook);
+  fork again
+    :Manage records (MS Access);
+  end fork
+  stop
+@enduml

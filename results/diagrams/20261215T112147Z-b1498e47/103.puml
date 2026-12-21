@@ -1,0 +1,8 @@
+@startuml
+' Partial diagram
+  start
+  :Trigger the resupply cycle;
+  :Create the purchase order;
+  note right: Other extracted nodes: n11: fork\nOther extracted transitions: n4 -> n11, n11 -> n4
+  stop
+@enduml

@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-21986160-1496-449C-A874-31160A3CDA22">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Advertise vacancy</data>
+</node>
+<node id="sid-351676C8-3107-4C1D-932E-D02304051E37">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Candidate Appointment</data>
+</node>
+<node id="sid-48610ED1-364A-44A5-AE1F-A0A5355DEBBB">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Select Suitable Applicant</data>
+</node>
+<node id="sid-A640AA82-2883-4D07-94E7-4E9DE050469A">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-A9275E91-1251-4B10-AD64-F7C40D33ACF5">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-B834395F-01B3-4DF5-9B78-A81A73601FF1">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-C197B68B-1BC1-463B-A3AD-7CCD14EE1DE1">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<edge source="sid-21986160-1496-449C-A874-31160A3CDA22" target="sid-48610ED1-364A-44A5-AE1F-A0A5355DEBBB"/>
+<edge source="sid-351676C8-3107-4C1D-932E-D02304051E37" target="sid-A640AA82-2883-4D07-94E7-4E9DE050469A"/>
+<edge source="sid-48610ED1-364A-44A5-AE1F-A0A5355DEBBB" target="sid-A9275E91-1251-4B10-AD64-F7C40D33ACF5"/>
+<edge source="sid-A9275E91-1251-4B10-AD64-F7C40D33ACF5" target="sid-351676C8-3107-4C1D-932E-D02304051E37"/>
+<edge source="sid-B834395F-01B3-4DF5-9B78-A81A73601FF1" target="sid-C197B68B-1BC1-463B-A3AD-7CCD14EE1DE1"/>
+<edge source="sid-C197B68B-1BC1-463B-A3AD-7CCD14EE1DE1" target="sid-21986160-1496-449C-A874-31160A3CDA22">
+  <data key="d3">No Suitable Candidate Available</data>
+</edge>
+<edge source="sid-C197B68B-1BC1-463B-A3AD-7CCD14EE1DE1" target="sid-A9275E91-1251-4B10-AD64-F7C40D33ACF5">
+  <data key="d3">Suitable Candidate Available</data>
+</edge>
+</graph></graphml>

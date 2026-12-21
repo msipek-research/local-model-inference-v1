@@ -1,0 +1,7 @@
+@startuml
+start
+if (Are stock levels below the threshold?) then (yes)
+  :Replenish stock for all products in the catalog;
+endif
+stop
+@enduml

@@ -1,0 +1,18 @@
+@startuml
+  start
+  :Write a letter;
+  :Obtain the letter;
+  while (Check if the applicant is a member?) is (yes)
+    :Proceed to obtain a second letter (if yes);
+  endwhile (no)
+  :End process (if no);
+  if (Check again if they are a member?) then (yes)
+    :Obtain a second letter (if yes);
+  else (no)
+    :End process (if no);
+  endif
+  :Pay the fee;
+  :Receive a card;
+  :End;
+  stop
+@enduml

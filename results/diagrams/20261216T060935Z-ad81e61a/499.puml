@@ -1,0 +1,15 @@
+@startuml
+' Partial diagram
+  start
+  :Select a filter;
+  :Apply the filter;
+  :Click Submit button;
+  :Apply another filter (if false);
+  :Continue process (if true);
+  :Apply additional filter (if exists);
+  :No more filters (if none);
+  :Submit if true;
+  :End process;
+  note right: Other extracted nodes: n4: Is submit option false?, n7: Check for additional filter?
+  stop
+@enduml

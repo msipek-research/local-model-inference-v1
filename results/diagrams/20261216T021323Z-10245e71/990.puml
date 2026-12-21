@@ -1,0 +1,22 @@
+@startuml
+' Partial diagram
+  start
+  :Receive the order request;
+  :Register and evaluate the order;
+  if (Is the evaluation result 'NOK'?) then (Evaluation result is 'NOK')
+    :Mark as 'NOK';
+    :End process;
+  else (Evaluation result is 'ok')
+    if (Is installation successful?) then (Installation is not successful)
+      :Mark as 'NOK';
+      :End process;
+    else (Installation is successful)
+      :Check installation;
+      :Prepare billing;
+      :Mark as 'ok';
+      :Complete process;
+    endif
+  endif
+  note right: Other extracted nodes: n6: fork, n7: Begin installation process, n11: join\nOther extracted transitions: n6 -> n7, n6 -> n11, n7 -> n8
+  stop
+@enduml

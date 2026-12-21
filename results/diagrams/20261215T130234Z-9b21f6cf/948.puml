@@ -1,0 +1,24 @@
+@startuml
+' Partial diagram
+  start
+  :Customer enters website;
+  :Search for item;
+  repeat
+    :Enter item page;
+    :Return to item page;
+    :Add item to cart;
+    backward:Return to item page;
+  repeat while (Choose next action) is (continue_shopping) not (checkout_current)
+  :Proceed to checkout;
+  :Confirm item;
+  if (checkout_page) then (checkout_page)
+  elseif (recalculate_shipping) then (recalculate_shipping)
+    :Recalculate shipping;
+  else (enter_coupon)
+    :Enter coupon code;
+  endif
+  :Go to checkout page;
+  :Enter billing info;
+  note right: Other extracted nodes: n4: Choose action on item page, n5: View quantity amount, n7: Enter quantity amount, n8: Return to item page\nOther extracted transitions: n4 -> n5, n4 -> n7, n4 -> n8, n5 -> n6, n7 -> n8, n8 -> n10
+  stop
+@enduml

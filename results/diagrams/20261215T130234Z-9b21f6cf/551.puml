@@ -1,0 +1,9 @@
+@startuml
+' Partial diagram
+  start
+  :Add image description and upload;
+  while (Is upload successful?) is (upload_failed)
+    :Retry upload;
+  endwhile (upload_successful)
+  stop
+@enduml

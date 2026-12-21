@@ -1,0 +1,19 @@
+@startuml
+  start
+  :Visit the hairdresser;
+  if (Do you want your hair washed?) then (wash)
+    :Have your hair washed;
+  else (skip)
+  endif
+  if (Do you want your hair cut?) then (cut)
+    :Have your hair cut;
+  else (skip)
+  endif
+  if (Do you want your hair dried?) then (dry)
+    :Have your hair dried;
+  else (skip)
+  endif
+  :Obtain new hair;
+  :Process complete;
+  stop
+@enduml

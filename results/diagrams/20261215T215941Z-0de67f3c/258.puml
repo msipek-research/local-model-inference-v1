@@ -1,0 +1,17 @@
+@startuml
+' Partial diagram
+  start
+  :Understand BPMN Model;
+  :Write a failing test;
+  :Extend BPMN/mocks;
+  if (Check requirements (first pass)) then (requirements_not_satisfied)
+    :Upgrade test level (first attempt);
+    fork
+    fork again
+      :Upgrade test level (second attempt);
+    end fork
+  else (requirements_satisfied)
+  endif
+  note right: Other extracted nodes: n8: Check requirements (second pass)\nOther extracted transitions: n8 -> n10
+  stop
+@enduml

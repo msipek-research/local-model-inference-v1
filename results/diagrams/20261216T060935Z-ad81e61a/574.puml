@@ -1,0 +1,9 @@
+@startuml
+' Partial diagram
+  start
+  :Doctor Request;
+  :Handle symptoms;
+  :Prescribe medication;
+  :Administer the medicine;
+  stop
+@enduml

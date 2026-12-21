@@ -1,0 +1,17 @@
+@startuml
+  start
+  :Start the IDES process;
+  :Request a quotation;
+  :Create the quotation;
+  :Compare prices;
+  :Create a contract;
+  :Create a purchase requisition;
+  :Assign the requisition to a source;
+  :Create a purchase order;
+  :Process the inbound delivery;
+  :Post the goods receipt;
+  :Verify the invoice;
+  :Process any blocked invoices;
+  :Make the payment to the vendor;
+  stop
+@enduml

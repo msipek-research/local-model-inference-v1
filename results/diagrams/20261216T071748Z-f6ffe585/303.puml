@@ -1,0 +1,9 @@
+@startuml
+' Partial diagram
+  start
+  :Verify invoice completeness;
+  :Return unfinished invoices to the client;
+  :Return unfinished invoices to the client (via postal mail);
+  note right: Other extracted nodes: n1: Check if the process has started in the Admin Office\nOther extracted transitions: n5 -> n3
+  stop
+@enduml

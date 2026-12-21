@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-113B80BA-8EA2-4888-8A79-6DFF14E33689">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Shipping address confirmed</data>
+</node>
+<node id="sid-21AF82C0-BB25-4376-9535-70ED5EF0A8AB">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-4042BAA1-8E09-4E94-BD77-65F939AADD3D">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Determine shipping information</data>
+</node>
+<node id="sid-750C6D25-90D4-4F37-B155-9D45B465B44F">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Confirm the shipping address</data>
+</node>
+<node id="sid-75B2798E-F2AC-4344-B5CF-A6DC60B04777">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-78B63A86-810F-4F4D-9D64-BB3E0206B8A6">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-D33B7289-DC1B-4AA8-9D37-BF869E50D7A1">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-DF7BF56D-64FF-40F9-8488-0C75C3E6943A">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Choose shipping speed</data>
+</node>
+<edge source="sid-113B80BA-8EA2-4888-8A79-6DFF14E33689" target="sid-DF7BF56D-64FF-40F9-8488-0C75C3E6943A"/>
+<edge source="sid-21AF82C0-BB25-4376-9535-70ED5EF0A8AB" target="sid-4042BAA1-8E09-4E94-BD77-65F939AADD3D"/>
+<edge source="sid-4042BAA1-8E09-4E94-BD77-65F939AADD3D" target="sid-D33B7289-DC1B-4AA8-9D37-BF869E50D7A1"/>
+<edge source="sid-750C6D25-90D4-4F37-B155-9D45B465B44F" target="sid-113B80BA-8EA2-4888-8A79-6DFF14E33689"/>
+<edge source="sid-78B63A86-810F-4F4D-9D64-BB3E0206B8A6" target="sid-750C6D25-90D4-4F37-B155-9D45B465B44F"/>
+<edge source="sid-D33B7289-DC1B-4AA8-9D37-BF869E50D7A1" target="sid-78B63A86-810F-4F4D-9D64-BB3E0206B8A6">
+  <data key="d3">New shipping address entered | Saved shipping address selected</data>
+</edge>
+<edge source="sid-DF7BF56D-64FF-40F9-8488-0C75C3E6943A" target="sid-75B2798E-F2AC-4344-B5CF-A6DC60B04777"/>
+</graph></graphml>

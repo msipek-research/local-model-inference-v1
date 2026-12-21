@@ -1,0 +1,24 @@
+@startuml
+' Partial diagram
+  start
+  :Identify the business need;
+  :Gather business requirements;
+  :Create RFP;
+  :Submit RFP to vendors;
+  if (Score proposals) then (Proposals scored)
+    :Request vendor response by deadline;
+  else (No proposals to score)
+  endif
+  if (Downselect vendors) then (Proposals received)
+    :Receive proposals;
+  else (No proposals received)
+  endif
+  :Rescore proposals after presentations;
+  if (Request adjustments if necessary) then (Adjustments requested)
+    :Review and rescore updated proposals;
+  else (No adjustments needed)
+  endif
+  :Final score proposals;
+  :Notify vendors of selection;
+  stop
+@enduml

@@ -1,0 +1,14 @@
+Follow the process from start. Return a JSON object keyed by source node ID. For each source, which nodes can follow it immediately? Give a list of routes. Each route contains a guard for decisions only, and the target ID.
+
+- start, each activity and each join lead to one next step. Use end when that route finishes.
+- A decision leads to different targets. Name each outcome with a short distinct guard. For optional work, the skip outcome goes directly to the shared continuation or end.
+- Return to an earlier step only when the text says to repeat work. Otherwise continue forward. After optional work, go to the shared continuation. After the last step, go to end.
+- A fork leads to the first step of each concurrent branch. Each branch's last step reaches the same join.
+
+Process description:
+$description
+
+Nodes:
+$nodes
+
+Use only the supplied IDs. Every node should lie on a route from start to end.

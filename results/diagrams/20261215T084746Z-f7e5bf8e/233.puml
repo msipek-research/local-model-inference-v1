@@ -1,0 +1,6 @@
+@startuml
+start
+:Begin Process 1;
+Task1: Mark the end of the process;
+stop
+@enduml

@@ -1,0 +1,11 @@
+@startuml
+  start
+  :Gather part details;
+  if (Check part availability) then (part_available_locally)
+    :Retrieve part from inventory;
+  else (part_not_available_locally)
+    :Record customer details;
+    :Order part from Disuki;
+  endif
+  stop
+@enduml

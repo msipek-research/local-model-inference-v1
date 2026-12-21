@@ -1,0 +1,8 @@
+@startuml
+start
+:Doctor Request;
+:Handling symptoms;
+:Prescribing medication;
+:Administering medicine;
+stop
+@enduml

@@ -1,0 +1,14 @@
+@startuml
+  start
+  :Check the order received;
+  if (Check article availability) then (article_unavailable)
+    :Initiate procurement process;
+    while (Check article availability (post-procurement)) is (article_unavailable_after_procurement)
+      :Initiate procurement process (retry);
+    endwhile (article_available_after_procurement)
+  else (article_available)
+  endif
+  :Ship the article;
+  :Complete financial settlement;
+  stop
+@enduml

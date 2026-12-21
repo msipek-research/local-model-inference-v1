@@ -1,0 +1,9 @@
+@startuml
+' Partial diagram
+  start
+  :Presence of Primärtumor alle T;
+  :Lymphknotenstatus N3;
+  :Fernmetastasen M0;
+  :End of process;
+  stop
+@enduml

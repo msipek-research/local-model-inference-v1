@@ -1,0 +1,14 @@
+@startuml
+' Partial diagram
+  start
+  :Join the team and agree on domain;
+  :Create the process model and check it;
+  :Check process and assign points;
+  :Analyze field of study and assign roles;
+  :Check progress and consult problems;
+  :Project accepted → present;
+  :Present again (re-acceptance);
+  :Present final project;
+  note right: Other extracted nodes: n3: Assign negative points (condition), n4: Assign negative points again (condition), n5: Process is okay → continue, n6: Fix issues and extend to levels 2 and 3 (condition), n9: Continue with assigned role (condition)\nOther extracted transitions: n3 -> n4, n4 -> n5, n4 -> n6, n6 -> n7
+  stop
+@enduml

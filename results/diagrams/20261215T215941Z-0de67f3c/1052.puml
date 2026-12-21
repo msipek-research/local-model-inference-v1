@@ -1,0 +1,17 @@
+@startuml
+' Partial diagram
+  start
+  :Receive the invoice;
+  :Sort per client;
+  :Sort per vendor;
+  :Attach invoice form;
+  :Enter form details;
+  if (Check invoice completeness) then (invoice_complete)
+    :Enter SLA details;
+    :Apply red stamp;
+    stop
+  else (invoice_incomplete)
+    stop
+  endif
+  note right: Other extracted nodes: n9: Check priority
+@enduml

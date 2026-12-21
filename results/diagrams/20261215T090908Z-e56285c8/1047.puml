@@ -1,0 +1,16 @@
+@startuml
+' Partial diagram
+  start
+  :Return Rental Items to the Store;
+  :Count and compare items to the original contract;
+  if (Is the Order incomplete and items missing?) then (Items are damaged and causing additional charges)
+    if (Are items repaired and added into inventory?) then (Process is complete)
+    else (Items are repaired and added into inventory)
+      :Items are packed for an existing order;
+    endif
+  else (Items are not damaged and no additional charges)
+  endif
+  :Process is complete;
+  note right: Other extracted nodes: n5: Is the Order complete and all items returned?, n7: Are items damaged and causing additional charges?, n8: Are items packed for an existing order?, n14: Are items discarded due to irreparable damage?, n16: Items are stored for future orders, n17: Email Customer with replacement charges\nOther extracted transitions: n7 -> n17, n7 -> n14, n8 -> n15, n14 -> n17, n14 -> n12, n17 -> n12
+  stop
+@enduml

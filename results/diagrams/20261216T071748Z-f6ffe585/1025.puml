@@ -1,0 +1,8 @@
+@startuml
+' Partial diagram
+  start
+  :Check the customer's order;
+  :Reject the order;
+  note right: Other extracted nodes: n2: Is the customer a registered customer?, n4: Payment morale is good, n6: Enter wholesaler data and take the order, n8: Start production, n10: Send the order confirmation, n11: Produce the article, n12: Send the invoice and deliver the product, n13: Check payment status, n14: Close the order, n15: Check number of reminders, n16: Engage a lawyer, n18: Are there more than three reminders?, n19: Check reminders count and decide action\nOther extracted transitions: n2 -> n4, n2 -> n6, n4 -> n10, n6 -> n8, n8 -> n11, n10 -> n14, n11 -> n12, n12 -> n13, n13 -> n14, n14 -> n15, n15 -> n18, n16 -> n18, n18 -> n19, n19 -> n16
+  stop
+@enduml

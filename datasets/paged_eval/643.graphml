@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-08ADE2EB-04DF-4152-9D55-F151C0A4698E">
+  <data key="d0">fork</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-0F1B6B83-AF6B-47F8-9A4B-2BCD8EBD0605">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">calc. distance</data>
+</node>
+<node id="sid-18C88254-E83D-436E-9B3C-566FB7A3AA35">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-20F2E7C1-60BE-4448-96E6-CAC7F2F6B39C">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">book train</data>
+</node>
+<node id="sid-3A009688-3A2E-43AE-BD02-A6DD5EAD4EE8">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-6494CC4D-F48D-49D0-B4C3-B3D472BB5844">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-6875398C-AE18-4B55-BBE1-0901C84AAF89">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-7EF6DF02-EEF4-40FD-83AA-7E41924B9415">
+  <data key="d0">join</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-91A59561-A8D8-49FC-A932-342BBCA935A2">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">cancel journey</data>
+</node>
+<node id="sid-A25102F8-2862-4948-83BC-CB9E36D7AFE2">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">call travel agency</data>
+</node>
+<node id="sid-ADD36EE4-803B-4FDE-A871-F6FD0C75DEA1">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">choose destination</data>
+</node>
+<node id="sid-BB7A83B9-9EFD-4649-9FDE-47412A9F134B">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-C6049E56-E770-40F4-BF11-D7E31C554E54">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-C838E7BC-C9EC-45F2-A296-49C459D4D64D">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">hotel reservation</data>
+</node>
+<node id="sid-CF54814D-94FB-4093-AF4A-B282F36A1030">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">book flight</data>
+</node>
+<node id="sid-F484A3C5-D9D3-43AB-9C33-2BD501BB04B2">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<edge source="sid-08ADE2EB-04DF-4152-9D55-F151C0A4698E" target="sid-3A009688-3A2E-43AE-BD02-A6DD5EAD4EE8">
+  <data key="d3">dist. &gt; 500</data>
+</edge>
+<edge source="sid-08ADE2EB-04DF-4152-9D55-F151C0A4698E" target="sid-C838E7BC-C9EC-45F2-A296-49C459D4D64D"/>
+<edge source="sid-0F1B6B83-AF6B-47F8-9A4B-2BCD8EBD0605" target="sid-08ADE2EB-04DF-4152-9D55-F151C0A4698E"/>
+<edge source="sid-20F2E7C1-60BE-4448-96E6-CAC7F2F6B39C" target="sid-6494CC4D-F48D-49D0-B4C3-B3D472BB5844"/>
+<edge source="sid-3A009688-3A2E-43AE-BD02-A6DD5EAD4EE8" target="sid-20F2E7C1-60BE-4448-96E6-CAC7F2F6B39C">
+  <data key="d3">no</data>
+</edge>
+<edge source="sid-3A009688-3A2E-43AE-BD02-A6DD5EAD4EE8" target="sid-CF54814D-94FB-4093-AF4A-B282F36A1030">
+  <data key="d3">yes</data>
+</edge>
+<edge source="sid-6494CC4D-F48D-49D0-B4C3-B3D472BB5844" target="sid-7EF6DF02-EEF4-40FD-83AA-7E41924B9415"/>
+<edge source="sid-6875398C-AE18-4B55-BBE1-0901C84AAF89" target="sid-ADD36EE4-803B-4FDE-A871-F6FD0C75DEA1"/>
+<edge source="sid-7EF6DF02-EEF4-40FD-83AA-7E41924B9415" target="sid-BB7A83B9-9EFD-4649-9FDE-47412A9F134B"/>
+<edge source="sid-91A59561-A8D8-49FC-A932-342BBCA935A2" target="sid-C6049E56-E770-40F4-BF11-D7E31C554E54"/>
+<edge source="sid-A25102F8-2862-4948-83BC-CB9E36D7AFE2" target="sid-F484A3C5-D9D3-43AB-9C33-2BD501BB04B2"/>
+<edge source="sid-ADD36EE4-803B-4FDE-A871-F6FD0C75DEA1" target="sid-0F1B6B83-AF6B-47F8-9A4B-2BCD8EBD0605"/>
+<edge source="sid-BB7A83B9-9EFD-4649-9FDE-47412A9F134B" target="sid-18C88254-E83D-436E-9B3C-566FB7A3AA35">
+  <data key="d3">code available (within 24h)</data>
+</edge>
+<edge source="sid-BB7A83B9-9EFD-4649-9FDE-47412A9F134B" target="sid-A25102F8-2862-4948-83BC-CB9E36D7AFE2">
+  <data key="d3">24h passed</data>
+</edge>
+<edge source="sid-C838E7BC-C9EC-45F2-A296-49C459D4D64D" target="sid-7EF6DF02-EEF4-40FD-83AA-7E41924B9415"/>
+<edge source="sid-CF54814D-94FB-4093-AF4A-B282F36A1030" target="sid-6494CC4D-F48D-49D0-B4C3-B3D472BB5844"/>
+<edge source="sid-F484A3C5-D9D3-43AB-9C33-2BD501BB04B2" target="sid-91A59561-A8D8-49FC-A932-342BBCA935A2">
+  <data key="d3">code not available</data>
+</edge>
+<edge source="sid-F484A3C5-D9D3-43AB-9C33-2BD501BB04B2" target="sid-C6049E56-E770-40F4-BF11-D7E31C554E54">
+  <data key="d3">code available</data>
+</edge>
+</graph></graphml>

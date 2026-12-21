@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  if (Continue the process (if knows SLA)) then (Does the current state know SLA?)
+    :Look up;
+  else (Did we know SLA?)
+  endif
+  :Enter the date;
+  :Red Stamp;
+  :Continue the process;
+  note right: Other extracted transitions: n5 -> n1
+  stop
+@enduml

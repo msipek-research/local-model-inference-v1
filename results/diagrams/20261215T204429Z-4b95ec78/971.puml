@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  :Acquire the pricing;
+  :Continue with the process;
+  :Acquire the pricing;
+  :Perform margin calculation;
+  :Prepare the offer;
+  :Calculate the transport rate;
+  :Process comes to an end;
+  note right: Other extracted nodes: n1: Is the answer 'no'?, n3: Is the answer 'yes'?, n5: Is the answer 'no' again?, n7: Continue with the process\nOther extracted transitions: n1 -> n3, n3 -> n5, n3 -> n4, n5 -> n6, n5 -> n7, n7 -> n8
+  stop
+@enduml

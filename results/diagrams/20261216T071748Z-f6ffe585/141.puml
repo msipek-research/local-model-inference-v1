@@ -1,0 +1,12 @@
+@startuml
+' Partial diagram
+  start
+  :Sales order;
+  :Outbound Delivery;
+  :Picking and Post goods issue;
+  :Billing;
+  :Payment;
+  :End;
+  note right: Other extracted transitions: n6 -> n1
+  stop
+@enduml

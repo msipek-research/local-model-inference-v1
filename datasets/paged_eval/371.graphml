@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-049C4D21-78AD-46D4-9124-81ED8B0BC6E5">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-0755AD19-04C9-433C-9755-0E6FFCCF653D">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Receive Medicine Request</data>
+</node>
+<node id="sid-0E8EE556-1433-4E08-8A81-E2AF143C181E">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Receive Symptoms</data>
+</node>
+<node id="sid-285B0D07-8506-41E7-A8DE-A1213FCCBBA3">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Sent Appointment</data>
+</node>
+<node id="sid-3951F831-3814-463F-BCCD-77FD69A8D4AB">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-58BB53FB-6A48-418D-849A-D384D4B59CA2">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Receive Doctor Request</data>
+</node>
+<node id="sid-66A54D8E-1744-4550-8C0A-7059F30ED18F">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Send Medicine</data>
+</node>
+<node id="sid-B63A3043-10CD-4891-A25F-A235A645C5C5">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Send Prescription Pickup</data>
+</node>
+<edge source="sid-049C4D21-78AD-46D4-9124-81ED8B0BC6E5" target="sid-58BB53FB-6A48-418D-849A-D384D4B59CA2"/>
+<edge source="sid-0755AD19-04C9-433C-9755-0E6FFCCF653D" target="sid-66A54D8E-1744-4550-8C0A-7059F30ED18F"/>
+<edge source="sid-0E8EE556-1433-4E08-8A81-E2AF143C181E" target="sid-B63A3043-10CD-4891-A25F-A235A645C5C5"/>
+<edge source="sid-285B0D07-8506-41E7-A8DE-A1213FCCBBA3" target="sid-0E8EE556-1433-4E08-8A81-E2AF143C181E"/>
+<edge source="sid-58BB53FB-6A48-418D-849A-D384D4B59CA2" target="sid-285B0D07-8506-41E7-A8DE-A1213FCCBBA3"/>
+<edge source="sid-66A54D8E-1744-4550-8C0A-7059F30ED18F" target="sid-3951F831-3814-463F-BCCD-77FD69A8D4AB"/>
+<edge source="sid-B63A3043-10CD-4891-A25F-A235A645C5C5" target="sid-0755AD19-04C9-433C-9755-0E6FFCCF653D"/>
+</graph></graphml>

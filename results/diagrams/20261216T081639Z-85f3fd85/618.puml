@@ -1,0 +1,18 @@
+@startuml
+' Partial diagram
+  start
+  :Low Inventory;
+  :Create P.R.;
+  :Move to Create P.R.;
+  :Submit P.O.;
+  :Ship Material;
+  if (Check shipment status) then (is okay)
+    :If shipment is okay, send payment;
+    :If still okay, send payment;
+  else (problems)
+    :Communicate shipment problems;
+  endif
+  :Otherwise communicate shipment problems;
+  :End process after payment sent;
+  stop
+@enduml

@@ -1,0 +1,33 @@
+@startuml
+' Partial diagram
+  start
+  :Check the customer's order;
+  :Check their payment morale;
+  if (Is the payment morale good?) then (good)
+    repeat
+      :Continue with the process;
+    repeat while (Check if the customer is a wholesaler) is (not_wholesaler) not (wholesaler)
+    :Enter their data and take the order;
+    :Check the availability of the items;
+    if (Are the items out of stock?) then (out_of_stock)
+      :Start production;
+    else (in_stock)
+    endif
+    :Continue with the process;
+    :Send the order confirmation;
+    :Check the payment status;
+    if (Is payment received?) then (received)
+      :Close the order;
+    else (not_received)
+      if (Is no payment received?) then (reminders_more_than_three)
+        :Check the number of reminders;
+      else (reminders_three_or_less)
+      endif
+      :Engage a lawyer;
+    endif
+  else (bad)
+    :Reject the order and end the process;
+  endif
+  note right: Other extracted nodes: n2: Is the customer a registered customer?, n13: Are the items in stock?, n21: Are there more than three reminders?\nOther extracted transitions: n2 -> n5
+  stop
+@enduml

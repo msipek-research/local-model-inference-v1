@@ -1,0 +1,9 @@
+@startuml
+' Partial diagram
+  start
+  :Receive the order;
+  :Send the invoice;
+  :Receive the payment;
+  note right: Other extracted nodes: n2: fork, n4: Ship the products, n5: join\nOther extracted transitions: n2 -> n5, n2 -> n4, n4 -> n5, n5 -> n6
+  stop
+@enduml

@@ -1,0 +1,22 @@
+@startuml
+  start
+  :Check Referee Reports;
+  :Monitor completion;
+  while (Have they been completed?) is (completed)
+    :Proceed with process;
+    :Check again;
+  endwhile (not_completed)
+  :Flag and send reminder;
+  :Organize interviews;
+  :Receive feedback;
+  if (Is a Psychometric Test required?) then (required)
+    if (Is an HR Specialist required?) then (required)
+      :Schedule test with third party;
+    else (not_required)
+      :Complete Psychometric Test;
+    endif
+  else (not_required)
+  endif
+  :Request final ranking;
+  stop
+@enduml

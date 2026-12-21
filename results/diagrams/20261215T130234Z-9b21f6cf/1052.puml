@@ -1,0 +1,29 @@
+@startuml
+' Partial diagram
+  start
+  :Receive the invoice;
+  :Sort per client;
+  :Sort per vendor;
+  :Attach invoice form;
+  :Enter form details;
+  if (Check invoice completeness) then (invoice_incomplete)
+  else (invoice_complete)
+    :Enter SLA details;
+    if (Check priority) then (priority_high)
+      :Apply red stamp;
+    else (priority_low)
+    endif
+    if (Check invoice compliance) then (compliance_incomplete)
+      if (Continue (non-compliance)) then (non_compliance_needs_expertise)
+        if (Handle non-compliance (experienced staff)) then (non_compliance_handled)
+          :Request client info;
+        else (unexpected)
+        endif
+      else (unexpected)
+      endif
+    else (compliance_complete)
+    endif
+  endif
+  note right: Other extracted nodes: n7: End process (incomplete invoice), n14: Continue (compliance complete), n16: Call client\nOther extracted transitions: n14 -> n16, n16 -> n18
+  stop
+@enduml

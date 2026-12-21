@@ -1,0 +1,38 @@
+@startuml
+' Partial diagram
+  start
+  :Prioritize orders;
+  :Check customer info;
+  :Verify customer status;
+  if (Is customer private?) then (customer is private)
+    :Send declining message;
+  else (customer is not private)
+    :Create new customer;
+    :Check product availability;
+    if (Are products available?) then (products not available)
+      :Produce missing goods;
+      :Send decline message;
+    else (products available)
+      fork
+        :Inform stock;
+      fork again
+        :Inform accounting;
+      end fork
+      :Pack goods;
+      :Send invoice;
+      :Order ready;
+      :Deliver goods;
+      if (Has payment been received?) then (payment received)
+        :Close order;
+      else (payment not received)
+        :Check reminders;
+        if (Are reminders < 3?) then (reminders >= 3)
+          :Activate donning process;
+        else (reminders < 3)
+        endif
+      endif
+    endif
+  endif
+  note right: Other extracted nodes: n3: Is customer exists?, n5: Check payment history, n6: Is payment good?, n8: fork\nOther extracted transitions: n3 -> n5, n5 -> n6, n6 -> n9, n6 -> n8, n8 -> n21, n8 -> n22
+  stop
+@enduml

@@ -1,0 +1,9 @@
+@startuml
+  start
+  :Make a payment via L2;
+  :Receive an invoice;
+  :Get the book;
+  :Leave feedback for the seller;
+  :Process concludes (feedback given);
+  stop
+@enduml

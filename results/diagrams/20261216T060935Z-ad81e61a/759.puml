@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  :Emergency Determined;
+  :Measuring Severity;
+  :Quick Payment;
+  :Approval of operation;
+  :Return to Standard Process;
+  :Conclude the process via Standard Process;
+  stop
+@enduml

@@ -1,0 +1,16 @@
+@startuml
+' Partial diagram
+  start
+  if (Decide to go on vacation) then (yes)
+    while (Choose travel method) is (car)
+      :Book hotel;
+      :Hotel booked successfully;
+    endwhile (plane)
+    :Book plane tickets;
+    :Tickets booked successfully;
+  else (no)
+    :Resign from job;
+  endif
+  note right: Other extracted nodes: n2: fork\nOther extracted transitions: n2 -> n6
+  stop
+@enduml

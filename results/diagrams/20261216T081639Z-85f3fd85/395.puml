@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  if (Is there any error on the invoice?) then (error (false))
+    :Continue with the process if errors exist;
+  else (no error (true))
+    :Mark the 'invoice entered correctly' box;
+  endif
+  :End the process when 'invoice entered correctly' is ticked;
+  stop
+@enduml

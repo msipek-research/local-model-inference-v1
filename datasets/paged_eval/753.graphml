@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-105E49A4-34CB-49FF-A5C9-A2B090FFA896">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Evaluate list of new copies</data>
+</node>
+<node id="sid-278476D8-C3FF-4DB0-9828-C90D6818DF85">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-65C8DA1B-245E-4D8D-9941-236D42345AEF">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Choose book</data>
+</node>
+<node id="sid-6CECCE2A-FB75-4D60-B70B-DC414944E95E">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Evaluate list of used copies</data>
+</node>
+<node id="sid-6FB75AB5-1A71-4218-BE37-F85E6C9ABE13">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">View list of used copies</data>
+</node>
+<node id="sid-8D97091F-E1F1-4105-85E5-15083FDF1E9D">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Select preferred copy</data>
+</node>
+<node id="sid-9E460B73-C819-4E5F-9ACF-DD36EC900BE4">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">View list of new copies</data>
+</node>
+<node id="sid-B157DEC5-FA64-4225-BC52-65F8E06AC279">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-DEAA2BC4-8E9C-42BA-9C28-F26AFB22AA80">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Select preferred copy</data>
+</node>
+<node id="sid-FFC75860-670F-4E4B-966F-1B16EF62EF1B">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">View book details</data>
+</node>
+<edge source="sid-105E49A4-34CB-49FF-A5C9-A2B090FFA896" target="sid-DEAA2BC4-8E9C-42BA-9C28-F26AFB22AA80"/>
+<edge source="sid-65C8DA1B-245E-4D8D-9941-236D42345AEF" target="sid-6FB75AB5-1A71-4218-BE37-F85E6C9ABE13"/>
+<edge source="sid-65C8DA1B-245E-4D8D-9941-236D42345AEF" target="sid-9E460B73-C819-4E5F-9ACF-DD36EC900BE4"/>
+<edge source="sid-65C8DA1B-245E-4D8D-9941-236D42345AEF" target="sid-FFC75860-670F-4E4B-966F-1B16EF62EF1B"/>
+<edge source="sid-6CECCE2A-FB75-4D60-B70B-DC414944E95E" target="sid-8D97091F-E1F1-4105-85E5-15083FDF1E9D"/>
+<edge source="sid-6FB75AB5-1A71-4218-BE37-F85E6C9ABE13" target="sid-6CECCE2A-FB75-4D60-B70B-DC414944E95E"/>
+<edge source="sid-8D97091F-E1F1-4105-85E5-15083FDF1E9D" target="sid-278476D8-C3FF-4DB0-9828-C90D6818DF85"/>
+<edge source="sid-9E460B73-C819-4E5F-9ACF-DD36EC900BE4" target="sid-105E49A4-34CB-49FF-A5C9-A2B090FFA896"/>
+<edge source="sid-B157DEC5-FA64-4225-BC52-65F8E06AC279" target="sid-65C8DA1B-245E-4D8D-9941-236D42345AEF"/>
+<edge source="sid-DEAA2BC4-8E9C-42BA-9C28-F26AFB22AA80" target="sid-278476D8-C3FF-4DB0-9828-C90D6818DF85"/>
+<edge source="sid-FFC75860-670F-4E4B-966F-1B16EF62EF1B" target="sid-278476D8-C3FF-4DB0-9828-C90D6818DF85"/>
+<edge source="sid-FFC75860-670F-4E4B-966F-1B16EF62EF1B" target="sid-6FB75AB5-1A71-4218-BE37-F85E6C9ABE13"/>
+<edge source="sid-FFC75860-670F-4E4B-966F-1B16EF62EF1B" target="sid-9E460B73-C819-4E5F-9ACF-DD36EC900BE4"/>
+</graph></graphml>

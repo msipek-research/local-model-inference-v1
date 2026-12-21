@@ -1,0 +1,16 @@
+@startuml
+  start
+  :Wake up;
+  if (Are you hungry?) then (not_hungry)
+    :Take a shower;
+  else (hungry)
+    :Have breakfast;
+  endif
+  if (Are you still not hungry?) then (still_not_hungry)
+    :Take a shower;
+  else (still_hungry)
+    :Have breakfast;
+  endif
+  :Get on the bus;
+  stop
+@enduml

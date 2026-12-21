@@ -1,0 +1,18 @@
+@startuml
+start
+:Note the vendor number on the Invoice entry form;
+if (Choose "Sort Invoice by vendor") then (true)
+  :Proceed with Sort Invoice by vendor;
+else (false)
+  :Proceed with Sort invoice by invoice amount;
+endif
+take 20 mins for every 100 invoices;
+:Enter invoice data;
+:Tick "invoice entered" on the invoice entry form;
+:Place invoice batch in Urgent Outbox;
+:Collect every hour;
+loop every hour;
+:Continue collection until end of process;
+end loop;
+stop
+@enduml

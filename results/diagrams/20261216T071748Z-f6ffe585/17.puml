@@ -1,0 +1,8 @@
+@startuml
+' Partial diagram
+  start
+  :Register for classes and obtain an invoice;
+  :Fill out and submit the Educational Assistance Form;
+  :Complete the process (form submission);
+  stop
+@enduml

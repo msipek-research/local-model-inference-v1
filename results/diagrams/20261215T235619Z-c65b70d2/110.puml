@@ -1,0 +1,7 @@
+@startuml
+' Partial diagram
+  start
+  :Schedule a meeting;
+  note right: Other extracted nodes: n2: Is scheduling complete?, n3: fork, n4: Schedule additional meetings, n5: join\nOther extracted transitions: n2 -> n3, n3 -> n4, n3 -> n5, n4 -> n2
+  stop
+@enduml

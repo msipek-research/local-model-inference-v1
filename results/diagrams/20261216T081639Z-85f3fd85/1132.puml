@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  :Book a bus;
+  :Check the availability of the bus;
+  :Receive the necessary information;
+  if (If availability is 'nok', end booking) then (nok)
+    :Bus not available (nok);
+  else (ok)
+    :Bus available (ok) – Book the bus;
+  endif
+  stop
+@enduml

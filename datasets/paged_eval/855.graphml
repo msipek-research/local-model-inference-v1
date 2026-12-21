@@ -1,0 +1,153 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-0B50B361-BC32-49B8-8CEC-FFE4C3437377">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">check previous campaign for reusable material</data>
+</node>
+<node id="sid-123A28AE-1B55-4475-BEC0-A180E3B6CF41">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Additional customer detail received</data>
+</node>
+<node id="sid-1C35DB19-5C3D-4295-86D3-09003306214D">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">integrate the revised campaign in DB</data>
+</node>
+<node id="sid-1FD7998C-6768-4772-9717-CFA2CA607105">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-2D88C302-80C7-4672-8C68-9CF59E680601">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">create new concept</data>
+</node>
+<node id="sid-3AE9F7EC-4D89-4679-BAA7-EFE040CA7AEB">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">previous campaigns checked reusable ideas found</data>
+</node>
+<node id="sid-3BBE91E3-6075-4229-8E29-67AE0F3E48EF">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">create a suitable team</data>
+</node>
+<node id="sid-42D6D86C-3CAF-4DF3-82BD-581A8FFEC005">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Contact the customers</data>
+</node>
+<node id="sid-455E8981-2727-491D-8AF7-2999C2C7EBD5">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">integrate new ideas in new concept</data>
+</node>
+<node id="sid-53162F32-C3B6-4F41-B656-F7DBB77B847F">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">new concept created</data>
+</node>
+<node id="sid-5B79714C-857C-42A0-A5D7-25DC75E3E012">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-6ED62DFE-3F90-45DC-B6D9-07B8DF7E849C">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-71B4FD78-1C02-432C-855F-656B0BF1EC61">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-9DC2C3F5-F121-4D3C-B4B2-B80EED1ACA0A">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">go to customer</data>
+</node>
+<node id="sid-A8740FFD-E2C2-41C9-9245-27933F9E36CC">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Contract taken to the department</data>
+</node>
+<node id="sid-B8DC7A64-2AE2-4D35-B1B9-5ECC8EF1C8A5">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-BBE3397C-C013-42CA-89B6-1C9337D96EB4">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">team created</data>
+</node>
+<node id="sid-BE54D2CD-8A59-4128-B3EA-5EDC7AC27C5B">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-D093FF8E-1290-4F96-90DF-344DDF9AB222">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">takes the contract</data>
+</node>
+<node id="sid-D7F39D6E-245C-42A7-9441-7A704AE8578B">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">rework the concept</data>
+</node>
+<node id="sid-D8A61081-A25F-49E4-A623-7D856866886D">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">new ideas integrated and further points added</data>
+</node>
+<node id="sid-DFA5615C-23A8-451B-9A7C-7A2A99CC95EF">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">concept presented to</data>
+</node>
+<node id="sid-F09D6EE5-02BB-4F82-9346-743138118E94">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">consider the concept</data>
+</node>
+<node id="sid-F2871A4F-6BC8-40D8-9C3E-9F93ECC9BD56">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">puts the customer 's details to NKE</data>
+</node>
+<edge source="sid-0B50B361-BC32-49B8-8CEC-FFE4C3437377" target="sid-3AE9F7EC-4D89-4679-BAA7-EFE040CA7AEB"/>
+<edge source="sid-123A28AE-1B55-4475-BEC0-A180E3B6CF41" target="sid-6ED62DFE-3F90-45DC-B6D9-07B8DF7E849C"/>
+<edge source="sid-1C35DB19-5C3D-4295-86D3-09003306214D" target="sid-DFA5615C-23A8-451B-9A7C-7A2A99CC95EF"/>
+<edge source="sid-1FD7998C-6768-4772-9717-CFA2CA607105" target="sid-D8A61081-A25F-49E4-A623-7D856866886D"/>
+<edge source="sid-2D88C302-80C7-4672-8C68-9CF59E680601" target="sid-53162F32-C3B6-4F41-B656-F7DBB77B847F"/>
+<edge source="sid-3AE9F7EC-4D89-4679-BAA7-EFE040CA7AEB" target="sid-2D88C302-80C7-4672-8C68-9CF59E680601"/>
+<edge source="sid-3BBE91E3-6075-4229-8E29-67AE0F3E48EF" target="sid-BBE3397C-C013-42CA-89B6-1C9337D96EB4"/>
+<edge source="sid-42D6D86C-3CAF-4DF3-82BD-581A8FFEC005" target="sid-123A28AE-1B55-4475-BEC0-A180E3B6CF41"/>
+<edge source="sid-455E8981-2727-491D-8AF7-2999C2C7EBD5" target="sid-1FD7998C-6768-4772-9717-CFA2CA607105"/>
+<edge source="sid-53162F32-C3B6-4F41-B656-F7DBB77B847F" target="sid-455E8981-2727-491D-8AF7-2999C2C7EBD5"/>
+<edge source="sid-5B79714C-857C-42A0-A5D7-25DC75E3E012" target="sid-9DC2C3F5-F121-4D3C-B4B2-B80EED1ACA0A">
+  <data key="d3">Concept accepted</data>
+</edge>
+<edge source="sid-5B79714C-857C-42A0-A5D7-25DC75E3E012" target="sid-D7F39D6E-245C-42A7-9441-7A704AE8578B">
+  <data key="d3">Concept declined</data>
+</edge>
+<edge source="sid-6ED62DFE-3F90-45DC-B6D9-07B8DF7E849C" target="sid-F2871A4F-6BC8-40D8-9C3E-9F93ECC9BD56"/>
+<edge source="sid-9DC2C3F5-F121-4D3C-B4B2-B80EED1ACA0A" target="sid-71B4FD78-1C02-432C-855F-656B0BF1EC61"/>
+<edge source="sid-A8740FFD-E2C2-41C9-9245-27933F9E36CC" target="sid-6ED62DFE-3F90-45DC-B6D9-07B8DF7E849C"/>
+<edge source="sid-B8DC7A64-2AE2-4D35-B1B9-5ECC8EF1C8A5" target="sid-3BBE91E3-6075-4229-8E29-67AE0F3E48EF">
+  <data key="d3">Customers 'details ready</data>
+</edge>
+<edge source="sid-B8DC7A64-2AE2-4D35-B1B9-5ECC8EF1C8A5" target="sid-42D6D86C-3CAF-4DF3-82BD-581A8FFEC005">
+  <data key="d3">Customers ' details missing</data>
+</edge>
+<edge source="sid-BBE3397C-C013-42CA-89B6-1C9337D96EB4" target="sid-0B50B361-BC32-49B8-8CEC-FFE4C3437377"/>
+<edge source="sid-BE54D2CD-8A59-4128-B3EA-5EDC7AC27C5B" target="sid-D093FF8E-1290-4F96-90DF-344DDF9AB222"/>
+<edge source="sid-D093FF8E-1290-4F96-90DF-344DDF9AB222" target="sid-A8740FFD-E2C2-41C9-9245-27933F9E36CC"/>
+<edge source="sid-D7F39D6E-245C-42A7-9441-7A704AE8578B" target="sid-1FD7998C-6768-4772-9717-CFA2CA607105"/>
+<edge source="sid-D8A61081-A25F-49E4-A623-7D856866886D" target="sid-1C35DB19-5C3D-4295-86D3-09003306214D"/>
+<edge source="sid-DFA5615C-23A8-451B-9A7C-7A2A99CC95EF" target="sid-F09D6EE5-02BB-4F82-9346-743138118E94"/>
+<edge source="sid-F09D6EE5-02BB-4F82-9346-743138118E94" target="sid-5B79714C-857C-42A0-A5D7-25DC75E3E012"/>
+<edge source="sid-F2871A4F-6BC8-40D8-9C3E-9F93ECC9BD56" target="sid-B8DC7A64-2AE2-4D35-B1B9-5ECC8EF1C8A5"/>
+</graph></graphml>

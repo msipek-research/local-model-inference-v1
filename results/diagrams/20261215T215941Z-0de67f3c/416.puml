@@ -1,0 +1,7 @@
+@startuml
+' Partial diagram
+  start
+  :Request userdata for Flickr;
+  note right: Other extracted nodes: n2: Is login successful?, n3: Request userdata for Flickr (retry), n5: fork\nOther extracted transitions: n2 -> n3, n3 -> n1, n5 -> n3
+  stop
+@enduml

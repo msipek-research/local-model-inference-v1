@@ -1,0 +1,9 @@
+@startuml
+' Partial diagram
+  start
+  :Add image description and upload the image;
+  :Process ends (successful);
+  :Process ends (successful);
+  note right: Other extracted nodes: n2: Is the message 'Image upload successful'?, n5: Try again (retry upload), n6: Continue after retry, n8: Continue after retry\nOther extracted transitions: n2 -> n5, n5 -> n6, n6 -> n8, n8 -> n6
+  stop
+@enduml

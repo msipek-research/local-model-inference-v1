@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-0768998B-86B8-439F-9DC9-FC85FF29E7A4">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Extract data from suppliers to doctor's phone</data>
+</node>
+<node id="sid-0A322C99-724F-4131-AA86-D809149C4FA3">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Data to Suppliers</data>
+</node>
+<node id="sid-391B0C17-A31E-4D22-B757-354DC75E919F">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Recieve payment</data>
+</node>
+<node id="sid-40BEAD7E-5D16-4182-9CB1-30E0C7FA42F6">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Create claim</data>
+</node>
+<node id="sid-4A5E49FE-3DD4-4B35-B883-99AA1B313DAF">
+  <data key="d0">fork</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-4B456FD0-0F93-4138-B3C3-750737C48414">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-503AB4CD-FDDC-4AB8-A120-4D5F3445BD63">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-84DE0276-DD67-4D72-B851-13E34D14ED19">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">IN-Patient</data>
+</node>
+<node id="sid-A0FC9179-22C8-4E2B-8D72-F0EAD0A0E397">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-B2C33EF8-12B8-4650-A99E-A3808EE4AF81">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Handle Claim</data>
+</node>
+<node id="sid-BEDB86B6-B815-449E-AC85-A94EA98920E3">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Enter data on patient / Confirm IN-Patient</data>
+</node>
+<node id="sid-C009F031-08ED-42E4-9A11-7376D9808EA5">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Register Case</data>
+</node>
+<node id="sid-FF127502-9096-46AE-B1A3-80BCC1A2EFE1">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Enter metadata</data>
+</node>
+<edge source="sid-0768998B-86B8-439F-9DC9-FC85FF29E7A4" target="sid-BEDB86B6-B815-449E-AC85-A94EA98920E3"/>
+<edge source="sid-0A322C99-724F-4131-AA86-D809149C4FA3" target="sid-0768998B-86B8-439F-9DC9-FC85FF29E7A4"/>
+<edge source="sid-0A322C99-724F-4131-AA86-D809149C4FA3" target="sid-A0FC9179-22C8-4E2B-8D72-F0EAD0A0E397"/>
+<edge source="sid-391B0C17-A31E-4D22-B757-354DC75E919F" target="sid-503AB4CD-FDDC-4AB8-A120-4D5F3445BD63"/>
+<edge source="sid-40BEAD7E-5D16-4182-9CB1-30E0C7FA42F6" target="sid-B2C33EF8-12B8-4650-A99E-A3808EE4AF81"/>
+<edge source="sid-4A5E49FE-3DD4-4B35-B883-99AA1B313DAF" target="sid-0A322C99-724F-4131-AA86-D809149C4FA3"/>
+<edge source="sid-4A5E49FE-3DD4-4B35-B883-99AA1B313DAF" target="sid-40BEAD7E-5D16-4182-9CB1-30E0C7FA42F6"/>
+<edge source="sid-4A5E49FE-3DD4-4B35-B883-99AA1B313DAF" target="sid-C009F031-08ED-42E4-9A11-7376D9808EA5"/>
+<edge source="sid-4B456FD0-0F93-4138-B3C3-750737C48414" target="sid-FF127502-9096-46AE-B1A3-80BCC1A2EFE1"/>
+<edge source="sid-84DE0276-DD67-4D72-B851-13E34D14ED19" target="sid-4A5E49FE-3DD4-4B35-B883-99AA1B313DAF"/>
+<edge source="sid-B2C33EF8-12B8-4650-A99E-A3808EE4AF81" target="sid-391B0C17-A31E-4D22-B757-354DC75E919F"/>
+<edge source="sid-BEDB86B6-B815-449E-AC85-A94EA98920E3" target="sid-0A322C99-724F-4131-AA86-D809149C4FA3"/>
+<edge source="sid-C009F031-08ED-42E4-9A11-7376D9808EA5" target="sid-B2C33EF8-12B8-4650-A99E-A3808EE4AF81"/>
+<edge source="sid-FF127502-9096-46AE-B1A3-80BCC1A2EFE1" target="sid-84DE0276-DD67-4D72-B851-13E34D14ED19"/>
+</graph></graphml>

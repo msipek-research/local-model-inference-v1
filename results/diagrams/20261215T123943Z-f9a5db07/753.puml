@@ -1,0 +1,22 @@
+@startuml
+start
+:Buyers choose a book;
+:View book details or new/used copies list;
+if (View book details?) then (yes)
+  :View new copies list;
+  if (Proceed to select a copy?) then (yes)
+    :Select a copy;
+    :End process;
+  else (no)
+    :Return to previous step;
+  endif
+else (no)
+  if (Evaluate used copies list?) then (yes)
+    :Select preferred copy;
+    :End process;
+  else (no)
+    :Return to previous step;
+  endif
+endif
+stop
+@enduml

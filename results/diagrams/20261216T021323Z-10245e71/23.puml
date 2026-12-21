@@ -1,0 +1,10 @@
+@startuml
+' Partial diagram
+  start
+  :Start the process;
+  :Empty the mailbox;
+  while (Is the mailbox empty?) is (Mailbox not empty)
+    :Continue the process;
+  endwhile (Mailbox empty)
+  stop
+@enduml

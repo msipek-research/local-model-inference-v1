@@ -1,0 +1,18 @@
+@startuml
+  start
+  :Receive the customer request;
+  :Enter the sales order;
+  if (Check item availability) then (item_available)
+    :Confirm the sales order;
+    :Outbound delivery;
+    :Picking;
+    :Packing;
+    :Post goods issue;
+    :Update G/L (COGS & inventory);
+    :Update customer account;
+    :Update G/L (revenue/discounts);
+    :Post payment receipt;
+  else (item_not_available)
+  endif
+  stop
+@enduml

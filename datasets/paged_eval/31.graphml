@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-16D4BD85-6A15-4249-B1AF-9ED058CE74BE">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Take required payment from customer</data>
+</node>
+<node id="sid-1E0B256F-412F-496E-AAAA-BA60646F87E0">
+  <data key="d0">join</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-58AEE180-BC76-4555-92AE-0DD7930986F2">
+  <data key="d0">fork</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-69B8232F-F616-4C89-B8F6-584091D0EDA4">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Try to solve customers complaints</data>
+</node>
+<node id="sid-6C8DB103-672D-4CF5-8EB8-36E50AB5FF1B">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Look for correct bag</data>
+</node>
+<node id="sid-7A42F7D3-D816-4767-AD98-FDF0903CF133">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-7E413E15-7C59-44C7-8234-BE691D3BAC15">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Wait until customer arrives</data>
+</node>
+<node id="sid-8586D868-68B4-422F-B9AB-21AA7BDE21B3">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-A3D8E82E-71C0-404E-B0A2-E50032EECCBD">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Verify customers identity</data>
+</node>
+<node id="sid-AF3D4366-FC56-43AF-A45F-AA24E00A402A">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-C8284DB4-9E23-42EA-A5DE-CF6A2E4B4595">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-D1F1396A-F11E-42FA-BC76-424033A8F0CD">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-DC30ED93-575B-4FE1-97E1-58AAEF8E076F">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Seal script in bag. Store bags in alphabetical order</data>
+</node>
+<edge source="sid-16D4BD85-6A15-4249-B1AF-9ED058CE74BE" target="sid-8586D868-68B4-422F-B9AB-21AA7BDE21B3"/>
+<edge source="sid-1E0B256F-412F-496E-AAAA-BA60646F87E0" target="sid-C8284DB4-9E23-42EA-A5DE-CF6A2E4B4595"/>
+<edge source="sid-58AEE180-BC76-4555-92AE-0DD7930986F2" target="sid-6C8DB103-672D-4CF5-8EB8-36E50AB5FF1B"/>
+<edge source="sid-58AEE180-BC76-4555-92AE-0DD7930986F2" target="sid-A3D8E82E-71C0-404E-B0A2-E50032EECCBD"/>
+<edge source="sid-69B8232F-F616-4C89-B8F6-584091D0EDA4" target="sid-7A42F7D3-D816-4767-AD98-FDF0903CF133"/>
+<edge source="sid-6C8DB103-672D-4CF5-8EB8-36E50AB5FF1B" target="sid-1E0B256F-412F-496E-AAAA-BA60646F87E0"/>
+<edge source="sid-7A42F7D3-D816-4767-AD98-FDF0903CF133" target="sid-16D4BD85-6A15-4249-B1AF-9ED058CE74BE">
+  <data key="d3">/</data>
+</edge>
+<edge source="sid-7A42F7D3-D816-4767-AD98-FDF0903CF133" target="sid-AF3D4366-FC56-43AF-A45F-AA24E00A402A">
+  <data key="d3">If the customer is not happy and not going to pay</data>
+</edge>
+<edge source="sid-7E413E15-7C59-44C7-8234-BE691D3BAC15" target="sid-58AEE180-BC76-4555-92AE-0DD7930986F2"/>
+<edge source="sid-A3D8E82E-71C0-404E-B0A2-E50032EECCBD" target="sid-1E0B256F-412F-496E-AAAA-BA60646F87E0"/>
+<edge source="sid-C8284DB4-9E23-42EA-A5DE-CF6A2E4B4595" target="sid-16D4BD85-6A15-4249-B1AF-9ED058CE74BE">
+  <data key="d3">/</data>
+</edge>
+<edge source="sid-C8284DB4-9E23-42EA-A5DE-CF6A2E4B4595" target="sid-69B8232F-F616-4C89-B8F6-584091D0EDA4">
+  <data key="d3">Customer has complaints</data>
+</edge>
+<edge source="sid-D1F1396A-F11E-42FA-BC76-424033A8F0CD" target="sid-DC30ED93-575B-4FE1-97E1-58AAEF8E076F"/>
+<edge source="sid-DC30ED93-575B-4FE1-97E1-58AAEF8E076F" target="sid-7E413E15-7C59-44C7-8234-BE691D3BAC15"/>
+</graph></graphml>

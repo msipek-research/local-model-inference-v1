@@ -1,0 +1,12 @@
+@startuml
+  start
+  :Obtain the raw material;
+  if (Is the raw material available in stock?) then (raw material not available in stock)
+    :Select a supplier;
+    :Send the material purchase order;
+  else (raw material available in stock)
+  endif
+  :Check the raw material;
+  :Conclude the process;
+  stop
+@enduml

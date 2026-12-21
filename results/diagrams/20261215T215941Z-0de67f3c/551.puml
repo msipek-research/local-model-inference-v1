@@ -1,0 +1,10 @@
+@startuml
+' Partial diagram
+  start
+  :Add image description and upload;
+  fork
+  fork again
+  end fork
+  note right: Other extracted nodes: n2: Is upload successful?, n5: Is option to try again selected?, n6: Retry upload\nOther extracted transitions: n2 -> n6, n5 -> n6, n6 -> n2
+  stop
+@enduml

@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  :Write a letter;
+  :Obtain the letter;
+  if (Are they a member?) then (Yes)
+    repeat
+      :Obtain a second letter;
+    repeat while (Check if they are a member again) is (Yes) not (No)
+  else (No)
+  endif
+  stop
+@enduml

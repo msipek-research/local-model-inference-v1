@@ -1,0 +1,21 @@
+@startuml
+  start
+  :Receive the customer request;
+  :Enter the sales order;
+  while (Check the item availability) is (not_available)
+  endwhile (available)
+  :Confirm the sales order;
+  :Proceed to outbound delivery;
+  :Move on to picking;
+  :Complete the packing;
+  :Post the goods issue;
+  :Update the inventory;
+  :Proceed to update the G/L accounts;
+  :Pay attention to the cost of goods sold and inventory;
+  :Move on to billing;
+  :Update the customer account;
+  :Proceed to update the G/L accounts again;
+  :Pay attention to revenue, discounts, etc.;
+  :Post the payment receipt;
+  stop
+@enduml

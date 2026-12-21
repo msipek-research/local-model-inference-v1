@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-0C3CC075-3E86-4F60-AB43-BD057E1EE533">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-0F50E229-3845-469C-9367-69E5438F1F3A">
+  <data key="d0">fork</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-2F8D2EFB-1FAD-4468-9A58-CDBA9F6225E9">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-2FDB99F8-34F0-4C99-BFB7-88E0F69224EB">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">dispatch article</data>
+</node>
+<node id="sid-4A6842E0-39B0-4D72-B360-667E79043A61">
+  <data key="d0">join</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-52A31533-D692-4438-8FDD-E2E14FD30687">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">article reserved</data>
+</node>
+<node id="sid-54C6E1C8-8C95-4661-9B42-9A086057344D">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">sent offer</data>
+</node>
+<node id="sid-8842A17C-4162-474C-A315-DC84F26BED15">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">reserve article</data>
+</node>
+<node id="sid-9F6F7834-25B9-45D8-968B-1216F1646CC5">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-A0F8B528-C8D0-4C90-A0C0-279A06EF4D8D">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">offer accepted</data>
+</node>
+<node id="sid-B18D6A68-E8C5-477D-9630-F081A6F72090">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">price calculated</data>
+</node>
+<node id="sid-BCBCFA2E-7CD0-4055-B8AA-311DEFA94ECC">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">offer sent</data>
+</node>
+<node id="sid-C09BA0EA-E210-4427-93BD-DC5054A3B8E0">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">check if article is on stock</data>
+</node>
+<node id="sid-DD166EC8-1DC9-407A-9F03-12754213C3EC">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">calculate price</data>
+</node>
+<node id="sid-E455E175-4B5F-4685-81A7-A2616FA50A42">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-F3DB1992-E7E4-4F26-B425-BF19E71CC043">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">customer accepted offer</data>
+</node>
+<edge source="sid-0C3CC075-3E86-4F60-AB43-BD057E1EE533" target="sid-C09BA0EA-E210-4427-93BD-DC5054A3B8E0"/>
+<edge source="sid-0F50E229-3845-469C-9367-69E5438F1F3A" target="sid-8842A17C-4162-474C-A315-DC84F26BED15"/>
+<edge source="sid-0F50E229-3845-469C-9367-69E5438F1F3A" target="sid-DD166EC8-1DC9-407A-9F03-12754213C3EC"/>
+<edge source="sid-2FDB99F8-34F0-4C99-BFB7-88E0F69224EB" target="sid-2F8D2EFB-1FAD-4468-9A58-CDBA9F6225E9"/>
+<edge source="sid-4A6842E0-39B0-4D72-B360-667E79043A61" target="sid-54C6E1C8-8C95-4661-9B42-9A086057344D"/>
+<edge source="sid-52A31533-D692-4438-8FDD-E2E14FD30687" target="sid-4A6842E0-39B0-4D72-B360-667E79043A61"/>
+<edge source="sid-54C6E1C8-8C95-4661-9B42-9A086057344D" target="sid-BCBCFA2E-7CD0-4055-B8AA-311DEFA94ECC"/>
+<edge source="sid-8842A17C-4162-474C-A315-DC84F26BED15" target="sid-52A31533-D692-4438-8FDD-E2E14FD30687"/>
+<edge source="sid-9F6F7834-25B9-45D8-968B-1216F1646CC5" target="sid-0F50E229-3845-469C-9367-69E5438F1F3A">
+  <data key="d3">articel is aviable on stock</data>
+</edge>
+<edge source="sid-9F6F7834-25B9-45D8-968B-1216F1646CC5" target="sid-E455E175-4B5F-4685-81A7-A2616FA50A42">
+  <data key="d3">article is not aviable on stock</data>
+</edge>
+<edge source="sid-A0F8B528-C8D0-4C90-A0C0-279A06EF4D8D" target="sid-2FDB99F8-34F0-4C99-BFB7-88E0F69224EB"/>
+<edge source="sid-B18D6A68-E8C5-477D-9630-F081A6F72090" target="sid-4A6842E0-39B0-4D72-B360-667E79043A61"/>
+<edge source="sid-BCBCFA2E-7CD0-4055-B8AA-311DEFA94ECC" target="sid-F3DB1992-E7E4-4F26-B425-BF19E71CC043"/>
+<edge source="sid-C09BA0EA-E210-4427-93BD-DC5054A3B8E0" target="sid-9F6F7834-25B9-45D8-968B-1216F1646CC5"/>
+<edge source="sid-DD166EC8-1DC9-407A-9F03-12754213C3EC" target="sid-B18D6A68-E8C5-477D-9630-F081A6F72090"/>
+<edge source="sid-F3DB1992-E7E4-4F26-B425-BF19E71CC043" target="sid-A0F8B528-C8D0-4C90-A0C0-279A06EF4D8D"/>
+</graph></graphml>

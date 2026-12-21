@@ -1,0 +1,21 @@
+@startuml
+' Partial diagram
+  start
+  :Begin with an informal meeting;
+  if (Check if the meeting was successful?) then (successful)
+    :Schedule another meeting;
+    :Proceed with website design;
+    :Prepare contents and completion of initial draft;
+    :Conduct a marketing review;
+    :Prepare the final version;
+    :Move to building phase;
+    :Build phase;
+    :Review activity;
+    :Final activity: Approval;
+    :Process is done (approved);
+  else (not successful)
+    :End process (meeting not successful);
+  endif
+  note right: Other extracted nodes: n13: Check if the site has been approved?, n15: Continue with building phase (not approved), n16: Building phase (again?), n17: Once the building phase is complete, conduct a review activity.\nOther extracted transitions: n13 -> n15, n15 -> n16, n16 -> n17, n17 -> n11
+  stop
+@enduml

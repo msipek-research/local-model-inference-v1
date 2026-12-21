@@ -1,0 +1,31 @@
+@startuml
+start
+if (Is "research schedule directly" option selected?) then (yes)
+  :Research schedule;
+else (no)
+  :Provide indications;
+  if (Is the schedule satisfactory?) then (yes)
+    :Research schedule;
+  else (no)
+    :Provide indications;
+  endif
+endif
+if (Is the schedule satisfactory?) then (yes)
+  :Write a ticket order to SNCF;
+else (no)
+  :Research schedule;
+endif
+if (Is the ticket order approved?) then (no)
+  stop
+else (yes)
+  if (Is the ticket order approved?) then (no)
+    stop
+  else (yes)
+    if (Is the ticket order approved?) then (no)
+      stop
+    else (yes)
+      stop
+    endif
+  endif
+endif
+@enduml

@@ -1,0 +1,9 @@
+@startuml
+  start
+  :Book the bus;
+  if (Check bus availability) then (availability == 'ok')
+    :Proceed to book the bus;
+  else (availability == 'nok')
+  endif
+  stop
+@enduml

@@ -1,0 +1,23 @@
+@startuml
+' Partial diagram
+  start
+  :Receive purchase request;
+  if (Is a production order received?) then (Production order received)
+    :Update sales information;
+  else (No production order)
+  endif
+  :Proceed to order dispatch;
+  :Place manufacturing order;
+  :Issue goods;
+  :Produce motorcycles;
+  fork
+    :Update stock;
+  fork again
+    :Dispatch motorcycles;
+  end fork
+  :Update stock;
+  :Update sales information;
+  :End process;
+  note right: Other extracted nodes: n5: Are materials unavailable?, n6: Order materials from supplier, n7: fork, n10: Receive materials from supplier\nOther extracted transitions: n5 -> n6, n6 -> n7, n7 -> n8, n7 -> n10, n10 -> n11
+  stop
+@enduml

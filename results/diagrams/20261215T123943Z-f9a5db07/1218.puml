@@ -1,0 +1,8 @@
+@startuml
+start
+fork
+  :Prepare the shipment;
+  :Bill the customer;
+end fork
+stop
+@enduml

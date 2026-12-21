@@ -1,0 +1,34 @@
+@startuml
+start
+if (Can capture data from FMA?) then (yes)
+  :Continue process with FMA;
+else (no)
+  if (Can capture data from Jamendo?) then (yes)
+    :Continue process with Jamendo;
+  else (no)
+    :Continue process without Jamendo;
+  end
+end
+if (Genre is missing?) then (yes)
+  :Get music ids for the genre;
+else (no)
+  :Get music ids for the genre;
+end
+if (Additional genres exist?) then (yes)
+  :Handle additional genres;
+else (no)
+  :No additional genres;
+end
+if (Sample is missing?) then (yes)
+  :Download the sample;
+else (no)
+  :Check for additional samples;
+  if (No additional samples) then (yes)
+    :End process;
+  else (no)
+    :Continue with additional samples;
+  end
+end
+:Download the sample;
+stop
+@enduml

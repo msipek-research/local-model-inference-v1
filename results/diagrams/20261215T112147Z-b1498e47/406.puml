@@ -1,0 +1,10 @@
+@startuml
+' Partial diagram
+  start
+  :Make an appointment at the hairdresser's;
+  :Wash the hair;
+  :Dye the hair;
+  :Cut the hair;
+  :Pay the hairdresser;
+  stop
+@enduml

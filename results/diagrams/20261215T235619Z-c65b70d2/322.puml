@@ -1,0 +1,26 @@
+@startuml
+' Partial diagram
+  start
+  :Bill for Purchased Goods/Services;
+  if (Is the invoice incomplete?) then (incomplete)
+    :Return the invoice;
+  else (complete)
+    if (Is the invoice non-compliant?) then (non-compliant)
+      :Conduct further checks;
+    else (compliant)
+      :Continue to next checks;
+    endif
+    if (Can the issue be resolved with a phone call?) then (phone_resolvable)
+      :Resolve non-compliance via phone;
+    else (mail_required)
+      :Require mail back;
+      :Return the invoice;
+      :Resolve non-compliance after return;
+    endif
+    :Pay invoice and notify client;
+    :Give 10-day period for response;
+    :Give another 10-day period for response;
+  endif
+  note right: Other extracted nodes: n13: fork, n15: Resolve non-compliance after billing return\nOther extracted transitions: n13 -> n17, n13 -> n15, n15 -> n16
+  stop
+@enduml

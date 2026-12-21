@@ -1,0 +1,20 @@
+@startuml
+' Partial diagram
+  start
+  :Trigger resupply cycle;
+  :Check current inventory level;
+  if (Is inventory level above minimum?) then (below_minimum)
+    :Create purchase order;
+    :Review purchase order;
+    :Rework purchase order;
+    :Review purchase order (after rework);
+    fork
+      :Reserve funds;
+    fork again
+      :Send purchase order to supplier;
+    end fork
+    :Release reserved funds;
+  else (above_minimum)
+  endif
+  stop
+@enduml

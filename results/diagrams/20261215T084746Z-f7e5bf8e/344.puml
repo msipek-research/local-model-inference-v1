@@ -1,0 +1,35 @@
+@startuml
+start
+if (Does the applicant wish to discuss the terms and conditions?) then (yes)
+  :Discuss the terms and conditions with the candidate;
+else (no)
+  endif
+if (Does the applicant want to modify the terms and conditions?) then (yes)
+  if (Is the change within the set client limits?) then (yes)
+    :Continue with the process;
+  else (no)
+    :Relay the applicant's changes;
+  endif
+  :Relay the applicant's changes and continue with the process;
+endif
+:Seek approval for the offer and continue with the process;
+:Modify the terms and conditions accordingly;
+:Send the appointment approval and mandatory documentation to HR Services;
+:Scan and upload the completed approval form to Cloud Source;
+:Make a formal offer;
+if (Are the changes acceptable?) then (yes)
+  :Continue with the process;
+else (no)
+  if (Does the client accept the changes?) then (yes)
+    :The process ends;
+  else (no)
+    :Select a new applicant from the list;
+    if (Does the client accept the changes?) then (yes)
+      :The process ends;
+    else (no)
+      :Select a new candidate from the list;
+    endif
+  endif
+endif
+stop
+@enduml

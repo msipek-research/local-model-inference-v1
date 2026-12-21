@@ -1,0 +1,26 @@
+@startuml
+' Partial diagram
+  start
+  :Check the incoming request;
+  :Proceed with automatic handling;
+  if (Is the booking confirmed as OK?) then (booking confirmed as OK)
+    :Book the attraction;
+    if (Is the attraction confirmed as OK?) then (attraction confirmed as OK)
+      :Receive answer as OK;
+      if (Is the attraction not confirmed as OK?) then (answer received as OK)
+        :Send a confirmation;
+        if (Is the answer received as NOK?) then (answer received as NOK)
+          :Cancel the booking;
+        else (answer not received as NOK)
+        endif
+      else (answer not received as OK)
+      endif
+    else (attraction not confirmed as OK)
+      :Receive answer as NOK;
+    endif
+  else (booking not confirmed as OK)
+  endif
+  :End the process;
+  note right: Other extracted nodes: n2: Is the request indicating automatic handling?, n4: Is the request indicating manual handling?, n5: Proceed with manual handling, n12: Is the answer received as OK?\nOther extracted transitions: n2 -> n4, n4 -> n5, n4 -> n2, n5 -> n6, n12 -> n15
+  stop
+@enduml

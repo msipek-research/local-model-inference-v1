@@ -1,0 +1,13 @@
+@startuml
+start
+if (Do you get a bonus?) then (yes)
+  :Continue the process;
+else (no)
+  if (Do you get a paycheck?) then (yes)
+    :Continue the process;
+  else (no)
+    :End the process;
+  endif
+endif
+stop
+@enduml

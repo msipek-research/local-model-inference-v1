@@ -1,0 +1,7 @@
+@startuml
+start
+:Subprocess starts;
+:Subprocess activities (hidden in this example);
+:Process ends;
+stop
+@enduml

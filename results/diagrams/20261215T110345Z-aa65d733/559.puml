@@ -1,0 +1,14 @@
+@startuml
+start
+:Customer makes a purchase;
+:Connect to the website;
+:Search for course books;
+if (Choose "Add Items to cart") then
+  :Go to check out;
+  stop
+else
+  :Continue shopping;
+  :Proceed with process;
+  stop
+end
+@enduml

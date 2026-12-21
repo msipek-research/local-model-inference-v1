@@ -1,0 +1,6 @@
+@startuml
+start
+:Review the support request;
+:Communicate with the customer;
+stop
+@enduml

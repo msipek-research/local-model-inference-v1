@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-34799EBE-60CF-482F-880B-B62DF455F97E">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-5C43AE6B-7AC2-40ED-B7AE-EAC1B6B8ACE2">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-6C863041-10B3-4308-9F58-21D323968635">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-6DB9A34A-5619-411A-B40D-0CCA71E4D613">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Materials Lists</data>
+</node>
+<node id="sid-72DD82CC-7376-4CF3-9AA5-040CD1DFC4FD">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-745D36A2-6C4A-4783-98B1-5B0DEBF5C07C">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Accounting</data>
+</node>
+<node id="sid-7C702831-6FE3-41B9-898B-1629A59D95E3">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Student records, mailing lists</data>
+</node>
+<node id="sid-7CEF4E75-6945-4BF2-A0FF-6768382B27B5">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Annual Planing</data>
+</node>
+<node id="sid-80BB9313-35D2-4A79-99A3-16CA1A1A7EF2">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Email</data>
+</node>
+<node id="sid-9C47E3FD-53EB-4B64-B230-E6B5B28622A3">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-ADA19FFC-5B53-436B-8941-B50F48C5776A">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Program planning, pricing, booking</data>
+</node>
+<node id="sid-CE5DA021-12B8-40A0-A187-C3357BE56EA9">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-F6475867-CCA7-4F11-8692-7B6A6EC569D4">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<edge source="sid-6DB9A34A-5619-411A-B40D-0CCA71E4D613" target="sid-CE5DA021-12B8-40A0-A187-C3357BE56EA9"/>
+<edge source="sid-745D36A2-6C4A-4783-98B1-5B0DEBF5C07C" target="sid-6C863041-10B3-4308-9F58-21D323968635"/>
+<edge source="sid-7C702831-6FE3-41B9-898B-1629A59D95E3" target="sid-72DD82CC-7376-4CF3-9AA5-040CD1DFC4FD"/>
+<edge source="sid-7CEF4E75-6945-4BF2-A0FF-6768382B27B5" target="sid-5C43AE6B-7AC2-40ED-B7AE-EAC1B6B8ACE2"/>
+<edge source="sid-80BB9313-35D2-4A79-99A3-16CA1A1A7EF2" target="sid-9C47E3FD-53EB-4B64-B230-E6B5B28622A3"/>
+<edge source="sid-ADA19FFC-5B53-436B-8941-B50F48C5776A" target="sid-34799EBE-60CF-482F-880B-B62DF455F97E"/>
+<edge source="sid-F6475867-CCA7-4F11-8692-7B6A6EC569D4" target="sid-6DB9A34A-5619-411A-B40D-0CCA71E4D613"/>
+<edge source="sid-F6475867-CCA7-4F11-8692-7B6A6EC569D4" target="sid-745D36A2-6C4A-4783-98B1-5B0DEBF5C07C"/>
+<edge source="sid-F6475867-CCA7-4F11-8692-7B6A6EC569D4" target="sid-7C702831-6FE3-41B9-898B-1629A59D95E3"/>
+<edge source="sid-F6475867-CCA7-4F11-8692-7B6A6EC569D4" target="sid-7CEF4E75-6945-4BF2-A0FF-6768382B27B5"/>
+<edge source="sid-F6475867-CCA7-4F11-8692-7B6A6EC569D4" target="sid-80BB9313-35D2-4A79-99A3-16CA1A1A7EF2"/>
+<edge source="sid-F6475867-CCA7-4F11-8692-7B6A6EC569D4" target="sid-ADA19FFC-5B53-436B-8941-B50F48C5776A"/>
+</graph></graphml>

@@ -1,0 +1,8 @@
+@startuml
+' Partial diagram
+  start
+  :Ensure the Invoice is ready for verification;
+  :Verify the Invoice (if needed?);
+  note right: Other extracted nodes: n2: Check if the Invoice is complete, n4: Is the Invoice complete?\nOther extracted transitions: n2 -> n4, n3 -> n4, n4 -> n3, n4 -> n2
+  stop
+@enduml

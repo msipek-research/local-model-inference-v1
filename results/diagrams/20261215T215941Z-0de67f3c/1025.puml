@@ -1,0 +1,16 @@
+@startuml
+' Partial diagram
+  start
+  :Check customer's order;
+  if (Is customer a registered customer?) then (registered_customer)
+    :Check customer's payment morale;
+  else (not_registered_customer)
+    :Check customer's status;
+  endif
+  :Enter customer data and take order;
+  :Start production;
+  :Send order confirmation;
+  :Send invoice;
+  note right: Other extracted nodes: n8: fork, n9: Check item availability, n10: Items out of stock?, n14: fork, n15: Produce article, n16: fork, n18: Deliver product, n19: Check payment status, n20: Payment received?, n21: Check reminders count, n22: More than 3 reminders?, n23: Send reminder, n24: join\nOther extracted transitions: n8 -> n9, n9 -> n10, n10 -> n11, n10 -> n13, n14 -> n15, n14 -> n18, n15 -> n16, n16 -> n17, n16 -> n18, n18 -> n19, n19 -> n20, n20 -> n24, n20 -> n21, n21 -> n22, n22 -> n24, n22 -> n23, n23 -> n24
+  stop
+@enduml

@@ -1,0 +1,28 @@
+@startuml
+' Partial diagram
+  start
+  :Trigger the Resupply Cycle;
+  if (Check the inventory level) then (purchase_order_is_not_good)
+    if (Is the purchase order not good?) then (purchase_order_rejected)
+      :Reject the purchase order;
+    else (purchase_order_reworked)
+      :Rework the purchase order;
+    endif
+    :Review the reworked purchase order;
+  else (purchase_order_is_good)
+  endif
+  :Approve the purchase order;
+  :Reserve funds for the purchase;
+  fork
+    :Receive the packing slip;
+    :Record the packing slip;
+  fork again
+  end fork
+  :Receive the invoice;
+  :Record the invoice;
+  :Release funds for payment;
+  :Issue the payment;
+  :Process ends;
+  note right: Other extracted nodes: n8: Is the purchase order good?\nOther extracted transitions: n8 -> n5
+  stop
+@enduml

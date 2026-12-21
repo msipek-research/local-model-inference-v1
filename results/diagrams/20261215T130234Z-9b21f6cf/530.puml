@@ -1,0 +1,8 @@
+@startuml
+  start
+  :Visit Amazon.com Marketplace;
+  :Search for a book;
+  :Add used copy to cart;
+  :Complete purchase;
+  stop
+@enduml

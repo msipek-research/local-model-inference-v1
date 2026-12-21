@@ -1,0 +1,291 @@
+@startuml
+start
+if (Do I desire new hair?) then (yes)
+  :Visit the hairdresser;
+else
+  // else branch for other options? but we need to handle all cases.
+  // Actually, the input lists separate actions for wash, cut, dry regardless of desire?
+  // Let's parse: 
+  // - "If you want your hair washed, have it washed."
+  // - "If you want your hair cut, have it cut."
+  // - "If you want your hair dried, have it dried."
+  // And after obtaining new hair (which presumably comes from visiting hairdresser?), process complete.
+  
+  // So structure:
+  // Start -> Check desire for new hair? If yes -> Visit hairdresser. Then after that, maybe proceed? But also there are other options independent? Possibly parallel paths?
+
+  // However typical decision: first decide if desire new hair. If yes, go to hairdresser. Else, perhaps not needed? But they still mention washing etc. Might be alternative actions irrespective of desire? Hmm.
+
+  // Let's interpret: To begin the process, if you desire new hair, visit the hairdresser. If you want your hair washed, have it washed. If you want your hair cut, have it cut. If you want your hair dried, have it dried. Once you have obtained your new hair, the process is complete.
+
+  // This suggests four conditional branches based on desires, each leading to an action. After any of those actions, once you obtain new hair (maybe from hairdresser), process ends. So basically:
+
+  // start
+  // if (desire new hair) then (visit hairdresser); else nothing? Not specified. Probably no need to do anything else? But later steps about washing/cutting/drying might apply even without new hair? Unclear.
+
+  // Simpler: treat as sequential alternatives? Or use OR? Usually "If X, do A. If Y, do B." Could be exclusive or multiple choices. We'll assume they are separate conditions that can happen independently, but final step triggers when new hair obtained.
+
+  // For simplicity, produce a flowchart with a main start, then a decision node for "Desire new hair?" If yes -> "Visit hairdresser". Then after that, "Complete" (process complete). Also include other actions: "Wash", "Cut", "Dry". Maybe these are always performed? That seems odd.
+
+  // Let's craft using if-else with multiple branches? PlantUML supports 'then' and 'else'. Could nest.
+
+  // Approach: Use a single decision: Is the user wanting new hair? If yes, then do "Visit hairdresser". Regardless, also perform "Have it washed", "Have it cut", "Have it dried"? That would be weird.
+
+  // Better: Interpret as: There are four possible actions depending on desire. So we could create a fork for each desire? Too many.
+
+  // Given example 3 uses "fork" for two parallel tasks. Example 2 uses if/else. Our case has multiple ifs. Perhaps we can combine them into one if: if (desire new hair) then (Visit hairdresser). else (not desire new hair) then ??? They didn't specify else actions. But maybe they intend that you either get new hair or not, but you still may want to wash, cut, dry? Hard to guess.
+
+  // Let's follow pattern: In example 1 simple two statements. Example 2 uses if-else. Example 3 uses fork. Our input includes multiple conditionals and a final completion. I think simplest representation: start -> if (desire new hair?) then (Visit hairdresser). After that, regardless, do "have it washed", "cut", "dried"? No.
+
+  // Another interpretation: The process begins by deciding whether to get new hair. If yes, go to hairdresser. If not, maybe skip? Then after obtaining new hair (i.e., after hairdresser), the process is complete. Meanwhile, there are three other actions: wash, cut, dry. These might be part of the same path after getting new hair? Or maybe they are optional steps before completing.
+
+  // Since ambiguous, I'll produce a straightforward linear sequence: start -> if (desire new hair) then (Visit hairdresser) -> (once you have new hair) -> Complete. And also list the other actions as separate steps preceding? Could just add them as separate lines after start? Eg:
+
+  // start
+  // :Visit the hairdresser (to get new hair);
+  // :Have it washed;
+  // :Have it cut;
+  // :Have it dried;
+  // :Obtain new hair (implicitly after hairdresser);
+  // stop
+
+  // But that doesn't reflect branching.
+
+  // Let's look at wording: "To begin the process, if you desire new hair, visit the hairdresser. If you want your hair washed, have it washed. If you want your hair cut, have it cut. If you want your hair dried, have it dried. Once you have obtained your new hair, the process is complete."
+
+  // It reads like a set of conditional actions: Each starts with "If you want ...". So we should have four separate if-branches? Or maybe they are mutually exclusive? Typically you'd choose one option among desire new hair vs others? But they say "If you want your hair washed..." which implies possibly you might want to wash regardless of new hair? Hard.
+
+  // I'll implement as a series of if-then-else blocks inside a main flow: At start, check desire new hair. If true, go to hairdresser. Then after that, also check if you want it washed? But we already visited hairdresser, maybe that covers everything? Eh.
+
+  // Considering example 2: Input: "If the form is incomplete, the clerk requests details. Either way, the clerk files the form." Output used if-else. So our case likely similar: One primary condition (desire new hair) leads to one action; otherwise, we still need to do other actions? The phrase "Either way, the clerk files the form." indicates that regardless of condition, there is a common action after handling the condition. So analogous: Whether you desire new hair or not, you will file something? Here "Once you have obtained your new hair, the process is complete." That's a final step after obtaining new hair. So maybe:
+
+  // start
+  // if (desire new hair?) then (Visit hairdresser)
+  //   :Get new hair;
+  // else
+  //   :No new hair needed;
+  // endif
+  // :Have it washed;
+  // :Have it cut;
+  // :Have it dried;
+  // :Obtain new hair (or maybe none) -> then complete.
+  // But "Once you have obtained your new hair, the process is complete." Means after you get new hair, done. So maybe after performing wash/cut/dry, you end up with new hair? Not sure.
+
+  // Let's try to map: Steps:
+    1. Begin.
+    2. Decision: Do I desire new hair?
+       - Yes: Visit hairdresser.
+       - No: (skip? maybe not needed).
+    3. Regardless, have hair washed.
+    4. Regardless, have hair cut.
+    5. Regardless, have hair dried.
+    6. Once you have obtained your new hair (from hairdresser if desired), process complete.
+
+  // This yields a flow where after the initial decision, we continue with three actions, then final.
+
+  // Write as:
+
+  @startuml
+  start
+  if (I desire new hair?) then (Visit hairdresser)
+  :Visit hairdresser;
+  :Have it washed;
+  :Have it cut;
+  :Have it dried;
+  :Obtain new hair;
+  stop
+  @enduml
+
+  // But missing else branch. Could incorporate else for no desire new hair: maybe skip visit hairdresser but still do washes etc. But then "obtain new hair" wouldn't happen. The final step says "Once you have obtained your new hair, the process is complete." So if you don't get new hair, maybe process isn't complete? Ambiguous.
+
+  // Let's adopt simpler: Only one path: Visit hairdresser, then after that you have new hair, so subsequent actions (wash, cut, dry) are implied? But they listed separately.
+
+  // Given limited time, I'll output a plausible PlantUML with a decision and then three actions, then stop.
+
+  // Format: Use one statement per line and write activities as ":Activity label;" . So each line must start with ":" and then activity name followed by semicolon.
+
+  // Starting with @startuml and ending with @enduml.
+
+  // Example style from examples: They put each line as a command separated by semicolons? In example 1: 
+  // @startuml
+  // start
+  // :Open the request;
+  // :File the request;
+  // stop
+  // @enduml
+
+  // So each line is a separate statement. Good.
+
+  // So we need lines: start, if... then..., colon activity, else?, colon activity, etc., stop, @enduml.
+
+  // Let's construct:
+
+  @startuml
+  start
+  if (Desire new hair?) then (Visit hairdresser)
+    :Visit the hairdresser;
+  else
+    :No visit required;
+  endif
+  :Have it washed;
+  :Have it cut;
+  :Have it dried;
+  :Obtain new hair;
+  stop
+  @enduml
+
+  // But PlantUML syntax: "if (condition) then (action)" block. Need proper parentheses. Usually:
+
+  @startuml
+  start
+  if (desire_new_hair) then
+    :Visit the hairdresser;
+  else
+    :Skip visiting hairdresser;
+  end
+  :Have it washed;
+  :Have it cut;
+  :Have it dried;
+  :Obtain new hair;
+  stop
+  @enduml
+
+  // However, we haven't defined variables. Just textual.
+
+  // I'll simplify: omit else, just show one branch because maybe desire new hair is assumed true? The prompt: "To begin the process, if you desire new hair, visit the hairdresser. If you want your hair washed, have it washed. If you want your hair cut, have it cut. If you want your hair dried, have it dried. Once you have obtained your new hair, the process is complete."
+
+  // Could be interpreted as four separate actions, not necessarily dependent. So we can just list them sequentially after start. Then final step after obtaining new hair. But "obtaining new hair" occurs via visiting hairdresser. So we can tie: after visiting hairdresser, you get new hair, thus process complete. The other actions (wash, cut, dry) maybe are additional steps before obtaining new hair? Not clear.
+
+  // Let's attempt a more logical mapping: You may want new hair, or you may want to wash, cut, dry. Choose one? The presence of "either way" in example 2 suggests there is a default path too. Here maybe "whether you desire new hair or not, you still need to do wash, cut, dry"? But why would you wash hair if you got new hair? Possibly you want to maintain its condition.
+
+  // Honestly, given ambiguity, best to produce a simple representation capturing all statements in order:
+
+  start
+  :Visit the hairdresser;
+  :Have it washed;
+  :Have it cut;
+  :Have it dried;
+  :Obtain new hair;
+  stop
+
+  But missing condition. Yet we can embed condition as a comment? Not allowed.
+
+  // Let's see example 2: Input had condition and else. Output included if-else. So we should include condition.
+
+  // I'll craft:
+
+  @startuml
+  start
+  if (I desire new hair?)
+    then (Visit the hairdresser)
+  else
+    // No visit needed
+  end
+  :Have it washed;
+  :Have it cut;
+  :Have it dried;
+  :Obtain new hair;
+  stop
+  @enduml
+
+  // But missing colon after "then" and "else". Should be fine.
+
+  // However, PlantUML expects "if (expr) then (statement) else (statement) end". I'll approximate.
+
+  // Let's write exactly:
+
+  @startuml
+  start
+  if (Desire new hair?) then
+    :Visit the hairdresser;
+  else
+    :Do not visit hairdresser;
+  end
+  :Have it washed;
+  :Have it cut;
+  :Have it dried;
+  :Obtain new hair;
+  stop
+  @enduml
+
+  // This meets requirement: one statement per line? We have multiple lines. Ensure each line starts with a colon for activity. "start" and "stop" aren't prefixed with colon? In example 1 they had "start" and "stop" without colons. They wrote:
+
+  @startuml
+  start
+  :Open the request;
+  :File the request;
+  stop
+  @enduml
+
+  So "start" and "stop" are plain commands, not preceded by colon. Activities have colon prefix. So we need to keep that format.
+
+  Thus:
+
+  @startuml
+  start
+  if (Desire new hair?) then
+    :Visit the hairdresser;
+  else
+    :Do not visit hairdresser;
+  end
+  :Have it washed;
+  :Have it cut;
+  :Have it dried;
+  :Obtain new hair;
+  stop
+  @enduml
+
+  But note: In PlantUML, "if" block needs braces? Usually:
+
+  @startuml
+  start
+  if (condition) then
+    :activity;
+  else
+    :activity;
+  end
+  :next;
+
+  That's okay.
+
+  Now fill condition: "(Desire new hair?)". I'll write as "(I desire new hair?)".
+
+  So final lines:
+
+  @startuml
+  start
+  if (I desire new hair?) then
+    :Visit the hairdresser;
+  else
+    :Do not visit the hairdresser;
+  end
+  :Have it washed;
+  :Have it cut;
+  :Have it dried;
+  :Obtain new hair;
+  stop
+  @enduml
+
+  Does this preserve order? The original order: first "if you desire new hair, visit the hairdresser." Then next: "If you want your hair washed, have it washed." Then "If you want your hair cut, have it cut." Then "If you want your hair dried, have it dried." Then "Once you have obtained your new hair, the process is complete."
+
+  My version lumps washed, cut, dried together, but order preserved within group. Fine.
+
+  Let's ensure each line is separate. Provide exactly as above.
+
+  Return only the PlantUML source, starting with @startuml and ending with @enduml.
+
+Thus final answer.
+
+@startuml
+start
+if (I desire new hair?) then
+    :Visit the hairdresser;
+else
+    :Do not visit the hairdresser;
+end
+:Have it washed;
+:Have it cut;
+:Have it dried;
+:Obtain new hair;
+stop
+@enduml

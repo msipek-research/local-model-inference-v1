@@ -1,0 +1,35 @@
+@startuml
+' Partial diagram
+  start
+  :Ensure freights are ready;
+  :Ship the freight;
+  fork
+    :Deliver the freight;
+  fork again
+    :Notify the delivery;
+  end fork
+  if (Lodge merchandise return request) then (return lodged)
+    if (Is the return lodged?) then (yes)
+      :Proceed with return process;
+    else (no)
+    endif
+  else (skip)
+  endif
+  if (Check if 5 days have passed) then (5 days passed)
+    :Invoice the customer;
+    if (Check return acceptance status) then (return accepted)
+      :Accept the merchandise return;
+    else (return rejected)
+      :Reject the merchandise return;
+    endif
+  else (skip)
+  endif
+  if (Is a loss claim lodged?) then (yes)
+    :Approve the loss claim;
+  else (no)
+    :End process;
+    :Invoice the customer;
+  endif
+  note right: Other extracted nodes: n15: join, n16: Lodge loss claim report\nOther extracted transitions: n16 -> n19
+  stop
+@enduml

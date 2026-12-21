@@ -1,0 +1,15 @@
+@startuml
+' Partial diagram
+  start
+  :Verify the amount;
+  if (Is amount < 200 €?) then (amount < 200 €)
+    :Approve the expense report;
+  else (amount ≥ 200 €)
+    :Evaluate the expense report;
+    if (Is expense report acceptable?) then (expense report acceptable)
+      :Approve expense report;
+    else (expense report not acceptable)
+    endif
+  endif
+  stop
+@enduml

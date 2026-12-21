@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-34813A58-D840-4FE0-9A95-C2A0D2A721EE">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Batched and allocated to Data Entry Officer</data>
+</node>
+<node id="sid-485F6D33-FFD6-4A0F-93D8-891AE0C42E7B">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Process invoice batch</data>
+</node>
+<node id="sid-5DF4507F-1CC0-4163-858E-C71D617A48C7">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">9 am on next working day</data>
+</node>
+<node id="sid-6E6A9051-3951-4FD9-872F-E9074463606F">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Clear outbox of Data Entry Officer every hour</data>
+</node>
+<node id="sid-80059367-AA7B-46E3-821A-570757350860">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-94BEEECD-0097-493C-8B4F-A6E19EB24A2F">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-A7C6132A-6A5B-4BFA-89BE-D085DFDD4568">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Check for SLA</data>
+</node>
+<node id="sid-B124930B-26C2-493D-9E42-B8BA235323A8">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Check for invoice completeness</data>
+</node>
+<node id="sid-C2423E85-3049-45BC-9FD5-701EA334507B">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Check for invoice compliance</data>
+</node>
+<node id="sid-F10C3CB6-1D17-4192-88BE-74EE98F54F79">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Take to outbox</data>
+</node>
+<node id="sid-F16F2450-E623-4FF7-BCE2-B8FCBABBBDE3">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-FC4B1233-C7B0-4E5C-A3D5-75F907EB79B0">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<edge source="sid-34813A58-D840-4FE0-9A95-C2A0D2A721EE" target="sid-5DF4507F-1CC0-4163-858E-C71D617A48C7"/>
+<edge source="sid-485F6D33-FFD6-4A0F-93D8-891AE0C42E7B" target="sid-F10C3CB6-1D17-4192-88BE-74EE98F54F79"/>
+<edge source="sid-5DF4507F-1CC0-4163-858E-C71D617A48C7" target="sid-FC4B1233-C7B0-4E5C-A3D5-75F907EB79B0"/>
+<edge source="sid-6E6A9051-3951-4FD9-872F-E9074463606F" target="sid-80059367-AA7B-46E3-821A-570757350860"/>
+<edge source="sid-94BEEECD-0097-493C-8B4F-A6E19EB24A2F" target="sid-B124930B-26C2-493D-9E42-B8BA235323A8"/>
+<edge source="sid-A7C6132A-6A5B-4BFA-89BE-D085DFDD4568" target="sid-C2423E85-3049-45BC-9FD5-701EA334507B"/>
+<edge source="sid-B124930B-26C2-493D-9E42-B8BA235323A8" target="sid-A7C6132A-6A5B-4BFA-89BE-D085DFDD4568"/>
+<edge source="sid-C2423E85-3049-45BC-9FD5-701EA334507B" target="sid-F16F2450-E623-4FF7-BCE2-B8FCBABBBDE3"/>
+<edge source="sid-F10C3CB6-1D17-4192-88BE-74EE98F54F79" target="sid-6E6A9051-3951-4FD9-872F-E9074463606F"/>
+<edge source="sid-F16F2450-E623-4FF7-BCE2-B8FCBABBBDE3" target="sid-34813A58-D840-4FE0-9A95-C2A0D2A721EE"/>
+<edge source="sid-FC4B1233-C7B0-4E5C-A3D5-75F907EB79B0" target="sid-485F6D33-FFD6-4A0F-93D8-891AE0C42E7B">
+  <data key="d3">Process invoices from previous days</data>
+</edge>
+</graph></graphml>

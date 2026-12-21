@@ -1,0 +1,12 @@
+@startuml
+' Partial diagram
+  start
+  :Receive a sealed shipment;
+  :Proceed to register the spare parts;
+  :Use barcode scanners during registration;
+  :Clear customs;
+  :Enter information into the IT system;
+  :Process is completed;
+  note right: Other extracted nodes: n3: Are the spare parts registered?
+  stop
+@enduml

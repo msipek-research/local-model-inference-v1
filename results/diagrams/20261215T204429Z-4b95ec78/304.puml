@@ -1,0 +1,18 @@
+@startuml
+  start
+  :Pick up the order;
+  :Request a stock check;
+  :Check the inventory;
+  if (Is the stock rejected?) then (stock_rejected)
+    :End the process;
+  else (stock_approved)
+    :Request shipping details;
+    :Receive the shipping details;
+    :Send the goods;
+    repeat
+      :Send the invoice;
+    repeat while (Is the payment received?) is (payment_denied) not (payment_received)
+    :End the process;
+  endif
+  stop
+@enduml

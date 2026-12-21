@@ -1,0 +1,40 @@
+@startuml
+' Partial diagram
+  start
+  :Join the team;
+  :Agree on the domain;
+  :Create a process model;
+  :Check the process model;
+  if (Is the process model 'NOT OK'?) then (process model is 'NOT OK')
+    :Assign negative points;
+    if (Is the process still 'NOT OK'?) then (process still 'NOT OK')
+      :Assign negative points again;
+    else (process is okay)
+    endif
+  else (process model is okay)
+  endif
+  fork
+    :Check the process and assign points;
+  fork again
+    :Analyze the field of study;
+  fork again
+    :Assign roles in the team;
+  end fork
+  :Continue with the process;
+  :Perform work according to assigned role;
+  :Check progress;
+  :Consult problems;
+  if (Project accepted) then (Project accepted)
+    :Present the project;
+  else (Project not accepted)
+    :Continue working according to role;
+    :Present the project;
+    if (Project accepted) then (Project accepted)
+      :Present the project again;
+    else (Project not accepted)
+      :Continue working according to role;
+    endif
+  endif
+  note right: Other extracted nodes: n9: Process is okay, n10: Continue with the process, n12: Fix issues in the next session, n13: Extend process to levels 2 and 3, n24: Project not accepted, n29: Project not accepted\nOther extracted transitions: n9 -> n10, n9 -> n12, n9 -> n13, n10 -> n11, n12 -> n13, n13 -> n14, n24 -> n14, n29 -> n14
+  stop
+@enduml

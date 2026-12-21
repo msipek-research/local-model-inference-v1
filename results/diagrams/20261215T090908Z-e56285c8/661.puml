@@ -1,0 +1,11 @@
+@startuml
+  start
+  :Check the loan application;
+  if (Is the application rejected?) then (application_rejected)
+    :End the process;
+  else (application_accepted)
+    :Agree to special terms;
+    :Disburse the funds;
+  endif
+  stop
+@enduml

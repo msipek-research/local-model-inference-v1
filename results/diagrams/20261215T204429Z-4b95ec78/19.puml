@@ -1,0 +1,12 @@
+@startuml
+' Partial diagram
+  start
+  :Receive and categorize the invoice;
+  if (Is the instruction 'Forward Invoice to Admin Officer'?) then (Forward Invoice to Admin Officer)
+    :Sort the invoice;
+    :Validate the invoice;
+  else (Reject invoice)
+    :End the process;
+  endif
+  stop
+@enduml

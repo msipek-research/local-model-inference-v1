@@ -1,0 +1,55 @@
+@startuml
+start
+:Prioritize orders based on when they were received;
+if (Does the customer exist?) then (yes)
+  :Check the customer's information;
+  if (Is the payment history good?) then (yes)
+    :Continue with the process;
+  else (no)
+    if (Is the customer a private customer?) then (yes)
+      :Send a declining message;
+      stop
+    else (no)
+      if (Is the customer a wholesaler?) then (yes)
+        :Create a new customer;
+        :Check product availability;
+        if (Are the products available?) then (yes)
+          :Continue with the process;
+          :Send an order confirmation;
+          :Inform stock and accounting departments;
+          :Pack the goods;
+          :Write the invoice;
+          :Prepare for delivery;
+          :Send the invoice to the customer;
+          :Deliver goods and invoice to the customer;
+          if (Has payment been received?) then (yes)
+            :Close the order;
+          else (no)
+            if (Is the quantity of reminders less than 3?) then (yes)
+              :Continue with the process;
+            else (no)
+              :Activate the donning process;
+              stop
+          endif
+        else (no)
+          :Produce the missing goods;
+          :Send a declining message;
+          stop
+        endif
+      else (no)
+        :Send a declining message;
+        stop
+      endif
+    endif
+  endif
+else (no)
+  :Verify the customer status;
+  if (Is the payment history good?) then (yes)
+    :Continue with the process;
+  else (no)
+    :Send a declining message;
+    stop
+  endif
+endif
+stop
+@enduml

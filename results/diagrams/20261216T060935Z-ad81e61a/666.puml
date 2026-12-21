@@ -1,0 +1,22 @@
+@startuml
+' Partial diagram
+  start
+  :Check insured status;
+  if (Is the claimant insured?) then (insured?)
+    :Evaluate the claim;
+    :Send relevant forms (simple);
+    :Check form completeness;
+    if (Are all details provided?) then (complete?)
+      :Register the claim;
+    else (incomplete/provided)
+      :Inform claimant to complete details;
+    endif
+  else (not insured)
+    :Reject the claim;
+    :Notify the claimant;
+    :End process after rejection;
+  endif
+  :End process after registration;
+  note right: Other extracted nodes: n8: Is the claim simple or complex?
+  stop
+@enduml

@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-79ED743F-A4D9-4A19-8E26-DC04263DB191">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-8D005225-B6E5-455E-BE73-85D6FE78234D">
+  <data key="d0">join</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-97A4DE67-D270-4DBC-860A-99E89054BE6E">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">bill customer</data>
+</node>
+<node id="sid-A058AD2D-1E82-425A-A488-E40FBB2EFEB4">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">prepare shipment</data>
+</node>
+<node id="sid-A359ECAE-FE1F-4A23-9E69-021D83BD4CD4">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-B5809E90-0E97-47AA-90D9-8A5148769D5B">
+  <data key="d0">fork</data>
+  <data key="d1">AND</data>
+</node>
+<edge source="sid-8D005225-B6E5-455E-BE73-85D6FE78234D" target="sid-79ED743F-A4D9-4A19-8E26-DC04263DB191"/>
+<edge source="sid-97A4DE67-D270-4DBC-860A-99E89054BE6E" target="sid-8D005225-B6E5-455E-BE73-85D6FE78234D"/>
+<edge source="sid-A058AD2D-1E82-425A-A488-E40FBB2EFEB4" target="sid-8D005225-B6E5-455E-BE73-85D6FE78234D"/>
+<edge source="sid-A359ECAE-FE1F-4A23-9E69-021D83BD4CD4" target="sid-B5809E90-0E97-47AA-90D9-8A5148769D5B"/>
+<edge source="sid-B5809E90-0E97-47AA-90D9-8A5148769D5B" target="sid-97A4DE67-D270-4DBC-860A-99E89054BE6E"/>
+<edge source="sid-B5809E90-0E97-47AA-90D9-8A5148769D5B" target="sid-A058AD2D-1E82-425A-A488-E40FBB2EFEB4"/>
+</graph></graphml>

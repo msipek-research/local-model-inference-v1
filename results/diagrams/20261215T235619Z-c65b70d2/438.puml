@@ -1,0 +1,17 @@
+@startuml
+' Partial diagram
+  start
+  :Ensure Invoice is ready;
+  if (Check invoice completeness) then (invoice is complete)
+    :Check SLA;
+    :Check invoice compliance;
+    :Allocate invoices to Data Entry Officer;
+    :Process invoice batch;
+    fork
+      :Take batch to outbox;
+    fork again
+    end fork
+  else (invoice is incomplete)
+  endif
+  stop
+@enduml

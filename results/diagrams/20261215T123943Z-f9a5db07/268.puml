@@ -1,0 +1,15 @@
+@startuml
+start
+:Start feeling hungry;
+:Go shopping;
+if (Choose salad?) then (yes)
+  :Take a salad;
+else (no)
+  if (Choose sausages or meat?) then (yes)
+    :Take sausages or meat;
+  endif
+endif
+:Pay for products;
+:Enjoy the meal;
+stop
+@enduml

@@ -1,0 +1,12 @@
+@startuml
+  start
+  :Receive sealed shipment;
+  repeat
+    :Proceed to register spare parts;
+  repeat while (Are spare parts registered?) is (not registered) not (registered)
+  :Clear customs;
+  :Use barcode scanners;
+  :Enter information into IT system;
+  :Process is completed;
+  stop
+@enduml

@@ -1,0 +1,14 @@
+@startuml
+  start
+  :Acquire a new customer;
+  :Take the contract to Ms. Hannover;
+  :Input the contract into the database;
+  if (Is the contract deemed okay?) then (contract_ok)
+    :Organize a suitable team;
+  else (contract_missing)
+    :Contact the customer directly;
+    :End the process;
+    :End the process;
+  endif
+  stop
+@enduml

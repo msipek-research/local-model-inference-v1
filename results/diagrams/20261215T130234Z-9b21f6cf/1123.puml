@@ -1,0 +1,12 @@
+@startuml
+' Partial diagram
+  start
+  :Place an Order;
+  if (Check Customer's Availabilities?) then (End Customer?)
+  else (Check Credit)
+    :Check Credit;
+    :Check Credit;
+  endif
+  note right: Other extracted nodes: n3: Verify End Customer?, n6: Reject\nOther extracted transitions: n3 -> n4, n6 -> n4
+  stop
+@enduml

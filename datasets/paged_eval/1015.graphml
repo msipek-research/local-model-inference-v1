@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-0B6DF927-D0FB-4247-82A3-7D0E2D505879">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Select destination city</data>
+</node>
+<node id="sid-142CDC1D-1AC5-4A67-8EC2-9C0E2C4D665F">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Select class</data>
+</node>
+<node id="sid-304DD547-A2EE-4D41-ADE0-5F730861BA77">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-48D38AA5-27E0-491C-BBA0-D1BC555C425F">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-6214B10A-E87C-4908-898E-8722D53C277B">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Identify trip requirements</data>
+</node>
+<node id="sid-74851D4A-6A27-4CD6-899F-A5243709533E">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-83ED7FA3-CECE-473B-8D12-A1546E0C69AD">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Select seat</data>
+</node>
+<node id="sid-ADEF01ED-A03A-42A9-A90A-DFE8CA3A8C1E">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-B7A17C1E-3462-47A6-96A7-B124ADD6FDC8">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Continue to flight selection</data>
+</node>
+<node id="sid-C129924D-DD8F-43BF-A616-F270F1AEA123">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Select departure city</data>
+</node>
+<node id="sid-EFC31322-2591-48E4-9FAC-2E008FE15F9A">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Enter type and No of Pax</data>
+</node>
+<edge source="sid-0B6DF927-D0FB-4247-82A3-7D0E2D505879" target="sid-142CDC1D-1AC5-4A67-8EC2-9C0E2C4D665F"/>
+<edge source="sid-142CDC1D-1AC5-4A67-8EC2-9C0E2C4D665F" target="sid-83ED7FA3-CECE-473B-8D12-A1546E0C69AD"/>
+<edge source="sid-304DD547-A2EE-4D41-ADE0-5F730861BA77" target="sid-6214B10A-E87C-4908-898E-8722D53C277B"/>
+<edge source="sid-6214B10A-E87C-4908-898E-8722D53C277B" target="sid-74851D4A-6A27-4CD6-899F-A5243709533E"/>
+<edge source="sid-74851D4A-6A27-4CD6-899F-A5243709533E" target="sid-ADEF01ED-A03A-42A9-A90A-DFE8CA3A8C1E">
+  <data key="d3">Select one way | Select return</data>
+</edge>
+<edge source="sid-83ED7FA3-CECE-473B-8D12-A1546E0C69AD" target="sid-EFC31322-2591-48E4-9FAC-2E008FE15F9A"/>
+<edge source="sid-ADEF01ED-A03A-42A9-A90A-DFE8CA3A8C1E" target="sid-C129924D-DD8F-43BF-A616-F270F1AEA123"/>
+<edge source="sid-B7A17C1E-3462-47A6-96A7-B124ADD6FDC8" target="sid-48D38AA5-27E0-491C-BBA0-D1BC555C425F"/>
+<edge source="sid-C129924D-DD8F-43BF-A616-F270F1AEA123" target="sid-0B6DF927-D0FB-4247-82A3-7D0E2D505879"/>
+<edge source="sid-EFC31322-2591-48E4-9FAC-2E008FE15F9A" target="sid-B7A17C1E-3462-47A6-96A7-B124ADD6FDC8"/>
+</graph></graphml>

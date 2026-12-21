@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-0C14E3C0-7B4D-4984-9E65-EB2FF9B92547">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Leave Seller a feedback</data>
+</node>
+<node id="sid-587B52A6-99FF-4BD0-9F4E-9851BBA6B9DD">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Receive the book</data>
+</node>
+<node id="sid-5BE89957-FB72-46C6-BBB3-76525900E973">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-6FB7777F-D228-4C10-8EF4-FB576E3817D2">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Receive an invoice</data>
+</node>
+<node id="sid-91640B6B-906A-4FCD-B90A-CA47B5F1E6EA">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Receive the book</data>
+</node>
+<node id="sid-D04102AC-2C07-447A-9A9A-F21A8CC320F5">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<edge source="sid-0C14E3C0-7B4D-4984-9E65-EB2FF9B92547" target="sid-5BE89957-FB72-46C6-BBB3-76525900E973"/>
+<edge source="sid-587B52A6-99FF-4BD0-9F4E-9851BBA6B9DD" target="sid-0C14E3C0-7B4D-4984-9E65-EB2FF9B92547"/>
+<edge source="sid-6FB7777F-D228-4C10-8EF4-FB576E3817D2" target="sid-91640B6B-906A-4FCD-B90A-CA47B5F1E6EA"/>
+<edge source="sid-91640B6B-906A-4FCD-B90A-CA47B5F1E6EA" target="sid-587B52A6-99FF-4BD0-9F4E-9851BBA6B9DD"/>
+<edge source="sid-D04102AC-2C07-447A-9A9A-F21A8CC320F5" target="sid-6FB7777F-D228-4C10-8EF4-FB576E3817D2"/>
+</graph></graphml>

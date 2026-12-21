@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-27CBA127-28B5-4424-A6DF-E1BBC4285540">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-A1D497B5-7E43-4620-B073-72291C8D84F2">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-B63DAEC3-DD64-4485-A695-01F39BD3D1C4">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">MyTimer</data>
+</node>
+<node id="sid-E8777B42-884E-47AA-BDB6-3DE9263B785E">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">MyTask1</data>
+</node>
+<edge source="sid-27CBA127-28B5-4424-A6DF-E1BBC4285540" target="sid-E8777B42-884E-47AA-BDB6-3DE9263B785E"/>
+<edge source="sid-B63DAEC3-DD64-4485-A695-01F39BD3D1C4" target="sid-A1D497B5-7E43-4620-B073-72291C8D84F2"/>
+<edge source="sid-E8777B42-884E-47AA-BDB6-3DE9263B785E" target="sid-B63DAEC3-DD64-4485-A695-01F39BD3D1C4"/>
+</graph></graphml>

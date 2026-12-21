@@ -1,0 +1,41 @@
+@startuml
+start
+:Receive the invoice;
+:Sort per client;
+:Sort per vendor;
+:Attach invoice entry form;
+:Enter required information on the form;
+:Check completeness of the invoice;
+if (Is the invoice complete?) then (no)
+  :Process ends;
+else (yes)
+  :Enter SLA information;
+  :Enter completion date;
+  :Check priority;
+  if (Is priority high?) then (yes)
+    :Place red stamp on entry invoice;
+  else (no)
+    :Continue process;
+  endif
+  :Check invoice compliance;
+  if (Is compliance complete?) then (no)
+    :Continue compliance check;
+  else (yes)
+    :Continue process;
+  endif
+  if (Needs experienced staff?) then (yes)
+    :Process non-compliance invoice;
+  else (no)
+    :Call the client;
+  endif
+  if (None of the conditions apply?) then (yes)
+    :Send postal mail requesting complete information;
+    :Process ends;
+  else (no)
+    :Request additional information from client;
+    :Batch and allocate invoice to DEO;
+    :Process ends;
+  endif
+endif
+stop
+@enduml

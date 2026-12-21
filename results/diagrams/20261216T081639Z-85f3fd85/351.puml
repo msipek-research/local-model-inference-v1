@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  :Customer submits the RFQ;
+  :Submit the Quotation;
+  :Receive the Quotation;
+  :Submit the Purchase Order;
+  :Send the Goods;
+  :Mark the Goods as sent;
+  stop
+@enduml

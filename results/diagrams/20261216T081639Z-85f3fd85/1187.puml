@@ -1,0 +1,8 @@
+@startuml
+' Partial diagram
+  start
+  :Customer makes an enquiry;
+  :Article is not available? (abort);
+  note right: Other extracted nodes: n2: Check if the article is in stock?, n3: Article is available? (continue), n5: Reserve the article, n6: Calculate the price\nOther extracted transitions: n2 -> n3, n3 -> n5, n5 -> n6, n6 -> n5
+  stop
+@enduml

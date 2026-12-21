@@ -1,0 +1,131 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-37FE0687-477D-4A41-B8A3-352EBCE472A7">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Adding of new member</data>
+</node>
+<node id="sid-3B4EC8F5-EF0B-45B5-9651-68A95715ECE8">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Phonecall</data>
+</node>
+<node id="sid-3CA150E1-B78F-40CA-BF48-A4B3C6DF4AB8">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Sending membership card</data>
+</node>
+<node id="sid-4243EF4B-FAAA-4719-B1F8-56A7BA218587">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Writing down amount</data>
+</node>
+<node id="sid-4A036B09-5284-4CFD-9750-3FE81B95EEF6">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Preparation of invoice at home</data>
+</node>
+<node id="sid-5FEC5174-EF35-4028-90D8-CFB08DC1B8E1">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Transmit letter to Charles</data>
+</node>
+<node id="sid-658DD1F2-40AC-491C-A294-022EE26557A4">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Recording and Archieving of letter</data>
+</node>
+<node id="sid-677BBE1E-5165-4678-BCA1-C55F9BD5F0C9">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Print of membership card</data>
+</node>
+<node id="sid-6957233C-8571-40CD-B3A6-5EEE11F5AF80">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Check of correctness</data>
+</node>
+<node id="sid-6E4076B5-7FF6-4EED-9762-D9DB326FABED">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-772F723F-F549-4D9A-836A-6B73A83FB3B3">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Membership decision</data>
+</node>
+<node id="sid-8B2DF93A-0CE2-4CF5-BCA4-B94F95F398D6">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+  <data key="d2">Membership?</data>
+</node>
+<node id="sid-98E4E21C-65F5-485D-83F0-C00F41A55898">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-9D1F2FBF-01BD-45F7-9731-5B24A934ECB7">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Calculation membership fee</data>
+</node>
+<node id="sid-AE936535-7C90-4DBE-8017-3816013E97E5">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-B14D5A68-C9F2-4F11-9F37-221032DBB3F8">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+  <data key="d2">correct?</data>
+</node>
+<node id="sid-B1BB063E-98B1-4881-9D6C-1E25FEB7BF29">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Stamping "new member" and date</data>
+</node>
+<node id="sid-D4C8962A-CAE5-4253-9C23-314692B892EC">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Adding of mailnumber and date</data>
+</node>
+<node id="sid-E0C2CE21-B974-438D-8D13-567CAD982B4E">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Transmit letter and register to Miranda</data>
+</node>
+<node id="sid-EEBD44D3-F89E-425D-9977-FDD43682C106">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Sending of invoices</data>
+</node>
+<edge source="sid-37FE0687-477D-4A41-B8A3-352EBCE472A7" target="sid-9D1F2FBF-01BD-45F7-9731-5B24A934ECB7"/>
+<edge source="sid-3B4EC8F5-EF0B-45B5-9651-68A95715ECE8" target="sid-658DD1F2-40AC-491C-A294-022EE26557A4"/>
+<edge source="sid-3CA150E1-B78F-40CA-BF48-A4B3C6DF4AB8" target="sid-AE936535-7C90-4DBE-8017-3816013E97E5"/>
+<edge source="sid-4243EF4B-FAAA-4719-B1F8-56A7BA218587" target="sid-4A036B09-5284-4CFD-9750-3FE81B95EEF6"/>
+<edge source="sid-4A036B09-5284-4CFD-9750-3FE81B95EEF6" target="sid-EEBD44D3-F89E-425D-9977-FDD43682C106"/>
+<edge source="sid-5FEC5174-EF35-4028-90D8-CFB08DC1B8E1" target="sid-37FE0687-477D-4A41-B8A3-352EBCE472A7"/>
+<edge source="sid-658DD1F2-40AC-491C-A294-022EE26557A4" target="sid-E0C2CE21-B974-438D-8D13-567CAD982B4E"/>
+<edge source="sid-677BBE1E-5165-4678-BCA1-C55F9BD5F0C9" target="sid-3CA150E1-B78F-40CA-BF48-A4B3C6DF4AB8"/>
+<edge source="sid-6957233C-8571-40CD-B3A6-5EEE11F5AF80" target="sid-B14D5A68-C9F2-4F11-9F37-221032DBB3F8"/>
+<edge source="sid-772F723F-F549-4D9A-836A-6B73A83FB3B3" target="sid-8B2DF93A-0CE2-4CF5-BCA4-B94F95F398D6"/>
+<edge source="sid-8B2DF93A-0CE2-4CF5-BCA4-B94F95F398D6" target="sid-6E4076B5-7FF6-4EED-9762-D9DB326FABED">
+  <data key="d3">no</data>
+</edge>
+<edge source="sid-8B2DF93A-0CE2-4CF5-BCA4-B94F95F398D6" target="sid-B1BB063E-98B1-4881-9D6C-1E25FEB7BF29">
+  <data key="d3">yes</data>
+</edge>
+<edge source="sid-98E4E21C-65F5-485D-83F0-C00F41A55898" target="sid-6957233C-8571-40CD-B3A6-5EEE11F5AF80"/>
+<edge source="sid-9D1F2FBF-01BD-45F7-9731-5B24A934ECB7" target="sid-4243EF4B-FAAA-4719-B1F8-56A7BA218587"/>
+<edge source="sid-B14D5A68-C9F2-4F11-9F37-221032DBB3F8" target="sid-3B4EC8F5-EF0B-45B5-9651-68A95715ECE8">
+  <data key="d3">no</data>
+</edge>
+<edge source="sid-B14D5A68-C9F2-4F11-9F37-221032DBB3F8" target="sid-D4C8962A-CAE5-4253-9C23-314692B892EC">
+  <data key="d3">yes</data>
+</edge>
+<edge source="sid-B1BB063E-98B1-4881-9D6C-1E25FEB7BF29" target="sid-5FEC5174-EF35-4028-90D8-CFB08DC1B8E1"/>
+<edge source="sid-D4C8962A-CAE5-4253-9C23-314692B892EC" target="sid-658DD1F2-40AC-491C-A294-022EE26557A4"/>
+<edge source="sid-E0C2CE21-B974-438D-8D13-567CAD982B4E" target="sid-772F723F-F549-4D9A-836A-6B73A83FB3B3"/>
+<edge source="sid-EEBD44D3-F89E-425D-9977-FDD43682C106" target="sid-677BBE1E-5165-4678-BCA1-C55F9BD5F0C9"/>
+</graph></graphml>

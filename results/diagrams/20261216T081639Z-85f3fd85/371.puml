@@ -1,0 +1,15 @@
+@startuml
+  start
+  :Receive the request;
+  :Send an appointment;
+  if (Receive the symptoms) then (symptoms_received)
+    :Send a prescription pickup;
+    if (Receive a medicine request) then (medicine_request_received)
+      :Send the medicine;
+    else (no_medicine_request_or_optional)
+    endif
+  else (no_symptoms_or_optional)
+  endif
+  :End;
+  stop
+@enduml

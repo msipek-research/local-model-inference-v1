@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-2FF2D16F-6576-4DDB-9E13-520555C9BCBC">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Send Goods</data>
+</node>
+<node id="sid-5030C94C-2A37-43FA-A003-4C6B54051584">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Receive Quotation</data>
+</node>
+<node id="sid-5239CE72-36E1-4FEB-92BB-DED74027866C">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Send Invoice</data>
+</node>
+<node id="sid-612E6D4C-219A-4B6E-86D3-F5A89CC25365">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Submitted RFQ by Customer</data>
+</node>
+<node id="sid-638CA69A-07EE-4BE1-888F-12ACE35895C7">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-75A4C535-8C34-4DB8-8D59-A6AD3AEF2883">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Goods Sent</data>
+</node>
+<node id="sid-8E51FFF1-3D8D-4D21-A48E-A80B87B34758">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Quotation Received</data>
+</node>
+<node id="sid-AC164A00-06F6-4E6B-B361-58E9E6B7CCA3">
+  <data key="d0">fork</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-BAAB84A6-9F39-44FB-93DC-837795EEFBD3">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Quotation Submitted</data>
+</node>
+<node id="sid-EFC79196-81C1-4D03-8999-32A151D507F9">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Submit Purchase Order</data>
+</node>
+<node id="sid-EFF44232-4EE6-49EE-B133-D07B29F9663A">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-F85651DD-62A3-401F-8276-46716BFED62B">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Purchase Order Submitted</data>
+</node>
+<node id="sid-FD2D2A90-27F6-4B0C-A0D4-17E87F4DFD08">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Invoice Sent</data>
+</node>
+<edge source="sid-2FF2D16F-6576-4DDB-9E13-520555C9BCBC" target="sid-75A4C535-8C34-4DB8-8D59-A6AD3AEF2883"/>
+<edge source="sid-5030C94C-2A37-43FA-A003-4C6B54051584" target="sid-8E51FFF1-3D8D-4D21-A48E-A80B87B34758"/>
+<edge source="sid-5239CE72-36E1-4FEB-92BB-DED74027866C" target="sid-FD2D2A90-27F6-4B0C-A0D4-17E87F4DFD08"/>
+<edge source="sid-612E6D4C-219A-4B6E-86D3-F5A89CC25365" target="sid-BAAB84A6-9F39-44FB-93DC-837795EEFBD3"/>
+<edge source="sid-638CA69A-07EE-4BE1-888F-12ACE35895C7" target="sid-612E6D4C-219A-4B6E-86D3-F5A89CC25365"/>
+<edge source="sid-75A4C535-8C34-4DB8-8D59-A6AD3AEF2883" target="sid-EFF44232-4EE6-49EE-B133-D07B29F9663A"/>
+<edge source="sid-8E51FFF1-3D8D-4D21-A48E-A80B87B34758" target="sid-EFC79196-81C1-4D03-8999-32A151D507F9"/>
+<edge source="sid-AC164A00-06F6-4E6B-B361-58E9E6B7CCA3" target="sid-2FF2D16F-6576-4DDB-9E13-520555C9BCBC"/>
+<edge source="sid-AC164A00-06F6-4E6B-B361-58E9E6B7CCA3" target="sid-5239CE72-36E1-4FEB-92BB-DED74027866C"/>
+<edge source="sid-BAAB84A6-9F39-44FB-93DC-837795EEFBD3" target="sid-5030C94C-2A37-43FA-A003-4C6B54051584"/>
+<edge source="sid-EFC79196-81C1-4D03-8999-32A151D507F9" target="sid-F85651DD-62A3-401F-8276-46716BFED62B"/>
+<edge source="sid-F85651DD-62A3-401F-8276-46716BFED62B" target="sid-AC164A00-06F6-4E6B-B361-58E9E6B7CCA3"/>
+<edge source="sid-FD2D2A90-27F6-4B0C-A0D4-17E87F4DFD08" target="sid-EFF44232-4EE6-49EE-B133-D07B29F9663A"/>
+</graph></graphml>

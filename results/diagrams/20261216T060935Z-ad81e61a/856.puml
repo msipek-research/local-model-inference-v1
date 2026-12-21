@@ -1,0 +1,11 @@
+@startuml
+  start
+  :Acquire a new customer;
+  :Take the contract to Ms. Hannover;
+  :Input the contract into the database;
+  :Organize a suitable team;
+  :Process ends (contract OK);
+  :Contact the customer directly;
+  :Process ends (missing details);
+  stop
+@enduml

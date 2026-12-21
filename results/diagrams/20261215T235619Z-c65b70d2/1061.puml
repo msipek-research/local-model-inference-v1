@@ -1,0 +1,10 @@
+@startuml
+' Partial diagram
+  start
+  :Request material;
+  :Place orders to suppliers;
+  :Monitor purchase order progress;
+  :Receive incoming supplies;
+  note right: Other extracted nodes: n2: Is material in stock?, n4: Manage material transfers, n5: Is material in stock?, n6: Place orders to suppliers, n7: Manage material transfers, n10: Manage material transfers, n11: Receive material, n13: Release invoices\nOther extracted transitions: n2 -> n4, n4 -> n5, n5 -> n2, n5 -> n6, n5 -> n7, n6 -> n9, n7 -> n10, n10 -> n11, n11 -> n13, n13 -> end
+  stop
+@enduml

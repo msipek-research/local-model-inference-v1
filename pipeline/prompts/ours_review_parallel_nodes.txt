@@ -1,0 +1,16 @@
+Review only the listed disconnected fork and join IDs against the process description. Decide whether each represents concurrent work that the source actually calls for.
+
+A fork starts concurrent branches. A join waits for those branches. An if/else alternative, a retry, or wording like "in all cases" or "either way" does not by itself imply concurrency. Those phrases often lead to a shared step after only one outcome.
+
+Keep a fork or join when the source supports its parallel block even if the extracted edges are missing. If the description instead supports an alternative or sequential flow, return the disconnected marker's ID. Return {"remove": []} when no listed node is clearly unsupported. Do not remove any other node or propose edges.
+
+Return only JSON in this format: {"remove": [{"id": "n8"}]}.
+
+Process description:
+$description
+
+Extracted nodes:
+$nodes
+
+Disconnected fork and join IDs:
+$isolated

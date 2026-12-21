@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  :Enter expenses;
+  :Generate a spreadsheet;
+  :Approved? (yes);
+  :Pay out expenses;
+  :Pay out expenses (if approved);
+  note right: Other extracted nodes: n3: Check if request is approved?, n6: Check again if request is approved?\nOther extracted transitions: n3 -> n1, n6 -> n3, n9 -> n5
+  stop
+@enduml

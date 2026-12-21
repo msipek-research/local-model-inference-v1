@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  :Ask 1st Level Support about issue;
+  :Provide feedback for account manager (resolved);
+  :Provide feedback for account manager (resolved second time);
+  :Provide feedback for account manager and end;
+  :Ask developer for help (still 1st Level issue);
+  note right: Other extracted transitions: n6 -> n7
+  stop
+@enduml

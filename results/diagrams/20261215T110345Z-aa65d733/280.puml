@@ -1,0 +1,11 @@
+@startuml
+start
+:Like the Company;
+if (Has the user already liked the company?) then (yes)
+  :Save the action;
+else (no)
+  :Not saved yet;
+endif
+:Redirect;
+stop
+@enduml

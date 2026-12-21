@@ -1,0 +1,72 @@
+@startuml
+start
+:Advise unsuccessful candidates;
+if ("No more candidates"?) then (yes)
+  :Re-advertise the position;
+else (no)
+  :Check if candidate has accepted voluntary redundancy?;
+  if (yes) then (yes)
+    :Further investigation required;
+    :Send Appointment Approval form to next level manager;
+    if (Manager is external resource?) then (yes)
+      :Form cannot be authorized;
+      :End process;
+    else (no)
+      :Continue process;
+    endif
+  else (no)
+    :Continue process;
+  endif
+endif
+
+:Send Appointment Approval form to next level manager;
+if (Manager is external resource?) then (yes)
+  :Form cannot be authorized;
+  :End process;
+else (no)
+  :Continue process;
+endif
+
+:Send form and documentation to client HR;
+:HR scans and records position in GovSource;
+if (Variations exist?) then (yes)
+  :Complete business case required;
+else (no)
+  :Continue process;
+endif
+
+:Carry forward Appointment Approval;
+if (Position requires medical assessment?) then (yes)
+  :Apply 12% rate for medical assessment;
+else (no)
+  :No medical assessment required;
+endif
+
+:Arrange Preferred Candidate's medical assessments (up to 21 days);
+:HR coordinator informs recruitment manager;
+:Recruitment manager liaises with HR representative;
+if (Assessment satisfactory?) then (yes)
+  :Continue process;
+else (no)
+  :Contact next candidate on shortlist;
+endif
+
+:Make formal verbal offer to candidate;
+if (Candidate accepts?) then (yes)
+  :Create formal written offer;
+  :Send commencement pack and letter of appointment;
+  if ("40%" rate?) then (yes)
+    :Renegotiation required;
+    if (Renegotiation successful?) then (yes)
+      :Continue process;
+    else (no)
+      :Identify next candidate on shortlist;
+    endif
+  else (no)
+    :Continue process;
+  endif
+else (no)
+  :Continue process;
+endif
+stop
+@enduml

@@ -1,0 +1,16 @@
+@startuml
+' Partial diagram
+  start
+  :Prioritize orders by receipt time;
+  :Check customer information;
+  :Check payment history (if customer exists);
+  :Customer is private → send declining message;
+  :Products unavailable → produce missing goods & decline;
+  :Products available → confirm order;
+  :Pack goods & write invoice;
+  :Deliver goods and invoice;
+  :Payment received → close order;
+  :Reminders < 3 → continue;
+  note right: Other extracted nodes: n5: Payment history is good, n14: Outstanding payment → check reminder count
+  stop
+@enduml

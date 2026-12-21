@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  :Initiate Start command;
+  :Receive sealed shipment;
+  :Register spare parts;
+  :Clear customs;
+  :Enter info into IT system;
+  :Make product available in warehouse;
+  stop
+@enduml

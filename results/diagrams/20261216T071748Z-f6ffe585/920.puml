@@ -1,0 +1,18 @@
+@startuml
+' Partial diagram
+  start
+  :Trigger the resupply cycle;
+  :Check inventory level;
+  while (Inventory >= min (above) → End) is (inventory level vs min)
+  endwhile (inventory level vs min)
+  :Inventory < min → Create purchase order;
+  :Inventory < min → Create purchase order;
+  :Review purchase order;
+  :PO rejected → Rework PO;
+  :PO rejected → Rework PO;
+  :Rework PO reviewed;
+  :Reserve funds & send PO;
+  :Reserve funds for purchase;
+  note right: Other extracted nodes: n5: Inventory >= min → End\nOther extracted transitions: n15 -> n13
+  stop
+@enduml

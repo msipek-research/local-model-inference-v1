@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  :Check the invoice for errors;
+  if (error_exists) then (error_exists)
+    :Mark invoice entered correctly;
+  elseif (simultaneous) then (simultaneous)
+    :Highlight invoice entry form errors and record DEO performance;
+  else (no_errors)
+  endif
+  :Process ends after correct entry;
+  stop
+@enduml

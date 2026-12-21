@@ -1,0 +1,8 @@
+@startuml
+' Partial diagram
+  start
+  :Begin with the New Resupply Cycle;
+  :End process if inventory > min;
+  note right: Other extracted nodes: n2: Check inventory levels, n4: Generate Above Minimum Report, n3: Generate Equal to or below minimum Report, n5: Repeat Equal to or below minimum Report\nOther extracted transitions: n2 -> n3, n2 -> n5, n4 -> n5, n3 -> n4, n5 -> n3
+  stop
+@enduml

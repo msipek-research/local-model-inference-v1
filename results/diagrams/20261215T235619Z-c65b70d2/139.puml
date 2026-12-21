@@ -1,0 +1,16 @@
+@startuml
+  start
+  :Write a letter;
+  :Obtain the letter;
+  if (Are you a member?) then (is_member=true)
+    :Obtain a second letter;
+    if (Are you a member?) then (is_member=true)
+      :Pay the fee;
+      :Pay the fee;
+      :Receive a card;
+    else (is_member=false)
+    endif
+  else (is_member=false)
+  endif
+  stop
+@enduml

@@ -1,0 +1,14 @@
+@startuml
+' Partial diagram
+  start
+  :Pre-admission (T1);
+  :Patient admission (T2);
+  fork
+    :Detection and treatment (T3);
+    :Discharge (T4);
+    :Follow up (T5);
+    :End;
+  fork again
+  end fork
+  stop
+@enduml

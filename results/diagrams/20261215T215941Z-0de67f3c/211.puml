@@ -1,0 +1,7 @@
+@startuml
+' Partial diagram
+  start
+  :Assess patient for seizure/hemorrhage/respiratory distress;
+  :Administer midazolam 10 mg;
+  stop
+@enduml

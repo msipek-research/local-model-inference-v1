@@ -1,0 +1,6 @@
+@startuml
+' Partial diagram
+  start
+  note right: Other extracted nodes: n1: Check if order received, n3: Compute 4% discount, n4: Compute 3% discount, n5: Compute 2% discount, n6: Check sum of order, n7: Continue if sum < 500 (loop)\nOther extracted transitions: n1 -> n6, n3 -> n6, n4 -> n6, n5 -> n6, n6 -> n3, n6 -> n4, n6 -> n5, n6 -> n7, n7 -> n6
+  stop
+@enduml

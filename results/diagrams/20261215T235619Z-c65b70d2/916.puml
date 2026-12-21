@@ -1,0 +1,27 @@
+@startuml
+' Partial diagram
+  start
+  :Orders Required;
+  :Place Bulk order;
+  if (Is order credit-allowed?) then (Order with prior internal credit allowance)
+    :Process order for delivery;
+  else (Order does not have prior credit allowance)
+    if (Check for Outstanding Balance) then (No Outstanding Balance (skip to join))
+      :Record in Accounts Receivable;
+    else (Outstanding Balance exists)
+      :End at Warehouse;
+    endif
+  endif
+  if (Check for Payments Received) then (No Payments Received)
+    :Drop the order;
+  else (Payments Received)
+    :Identify order for installation;
+    if (Does installation need scheduling?) then (Installation needs scheduling)
+      :Assign Installer;
+    else (Installation does not need scheduling)
+      :Pack for delivery;
+    endif
+  endif
+  note right: Other extracted nodes: n9: join
+  stop
+@enduml

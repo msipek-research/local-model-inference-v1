@@ -1,0 +1,25 @@
+@startuml
+' Partial diagram
+  start
+  :Receive Loan Application;
+  :Check the Banking Privilege Status;
+  :Retrieve Customer Information;
+  :Check fulfillment of loan conditions;
+  :Check Creditworthiness;
+  :Designate the Status;
+  :Initialize the Loan Form;
+  while (Is the Status designated? (duplicate check)) is (Is the Status designated? (duplicate check))
+  endwhile (Else)
+  :Construct Approve Response;
+  :Approved Message;
+  while (Is Construct Approve Response true? (redundant)) is (Is Construct Approve Response true? (redundant))
+  endwhile (Else)
+  :Construct Reject Response;
+  :Reject Message;
+  while (Is Construct Reject Response true? (redundant)) is (Is Construct Reject Response true? (redundant))
+  endwhile (Else)
+  :Initialize the Loan Form again? (duplicate);
+  :End process after status;
+  note right: Other extracted nodes: n5: Is the Banking Privilege Status 'Construct Error Response'?, n6: Error Message, n10: Error Message\nOther extracted transitions: n5 -> n6, n6 -> n10, n10 -> n6
+  stop
+@enduml

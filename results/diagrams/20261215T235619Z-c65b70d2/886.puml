@@ -1,0 +1,18 @@
+@startuml
+  start
+  :Review the application;
+  :Load the case data;
+  :Review the case;
+  if (Are there any new findings?) then (new_findings_true)
+    :Recalculate the refund;
+  else (new_findings_false)
+    :Send a letter of denial;
+  endif
+  if (Check for new findings again) then (new_findings_true_again)
+    :Recalculate the refund;
+  else (new_findings_false_again)
+    :Send another letter of denial;
+  endif
+  :Write back the case data;
+  stop
+@enduml

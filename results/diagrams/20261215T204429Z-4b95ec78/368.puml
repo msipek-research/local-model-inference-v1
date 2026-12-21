@@ -1,0 +1,10 @@
+@startuml
+  start
+  repeat
+    :Fill in passenger information;
+  repeat while (Is passenger information filled?) is (not_filled) not (filled)
+  :Proceed to payment page;
+  :Complete the payment;
+  :Process ends;
+  stop
+@enduml

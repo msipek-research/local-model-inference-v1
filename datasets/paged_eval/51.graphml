@@ -1,0 +1,121 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-057F3AC8-21E7-4A6B-907C-FAD020300413">
+  <data key="d0">join</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-06A21095-66E0-48DA-8F55-FF82CE5C8203">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-1786EBB1-E435-471B-A400-FCEB3959DCA8">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Receive Interview Candidate Feedback</data>
+</node>
+<node id="sid-257E1092-D75F-4000-AC26-1A7CAA988F4E">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-646476E9-4CF7-4CF0-9EFE-EA2F6B782241">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+  <data key="d2">HR Specialist Required?</data>
+</node>
+<node id="sid-6BD67A96-672A-4ADF-AD59-0AC8A6C02006">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Co-Ordinate Round 2 Selection</data>
+</node>
+<node id="sid-6E785AA5-D320-4C26-B2B5-292E853FB16E">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Complete Pschometric Test</data>
+</node>
+<node id="sid-7E6EE278-ECB7-4589-A71A-D441281DBA27">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+  <data key="d2">Psychometric Test Required?</data>
+</node>
+<node id="sid-80557F86-535F-4A3B-9CC8-FCD19B8EEEAC">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Organise Interviews for Selection Panel with Top Candidates</data>
+</node>
+<node id="sid-A19FFC61-5D5C-4798-83CE-E742395E6843">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-A1A9E4D3-71B7-4275-8BE7-662C589DC910">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Schedule Test With Third Party</data>
+</node>
+<node id="sid-A71E836C-5FF4-4F63-B1DB-0814CC073A58">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Request Final Candidate Ranking</data>
+</node>
+<node id="sid-A8B38AE5-5730-41B5-AED2-AD0AD97BF820">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Flag and Send Reminder</data>
+</node>
+<node id="sid-BF52B75A-DB90-433F-BC36-841A2A35BA49">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Referee Report Completed</data>
+</node>
+<node id="sid-C25AEBAC-1C2E-42A3-B9E6-CE3E527126FA">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Check Referee Reports</data>
+</node>
+<node id="sid-E67FEE95-1AFC-471E-A4C4-68EF061CC890">
+  <data key="d0">fork</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-F7B9104F-2C89-40D5-A88A-77BBBFBF8A2D">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+  <data key="d2">Referee Reports Completed?</data>
+</node>
+<node id="sid-FCAB1D90-1F4C-4C93-9BF2-2F28E334A0D3">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<edge source="sid-057F3AC8-21E7-4A6B-907C-FAD020300413" target="sid-80557F86-535F-4A3B-9CC8-FCD19B8EEEAC"/>
+<edge source="sid-06A21095-66E0-48DA-8F55-FF82CE5C8203" target="sid-A19FFC61-5D5C-4798-83CE-E742395E6843"/>
+<edge source="sid-1786EBB1-E435-471B-A400-FCEB3959DCA8" target="sid-7E6EE278-ECB7-4589-A71A-D441281DBA27"/>
+<edge source="sid-257E1092-D75F-4000-AC26-1A7CAA988F4E" target="sid-C25AEBAC-1C2E-42A3-B9E6-CE3E527126FA"/>
+<edge source="sid-646476E9-4CF7-4CF0-9EFE-EA2F6B782241" target="sid-6E785AA5-D320-4C26-B2B5-292E853FB16E"/>
+<edge source="sid-646476E9-4CF7-4CF0-9EFE-EA2F6B782241" target="sid-A1A9E4D3-71B7-4275-8BE7-662C589DC910">
+  <data key="d3">No</data>
+</edge>
+<edge source="sid-6BD67A96-672A-4ADF-AD59-0AC8A6C02006" target="sid-057F3AC8-21E7-4A6B-907C-FAD020300413"/>
+<edge source="sid-6E785AA5-D320-4C26-B2B5-292E853FB16E" target="sid-06A21095-66E0-48DA-8F55-FF82CE5C8203"/>
+<edge source="sid-7E6EE278-ECB7-4589-A71A-D441281DBA27" target="sid-646476E9-4CF7-4CF0-9EFE-EA2F6B782241">
+  <data key="d3">Yes</data>
+</edge>
+<edge source="sid-7E6EE278-ECB7-4589-A71A-D441281DBA27" target="sid-A19FFC61-5D5C-4798-83CE-E742395E6843">
+  <data key="d3">No</data>
+</edge>
+<edge source="sid-80557F86-535F-4A3B-9CC8-FCD19B8EEEAC" target="sid-1786EBB1-E435-471B-A400-FCEB3959DCA8"/>
+<edge source="sid-A19FFC61-5D5C-4798-83CE-E742395E6843" target="sid-A71E836C-5FF4-4F63-B1DB-0814CC073A58"/>
+<edge source="sid-A1A9E4D3-71B7-4275-8BE7-662C589DC910" target="sid-06A21095-66E0-48DA-8F55-FF82CE5C8203"/>
+<edge source="sid-A71E836C-5FF4-4F63-B1DB-0814CC073A58" target="sid-FCAB1D90-1F4C-4C93-9BF2-2F28E334A0D3"/>
+<edge source="sid-A8B38AE5-5730-41B5-AED2-AD0AD97BF820" target="sid-BF52B75A-DB90-433F-BC36-841A2A35BA49"/>
+<edge source="sid-BF52B75A-DB90-433F-BC36-841A2A35BA49" target="sid-057F3AC8-21E7-4A6B-907C-FAD020300413"/>
+<edge source="sid-C25AEBAC-1C2E-42A3-B9E6-CE3E527126FA" target="sid-E67FEE95-1AFC-471E-A4C4-68EF061CC890"/>
+<edge source="sid-E67FEE95-1AFC-471E-A4C4-68EF061CC890" target="sid-6BD67A96-672A-4ADF-AD59-0AC8A6C02006"/>
+<edge source="sid-E67FEE95-1AFC-471E-A4C4-68EF061CC890" target="sid-F7B9104F-2C89-40D5-A88A-77BBBFBF8A2D"/>
+<edge source="sid-F7B9104F-2C89-40D5-A88A-77BBBFBF8A2D" target="sid-057F3AC8-21E7-4A6B-907C-FAD020300413">
+  <data key="d3">Yes</data>
+</edge>
+<edge source="sid-F7B9104F-2C89-40D5-A88A-77BBBFBF8A2D" target="sid-A8B38AE5-5730-41B5-AED2-AD0AD97BF820">
+  <data key="d3">No</data>
+</edge>
+</graph></graphml>

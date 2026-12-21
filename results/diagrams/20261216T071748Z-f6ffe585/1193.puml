@@ -1,0 +1,22 @@
+@startuml
+' Partial diagram
+  start
+  if (Is the customer not eligible to order?) then (guard for eligibility decision)
+    :Open a new order in the ERP system;
+    :Open a new order in the ERP system;
+  else (none needed as flow continues)
+  endif
+  :Perform availability check on product;
+  if (Is the product available?) then (availability result)
+    :Start producing missing parts;
+  else (no missing parts)
+  endif
+  :Continue the process;
+  :Prepare the products for shipment;
+  :Ship the products and send the invoice;
+  :Close the order when payment received;
+  :Send a reminder;
+  :Close the order when payment not received;
+  note right: Other extracted transitions: n16 -> n15
+  stop
+@enduml

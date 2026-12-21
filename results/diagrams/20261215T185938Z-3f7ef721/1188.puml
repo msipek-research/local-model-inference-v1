@@ -1,0 +1,21 @@
+@startuml
+' Partial diagram
+  start
+  :Make a purchase and connect to the website;
+  repeat
+    :Search for an item;
+    backward:Continue Shopping;
+  repeat while (Add item to cart?) is (Continue Shopping) not (Add item to cart)
+  :Proceed to checkout;
+  :Enter address, shipping method, and payment information;
+  :Authorize credit card;
+  if (Is credit card approved and inventory available?) then (Credit card approved and inventory available)
+    :Continue with the process;
+  else (Credit card denied or no inventory)
+    :End transaction;
+  endif
+  :Display order confirmation number and final order;
+  :Confirm order and email notice;
+  :Process ends;
+  stop
+@enduml

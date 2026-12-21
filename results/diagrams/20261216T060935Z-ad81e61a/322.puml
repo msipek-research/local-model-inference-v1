@@ -1,0 +1,17 @@
+@startuml
+' Partial diagram
+  start
+  :Bill for Purchased Goods/Services;
+  :Receive Invoice;
+  if (Is the invoice complete?) then (Is the invoice complete?)
+    :Continue after complete invoice;
+  else (Is the invoice non-compliant?)
+  endif
+  :Resolve via phone call;
+  :Non-compliance resolved on return;
+  :Resolve payment discrepancy;
+  :Resolve discrepancy;
+  :Continue process;
+  note right: Other extracted nodes: n4: Return the invoice (incomplete), n6: Issue non-compliance detected, n8: Mail back resolution, n14: Send reminder, n23: Send reminder\nOther extracted transitions: n3 -> n4, n4 -> n8, n6 -> n8, n8 -> n14, n14 -> n23, n23 -> n14
+  stop
+@enduml

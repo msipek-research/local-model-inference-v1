@@ -1,0 +1,17 @@
+@startuml
+' Partial diagram
+  start
+  :Check the Referee Reports;
+  if (Are the Referee Reports completed?) then (Check status)
+    :Proceed with the process;
+  else (not completed)
+    :Flag and send reminder;
+    while (Re-check Referee Reports completion) is (still not completed)
+      :Flag again and send another reminder;
+    endwhile (re-check)
+  endif
+  :Continue with the process;
+  :Organize interviews for Selection Panel;
+  note right: Other extracted transitions: n9 -> n8
+  stop
+@enduml

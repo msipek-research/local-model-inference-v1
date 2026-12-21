@@ -1,0 +1,10 @@
+@startuml
+  start
+  :Review the CV;
+  if (Should we send a negative email?) then (invite_candidate)
+    :Invite the candidate;
+    :Conduct the interview;
+  else (negative_email)
+  endif
+  stop
+@enduml

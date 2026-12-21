@@ -1,0 +1,26 @@
+@startuml
+start
+:Assess the change request;
+:Check affected systems for impacts on the business unit;
+:Determine if the change request should be approved or not;
+if (Should be approved) then
+  :Approved;
+else (Should not be approved)
+  :Further evaluation needed;
+  :Make request for more info to Change Coordinator;
+  :Send email enquiry to Change Coordinator;
+  :Update approval register within 3 business days;
+  :Forward email enquiry to Change Requester;
+  if (No further inquiries or issues? then
+    :Conclude after 3 business days;
+  else
+    :Inquiries from CAB expected within 1-3 business days;
+    :Wait for response;
+    :Forward response to CAB;
+    :Final determination on approval;
+  endif;
+  stop
+endif;
+:Email enquiry to Change Coordinator;
+:Update approval register within 3 business days;
+@enduml

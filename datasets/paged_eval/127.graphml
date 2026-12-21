@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-4771F88C-07A6-4AF4-A5AA-25B97C94E34D">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Client signs name</data>
+</node>
+<node id="sid-92228CCE-EC7A-4D69-8169-2CDF8D9E968D">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Receptionist processes the form</data>
+</node>
+<node id="sid-95EC5D11-E509-4776-AA30-AA08929DD5F3">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-F2B3AC8A-54D5-4907-8B3C-A14A63766CB6">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-F4157AE2-7243-4312-B256-1E0205F321F1">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Receptionist takes form</data>
+</node>
+<edge source="sid-4771F88C-07A6-4AF4-A5AA-25B97C94E34D" target="sid-92228CCE-EC7A-4D69-8169-2CDF8D9E968D"/>
+<edge source="sid-92228CCE-EC7A-4D69-8169-2CDF8D9E968D" target="sid-95EC5D11-E509-4776-AA30-AA08929DD5F3"/>
+<edge source="sid-F2B3AC8A-54D5-4907-8B3C-A14A63766CB6" target="sid-F4157AE2-7243-4312-B256-1E0205F321F1"/>
+<edge source="sid-F4157AE2-7243-4312-B256-1E0205F321F1" target="sid-4771F88C-07A6-4AF4-A5AA-25B97C94E34D"/>
+</graph></graphml>

@@ -1,0 +1,15 @@
+@startuml
+' Partial diagram
+  start
+  :Send the form;
+  :Receive approval;
+  :Check approval;
+  :Authorize (internal);
+  :Send mandatory docs to HR;
+  repeat
+    :Send to HR services;
+  repeat while (Are there variations?) is (no variations) not (variations exist)
+  :Complete business case;
+  :Attach business case;
+  stop
+@enduml

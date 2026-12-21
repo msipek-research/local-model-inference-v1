@@ -1,0 +1,7 @@
+@startuml
+' Partial diagram
+  start
+  :Trigger the resupply cycle;
+  note right: Other extracted nodes: n3: Create a purchase order, n10: Rework the purchase order, n11: Review the purchase order, n2: Is inventory level at or below minimum?\nOther extracted transitions: n3 -> n11, n10 -> n11, n11 -> n10, n2 -> n3
+  stop
+@enduml

@@ -1,0 +1,24 @@
+@startuml
+' Partial diagram
+  start
+  :Place an order;
+  if (Is the customer eligible to order?) then (customer_not_eligible)
+    :Inform customer (not eligible);
+    stop
+  else (customer_eligible)
+    :Open new order in ERP;
+    if (Check if product is available) then (product_not_available)
+      :Start producing missing parts;
+    else (product_available)
+    endif
+    :Prepare products for shipment;
+    if (Is payment received?) then (payment_received)
+      :Close the order (payment received);
+      stop
+    else (payment_not_received)
+      :Send reminder;
+      stop
+    endif
+  endif
+  note right: Other extracted nodes: n10: join
+@enduml

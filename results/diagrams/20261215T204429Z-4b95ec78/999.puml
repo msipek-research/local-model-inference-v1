@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  :Send Course Packet Information Received;
+  :Send Design to Faculty;
+  :Notify the Bookstore of the Course packet, Course number, Faculty name, and sections;
+  :Notify the Bookstore of the Course packet, Course number, Faculty name, and sections;
+  :End the process;
+  note right: Other extracted nodes: n3: Faculty chooses the design, n4: Identify content that requires copyright clearance, n5: Contact publisher to obtain clearance, n6: Contact Faculty to inform of denial and ask if new content should be added, n7: Reconsider the course packet content to decrease the price\nOther extracted transitions: n3 -> n4, n4 -> n5, n5 -> n4, n6 -> n7, n7 -> n4
+  stop
+@enduml

@@ -1,0 +1,28 @@
+@startuml
+start
+:Customer makes a purchase;
+:Connect to the website;
+:Search for an item;
+if (Choose "Add item to cart") then (yes)
+  :Proceed to checkout;
+else (no)
+  :Continue Shopping;
+endif
+:Enter address, shipping method, and payment info;
+:Authorize credit card;
+:Check inventory levels;
+if (Credit card approved AND Inventory in stock) then (yes)
+  :Proceed with process;
+  :Display order confirmation number;
+  :Show final order to customer;
+  :Confirm order;
+  :Email confirmation notice;
+else (no)
+  :End transaction;
+  :Display order confirmation number;
+  :Show final order to customer;
+  stop
+endif
+:Display final order to customer;
+stop
+@enduml

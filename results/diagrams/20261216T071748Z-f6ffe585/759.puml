@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  :Emergency Determined;
+  :Measuring Severity;
+  :Quick Payment;
+  :Approval of operation;
+  :Return to Standard Process;
+  note right: Other extracted nodes: n3: Quick Payment or Approval of operation\nOther extracted transitions: n3 -> n4, n3 -> n5, n6 -> n3
+  stop
+@enduml

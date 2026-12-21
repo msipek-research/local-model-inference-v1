@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  :Provide the detailed service;
+  :Add any additional notes;
+  :Record the materials used;
+  :Record the hours worked;
+  :Record the travel times;
+  repeat
+    :Record when the job is finished;
+  repeat while (Job is finished) is (Optional work (if any)) not (Job is finished)
+  stop
+@enduml

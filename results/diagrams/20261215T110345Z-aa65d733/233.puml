@@ -1,0 +1,5 @@
+@startuml
+start
+:Mark the end of the process;
+stop
+@enduml

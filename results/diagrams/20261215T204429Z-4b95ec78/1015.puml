@@ -1,0 +1,19 @@
+@startuml
+' Partial diagram
+  start
+  :Identify the requirements for your trip;
+  if (Choose 'Select one way') then (proceed)
+    :Proceed with the process;
+    :Select the departure city;
+  else (skip)
+    :Proceed with the process;
+  endif
+  :Select the destination city;
+  :Select the class;
+  :Choose your seat;
+  :Enter the type and number of passengers;
+  :Continue to the flight selection;
+  :Complete the flight selection;
+  note right: Other extracted nodes: n4: Choose 'Select return'\nOther extracted transitions: n4 -> n6
+  stop
+@enduml

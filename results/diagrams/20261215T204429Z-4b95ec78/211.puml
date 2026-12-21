@@ -1,0 +1,9 @@
+@startuml
+  start
+  repeat
+    :Assess the potential for seizure, significant hemorrhage, or acute respiratory distress;
+  repeat while (Is the assessment complete?) is (assessment_incomplete) not (assessment_complete)
+  :Administer midazolam 10 mg as needed;
+  :Process is complete;
+  stop
+@enduml

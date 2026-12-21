@@ -1,0 +1,19 @@
+@startuml
+  start
+  :Define the audience;
+  :Develop a concept;
+  :Determine the form or style;
+  :Write the script;
+  :Create a storyboard;
+  :Shoot the video;
+  :Record the narration;
+  :Create the graphics;
+  :Find or create the music;
+  :Capture the video to the computer;
+  :Import the audio, including the narration, music, and sound effects;
+  :Import the graphics;
+  :Create titles, subtitles, and credits;
+  :Edit everything together;
+  :Upload it to YouTube;
+  stop
+@enduml

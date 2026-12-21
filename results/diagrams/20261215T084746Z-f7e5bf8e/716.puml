@@ -1,0 +1,25 @@
+@startuml
+start
+if (Is the input a "URN"?) then (yes)
+  :ONS-Resolving URN to a domain-name;
+  if (Is the input a "URL"?) then (yes)
+    :Continue with the process;
+else (no)
+endif
+loop (Repeat the check for URN or URL)
+  if (Is the input a "URN"?) then (yes)
+    :ONS-Resolving URN to a domain-name;
+  else (no)
+    if (Is the input a "URL"?) then (yes)
+      :Continue with the process;
+    endif
+  endif
+end loop
+:Send a DNS query;
+:Receive a list of URLs;
+loop (Process the list of URLs)
+  :Use URLs to link to a designated DS;
+end loop
+:Link to the designated DS;
+stop
+@enduml

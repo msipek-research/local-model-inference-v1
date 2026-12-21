@@ -1,0 +1,16 @@
+@startuml
+' Partial diagram
+  start
+  :BUSINESS PROCESS REQUIREMENTS;
+  :SAP Configuration;
+  :IT Design, Development & Functional Test;
+  if (Is IT Design, Development & Functional Test completed?) then (yes)
+    :Integration Test;
+    :Integration Test;
+  else (no)
+  endif
+  :Deployment;
+  :PRODUCTION SUPPORT;
+  note right: Other extracted nodes: n6: Is SAP Configuration completed?\nOther extracted transitions: n6 -> n13
+  stop
+@enduml

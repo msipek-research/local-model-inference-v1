@@ -1,0 +1,22 @@
+@startuml
+' Partial diagram
+  start
+  :Course registration;
+  if (Is an exception needed?) then (exception_needed)
+    :Request for exception;
+  else (no_exception_needed)
+  endif
+  :Continue to enrollment;
+  :Course enrollment;
+  repeat
+    :Start homework assignment;
+    :Turn in homework;
+    backward:Another homework assignment;
+  repeat while (Homework evaluated) is (not_last_homework) not (last_homework)
+  repeat
+    :Sign up for exam;
+    :Attend exam;
+    backward:Sign up for exam (failed);
+  repeat while (Exam evaluated) is (failed) not (passed)
+  stop
+@enduml

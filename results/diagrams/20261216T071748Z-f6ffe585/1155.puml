@@ -1,0 +1,15 @@
+@startuml
+' Partial diagram
+  start
+  :Check if the order has been received.;
+  :Continue with process (sum < 500);
+  :Re-check order sum;
+  if (Order sum 1000‑1500 → 3% discount) then (sum 1000‑1500)
+    :Apply correct discount tier based on sum;
+  else (sum 500‑999)
+  endif
+  :Sum 500‑999 → 2% discount;
+  :Create the bill;
+  note right: Other extracted nodes: n2: Order sum < 500?\nOther extracted transitions: n9 -> n7
+  stop
+@enduml

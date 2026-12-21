@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  :Start Purchase Order-to-Delivery phase;
+  :Review purchase invoice;
+  if (Is the invoice amount > $5000?) then (invoice_amount > 5000)
+    :Approve purchase invoice;
+  else (invoice_amount <= 5000)
+  endif
+  :Trigger payment;
+  note right: Other extracted nodes: n6: join
+  stop
+@enduml

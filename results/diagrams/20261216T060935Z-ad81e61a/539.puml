@@ -1,0 +1,12 @@
+@startuml
+' Partial diagram
+  start
+  :Trigger Resupply Cycle;
+  :Check Inventory Level;
+  if (Inventory > Min Level?) then (If yes, proceed; if no, create PO)
+    :Create Purchase Order;
+  else (Skip option not needed here as creation is mandatory)
+  endif
+  :Review Purchase Order;
+  stop
+@enduml

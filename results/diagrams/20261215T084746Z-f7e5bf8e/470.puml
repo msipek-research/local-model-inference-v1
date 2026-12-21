@@ -1,0 +1,18 @@
+@startuml
+start
+:Receive applications;
+:Distribute applications;
+:Provide evaluation sheet;
+Receive filled evaluation sheets
+while (Not all evaluation sheets received?) do
+  :Receive more evaluation sheets;
+end while
+:Consolidate ranking sheet;
+:Distribute consolidated ranking sheet;
+Schedule panel meeting session
+while (Not all top 20 candidates selected?) do
+  :Conduct panel meeting session;
+  :Select top 20 candidates;
+end while
+stop
+@enduml

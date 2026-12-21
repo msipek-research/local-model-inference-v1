@@ -1,0 +1,14 @@
+@startuml
+' Partial diagram
+  start
+  while (Check if process has started) is (process_not_started)
+  endwhile (process_started)
+  :Verify invoice completeness;
+  :Return uncompleted invoices to client;
+  :Receive completed invoices;
+  :Mark relevant box on invoice entry form;
+  :Check if process has been completed;
+  :Process ends;
+  note right: Other extracted nodes: n3: Are invoices marked as 'Uncompleted'? , n5: Are invoices marked as 'Completed'? , n6: Continue the process\nOther extracted transitions: n3 -> n5, n5 -> n6, n5 -> n3, n6 -> n7
+  stop
+@enduml

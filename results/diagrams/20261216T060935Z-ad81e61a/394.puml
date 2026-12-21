@@ -1,0 +1,7 @@
+@startuml
+' Partial diagram
+  start
+  :Send a letter;
+  note right: Other extracted nodes: n2: Check for correctness
+  stop
+@enduml

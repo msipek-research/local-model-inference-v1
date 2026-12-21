@@ -1,0 +1,6 @@
+@startuml
+' Partial diagram
+  start
+  note right: Other extracted nodes: n2: Errors exist?, n3: Mark invoice entered correctly, n5: Process ends after correct entry, n6: Error present?, n9: Re-check invoice for errors\nOther extracted transitions: n2 -> n3, n3 -> n5, n5 -> end, n6 -> n9, n9 -> n2
+  stop
+@enduml

@@ -1,0 +1,7 @@
+@startuml
+  start
+  :Fill in their information;
+  :Proceed to the payment page;
+  :End the process;
+  stop
+@enduml

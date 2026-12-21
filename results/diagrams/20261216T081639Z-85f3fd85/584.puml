@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  if (If they don't "Know SLA", they should "Look up".) then (...)
+    :If it is "Non Urgent", they should "continue the process".;
+  else (...)
+  endif
+  :Finally, the process ends.;
+  note right: Other extracted nodes: n2: If they don't "Know SLA", they should "Look up"., n3: After that, they should enter the date., n4: If the task is "Urgent", they should "Red Stamp"., n5: If it is "Non Urgent", they should "continue the process".\nOther extracted transitions: n2 -> n3, n2 -> n4, n3 -> n4, n4 -> n5, n5 -> n7
+  stop
+@enduml

@@ -1,0 +1,27 @@
+@startuml
+  start
+  :Begin with the Gross pathology request;
+  :Proceed with the Registration gross pathology request;
+  :Assign a container to the gross pathology request;
+  :Create a barcode scan at the start;
+  :Move on to the Specimen description;
+  :Pay attention to the scan start;
+  :Pay attention to the scan end;
+  :Pay attention to the scan start again for the Registration gross pathology request (cont.);
+  :Proceed with Macroscopic description writing;
+  :Complete the following steps: Tissue processing;
+  if (Check if 'Digitalization?' is required) then (yes)
+    :If the answer is 'yes', proceed with Digitalization;
+  else (no)
+    :If the answer is 'no', continue the process;
+  endif
+  :Assign cases to the pathologist;
+  :Move on to Microscopic examination and diagnosis;
+  :Write the pathology report;
+  :Confirm the pathology report;
+  :Deliver the pathology report;
+  :Proceed with the post-report processing;
+  :Close the pathology procedure;
+  :Deliver the pathology report and complete the post-report processing;
+  stop
+@enduml

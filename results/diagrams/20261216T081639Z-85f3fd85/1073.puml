@@ -1,0 +1,10 @@
+@startuml
+  start
+  :Check the incoming order;
+  if (Is the incoming order present?) then (yes)
+    :Proceed to check the customer;
+    :End the process;
+  else (no)
+  endif
+  stop
+@enduml

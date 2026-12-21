@@ -1,0 +1,22 @@
+@startuml
+' Partial diagram
+  start
+  :Receive the invoice;
+  :Sort per client;
+  :Sort per vendor;
+  :Attach form to invoice;
+  :Enter form details;
+  if (Check invoice completeness) then (invoice_complete)
+    :Enter SLA details;
+    if (Check priority) then (high_priority)
+      :Apply red stamp;
+    else (low_priority)
+    endif
+    :Call client;
+    :Request client info;
+    :Batch and allocate to DEO;
+  else (invoice_not_complete)
+  endif
+  note right: Other extracted nodes: n11: Check invoice compliance, n14: Handle compliance issue
+  stop
+@enduml

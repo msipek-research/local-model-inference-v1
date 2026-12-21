@@ -1,0 +1,10 @@
+@startuml
+' Partial diagram
+  start
+  repeat
+    :Schedule a meeting;
+  repeat while (Is the meeting scheduled?) is (meeting_not_scheduled) not (meeting_scheduled)
+  :Schedule additional meetings;
+  :Complete the Meeting Scheduler process;
+  stop
+@enduml

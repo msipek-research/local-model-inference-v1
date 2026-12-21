@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-5B8618A7-416E-4D8D-83D7-2DC8CD8490C4">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Outstanding Balance</data>
+</node>
+<node id="sid-64A36164-77B7-46BD-AF72-533125EC553D">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-65760212-0087-4314-AADA-EE7CE31EF53D">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Accounts Receivable</data>
+</node>
+<node id="sid-67457FF8-40A9-44FF-A3C9-7388B2791E37">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Order Dropped</data>
+</node>
+<node id="sid-996427C2-EF85-4460-BECF-9B1B961CE6DB">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-9C6AE776-69C4-4260-AF7F-943A0EAE4FE6">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Installer</data>
+</node>
+<node id="sid-A2C8BAB6-69D5-4A2B-83CE-C309ED48DA66">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">order processed for delivery</data>
+</node>
+<node id="sid-BA77F884-EC5B-4BA3-9E63-BDE201791DDF">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">new order placed</data>
+</node>
+<node id="sid-D1C50919-68C7-4AFD-A98D-A0135B1B8AFE">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-D37387B1-1256-4F5E-8F70-B23C3F14B44C">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">identify order for installation</data>
+</node>
+<node id="sid-D716DBB9-8A16-4605-8DC5-4F6AF6668A09">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Bulk order placed</data>
+</node>
+<node id="sid-DB57EB83-E1BC-467B-BABE-036FD641326C">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-E7D0BCF5-3E55-4593-A51A-189FB0FBC8DD">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-F0BD0BB5-2008-4CB8-97EC-8B2438EB2E5A">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-F35B02B7-CAC2-4040-8EE2-BC168023D9B2">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Pack for delivery</data>
+</node>
+<node id="sid-F67D505D-73DD-43AA-B4FA-916FF18F4511">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<edge source="sid-5B8618A7-416E-4D8D-83D7-2DC8CD8490C4" target="sid-BA77F884-EC5B-4BA3-9E63-BDE201791DDF"/>
+<edge source="sid-65760212-0087-4314-AADA-EE7CE31EF53D" target="sid-F67D505D-73DD-43AA-B4FA-916FF18F4511"/>
+<edge source="sid-67457FF8-40A9-44FF-A3C9-7388B2791E37" target="sid-F0BD0BB5-2008-4CB8-97EC-8B2438EB2E5A"/>
+<edge source="sid-996427C2-EF85-4460-BECF-9B1B961CE6DB" target="sid-5B8618A7-416E-4D8D-83D7-2DC8CD8490C4">
+  <data key="d3">order is over the purchaser credit allowance</data>
+</edge>
+<edge source="sid-996427C2-EF85-4460-BECF-9B1B961CE6DB" target="sid-A2C8BAB6-69D5-4A2B-83CE-C309ED48DA66">
+  <data key="d3">Order with prior internal credit allowance</data>
+</edge>
+<edge source="sid-9C6AE776-69C4-4260-AF7F-943A0EAE4FE6" target="sid-D1C50919-68C7-4AFD-A98D-A0135B1B8AFE"/>
+<edge source="sid-A2C8BAB6-69D5-4A2B-83CE-C309ED48DA66" target="sid-D1C50919-68C7-4AFD-A98D-A0135B1B8AFE"/>
+<edge source="sid-BA77F884-EC5B-4BA3-9E63-BDE201791DDF" target="sid-65760212-0087-4314-AADA-EE7CE31EF53D"/>
+<edge source="sid-D1C50919-68C7-4AFD-A98D-A0135B1B8AFE" target="sid-64A36164-77B7-46BD-AF72-533125EC553D"/>
+<edge source="sid-D37387B1-1256-4F5E-8F70-B23C3F14B44C" target="sid-DB57EB83-E1BC-467B-BABE-036FD641326C"/>
+<edge source="sid-D716DBB9-8A16-4605-8DC5-4F6AF6668A09" target="sid-996427C2-EF85-4460-BECF-9B1B961CE6DB"/>
+<edge source="sid-DB57EB83-E1BC-467B-BABE-036FD641326C" target="sid-9C6AE776-69C4-4260-AF7F-943A0EAE4FE6">
+  <data key="d3">schedule the installation</data>
+</edge>
+<edge source="sid-DB57EB83-E1BC-467B-BABE-036FD641326C" target="sid-F35B02B7-CAC2-4040-8EE2-BC168023D9B2">
+  <data key="d3">Order do not require installation</data>
+</edge>
+<edge source="sid-E7D0BCF5-3E55-4593-A51A-189FB0FBC8DD" target="sid-D716DBB9-8A16-4605-8DC5-4F6AF6668A09"/>
+<edge source="sid-F0BD0BB5-2008-4CB8-97EC-8B2438EB2E5A" target="sid-D37387B1-1256-4F5E-8F70-B23C3F14B44C"/>
+<edge source="sid-F35B02B7-CAC2-4040-8EE2-BC168023D9B2" target="sid-D1C50919-68C7-4AFD-A98D-A0135B1B8AFE"/>
+<edge source="sid-F67D505D-73DD-43AA-B4FA-916FF18F4511" target="sid-67457FF8-40A9-44FF-A3C9-7388B2791E37">
+  <data key="d3">No payments Received</data>
+</edge>
+<edge source="sid-F67D505D-73DD-43AA-B4FA-916FF18F4511" target="sid-F0BD0BB5-2008-4CB8-97EC-8B2438EB2E5A">
+  <data key="d3">Payments Received</data>
+</edge>
+</graph></graphml>

@@ -1,0 +1,24 @@
+@startuml
+' Partial diagram
+  start
+  :Check the Referee Reports;
+  if (Are the Referee Reports completed?) then (Check status of reports)
+    :Proceed with the process;
+  else (reminder needed)
+    :Flag and send reminder;
+    while (Re-check Referee Reports completion) is (still missing)
+      :Flag again and send another reminder;
+    endwhile (re-evaluate reports)
+  endif
+  :Continue with the process;
+  :Organize interviews for Selection Panel;
+  :Receive feedback from interview candidates;
+  if (Check if HR Specialist required) then (need specialist?)
+    :Schedule test with third party;
+  else (no specialist)
+    :Coordinate second round of selection;
+  endif
+  :Complete the Psychometric Test;
+  note right: Other extracted nodes: n11: Check if Psychometric Test required\nOther extracted transitions: n15 -> n14
+  stop
+@enduml

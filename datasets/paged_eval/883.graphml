@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-11CB58E4-630D-4247-8A33-BD8940668933">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-168592B4-9834-46A1-B026-BE724723C5A7">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Client confirmed the service information</data>
+</node>
+<node id="sid-4E36BC5F-9324-485E-9A9C-66F405E343C6">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Forward the invoice to admin officers</data>
+</node>
+<node id="sid-6A13919F-085C-4EA0-9922-3CAD1444EF8A">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-9A248BA6-30C4-4BF2-BF1F-289BA2D4AF61">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Invoice confirmed client</data>
+</node>
+<node id="sid-BA608F95-A75E-4607-B4E6-5D18A7ACB1FE">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Ask client to confirm the service information</data>
+</node>
+<node id="sid-BC5B5F54-AE93-4F3E-A792-18EB9469EA44">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Ask client to confirm the invoice</data>
+</node>
+<node id="sid-E06A182F-ED66-42A9-9F53-CED57FD0BDD6">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Categorize the invoices</data>
+</node>
+<edge source="sid-11CB58E4-630D-4247-8A33-BD8940668933" target="sid-BC5B5F54-AE93-4F3E-A792-18EB9469EA44"/>
+<edge source="sid-168592B4-9834-46A1-B026-BE724723C5A7" target="sid-E06A182F-ED66-42A9-9F53-CED57FD0BDD6"/>
+<edge source="sid-4E36BC5F-9324-485E-9A9C-66F405E343C6" target="sid-6A13919F-085C-4EA0-9922-3CAD1444EF8A"/>
+<edge source="sid-9A248BA6-30C4-4BF2-BF1F-289BA2D4AF61" target="sid-BA608F95-A75E-4607-B4E6-5D18A7ACB1FE"/>
+<edge source="sid-BA608F95-A75E-4607-B4E6-5D18A7ACB1FE" target="sid-168592B4-9834-46A1-B026-BE724723C5A7"/>
+<edge source="sid-BC5B5F54-AE93-4F3E-A792-18EB9469EA44" target="sid-9A248BA6-30C4-4BF2-BF1F-289BA2D4AF61"/>
+<edge source="sid-E06A182F-ED66-42A9-9F53-CED57FD0BDD6" target="sid-4E36BC5F-9324-485E-9A9C-66F405E343C6"/>
+</graph></graphml>

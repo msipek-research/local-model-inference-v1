@@ -1,0 +1,16 @@
+@startuml
+start
+:Identify the vacancy;
+if (Is there a suitable candidate available?) then (yes)
+  :Proceed with the process;
+  :Select the appropriate applicant;
+  :Appoint the candidate;
+  stop
+else (no)
+  :Advertise the vacancy;
+  if (Is there still no suitable candidate available?) then (yes)
+    :Advertise the vacancy again;
+  endif
+endif
+stop
+@enduml

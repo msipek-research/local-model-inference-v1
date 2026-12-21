@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  :Receive the order request;
+  :Register and evaluate the order;
+  :If 'NOK' -> n4; else -> n7;
+  :Installation failed → NOK;
+  :Installation process;
+  note right: Other extracted nodes: n3: Check evaluation result (is it NOK?), n7: Installation succeeded → Check installation\nOther extracted transitions: n3 -> n7, n5 -> n6, n7 -> n7
+  stop
+@enduml

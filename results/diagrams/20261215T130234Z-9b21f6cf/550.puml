@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  :Identify the parts;
+  if (Is information needed from the customer?) then (information_needed)
+    :Check part availability;
+  else (no_information_needed)
+  endif
+  :Record customer details and order part from Disuki;
+  :Contract the customer;
+  :Proceed with payment;
+  stop
+@enduml

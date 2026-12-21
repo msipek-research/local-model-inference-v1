@@ -1,0 +1,15 @@
+@startuml
+' Partial diagram
+  start
+  if (Check stock availability) then (not in stock)
+    :Acquire raw materials;
+    :Manufacture product;
+  else (in stock)
+    :Retrieve product from warehouse;
+  endif
+  :Confirm order;
+  :Ship and invoice order;
+  :Archive order;
+  :Process ends;
+  stop
+@enduml

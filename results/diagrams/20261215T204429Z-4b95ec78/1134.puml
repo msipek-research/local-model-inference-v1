@@ -1,0 +1,23 @@
+@startuml
+  start
+  :Receive the shipment documents;
+  :Proceed with the verification process;
+  if (Is the verification successful?) then (verification_failed)
+    :Send a request for the missing documents;
+  else (verification_successful)
+  endif
+  :Receive all required documents;
+  :Prepare the invoice;
+  :Send the shipment documents to the client;
+  :Account for the invoice;
+  if (Is there any error in the invoice?) then (error_present)
+    :Send a request for correction;
+    :Continue with the process after correction;
+    :Send the electronic version of the invoice;
+    :Send the payment order;
+    :Wait for the payment to be received;
+  else (no_error)
+  endif
+  :Proceed with the payment booking;
+  stop
+@enduml

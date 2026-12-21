@@ -1,0 +1,27 @@
+@startuml
+' Partial diagram
+  start
+  :Prioritize orders by received date;
+  :Check customer's information;
+  :Check payment history;
+  if (Is payment history good?) then (payment history is good)
+    :Continue with process;
+    if (Is customer a private customer?) then (customer is a private customer)
+      :Send declining message to private customer;
+    else (customer is not a private customer)
+      :Create new customer and check product availability;
+      if (Are products available?) then (products are not available)
+        :Produce missing goods and send decline message;
+      else (products are available)
+        :Send order confirmation;
+        :Pack goods and write invoice;
+        :Deliver goods and send invoice;
+        :Close the order;
+      endif
+    endif
+  else (payment history is not good)
+    :End process due to bad payment history;
+  endif
+  note right: Other extracted nodes: n3: Does customer exist?, n5: Verify customer status, n18: Has payment been received?, n20: Check quantity of payment reminders, n21: Continue if reminders < 3, n22: Activate donning process\nOther extracted transitions: n3 -> n5, n5 -> n11, n18 -> n20, n20 -> n21, n21 -> n22, n21 -> n18, n22 -> end
+  stop
+@enduml

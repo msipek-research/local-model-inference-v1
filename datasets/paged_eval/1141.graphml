@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-3171B705-361B-4B4E-99F2-4DE2F4B82882">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-43461655-E5C6-484A-847D-CC7F9931EF57">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-5EF0DE70-781D-4D4A-9D03-F106E3FCF36D">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-7842296F-267E-4A46-B0AA-16C670C3D4D1">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-8CAF378D-B645-4BD5-9198-5EBB9EAC0EB6">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Continue to next step</data>
+</node>
+<node id="sid-BA0F21ED-FC5E-4438-AA3C-6E1D6B4672E6">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Take action based on exit control check outcome</data>
+</node>
+<node id="sid-D3F9AFAB-E19A-4C47-8FAB-E77E0C8B749A">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Undergo check using Biometrics</data>
+</node>
+<node id="sid-D9900ABB-C406-496E-9043-0F7A1709B479">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-DAAF578A-FD09-4D8D-A887-7A5A5EA2E471">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-DF139B30-1586-42F3-9876-C2328074483F">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Select method for exit control checks</data>
+</node>
+<node id="sid-EACC8AFE-C529-4560-BCFD-8AD91907F35A">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Undergo checks using identity documents</data>
+</node>
+<node id="sid-F064748D-5616-420A-9F36-1D1EE7931113">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Leave Area</data>
+</node>
+<edge source="sid-3171B705-361B-4B4E-99F2-4DE2F4B82882" target="sid-BA0F21ED-FC5E-4438-AA3C-6E1D6B4672E6"/>
+<edge source="sid-43461655-E5C6-484A-847D-CC7F9931EF57" target="sid-D3F9AFAB-E19A-4C47-8FAB-E77E0C8B749A">
+  <data key="d3">Passenger uses biometrics</data>
+</edge>
+<edge source="sid-43461655-E5C6-484A-847D-CC7F9931EF57" target="sid-EACC8AFE-C529-4560-BCFD-8AD91907F35A">
+  <data key="d3">Passenger uses ID documents</data>
+</edge>
+<edge source="sid-5EF0DE70-781D-4D4A-9D03-F106E3FCF36D" target="sid-DF139B30-1586-42F3-9876-C2328074483F"/>
+<edge source="sid-8CAF378D-B645-4BD5-9198-5EBB9EAC0EB6" target="sid-D9900ABB-C406-496E-9043-0F7A1709B479"/>
+<edge source="sid-BA0F21ED-FC5E-4438-AA3C-6E1D6B4672E6" target="sid-DAAF578A-FD09-4D8D-A887-7A5A5EA2E471"/>
+<edge source="sid-D3F9AFAB-E19A-4C47-8FAB-E77E0C8B749A" target="sid-3171B705-361B-4B4E-99F2-4DE2F4B82882"/>
+<edge source="sid-DAAF578A-FD09-4D8D-A887-7A5A5EA2E471" target="sid-8CAF378D-B645-4BD5-9198-5EBB9EAC0EB6">
+  <data key="d3">Passenger is allowed to continue</data>
+</edge>
+<edge source="sid-DAAF578A-FD09-4D8D-A887-7A5A5EA2E471" target="sid-F064748D-5616-420A-9F36-1D1EE7931113">
+  <data key="d3">Passenger is denied permission</data>
+</edge>
+<edge source="sid-DF139B30-1586-42F3-9876-C2328074483F" target="sid-43461655-E5C6-484A-847D-CC7F9931EF57"/>
+<edge source="sid-EACC8AFE-C529-4560-BCFD-8AD91907F35A" target="sid-3171B705-361B-4B4E-99F2-4DE2F4B82882"/>
+<edge source="sid-F064748D-5616-420A-9F36-1D1EE7931113" target="sid-7842296F-267E-4A46-B0AA-16C670C3D4D1"/>
+</graph></graphml>

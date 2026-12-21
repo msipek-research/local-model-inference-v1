@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  repeat
+    :Advise unsuccessful candidates;
+    backward:Re-advertise the position;
+  repeat while (Are there no more candidates?) is (no more candidates) not (there are more candidates)
+  :Continue process;
+  :Send Appointment Approval form;
+  :Receive form from next level manager;
+  note right: Other extracted nodes: n10: Is approver an external resource?, n11: fork, n13: Send form and documentation to client HR, n14: Receive documentation from client HR, n15: Scan and record position in GovSource, n16: Are there variations?, n17: Continue process, n18: Carry forward Appointment Approval, n19: Does position require a medical assessment?, n20: fork, n21: Arrange medical assessment (up to 21 days), n22: Contact next candidate on shortlist, n23: Continue process, n24: Inform recruitment manager, n25: Confirm offer to candidate, n26: Make formal verbal offer, n27: Create formal written offer, n28: Continue process, n29: Send commencement pack and letter of appointment, n30: Candidate receives documents, n31: Renegotiation required?, n32: Continue process, n33: Identify next candidate\nOther extracted transitions: n10 -> n11, n11 -> n13, n11 -> n18, n13 -> n14, n14 -> n15, n15 -> n16, n16 -> n33, n16 -> n17, n17 -> n18, n18 -> n19, n19 -> n20, n19 -> n23, n20 -> n21, n20 -> n22, n21 -> n24, n22 -> n28, n23 -> n24, n24 -> n25, n25 -> n26, n26 -> n27, n27 -> n28, n28 -> n29, n29 -> n30, n30 -> n31, n31 -> n32, n31 -> n28, n32 -> n28, n33 -> n22
+  stop
+@enduml

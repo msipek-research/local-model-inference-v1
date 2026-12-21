@@ -1,0 +1,13 @@
+@startuml
+  start
+  :Receive applications;
+  :Distribute the applications;
+  :Provide an evaluation sheet;
+  :Receive filled evaluation sheets;
+  :Consolidate the ranking sheet;
+  :Distribute the consolidated ranking sheet;
+  :Schedule a panel meeting session;
+  :Select the top 20 candidates;
+  :Process comes to an end;
+  stop
+@enduml

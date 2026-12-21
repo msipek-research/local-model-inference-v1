@@ -1,0 +1,9 @@
+@startuml
+' Partial diagram
+  start
+  fork
+  fork again
+  end fork
+  note right: Other extracted nodes: n2: join
+  stop
+@enduml

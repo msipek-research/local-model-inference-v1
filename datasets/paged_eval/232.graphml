@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-1C2F071F-B363-425E-9550-1A1DD52BA798">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Retrieve product from warehouse</data>
+</node>
+<node id="sid-33B141F1-CEC1-42C7-A248-CB2ECD0556B1">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Check stock availability</data>
+</node>
+<node id="sid-43EECDFB-3FA5-48C8-9B86-6FE8DCA1AB51">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Ship and invoice</data>
+</node>
+<node id="sid-47FA637E-6F0D-4D63-A0F0-F25F744EE180">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Confirm order</data>
+</node>
+<node id="sid-4D428F2C-6687-4DB3-800D-2255343EBF1E">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Acquire raw materials</data>
+</node>
+<node id="sid-53723B21-0CCD-487B-ADA4-F0ECF6F97030">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Manufacture product</data>
+</node>
+<node id="sid-877B89BB-5B29-4C09-8DE5-3070FD5861EA">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Archive order</data>
+</node>
+<node id="sid-C4CA02C0-926A-4471-BA68-C8D141DAC8CB">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-E2DDA704-CB13-4F83-B47E-5918E26AFDD7">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-F7744584-570E-432D-93A2-8D3F72854CA0">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<edge source="sid-1C2F071F-B363-425E-9550-1A1DD52BA798" target="sid-47FA637E-6F0D-4D63-A0F0-F25F744EE180"/>
+<edge source="sid-33B141F1-CEC1-42C7-A248-CB2ECD0556B1" target="sid-C4CA02C0-926A-4471-BA68-C8D141DAC8CB"/>
+<edge source="sid-43EECDFB-3FA5-48C8-9B86-6FE8DCA1AB51" target="sid-877B89BB-5B29-4C09-8DE5-3070FD5861EA"/>
+<edge source="sid-47FA637E-6F0D-4D63-A0F0-F25F744EE180" target="sid-43EECDFB-3FA5-48C8-9B86-6FE8DCA1AB51"/>
+<edge source="sid-4D428F2C-6687-4DB3-800D-2255343EBF1E" target="sid-53723B21-0CCD-487B-ADA4-F0ECF6F97030"/>
+<edge source="sid-53723B21-0CCD-487B-ADA4-F0ECF6F97030" target="sid-47FA637E-6F0D-4D63-A0F0-F25F744EE180"/>
+<edge source="sid-877B89BB-5B29-4C09-8DE5-3070FD5861EA" target="sid-E2DDA704-CB13-4F83-B47E-5918E26AFDD7"/>
+<edge source="sid-C4CA02C0-926A-4471-BA68-C8D141DAC8CB" target="sid-1C2F071F-B363-425E-9550-1A1DD52BA798">
+  <data key="d3">product in stock</data>
+</edge>
+<edge source="sid-C4CA02C0-926A-4471-BA68-C8D141DAC8CB" target="sid-4D428F2C-6687-4DB3-800D-2255343EBF1E">
+  <data key="d3">product not in stock</data>
+</edge>
+<edge source="sid-F7744584-570E-432D-93A2-8D3F72854CA0" target="sid-33B141F1-CEC1-42C7-A248-CB2ECD0556B1"/>
+</graph></graphml>

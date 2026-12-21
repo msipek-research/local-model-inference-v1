@@ -1,0 +1,80 @@
+@startuml
+start
+:Define the audience;
+if (Audience defined?) then (yes)
+  :Develop a concept;
+  if (Concept developed?) then (yes)
+    :Determine the form or style;
+    if (Form or style determined?) then (yes)
+      :Write the script;
+      if (Script written?) then (yes)
+        :Create a storyboard;
+        if (Storyboard created?) then (yes)
+          :Shoot the video;
+          if (Video shot?) then (yes)
+            :Record the narration;
+            if (Narration recorded?) then (yes)
+              :Create the graphics;
+              if (Graphics created?) then (yes)
+                :Find or create the music;
+                if (Music found or created?) then (yes)
+                  :Capture the video to the computer;
+                  if (Video captured?) then (yes)
+                    :Import the audio, including narration, music, and sound effects;
+                    if (Audio imported?) then (yes)
+                      :Import the graphics;
+                      if (Graphics imported?) then (yes)
+                        :Create titles, subtitles, and credits;
+                        if (Titles, subtitles, and credits created?) then (yes)
+                          :Edit everything together;
+                          if (Everything edited?) then (yes)
+                            :Upload it to YouTube;
+                            if (Uploaded to YouTube?) then (yes)
+                              stop
+                            else (no)
+                              :Review upload process;
+                            endif
+                          else (no)
+                            :Revise editing;
+                          endif
+                        else (no)
+                          :Check for errors;
+                        endif
+                      else (no)
+                        :Fix import issues;
+                      endif
+                    else (no)
+                      :Resolve graphics import issues;
+                    endif
+                  else (no)
+                    :Address music import issues;
+                  endif
+                else (no)
+                  :Fix audio import issues;
+                endif
+              else (no)
+                :Revise narration recording;
+              endif
+            else (no)
+              :Reshoot video;
+            endif
+          else (no)
+            :Redesign storyboard;
+          endif
+        else (no)
+          :Rewrite the script;
+        endif
+      else (no)
+        :Recreate the storyboard;
+      endif
+    else (no)
+      :Revise concept development;
+    endif
+  else (no)
+    :Reevaluate audience definition;
+  endif
+else (no)
+    :Start over with audience definition;
+endif
+stop
+@enduml

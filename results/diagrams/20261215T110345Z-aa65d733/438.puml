@@ -1,0 +1,32 @@
+@startuml
+start
+:Ensure Invoice is ready for verification;
+if (Invoice ready?) then (yes)
+  :Check invoice completeness;
+else (no)
+  :Request details from user;
+endif
+:Check SLA;
+if (SLA OK?) then (yes)
+  :Check invoice compliance;
+else (no)
+  :Handle non-compliance;
+endif
+:Check invoice compliance;
+if (Compliant?) then (yes)
+  :Allocate batched invoices to Data Entry Officer by 9 am next working day;
+else (no)
+  :Resolve issues;
+endif
+:Process invoice batch;
+repeat
+:Process each invoice in batch;
+:Take batch to outbox;
+end repeat
+:Clear outbox of Data Entry Officer every hour;
+repeat
+:Clear outbox hourly;
+until (Outbox empty?)
+:End process;
+stop
+@enduml

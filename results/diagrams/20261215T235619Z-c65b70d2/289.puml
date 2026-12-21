@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  :Proceed with automatic handling;
+  if (Booking confirmed OK) then (Booking confirmed OK)
+    :Book the attraction;
+    :Receive OK answer;
+    :Send confirmation;
+  else (Booking not confirmed OK)
+  endif
+  note right: Other extracted nodes: n1: Check incoming request, n2: Check for automatic handling, n4: Check for manual handling, n5: Proceed with manual handling, n8: Attraction confirmed OK, n10: Attraction not confirmed OK, n11: Receive NOK answer\nOther extracted transitions: n1 -> n4, n2 -> n1, n4 -> n5, n4 -> n1, n5 -> n6, n8 -> n10, n10 -> n11, n10 -> n8, n11 -> end
+  stop
+@enduml

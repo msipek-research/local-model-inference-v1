@@ -1,0 +1,60 @@
+@startuml
+start
+:BUSINESS PROCESS REQUIREMENTS;
+:sAP Configuration;
+Communications Design;
+Learning Design;
+Data Conversion Design &
+Test;
+:SAP Configuration (completed?);
+if (Yes) then
+  :IT Design;
+  if (Yes) then
+    :Development & Functional Test;
+  else
+    :Functional Test;
+  endif;
+  :Integration Test;
+else
+  :IT Design;
+  :Development & Functional Test;
+endif;
+Communications Deployment;
+Learning Deployment;
+Data Conversion Design &
+Test (again?);
+if (Yes) then
+  :Integration Test;
+else
+  :Integration Test;
+endif;
+SAP Configuration (again?);
+if (Yes) then
+  :IT Design;
+  :Development & Functional Test;
+else
+  :IT Design;
+  :Development & Functional Test;
+endif;
+Communications Deployment (again?);
+if (Yes) then
+  :Deployment;
+else
+  :Deployment;
+endif;
+Learning Deployment (again?);
+if (Yes) then
+  :Deployment;
+else
+  :Deployment;
+endif;
+Integration Test (again?);
+if (Yes) then
+  :Deployment;
+else
+  :Deployment;
+endif;
+Deployment;
+PRODUCTION SUPPORT;
+stop
+@enduml

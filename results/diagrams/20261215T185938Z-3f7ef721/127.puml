@@ -1,0 +1,9 @@
+@startuml
+' Partial diagram
+  start
+  :Client requests a form;
+  :Receptionist takes the form from the Client;
+  :Client signs their name on the form;
+  :Receptionist proceeds to process the form;
+  stop
+@enduml

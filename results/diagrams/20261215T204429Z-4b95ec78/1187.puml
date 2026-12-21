@@ -1,0 +1,19 @@
+@startuml
+' Partial diagram
+  start
+  :Make an enquiry;
+  if (Is the article in stock?) then (in_stock)
+    :Continue with the process;
+    fork
+      :Reserve the article;
+    fork again
+    end fork
+    :Calculate the price;
+    :Send the offer;
+    :Wait for the customer to accept it;
+    :Dispatch the article;
+  else (not_in_stock)
+    :Abort the enquiry and end the process;
+  endif
+  stop
+@enduml

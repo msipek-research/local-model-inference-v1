@@ -1,0 +1,13 @@
+@startuml
+  start
+  :Choose a book;
+  if (View book details?) then (new_copies)
+    :View list of new copies;
+    :Select a copy and end process;
+  else (used_copies)
+    :View list of used copies;
+    :Evaluate list;
+    :Select preferred copy and end process;
+  endif
+  stop
+@enduml

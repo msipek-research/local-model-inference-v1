@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  if (Check departing flight availability) then (flight_available)
+    :Select the return flight;
+    :Complete flight selection;
+  else (flight_unavailable)
+  endif
+  note right: Other extracted nodes: n4: Flight selection complete
+  stop
+@enduml

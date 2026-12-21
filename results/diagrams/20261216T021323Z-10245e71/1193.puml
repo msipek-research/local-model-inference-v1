@@ -1,0 +1,33 @@
+@startuml
+' Partial diagram
+  start
+  :Place an order;
+  if (Check the customer) then (Customer is 'not eligible to order')
+    :Inform the customer;
+  else (Customer is 'eligible to order')
+    :Open a new order in ERP system;
+    :Perform an availability check;
+    if (Check if the product is 'available') then (Product is 'not available')
+      :Start producing the missing parts;
+    else (Product is 'available')
+    endif
+    :Prepare the products for shipment;
+    fork
+      :Ship the products;
+    fork again
+      :Send the invoice;
+    end fork
+    if (Check for payment) then (Payment is received)
+      :Close the order;
+    else (Payment is not received)
+      :Send a reminder;
+    endif
+    repeat
+      backward:Continue the process;
+    repeat while (Number of reminders < 3) is (Number of reminders < 3) not (Number of reminders = 3)
+    :Inform the lawyer;
+    :End the process;
+  endif
+  note right: Other extracted nodes: n23: join
+  stop
+@enduml

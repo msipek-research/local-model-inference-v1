@@ -1,0 +1,20 @@
+@startuml
+  start
+  if (Is 'research schedule directly' selected?) then (selected)
+    :Research schedule;
+    :Research schedule;
+    :Validate the schedule;
+    :Research schedule;
+  else (not selected)
+  endif
+  :Provide indications;
+  :Write ticket order to SNCF;
+  :Validate the ticket order;
+  if (Process ends) then (approved)
+    :Validate the ticket order;
+  else (not approved)
+  endif
+  while (Process ends) is (not approved)
+  endwhile (approved)
+  stop
+@enduml

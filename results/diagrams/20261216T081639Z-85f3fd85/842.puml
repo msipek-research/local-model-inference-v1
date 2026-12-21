@@ -1,0 +1,13 @@
+@startuml
+  start
+  :Examine the hardware;
+  :Check the hardware;
+  :Repair identified issues;
+  :Conclude hardware inspection (initial);
+  repeat
+    :Test the functionality;
+  repeat while (Check test results) is (proper) not (issues)
+  :Further hardware repairs;
+  :Conclude hardware inspection (final);
+  stop
+@enduml

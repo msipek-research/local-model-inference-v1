@@ -1,0 +1,19 @@
+@startuml
+  start
+  :Check the order received;
+  :Check the availability of the article;
+  if (Is the article available?) then (not available)
+    :Initiate the procurement process;
+  else (available)
+  endif
+  :Ship the article;
+  :Check the availability again after shipping;
+  if (Is it still not available?) then (still not available)
+    :Initiate the procurement process (if still unavailable);
+  else (available)
+  endif
+  :Ship the article (if available);
+  :Complete the financial settlement;
+  :Receipt of payment;
+  stop
+@enduml

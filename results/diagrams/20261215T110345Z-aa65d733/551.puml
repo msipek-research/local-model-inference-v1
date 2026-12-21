@@ -1,0 +1,18 @@
+@startuml
+start
+:Add the image description and upload the image;
+if (Message "Image upload successful") then (yes)
+  :End the process;
+  stop
+else (no)
+  :Try again (option selected?);
+  if (Option to try again) then (yes)
+    :Continue the process;
+    :Upload the image again;
+  else (no)
+    :Error occurs;
+    stop
+  endif
+endif
+stop
+@enduml

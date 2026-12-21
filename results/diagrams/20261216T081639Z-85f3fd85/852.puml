@@ -1,0 +1,15 @@
+@startuml
+' Partial diagram
+  start
+  :Continue the process (FMA);
+  :Get music ids for the genre;
+  if (Genre is missing?) then (Missing genre? Yes)
+    :Continue the process (missing genre);
+  else (Missing genre? No)
+  endif
+  :Continue the process (no more genres);
+  :We should download the sample.;
+  :If sample exists, continue?;
+  note right: Other extracted nodes: n8: No additional genres?
+  stop
+@enduml

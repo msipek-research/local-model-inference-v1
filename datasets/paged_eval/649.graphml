@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-00AFFB83-BFAE-42EE-B749-231EDCF9EBD0">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">MATERIAL REQUIREMENTS PLANNING (MRP)</data>
+</node>
+<node id="sid-237B3DCF-8D8A-44EC-A811-B4E87A24DEA7">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-40B048E7-C1CB-4A3F-9BC9-D4728F867757">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-8608E58C-8483-4093-85FE-7189ED2F791A">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">-Planned independent requirements (PIR)</data>
+</node>
+<node id="sid-AED5B039-5538-45F5-9884-10D214451F32">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Changes to MRP elements</data>
+</node>
+<node id="sid-C835577F-27AC-4DFB-B8F2-9AA9E10B801F">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">SALES &amp; OPERATION PLAN</data>
+</node>
+<node id="sid-D69B406C-9A15-4CD1-BE84-6682910C4D10">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">-Operations plan</data>
+</node>
+<node id="sid-ED91A1EF-1354-43BE-9743-76DEC1F1246B">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">DISAGGREGATION</data>
+</node>
+<edge source="sid-00AFFB83-BFAE-42EE-B749-231EDCF9EBD0" target="sid-40B048E7-C1CB-4A3F-9BC9-D4728F867757"/>
+<edge source="sid-237B3DCF-8D8A-44EC-A811-B4E87A24DEA7" target="sid-C835577F-27AC-4DFB-B8F2-9AA9E10B801F"/>
+<edge source="sid-8608E58C-8483-4093-85FE-7189ED2F791A" target="sid-AED5B039-5538-45F5-9884-10D214451F32"/>
+<edge source="sid-AED5B039-5538-45F5-9884-10D214451F32" target="sid-00AFFB83-BFAE-42EE-B749-231EDCF9EBD0"/>
+<edge source="sid-C835577F-27AC-4DFB-B8F2-9AA9E10B801F" target="sid-D69B406C-9A15-4CD1-BE84-6682910C4D10"/>
+<edge source="sid-D69B406C-9A15-4CD1-BE84-6682910C4D10" target="sid-ED91A1EF-1354-43BE-9743-76DEC1F1246B"/>
+<edge source="sid-ED91A1EF-1354-43BE-9743-76DEC1F1246B" target="sid-8608E58C-8483-4093-85FE-7189ED2F791A"/>
+</graph></graphml>

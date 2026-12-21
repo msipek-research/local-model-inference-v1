@@ -1,0 +1,16 @@
+@startuml
+' Partial diagram
+  start
+  if (Decide to go on vacation) then (yes)
+    if (Choose travel method) then (plane)
+      :Book plane tickets;
+    else (car)
+      :Book hotel;
+      :Pack luggage;
+    endif
+    :Take luggage to car;
+  else (no)
+    :Resign from job;
+  endif
+  stop
+@enduml

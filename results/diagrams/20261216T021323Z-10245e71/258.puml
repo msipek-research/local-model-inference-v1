@@ -1,0 +1,14 @@
+@startuml
+' Partial diagram
+  start
+  :Understand the BPMN Model;
+  :Write a failing test;
+  :Extend BPMN/mocks;
+  if (Test is green) then (Level does not satisfy requirements)
+    :Upgrade the test level;
+  else (Level satisfies requirements)
+  endif
+  :Process ends;
+  note right: Other extracted nodes: n4: Check if the level satisfies project requirements?, n6: Upgrade the test level, n10: Check if the level satisfies project requirements?\nOther extracted transitions: n4 -> n6, n6 -> n4, n10 -> n6
+  stop
+@enduml

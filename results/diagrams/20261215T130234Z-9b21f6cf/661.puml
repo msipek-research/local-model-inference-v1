@@ -1,0 +1,14 @@
+@startuml
+' Partial diagram
+  start
+  :Check the loan application;
+  if (Is the application rejected?) then (special_terms_agreed)
+    if (Are special terms agreed?) then (terms_not_agreed)
+    else (terms_agreed)
+    endif
+    :Disburse the funds;
+  else (rejected)
+  endif
+  note right: Other extracted nodes: n3: fork, n6: join\nOther extracted transitions: n3 -> n6
+  stop
+@enduml

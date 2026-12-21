@@ -1,0 +1,13 @@
+@startuml
+  start
+  :Receive the loan application;
+  :Assess the loan risk;
+  :Check the credit history;
+  :Assess the applicant's eligibility;
+  :Prepare the acceptance pack;
+  :Reject the application;
+  :End the process (rejected);
+  :Send the acceptance pack;
+  :End the process (eligible);
+  stop
+@enduml

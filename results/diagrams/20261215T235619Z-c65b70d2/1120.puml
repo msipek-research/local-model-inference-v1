@@ -1,0 +1,16 @@
+@startuml
+' Partial diagram
+  start
+  :Receive Ministerial enquiry;
+  :Assign the enquiry to a minister;
+  :Investigate the enquiry;
+  :Prepare the ministerial response;
+  if (Review the response) then (response_approved)
+    :Continue process;
+  else (response_not_approved)
+    :Address Ministerial correspondence;
+    :End process;
+  endif
+  note right: Other extracted nodes: n6: fork\nOther extracted transitions: n6 -> n7
+  stop
+@enduml

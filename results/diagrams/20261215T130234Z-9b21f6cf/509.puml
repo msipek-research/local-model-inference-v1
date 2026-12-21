@@ -1,0 +1,16 @@
+@startuml
+' Partial diagram
+  start
+  :Create the board;
+  if (Board created) then (continue)
+    repeat
+      :Place monsters;
+    repeat while (Monsters placed) is (retry_monsters) not (continue)
+  else (skip_monsters)
+  endif
+  :Place items;
+  :Give conquest tokens;
+  :Draw overlord cards;
+  note right: Other extracted nodes: n6: All items placed
+  stop
+@enduml

@@ -1,0 +1,15 @@
+@startuml
+' Partial diagram
+  start
+  :Receive the expense report;
+  :Verify the account and review the report;
+  if (Is the report accepted?) then (If yes -> n4; If no -> n5/n6)
+    :Process the reimbursement;
+    :Proceed with the payment;
+    :End the process (completed case);
+  else (Reject path)
+    :Send an Expense Rejection Notification;
+    :End the process (rejected case);
+  endif
+  stop
+@enduml

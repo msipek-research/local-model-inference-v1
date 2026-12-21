@@ -1,0 +1,9 @@
+@startuml
+  start
+  repeat
+    :Register for classes and obtain an invoice;
+  repeat while (Is registration and invoice obtained?) is (registration_or_invoice_missing) not (registration_and_invoice_obtained)
+  :Fill out and submit the Educational Assistance Form;
+  :Process is complete;
+  stop
+@enduml

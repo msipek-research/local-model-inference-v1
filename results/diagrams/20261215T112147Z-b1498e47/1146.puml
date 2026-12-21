@@ -1,0 +1,14 @@
+@startuml
+' Partial diagram
+  start
+  :Place the Order;
+  :Check the Customer's Credit Limit;
+  :Send a Denial to the Customer;
+  repeat
+    :Check the Availability of the Article;
+    backward:Send a Denial to the Customer;
+  repeat while (Is the article available?) is (no article) not (article avail)
+  :Re-check availability;
+  note right: Other extracted nodes: n3: Is the credit OK?\nOther extracted transitions: n7 -> n5
+  stop
+@enduml

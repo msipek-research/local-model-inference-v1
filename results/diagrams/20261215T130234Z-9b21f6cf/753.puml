@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  :Choose a book;
+  :View book details;
+  if (View new copies or select a copy) then (view_new_copies)
+    :View new copies;
+  else (select_copy)
+  endif
+  stop
+@enduml

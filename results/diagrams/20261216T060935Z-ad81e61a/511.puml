@@ -1,0 +1,6 @@
+@startuml
+' Partial diagram
+  start
+  note right: Other extracted nodes: n2: Is the order rejected or accepted?\nOther extracted transitions: start -> n2
+  stop
+@enduml

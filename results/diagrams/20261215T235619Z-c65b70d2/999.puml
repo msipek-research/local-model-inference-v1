@@ -1,0 +1,19 @@
+@startuml
+' Partial diagram
+  start
+  :Send Course Packet Information;
+  :Send Design to Faculty;
+  if (Faculty chooses the design) then (Design approved)
+    :Identify copyright clearance needs;
+    :Contact publisher for clearance;
+    if (Entire Copyright Cleared) then (Entire Copyright Cleared)
+      :Calculate Cost and Price;
+      :Notify Bookstore of Final Price;
+      :Notify Bookstore of Packet Info;
+    else (No copyright clearance or reconsideration needed)
+    endif
+  else (Design rejected or no clearance needed)
+  endif
+  note right: Other extracted nodes: n6: Faculty reconsideration decision, n8: Calculate Course Packet Cost, n9: Add Bookstore Margin, n10: Faculty reconsider price\nOther extracted transitions: n6 -> n4, n6 -> n8, n8 -> n9, n9 -> n10, n10 -> n4, n10 -> n16
+  stop
+@enduml

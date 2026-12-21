@@ -1,0 +1,15 @@
+@startuml
+' Partial diagram
+  start
+  :List;
+  :Proceed;
+  :Receive the Court Calendar;
+  if (Check the Availability of the P&E Judge) then (Consider all judges)
+    :Consider all judges;
+    :Resolve any issues with the P&E Judge Availability;
+  else (skip)
+  endif
+  :Make necessary changes to the P&E Schedules;
+  note right: Other extracted nodes: n8: join
+  stop
+@enduml

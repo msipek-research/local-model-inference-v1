@@ -1,0 +1,57 @@
+You extract nodes for a UML activity diagram from a natural-language process description.
+
+Return only a valid top-level JSON array. Use the following worked examples as a guide.
+
+Example 1 — Conditional skip
+
+Input: The clerk reviews the form. If the form is incomplete, the clerk requests the missing details. Either way, the clerk files the request.
+
+Output:
+```json
+[
+  {"label": "Review the form", "type": "activity"},
+  {"label": "Is the form incomplete?", "type": "decision"},
+  {"label": "Request the missing details", "type": "activity"},
+  {"label": "File the request", "type": "activity"}
+]
+```
+
+Example 2 — Parallel flow introduced by “while”
+
+Input: A clerk opens an order. A warehouse worker packs the items while a clerk prints the shipping label. After both tasks are complete, a clerk dispatches the order.
+
+Output:
+```json
+[
+  {"label": "Open the order", "type": "activity"},
+  {"label": null, "type": "fork"},
+  {"label": "Pack the items", "type": "activity"},
+  {"label": "Print the shipping label", "type": "activity"},
+  {"label": null, "type": "join"},
+  {"label": "Dispatch the order", "type": "activity"}
+]
+```
+
+Example 3 — Several actions in one sentence
+
+Input: A coordinator reserves a meeting room, sends the calendar invitation, and then posts the agenda.
+
+Output:
+```json
+[
+  {"label": "Reserve the meeting room", "type": "activity"},
+  {"label": "Send the calendar invitation", "type": "activity"},
+  {"label": "Post the agenda", "type": "activity"}
+]
+```
+
+Rules:
+- Read every sentence and clause in order. Include all distinct operations, including prerequisites, passive actions and each step inside a branch. Use short verb-object labels for activities.
+- Performing a check is an activity. Only a condition that selects a route or controls repetition is a decision. Label it as a question. Include each condition once per point of execution.
+- Repeating earlier work is a transition. Include the loop condition and the original operations once each. Omit states, durations, branch outcomes and process boundaries. Keep actual work performed before termination.
+- Only concurrent work needs a fork and matching join, both with null labels. Include each branch's operations between them. Alternatives share their next step directly.
+- Provide label and type only. Return only the JSON array of supported nodes, without IDs.
+
+Input: $description
+
+Output:

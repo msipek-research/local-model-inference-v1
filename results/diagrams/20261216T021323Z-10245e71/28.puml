@@ -1,0 +1,22 @@
+@startuml
+' Partial diagram
+  start
+  :Edit Report;
+  if (Is expense > 1000?) then (expense > 1000)
+    :Review the report;
+  else (expense ≤ 1000)
+    if (Is expense ≤ 1000?) then (translation needed)
+      :Translate receipts;
+    else (translation not needed)
+      :Confirm receipts;
+    endif
+  endif
+  :Evaluate review decision;
+  :Evaluate review decision;
+  :Translate receipts;
+  :Confirm receipts;
+  :Evaluate receipts decision;
+  :Process the expense;
+  note right: Other extracted nodes: n10: join, n12: Is report rejected?, n13: Edit the report, n15: Is report rejected?, n16: Edit the report, n20: Is receipts accepted?, n23: Edit the report\nOther extracted transitions: n12 -> n13, n13 -> n2, n15 -> n16, n16 -> n2, n20 -> n23, n23 -> n2
+  stop
+@enduml

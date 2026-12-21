@@ -1,0 +1,23 @@
+@startuml
+' Partial diagram
+  start
+  :Receive the invoice;
+  :Sort per client;
+  :Sort per vendor;
+  :Attach the invoice entry form to the invoice;
+  :Enter required information onto the form;
+  :Check invoice completeness;
+  :Invoice not complete → End;
+  :Enter SLA info;
+  :Enter completion date and check priority;
+  :Place red stamp if priority high;
+  :Priority low → Continue;
+  :Check invoice compliance;
+  :Compliance not complete → Continue;
+  :Send non-compliance invoice to experienced staff;
+  :Call client (normal case);
+  :Call client and request info;
+  :Batch and allocate to DEO;
+  note right: Other extracted transitions: n18 -> n10
+  stop
+@enduml

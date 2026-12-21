@@ -1,0 +1,15 @@
+@startuml
+' Partial diagram
+  start
+  :Feel hungry;
+  :Go shopping;
+  if (Choose salad?) then (yes)
+    :Pay for products;
+    if (Have enough to eat?) then (yes)
+      :Pay for products;
+    else (no)
+    endif
+  else (no)
+  endif
+  stop
+@enduml

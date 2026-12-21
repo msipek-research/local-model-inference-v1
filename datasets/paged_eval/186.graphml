@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-1D57D16B-4CDD-49FD-9D65-A08BE81A7906">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Confirmation the order</data>
+</node>
+<node id="sid-5DFFE133-F378-46C2-9FA5-5DC31CBA7690">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Select shipping option</data>
+</node>
+<node id="sid-722C7D4B-FF1A-4FD3-BBCF-7FFBC2991401">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Receiving email by confirmation</data>
+</node>
+<node id="sid-95F0EB4E-2838-4812-A40E-FD6EA6D2CBA6">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-96319BB7-15B2-4B6D-B3BE-D206E015A54F">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Choose payment method option</data>
+</node>
+<node id="sid-A74A9A0A-F6D6-442B-B093-51E18B1FC407">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-AE9E042E-65D0-4399-8EDB-D55D6623E176">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Verify details (login details)</data>
+</node>
+<node id="sid-AF5588D0-EEA3-4CF3-89C9-3C7F42F5B634">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Enter the details for chosen payment method</data>
+</node>
+<node id="sid-B6B1740C-FBF8-40FB-8F03-E4CF0B6E341D">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-C74FFB2D-9B10-4E6A-BAD1-073A6B1A68E8">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Review the order</data>
+</node>
+<node id="sid-C8AD6A69-D10D-4009-918B-10D3F894A349">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-ED9AFE65-43F8-4248-9638-B6F6C661F3B4">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Click "Confirm"</data>
+</node>
+<edge source="sid-1D57D16B-4CDD-49FD-9D65-A08BE81A7906" target="sid-722C7D4B-FF1A-4FD3-BBCF-7FFBC2991401"/>
+<edge source="sid-5DFFE133-F378-46C2-9FA5-5DC31CBA7690" target="sid-96319BB7-15B2-4B6D-B3BE-D206E015A54F"/>
+<edge source="sid-722C7D4B-FF1A-4FD3-BBCF-7FFBC2991401" target="sid-A74A9A0A-F6D6-442B-B093-51E18B1FC407"/>
+<edge source="sid-95F0EB4E-2838-4812-A40E-FD6EA6D2CBA6" target="sid-AF5588D0-EEA3-4CF3-89C9-3C7F42F5B634"/>
+<edge source="sid-96319BB7-15B2-4B6D-B3BE-D206E015A54F" target="sid-C8AD6A69-D10D-4009-918B-10D3F894A349"/>
+<edge source="sid-AE9E042E-65D0-4399-8EDB-D55D6623E176" target="sid-5DFFE133-F378-46C2-9FA5-5DC31CBA7690"/>
+<edge source="sid-AF5588D0-EEA3-4CF3-89C9-3C7F42F5B634" target="sid-ED9AFE65-43F8-4248-9638-B6F6C661F3B4"/>
+<edge source="sid-B6B1740C-FBF8-40FB-8F03-E4CF0B6E341D" target="sid-AE9E042E-65D0-4399-8EDB-D55D6623E176"/>
+<edge source="sid-C74FFB2D-9B10-4E6A-BAD1-073A6B1A68E8" target="sid-1D57D16B-4CDD-49FD-9D65-A08BE81A7906"/>
+<edge source="sid-C8AD6A69-D10D-4009-918B-10D3F894A349" target="sid-95F0EB4E-2838-4812-A40E-FD6EA6D2CBA6">
+  <data key="d3">select Amazon gift card | select cridt card payment method</data>
+</edge>
+<edge source="sid-ED9AFE65-43F8-4248-9638-B6F6C661F3B4" target="sid-C74FFB2D-9B10-4E6A-BAD1-073A6B1A68E8"/>
+</graph></graphml>

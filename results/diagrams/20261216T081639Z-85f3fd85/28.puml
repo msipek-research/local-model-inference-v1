@@ -1,0 +1,29 @@
+@startuml
+' Partial diagram
+  start
+  :Select 'Edit Report';
+  if (Check if expense > 1000 (is expense greater than 1000?)) then (greater_than_1000)
+    :Review the report;
+  else (less_equal_or_less_than_1000)
+    :If expense <= 1000, check translation need;
+    if (Check if translation needed) then (translation_needed)
+      :Translate the receipts;
+    else (no_translation_needed)
+    endif
+    :Confirm the receipts;
+  endif
+  :If report rejected, edit the report;
+  fork
+  fork again
+    :Translate receipts (again) - duplicate?;
+  end fork
+  :Confirm receipts (again) - duplicate?;
+  if (Evaluate receipts decision (receipts outcome)) then (accepted)
+    :If receipts accepted, process expense;
+  else (rejected)
+    :If receipts rejected, edit report;
+  endif
+  :Process the expense;
+  note right: Other extracted nodes: n10: Evaluate review decision (review result), n13: Check if translation needed again
+  stop
+@enduml

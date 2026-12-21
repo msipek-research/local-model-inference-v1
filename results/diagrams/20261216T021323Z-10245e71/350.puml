@@ -1,0 +1,20 @@
+@startuml
+' Partial diagram
+  start
+  :Note the vendor number;
+  if (Sort Invoice by vendor?) then (Sort Invoice by vendor)
+    :Proceed with the process;
+    :Proceed with the process;
+    :Enter invoice data;
+  else (Skip (no sorting by vendor))
+  endif
+  :Tick 'invoice entered';
+  :Proceed with the process;
+  fork
+    :Place invoice batch in Urgent Outbox;
+  fork again
+    :Collect every hour;
+  end fork
+  note right: Other extracted nodes: n4: Sort invoice by invoice amount?\nOther extracted transitions: n4 -> n5
+  stop
+@enduml

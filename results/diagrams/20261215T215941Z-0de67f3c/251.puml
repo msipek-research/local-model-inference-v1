@@ -1,0 +1,9 @@
+@startuml
+' Partial diagram
+  start
+  :Receive the invoice;
+  :Check for mismatches;
+  :Re-send invoice;
+  note right: Other extracted nodes: n3: Re-send invoice?
+  stop
+@enduml

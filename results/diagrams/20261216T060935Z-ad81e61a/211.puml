@@ -1,0 +1,10 @@
+@startuml
+  start
+  :Assess potential for seizure, hemorrhage, or acute respiratory distress;
+  if (Complete assessment) then (severe condition?)
+    :Administer midazolam 10 mg;
+  else (none)
+  endif
+  :Process complete;
+  stop
+@enduml

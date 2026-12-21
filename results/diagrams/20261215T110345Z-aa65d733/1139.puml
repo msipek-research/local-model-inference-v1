@@ -1,0 +1,26 @@
+@startuml
+start
+:Request information about the organization;
+:Schedule an appointment;
+if (Customer is in "Intake" stage) then
+  :Proceed with "Control and measurement";
+else if (Customer is "Potential client") then
+  :End process;
+else
+  :Go to "Control and measurement";
+end if
+:Revisit after two weeks;
+if (Target reached) then
+  :End process;
+else
+  :Check if customer is dissatisfied or any other reason;
+  if (Dissatisfied or other reason) then
+    :End process;
+  else
+    :Continue from "Control and measurement";
+  endif
+end if
+:Control and measurement;
+:Revisit after two weeks;
+stop
+@enduml

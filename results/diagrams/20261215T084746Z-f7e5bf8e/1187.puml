@@ -1,0 +1,16 @@
+@startuml
+start
+:Customer makes an enquiry;
+if (Is the article in stock?) then (yes)
+  :Reserve the article;
+  :Calculate the price;
+else (no)
+  :Abort the enquiry;
+  :End the process;
+endif
+:Send the offer;
+if (Customer accepts the offer?) then (yes)
+  :Dispatch the article;
+endif
+:End the process;
+@enduml

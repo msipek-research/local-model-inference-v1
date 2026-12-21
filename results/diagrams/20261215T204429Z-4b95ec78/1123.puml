@@ -1,0 +1,9 @@
+@startuml
+' Partial diagram
+  start
+  :Place an Order;
+  :Check the Customer;
+  :Reject;
+  note right: Other extracted nodes: n3: Is the task 'Check Customer's Availabilities'?, n4: Verify the End Customer?, n5: Is the task 'Check Credit'?, n6: Check the Credit, n7: Enroll Customer, n8: Is the next step 'Reject'?, n10: Process ends\nOther extracted transitions: n3 -> n4, n4 -> n7, n5 -> n6, n6 -> n7, n7 -> n8, n8 -> n9, n8 -> n10, n10 -> end
+  stop
+@enduml

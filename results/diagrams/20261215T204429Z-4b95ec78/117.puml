@@ -1,0 +1,22 @@
+@startuml
+' Partial diagram
+  start
+  :Start with the Loan Application;
+  :Proceed to Receive Loan Application;
+  if (Construct Error Response) then (Error Message)
+    :Error Message;
+  else (Retrieve Customer Information)
+    if (Construct Error Response) then (Error Message)
+      :Error Message;
+    else (Calculate threshold amount)
+      :Calculate threshold amount;
+      if (Construct Approve Response) then (Construct Approve Response)
+        :Approved Message;
+      else (Construct Reject Response)
+        :Reject Message;
+      endif
+    endif
+  endif
+  note right: Other extracted nodes: n3: Check the Banking Privilege Status, n6: Retrieve Customer Information, n10: Check Creditworthiness, n13: Construct Reject Response\nOther extracted transitions: n3 -> n6, n6 -> n9, n13 -> n12
+  stop
+@enduml

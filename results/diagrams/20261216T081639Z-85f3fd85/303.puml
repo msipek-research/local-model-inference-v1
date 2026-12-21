@@ -1,0 +1,14 @@
+@startuml
+' Partial diagram
+  start
+  :If Uncompleted, return to client via postal mail;
+  :If Completed, continue process;
+  :Once invoices are returned to the client, receive the completed ones;
+  :Mark the relevant box on the invoice entry form;
+  if (Check if the process has been completed) then (Yes)
+  else (Is the process completed?)
+  endif
+  :End the process;
+  note right: Other extracted nodes: n2: Is the process started?, n3: Check if it has started?, n4: Verify the completeness of the invoices, n5: fork, n7: join, n14: join\nOther extracted transitions: n3 -> n4, n4 -> n5, n5 -> n6, n5 -> n7
+  stop
+@enduml

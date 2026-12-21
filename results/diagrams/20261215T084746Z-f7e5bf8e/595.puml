@@ -1,0 +1,21 @@
+@startuml
+start
+if (Materials are unavailable?) then (yes)
+  :Order materials from supplier;
+else (no)
+  if (Available goods for production?) then (yes)
+    :Place manufacturing order;
+  else (no)
+    stop
+  endif
+endif
+:Receive materials from supplier;
+fork
+  :Issue goods;
+  :Produce motorcycles;
+  :Update stock;
+  :Dispatch motorcycles;
+join
+:Update sales information;
+stop
+@enduml

@@ -1,0 +1,19 @@
+@startuml
+start
+:Register your participation for the event;
+if (Is there no fee?) then (yes)
+  :Proceed to register a post-seminar request;
+  :Process ends;
+else (no)
+  :Create a purchase request;
+  :Check if purchase request is approved;
+  if (Purchase request is approved?) then (yes)
+    :Receive an approved notification;
+    :Register a post-seminar request;
+  else (no)
+    :Receive a rejection notification;
+    :Process ends;
+  endif
+endif
+stop
+@enduml

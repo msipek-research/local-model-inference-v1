@@ -1,0 +1,12 @@
+@startuml
+  start
+  :Acquire a new customer;
+  :Take contract to Ms. Hannover;
+  if (contract_okay) then (contract_okay)
+    :Organize a suitable team;
+  elseif (missing_details) then (missing_details)
+    :Contact customer for missing details;
+  else (no_decision)
+  endif
+  stop
+@enduml

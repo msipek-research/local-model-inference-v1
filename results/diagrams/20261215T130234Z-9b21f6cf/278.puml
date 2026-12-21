@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  :Application Architecture;
+  :Student records and mailing lists;
+  :Accounting (MYOB);
+  :Program planning, pricing, booking (Excel);
+  :Annual Planning (MS Project);
+  :Materials Lists (MS Word);
+  :Email (Outlook);
+  :Manage records (MS Access);
+  stop
+@enduml

@@ -1,0 +1,21 @@
+@startuml
+start
+:Low Inventory;
+:Create P.R.;
+:Create P.R.;
+:Submit P.O.;
+:Ship Material;
+if (Is shipment okay?) then (yes)
+  :Send Payment;
+else (no)
+  :Communicate shipment problems;
+endif
+:Check shipment status again;
+if (Is shipment okay? then) (yes)
+  :Send Payment;
+else (no)
+  :Communicate shipment problems;
+endif
+:Send Payment;
+stop
+@enduml

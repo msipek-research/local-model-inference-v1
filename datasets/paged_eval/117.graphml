@@ -1,0 +1,115 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-2CC407E3-5B23-45D3-AC40-7EFB7D9C143A">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-32655E24-C581-482B-9107-A54644771A8E">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Initialize Loan Form</data>
+</node>
+<node id="sid-3FC3D67A-1E5E-4B8D-9D90-0496DE684A63">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-5D169191-6637-407C-BE1E-2AEAF947AF6C">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-77932ED6-E093-4294-9640-90454099081F">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-908F3014-C070-483D-940F-393899512909">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-913E54B8-4391-4179-8389-7E0E3A77DAAF">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Receive Loan Application</data>
+</node>
+<node id="sid-9D7565F2-00C8-4D0C-BA6F-89A2429CD987">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-B999687C-B7FF-4888-A5BB-4DBD14446B4B">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-BB7D6E77-C15C-4597-AB99-22F282754FEC">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-CFB7A57B-A6F5-41A1-95C3-546565ED2905">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Check Banking Privilege Status</data>
+</node>
+<node id="sid-E50A39F7-D950-4757-88D8-5C01A9B6614C">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Check fulfilment of loan conditions</data>
+</node>
+<node id="sid-E6129252-68F8-4038-BC8F-59E0EEA5AA64">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Designate Status</data>
+</node>
+<node id="sid-EA3E76A0-EEC4-449D-93D8-2BF8917CB1D7">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-F1ED7C7F-9946-4C10-A85E-FFDAD3AC3436">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Designate Status</data>
+</node>
+<node id="sid-F89E9C35-5A0D-445D-B96E-2EE12C614027">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Initialize Loan Form</data>
+</node>
+<edge source="sid-2CC407E3-5B23-45D3-AC40-7EFB7D9C143A" target="sid-E6129252-68F8-4038-BC8F-59E0EEA5AA64">
+  <data key="d3">Check Creditworthiness</data>
+</edge>
+<edge source="sid-2CC407E3-5B23-45D3-AC40-7EFB7D9C143A" target="sid-F1ED7C7F-9946-4C10-A85E-FFDAD3AC3436">
+  <data key="d3">Check Creditworthiness</data>
+</edge>
+<edge source="sid-32655E24-C581-482B-9107-A54644771A8E" target="sid-EA3E76A0-EEC4-449D-93D8-2BF8917CB1D7"/>
+<edge source="sid-3FC3D67A-1E5E-4B8D-9D90-0496DE684A63" target="sid-913E54B8-4391-4179-8389-7E0E3A77DAAF"/>
+<edge source="sid-77932ED6-E093-4294-9640-90454099081F" target="sid-5D169191-6637-407C-BE1E-2AEAF947AF6C">
+  <data key="d3">Construct Error Response</data>
+</edge>
+<edge source="sid-77932ED6-E093-4294-9640-90454099081F" target="sid-E50A39F7-D950-4757-88D8-5C01A9B6614C">
+  <data key="d3">Retrieve Customer Information</data>
+</edge>
+<edge source="sid-908F3014-C070-483D-940F-393899512909" target="sid-9D7565F2-00C8-4D0C-BA6F-89A2429CD987">
+  <data key="d3">Construct Approve Response</data>
+</edge>
+<edge source="sid-908F3014-C070-483D-940F-393899512909" target="sid-BB7D6E77-C15C-4597-AB99-22F282754FEC">
+  <data key="d3">Construct Reject Response</data>
+</edge>
+<edge source="sid-913E54B8-4391-4179-8389-7E0E3A77DAAF" target="sid-CFB7A57B-A6F5-41A1-95C3-546565ED2905"/>
+<edge source="sid-B999687C-B7FF-4888-A5BB-4DBD14446B4B" target="sid-2CC407E3-5B23-45D3-AC40-7EFB7D9C143A">
+  <data key="d3">Calculate threshold amount</data>
+</edge>
+<edge source="sid-B999687C-B7FF-4888-A5BB-4DBD14446B4B" target="sid-5D169191-6637-407C-BE1E-2AEAF947AF6C">
+  <data key="d3">Construct Error Response</data>
+</edge>
+<edge source="sid-CFB7A57B-A6F5-41A1-95C3-546565ED2905" target="sid-77932ED6-E093-4294-9640-90454099081F"/>
+<edge source="sid-E50A39F7-D950-4757-88D8-5C01A9B6614C" target="sid-B999687C-B7FF-4888-A5BB-4DBD14446B4B"/>
+<edge source="sid-E6129252-68F8-4038-BC8F-59E0EEA5AA64" target="sid-F89E9C35-5A0D-445D-B96E-2EE12C614027"/>
+<edge source="sid-EA3E76A0-EEC4-449D-93D8-2BF8917CB1D7" target="sid-9D7565F2-00C8-4D0C-BA6F-89A2429CD987">
+  <data key="d3">Construct Approve Response</data>
+</edge>
+<edge source="sid-EA3E76A0-EEC4-449D-93D8-2BF8917CB1D7" target="sid-BB7D6E77-C15C-4597-AB99-22F282754FEC">
+  <data key="d3">Construct Reject Response</data>
+</edge>
+<edge source="sid-F1ED7C7F-9946-4C10-A85E-FFDAD3AC3436" target="sid-32655E24-C581-482B-9107-A54644771A8E"/>
+<edge source="sid-F89E9C35-5A0D-445D-B96E-2EE12C614027" target="sid-908F3014-C070-483D-940F-393899512909"/>
+</graph></graphml>

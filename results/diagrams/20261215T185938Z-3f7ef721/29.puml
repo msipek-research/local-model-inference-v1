@@ -1,0 +1,13 @@
+@startuml
+  start
+  :Gather part information (make, model, year);
+  if (Is part information obtained?) then (Information obtained)
+    :Retrieve part from local inventory;
+    :End process;
+  else (Information not obtained)
+    :Record customer details;
+    :Order part from Disuki;
+    :End process;
+  endif
+  stop
+@enduml

@@ -1,0 +1,19 @@
+@startuml
+' Partial diagram
+  start
+  :Write a letter;
+  :Obtain the letter;
+  if (member status) then (member status)
+    :Obtain a second letter;
+    :Obtain a second letter;
+    :Pay the fee;
+    :Receive a card;
+    :Process ends;
+  elseif (not member) then (not member)
+    :Process ends (no member);
+  else (member status)
+    :Process ends (no member);
+  endif
+  note right: Other extracted nodes: n6: Is the applicant a member?\nOther extracted transitions: n6 -> n7
+  stop
+@enduml

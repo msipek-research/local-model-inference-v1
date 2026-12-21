@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  :Record the registration information;
+  :Issue the bill for tuition and fees;
+  while (Verify the payment of fees) is (fees_not_paid)
+  endwhile (fees_paid)
+  :Record the student as registered;
+  note right: Other extracted nodes: n2: Check for prerequisites, n3: Verify if the student is in good standing\nOther extracted transitions: n2 -> n2, n3 -> n2
+  stop
+@enduml

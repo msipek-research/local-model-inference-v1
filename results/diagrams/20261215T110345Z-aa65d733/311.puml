@@ -1,0 +1,5 @@
+@startuml
+startswitch
+:Cancel the activity;
+stop
+@enduml

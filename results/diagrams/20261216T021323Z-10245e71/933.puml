@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  :Receive the order;
+  :Check the order;
+  :Check the customer;
+  if (Is the order okay?) then (Is the order okay?)
+    :Send a refusal;
+  else (Order not okay)
+  endif
+  :End the process;
+  stop
+@enduml

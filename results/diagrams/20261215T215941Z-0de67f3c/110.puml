@@ -1,0 +1,9 @@
+@startuml
+' Partial diagram
+  start
+  :Schedule a meeting;
+  while (Is the process complete?) is (not complete)
+    :Schedule additional meetings;
+  endwhile (complete)
+  stop
+@enduml

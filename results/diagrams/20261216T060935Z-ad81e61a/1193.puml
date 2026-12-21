@@ -1,0 +1,7 @@
+@startuml
+' Partial diagram
+  start
+  :Place the order;
+  :Inform the customer they are not eligible to order;
+  stop
+@enduml

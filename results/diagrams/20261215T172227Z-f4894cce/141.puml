@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  :Create Sales order;
+  fork
+    :Perform Outbound Delivery;
+  fork again
+  end fork
+  :Picking and Post goods issue;
+  :Generate Billing;
+  :Process Payment;
+  stop
+@enduml

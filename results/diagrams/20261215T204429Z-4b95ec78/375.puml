@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  :Perform Once a Week task;
+  :Run Automated Payment Process;
+  repeat
+    :Generate Payment Reports;
+  repeat while (Check SAP System status) is (SAP_OK) not (SAP_NOK)
+  :Pay Invoices;
+  stop
+@enduml

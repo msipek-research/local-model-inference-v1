@@ -1,0 +1,13 @@
+@startuml
+  start
+  :Receive Ministerial enquiry;
+  :Assign enquiry to a minister;
+  repeat
+    :Investigate the enquiry;
+    :Prepare ministerial response;
+    :Review ministerial response;
+    backward:Continue process (approved);
+  repeat while (Is response approved?) is (response_approved) not (response_not_approved)
+  :Address Ministerial correspondence (end);
+  stop
+@enduml

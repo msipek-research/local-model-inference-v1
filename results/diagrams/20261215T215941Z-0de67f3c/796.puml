@@ -1,0 +1,15 @@
+@startuml
+' Partial diagram
+  start
+  :Sell cars;
+  if (Do you get a bonus?) then (get a bonus)
+    :Continue (bonus branch);
+  else (no bonus)
+  endif
+  if (Do you get a paycheck?) then (get a paycheck)
+    :Continue (paycheck branch);
+  else (no paycheck)
+  endif
+  :Pay the bill;
+  stop
+@enduml

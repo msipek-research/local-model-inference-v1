@@ -1,0 +1,10 @@
+@startuml
+  start
+  :Like the Company;
+  if (Has the user already liked the company?) then (not_liked)
+    :Save the like action;
+  else (already_liked)
+  endif
+  :Redirect;
+  stop
+@enduml

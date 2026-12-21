@@ -1,0 +1,20 @@
+@startuml
+' Partial diagram
+  start
+  :Create the offer;
+  :Prepare a message;
+  if (Confirm the address is okay) then (confirmed ok -> n6 -> n7 -> n8)
+    :Send the offer;
+    :Conclude the process;
+  else (not ok -> n11 -> n12 -> n13 -> n14 -> n15 -> n17 -> n18 -> n19 -> n20 -> n21 -> n22)
+    :Request a valid address;
+    :Send the offer;
+    repeat
+      :Await an answer;
+    repeat while (Receive an answer) is (no answer -> n16 -> n18 -> n19 -> n20 -> n21 -> n22) not (receive answer -> n20 -> n21 -> n22)
+    :Send the offer;
+    :Process ends with unknown outcomes;
+  endif
+  note right: Other extracted nodes: n13: Confirm the address is okay (again)
+  stop
+@enduml

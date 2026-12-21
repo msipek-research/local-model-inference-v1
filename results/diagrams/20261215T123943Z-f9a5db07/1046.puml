@@ -1,0 +1,6 @@
+@startuml
+start
+:Manual activity;
+:Download the file;
+stop
+@enduml

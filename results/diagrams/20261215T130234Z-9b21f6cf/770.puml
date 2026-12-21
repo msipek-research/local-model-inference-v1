@@ -1,0 +1,20 @@
+@startuml
+' Partial diagram
+  start
+  :Enter the kitchen;
+  fork
+    if (Is pesto available?) then (pesto_available)
+      :Retrieve pesto from cupboard;
+    else (pesto_not_available)
+      :Take tomato sauce from roommate;
+    endif
+  fork again
+  end fork
+  :Cook spaghetti;
+  if (Is tomato sauce stolen?) then (tomato_stolen)
+    :Cook tomato sauce;
+  else (tomato_not_stolen)
+  endif
+  :Combine components and prepare meal;
+  stop
+@enduml

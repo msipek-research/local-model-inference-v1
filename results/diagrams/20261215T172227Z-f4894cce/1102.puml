@@ -1,0 +1,11 @@
+@startuml
+  start
+  repeat
+    :Set the case to 'In progress';
+  repeat while (Is the case in progress?) is (case not in progress) not (case in progress)
+  :Investigate the case;
+  :Communicate with the customer;
+  :Set the case to 'Solved';
+  :Conclude the process;
+  stop
+@enduml

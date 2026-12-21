@@ -1,0 +1,7 @@
+@startuml
+  start
+  :Departing flight available;
+  :Select the return flight;
+  :Complete the flight selection;
+  stop
+@enduml

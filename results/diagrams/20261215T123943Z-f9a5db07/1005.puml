@@ -1,0 +1,8 @@
+@startuml
+start
+:MyStart;
+:MyTask1;
+:MyTimer;
+:Continue with the process;
+stop
+@enduml

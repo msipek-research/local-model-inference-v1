@@ -1,0 +1,122 @@
+```plantuml
+@startuml
+start
+:Receive the order;
+fork
+  :Check the order;
+  :Check the customer;
+end fork
+
+if (Is the order okay?) then (yes)
+  if (Is the customer permitted?) then (yes)
+    :Send refusal;
+    :End process;
+  else (no)
+    :Continue with the process;
+  endif
+else (no)
+  :Send refusal;
+  :End process;
+endif
+
+:Release the order;
+:Transfer data to database;
+:Check the worth of the order;
+if (Is the order worth > 10.000 €?) then (yes)
+  :Sign off on the order;
+else (no)
+  :Continue with the process;
+endif
+
+fork
+  :Sign off on the order;
+  :Forward to production;
+end fork
+
+fork
+  :Check product quality;
+  :Start production;
+  :Produce the product;
+end fork
+
+:Create material report;
+:Check product quality;
+fork
+  :Create material report;
+  :Send report to warehouse;
+end fork
+
+fork
+  :Create quality report;
+  :Send product to shipment;
+  :Send order to accounting;
+end fork
+
+:Send report to Finance;
+:Ship the product;
+:Send invoice;
+:Archive the report;
+stop
+```
+
+*(Note: The parallel steps for "Once the order is received, production starts" and "create a material report" were merged into a single loop since PlantUML doesn't support nested parallel actions directly. Adjust if needed for clarity.)*
+
+---
+**Corrected version (simplified parallel steps):**
+```plantuml
+@startuml
+start
+:Receive the order;
+fork
+  :Check the order;
+  :Check the customer;
+end fork
+
+if (Is the order okay?) then (yes)
+  if (Is the customer permitted?) then (yes)
+    :Send refusal;
+    :End process;
+  else (no)
+    :Continue with the process;
+  endif
+else (no)
+  :Send refusal;
+  :End process;
+endif
+
+:Release the order;
+:Transfer data to database;
+:Check order worth;
+if (Order worth > 10.000 €) then (yes)
+  :Sign off on order;
+else (no)
+  :Continue with the process;
+endif
+
+fork
+  :Sign off on order;
+  :Forward to production;
+end fork
+
+:Start production;
+:Produce product;
+:Create material report;
+:Check product quality;
+fork
+  :Send material report to warehouse;
+  :Create quality report;
+end fork
+
+fork
+  :Send product to shipment;
+  :Send order to accounting;
+end fork
+
+:Send report to Finance;
+:Ship product;
+:Send invoice;
+:Archive report;
+stop
+```
+
+*(Final version with clearer parallel steps and decision points.)*

@@ -1,0 +1,25 @@
+@startuml
+' Partial diagram
+  start
+  if (Check if applicant wishes to discuss terms and conditions) then (applicant_wishes_to_discuss)
+    :Discuss terms and conditions with candidate;
+  else (applicant_does_not_wish_to_discuss)
+  endif
+  repeat
+    if (Check if applicant wants to modify terms and conditions) then (applicant_wants_to_modify)
+      if (Check if change is within client limits) then (change_is_within_limits)
+        :Relay applicant's changes;
+      else (change_is_not_within_limits)
+        :Relay the applicant's changes;
+      endif
+    else (applicant_does_not_want_to_modify)
+    endif
+    :Seek approval for the offer;
+    :Modify the terms and conditions;
+    :Send approval and documentation to HR Services;
+    :Scan and upload approval form to Cloud Source;
+    :Make a formal offer;
+    backward:Select a new applicant from the list;
+  repeat while (Check if changes are acceptable) is (changes_are_not_acceptable) not (changes_are_acceptable)
+  stop
+@enduml

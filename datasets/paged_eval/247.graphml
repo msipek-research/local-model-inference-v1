@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-0A1017BC-246F-41A9-BC72-D696A2E237D6">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">work on storyboard (customer, webdesignerteam; full day)</data>
+</node>
+<node id="sid-12D1B01D-DC09-4EF7-8CDC-C938C7F9E842">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">review (1 day)</data>
+</node>
+<node id="sid-16DAFEC1-1574-4EC6-8E5C-CA3144B6C512">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">site development (webdesignerteam; 2 days)</data>
+</node>
+<node id="sid-1D5E2692-F4BE-46F6-A65F-5F78B85057CF">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-638422AD-3434-4ED5-BFFE-857E0CC8ADBB">
+  <data key="d0">fork</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-6CB8592A-3346-4D42-8B63-7CFF410C562F">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">site design (webdesignerteam; 10 days)</data>
+</node>
+<node id="sid-86E3E5CC-59DE-427C-85D9-698B95CEE9FC">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">approval (1/2 day)</data>
+</node>
+<node id="sid-99CD73FF-BA4D-4E65-B57E-D136819670C2">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">build site (3 days)</data>
+</node>
+<node id="sid-CA949BC5-5B12-491A-8D32-AE62F3BA5AE7">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">prepare content</data>
+</node>
+<node id="sid-D3E1773E-C3BB-44D0-955E-85549650E29E">
+  <data key="d0">join</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-DDB31E5B-FF10-4235-B9F3-C1FC0A2BEB2E">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-F62AEBEB-8BFA-4275-873F-D6CF1C339E47">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-F9F17F9B-B209-4F84-98B5-410ED9A5DCDF">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-FE0BF38F-CC4D-4902-8CEF-B10279C4F391">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<edge source="sid-0A1017BC-246F-41A9-BC72-D696A2E237D6" target="sid-638422AD-3434-4ED5-BFFE-857E0CC8ADBB"/>
+<edge source="sid-12D1B01D-DC09-4EF7-8CDC-C938C7F9E842" target="sid-86E3E5CC-59DE-427C-85D9-698B95CEE9FC"/>
+<edge source="sid-16DAFEC1-1574-4EC6-8E5C-CA3144B6C512" target="sid-D3E1773E-C3BB-44D0-955E-85549650E29E"/>
+<edge source="sid-1D5E2692-F4BE-46F6-A65F-5F78B85057CF" target="sid-0A1017BC-246F-41A9-BC72-D696A2E237D6">
+  <data key="d3">successful</data>
+</edge>
+<edge source="sid-1D5E2692-F4BE-46F6-A65F-5F78B85057CF" target="sid-FE0BF38F-CC4D-4902-8CEF-B10279C4F391">
+  <data key="d3">not successful</data>
+</edge>
+<edge source="sid-638422AD-3434-4ED5-BFFE-857E0CC8ADBB" target="sid-6CB8592A-3346-4D42-8B63-7CFF410C562F"/>
+<edge source="sid-638422AD-3434-4ED5-BFFE-857E0CC8ADBB" target="sid-CA949BC5-5B12-491A-8D32-AE62F3BA5AE7"/>
+<edge source="sid-6CB8592A-3346-4D42-8B63-7CFF410C562F" target="sid-16DAFEC1-1574-4EC6-8E5C-CA3144B6C512"/>
+<edge source="sid-86E3E5CC-59DE-427C-85D9-698B95CEE9FC" target="sid-F9F17F9B-B209-4F84-98B5-410ED9A5DCDF"/>
+<edge source="sid-99CD73FF-BA4D-4E65-B57E-D136819670C2" target="sid-12D1B01D-DC09-4EF7-8CDC-C938C7F9E842"/>
+<edge source="sid-CA949BC5-5B12-491A-8D32-AE62F3BA5AE7" target="sid-D3E1773E-C3BB-44D0-955E-85549650E29E"/>
+<edge source="sid-D3E1773E-C3BB-44D0-955E-85549650E29E" target="sid-99CD73FF-BA4D-4E65-B57E-D136819670C2"/>
+<edge source="sid-DDB31E5B-FF10-4235-B9F3-C1FC0A2BEB2E" target="sid-1D5E2692-F4BE-46F6-A65F-5F78B85057CF"/>
+<edge source="sid-F9F17F9B-B209-4F84-98B5-410ED9A5DCDF" target="sid-99CD73FF-BA4D-4E65-B57E-D136819670C2">
+  <data key="d3">reject</data>
+</edge>
+<edge source="sid-F9F17F9B-B209-4F84-98B5-410ED9A5DCDF" target="sid-F62AEBEB-8BFA-4275-873F-D6CF1C339E47">
+  <data key="d3">complete</data>
+</edge>
+</graph></graphml>

@@ -1,0 +1,10 @@
+@startuml
+' Partial diagram
+  start
+  :Make travel approval request;
+  :Receive travel offer;
+  :Assess proposal;
+  :Request travel offer for changes;
+  note right: Other extracted transitions: n4 -> n3
+  stop
+@enduml

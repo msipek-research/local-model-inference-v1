@@ -1,0 +1,12 @@
+@startuml
+' Partial diagram
+  start
+  :Gather part info (make, model, year);
+  if (Check local inventory availability) then (part available locally)
+    :Retrieve part from inventory;
+  else (part not available locally)
+    :Record customer details (if unavailable locally);
+    :Order part from Disuki;
+  endif
+  stop
+@enduml

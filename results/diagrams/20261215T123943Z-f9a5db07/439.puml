@@ -1,0 +1,40 @@
+@startuml
+start
+:Join the team and agree on the domain;
+:Create a process model;
+:Check the process model;
+if ("NOT OK") then (yes)
+  :Assign negative points;
+  :Check the process model again;
+else (no)
+  :Continue with the process;
+endif
+
+if (Issues exist?) then (yes)
+  :Fix issues in the next session;
+  :Extend the process to levels 2 and 3;
+else (no)
+  :Continue with the process;
+endif
+
+if (Need to analyze field of study?) then (yes)
+  :Assign roles in the team;
+endif
+
+:Perform work according to assigned role;
+:Check progress and consult problems;
+if (Project accepted?) then (yes)
+  :Present the project;
+else (no)
+  :Continue working according to role;
+endif
+
+if (Project accepted again?) then (yes)
+  :Present the project;
+else (no)
+  :Continue working according to role;
+endif
+
+:Present the project;
+stop
+@enduml

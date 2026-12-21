@@ -1,0 +1,23 @@
+@startuml
+start
+:Select a filter;
+:Apply the filter;
+:Click on the Submit button;
+if (Option to submit = "false") then
+  :Apply another filter;
+else
+  :Continue with the process;
+endif
+if (There is another filter to apply) then
+  :Apply the next filter;
+else
+  :Continue with the process;
+endif
+if (Option to submit = "true") then
+  :Continue with the process;
+else
+  :Stop or handle differently;
+endif
+:End the process;
+stop
+@enduml

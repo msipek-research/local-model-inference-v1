@@ -1,0 +1,43 @@
+@startuml
+start
+:Informal meeting;
+:Check if meeting is successful?;
+if (Is meeting successful?) then (yes)
+  :Schedule another meeting;
+else (no)
+  stop
+endif
+
+:Web site design;
+:Preparation of contents and completion of initial draft;
+fork
+  :Marketing review;
+  :Prepare final version;
+end fork
+
+if (Any step not successful?) then (yes)
+  stop
+endif
+
+:Web site development;
+:Building phase;
+
+if (Building phase not successful?) then (yes)
+  stop
+endif
+
+:Review activity;
+:Approval check?;
+if (Site approved?) then (yes)
+  stop
+else (no)
+  :Building phase;
+  :Approval check?;
+  if (Site approved?) then (yes)
+    stop
+  else (no)
+    :Building phase;
+    stop
+  endif
+endif
+@enduml

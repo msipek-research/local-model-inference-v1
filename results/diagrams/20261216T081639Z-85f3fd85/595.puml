@@ -1,0 +1,15 @@
+@startuml
+' Partial diagram
+  start
+  :Continue the process (production order);
+  :Update the sales information;
+  :Proceed to order dispatch;
+  :Order materials from the supplier (if unavailable);
+  :Receive materials from the supplier;
+  :Issue the goods;
+  :Produce the motorcycles;
+  :Update the stock;
+  :Dispatch the motorcycles;
+  :End the process after goods issued and produced;
+  stop
+@enduml

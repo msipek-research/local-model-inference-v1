@@ -1,0 +1,16 @@
+@startuml
+  start
+  if (Check insured status) then (Claimant is not insured)
+    :Reject the claim;
+    :Notify the claimant;
+  else (Claimant is insured)
+    :Evaluate the claim;
+    :Send relevant forms (simple/complex);
+    if (Check forms for completeness) then (Details incomplete)
+      :Inform claimant to complete details;
+    else (All details provided)
+    endif
+    :Register the claim;
+  endif
+  stop
+@enduml

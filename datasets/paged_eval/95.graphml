@@ -1,0 +1,115 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-19F95576-4C01-49EB-BBB9-DDA466EBC434">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-3A125341-B2A2-438D-9FF7-FBAFF4707A55">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">sends approval and mandatory documentation to HR services</data>
+</node>
+<node id="sid-40C165C2-52C6-40D3-8D47-1F7B3ABB1268">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-483D8BA9-E106-4E79-A11B-ACC53093FB47">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-7473C71F-F93B-4FAB-9C60-690CDA306FDB">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">authorize appointment</data>
+</node>
+<node id="sid-7ACC82C6-AB69-4237-A919-9A5F9BF1EFA6">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">checks approval</data>
+</node>
+<node id="sid-873718AC-CED3-459C-844D-A436516FA15F">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">receive approval</data>
+</node>
+<node id="sid-B39F8511-5865-426D-9EB5-95275BF263C2">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-C60F5466-7CBB-4CDD-9312-ED17C6B41419">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Contacts TS for explanation on times</data>
+</node>
+<node id="sid-C79830FE-CE15-479E-B985-0411F970ED7C">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Scan and record form into GovSource system</data>
+</node>
+<node id="sid-E2189AA8-8BD4-47EA-853E-831D746F2703">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">complete business case</data>
+</node>
+<node id="sid-E3C79B3C-0B38-4E49-85E7-4BCD44D72767">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-E55392E8-1434-458D-BB51-B1A2AA90F807">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">attach business case</data>
+</node>
+<node id="sid-F021E685-26A0-47C1-BDDD-1B2CE3096E26">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">send appointment approval form</data>
+</node>
+<node id="sid-F2DB9DAE-4569-4F50-B8AE-43BFDACEA48C">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">authorize appointment</data>
+</node>
+<node id="sid-FC577391-B2D7-4AD0-86C9-16A0EA32867A">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-FD4CC666-79C6-468B-A574-ADE546394820">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-FF195CB0-4E24-4E2A-A062-ABAB8A4DF12F">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<edge source="sid-3A125341-B2A2-438D-9FF7-FBAFF4707A55" target="sid-19F95576-4C01-49EB-BBB9-DDA466EBC434"/>
+<edge source="sid-3A125341-B2A2-438D-9FF7-FBAFF4707A55" target="sid-C79830FE-CE15-479E-B985-0411F970ED7C"/>
+<edge source="sid-40C165C2-52C6-40D3-8D47-1F7B3ABB1268" target="sid-7473C71F-F93B-4FAB-9C60-690CDA306FDB">
+  <data key="d3">internal resource</data>
+</edge>
+<edge source="sid-40C165C2-52C6-40D3-8D47-1F7B3ABB1268" target="sid-F2DB9DAE-4569-4F50-B8AE-43BFDACEA48C">
+  <data key="d3">external resource</data>
+</edge>
+<edge source="sid-7473C71F-F93B-4FAB-9C60-690CDA306FDB" target="sid-E3C79B3C-0B38-4E49-85E7-4BCD44D72767"/>
+<edge source="sid-7ACC82C6-AB69-4237-A919-9A5F9BF1EFA6" target="sid-3A125341-B2A2-438D-9FF7-FBAFF4707A55"/>
+<edge source="sid-873718AC-CED3-459C-844D-A436516FA15F" target="sid-7ACC82C6-AB69-4237-A919-9A5F9BF1EFA6"/>
+<edge source="sid-B39F8511-5865-426D-9EB5-95275BF263C2" target="sid-FF195CB0-4E24-4E2A-A062-ABAB8A4DF12F"/>
+<edge source="sid-C60F5466-7CBB-4CDD-9312-ED17C6B41419" target="sid-40C165C2-52C6-40D3-8D47-1F7B3ABB1268"/>
+<edge source="sid-C79830FE-CE15-479E-B985-0411F970ED7C" target="sid-FC577391-B2D7-4AD0-86C9-16A0EA32867A"/>
+<edge source="sid-E2189AA8-8BD4-47EA-853E-831D746F2703" target="sid-E55392E8-1434-458D-BB51-B1A2AA90F807"/>
+<edge source="sid-E3C79B3C-0B38-4E49-85E7-4BCD44D72767" target="sid-483D8BA9-E106-4E79-A11B-ACC53093FB47"/>
+<edge source="sid-E55392E8-1434-458D-BB51-B1A2AA90F807" target="sid-B39F8511-5865-426D-9EB5-95275BF263C2"/>
+<edge source="sid-F021E685-26A0-47C1-BDDD-1B2CE3096E26" target="sid-873718AC-CED3-459C-844D-A436516FA15F"/>
+<edge source="sid-F021E685-26A0-47C1-BDDD-1B2CE3096E26" target="sid-C60F5466-7CBB-4CDD-9312-ED17C6B41419"/>
+<edge source="sid-F2DB9DAE-4569-4F50-B8AE-43BFDACEA48C" target="sid-E3C79B3C-0B38-4E49-85E7-4BCD44D72767"/>
+<edge source="sid-FC577391-B2D7-4AD0-86C9-16A0EA32867A" target="sid-B39F8511-5865-426D-9EB5-95275BF263C2">
+  <data key="d3">no variations</data>
+</edge>
+<edge source="sid-FC577391-B2D7-4AD0-86C9-16A0EA32867A" target="sid-E2189AA8-8BD4-47EA-853E-831D746F2703">
+  <data key="d3">variations</data>
+</edge>
+<edge source="sid-FD4CC666-79C6-468B-A574-ADE546394820" target="sid-F021E685-26A0-47C1-BDDD-1B2CE3096E26"/>
+</graph></graphml>

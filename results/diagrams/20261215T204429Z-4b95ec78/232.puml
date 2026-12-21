@@ -1,0 +1,20 @@
+@startuml
+  start
+  :Receive a purchase order;
+  if (Check the availability of stock) then (not_in_stock)
+    :Acquire raw materials;
+    :Acquire raw materials;
+    :Retrieve the product from the warehouse;
+    :Manufacture the product;
+    :Manufacture the product;
+    :Invoiced the order;
+  else (in_stock)
+    :Retrieve the product from the warehouse;
+    :Acquire raw materials;
+    :Retrieve the product from the warehouse;
+    :Ship the order;
+  endif
+  :Archive the order;
+  :Order is fulfilled;
+  stop
+@enduml

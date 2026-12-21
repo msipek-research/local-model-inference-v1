@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-11674600-8560-4A7A-825B-E82B8F0BEAFE">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">input in the database</data>
+</node>
+<node id="sid-485A19DF-3614-47DA-95A5-7A91FCF8CCDC">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-5386994C-B52D-48FE-9EC7-CEA359F44DD0">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-B36C0620-BC02-415D-AA72-0F5FF8B89787">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">takes contarct to Ms Hannover</data>
+</node>
+<node id="sid-C147A14E-910C-4D50-A4BF-8A23F5694308">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-DCCFD56C-8931-45C8-B457-9CFDF7C13362">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">contract transferred</data>
+</node>
+<node id="sid-E23CCE14-A4C0-44A3-9FCD-93353454C2AC">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<edge source="sid-11674600-8560-4A7A-825B-E82B8F0BEAFE" target="sid-E23CCE14-A4C0-44A3-9FCD-93353454C2AC"/>
+<edge source="sid-485A19DF-3614-47DA-95A5-7A91FCF8CCDC" target="sid-B36C0620-BC02-415D-AA72-0F5FF8B89787"/>
+<edge source="sid-B36C0620-BC02-415D-AA72-0F5FF8B89787" target="sid-DCCFD56C-8931-45C8-B457-9CFDF7C13362"/>
+<edge source="sid-DCCFD56C-8931-45C8-B457-9CFDF7C13362" target="sid-11674600-8560-4A7A-825B-E82B8F0BEAFE"/>
+<edge source="sid-E23CCE14-A4C0-44A3-9FCD-93353454C2AC" target="sid-5386994C-B52D-48FE-9EC7-CEA359F44DD0">
+  <data key="d3">Contract is ok</data>
+</edge>
+<edge source="sid-E23CCE14-A4C0-44A3-9FCD-93353454C2AC" target="sid-C147A14E-910C-4D50-A4BF-8A23F5694308">
+  <data key="d3">Details are missing</data>
+</edge>
+</graph></graphml>

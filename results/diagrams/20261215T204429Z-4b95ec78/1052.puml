@@ -1,0 +1,29 @@
+@startuml
+' Partial diagram
+  start
+  :Receive the invoice;
+  :Sort per client;
+  :Sort per vendor;
+  :Attach the invoice entry form;
+  :Enter required information onto the form;
+  if (Check completeness of the invoice) then (incomplete)
+    :End process;
+  else (complete)
+    :Enter information for the SLA;
+    :Enter the date for completion;
+    if (Check the priority) then (high)
+      :Place a red stamp on the entry invoice;
+    else (low)
+    endif
+    :Client is called;
+    if (Invoice compliance checked) then (incomplete)
+      :End process;
+    else (complete)
+      :Send to experienced staff;
+    endif
+    :Client is called;
+    :Send postal mail for complete information;
+    :Batch and allocate to DEO;
+  endif
+  stop
+@enduml

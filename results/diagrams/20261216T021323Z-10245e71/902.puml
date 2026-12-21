@@ -1,0 +1,24 @@
+@startuml
+' Partial diagram
+  start
+  if (research schedule directly) then (research schedule directly selected)
+    :Research schedule;
+  else (research schedule directly not selected)
+    :provide indications;
+  endif
+  while (Check if schedule is satisfactory) is (schedule not satisfactory)
+    :Research schedule;
+  endwhile (schedule satisfactory)
+  :Write a ticket order to SNCF;
+  :Validate the ticket order;
+  if (Check if ticket order is approved) then (ticket order approved)
+    :Validate the ticket order;
+    if (Check if ticket order is approved) then (ticket order approved)
+      :Validate the ticket order;
+    else (ticket order not approved)
+    endif
+  else (ticket order not approved)
+  endif
+  note right: Other extracted nodes: n20: Check if ticket order is approved
+  stop
+@enduml

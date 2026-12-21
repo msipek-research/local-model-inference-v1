@@ -1,0 +1,19 @@
+@startuml
+' Partial diagram
+  start
+  :Password Verification;
+  :Verify Password;
+  if (Select Cancel) then (Select Cancel)
+    :Go to iforgot.apple.com (Cancel);
+    :Verify Password after Reset;
+  else (Reset password)
+  endif
+  :Reset Password;
+  :Proceed with Reset Password;
+  :Go to iforgot.apple.com and proceed with Reset Password;
+  :Once reset, return to iTunes purchases page;
+  :Select the price of the item;
+  :Select price of the item;
+  note right: Other extracted transitions: n11 -> n19
+  stop
+@enduml

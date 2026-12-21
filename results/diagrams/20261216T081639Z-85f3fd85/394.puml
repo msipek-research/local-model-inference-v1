@@ -1,0 +1,24 @@
+@startuml
+' Partial diagram
+  start
+  :Send a letter;
+  :Check for correctness;
+  :Make a phone call;
+  :Check for correctness again;
+  :Make another phone call;
+  :Add the mail number and date;
+  :Check for correctness again;
+  :Make another phone call;
+  :Record and archive the letter;
+  :Next, add the mail number and date and record and archive the letter;
+  :Transmit the letter;
+  :Register it with Miranda;
+  :Once the letter is transmitted and registered, make a membership decision.;
+  if (Is the answer 'yes'?) then (yes)
+    :Stamp 'new member' and the date;
+  else (no)
+  endif
+  :If no, provide a negative answer and end the process.;
+  note right: Other extracted nodes: n4: Is the answer 'no' (correctness)?, n7: Is the answer 'no'?, n9: Is the answer 'yes'?, n12: Is the answer 'no'?, n14: Is the answer 'yes'?
+  stop
+@enduml

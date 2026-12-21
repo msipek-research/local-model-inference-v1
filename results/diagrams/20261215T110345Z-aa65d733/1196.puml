@@ -1,0 +1,5 @@
+@startuml
+start
+:HelloWorld.HelloWorld;
+stop
+@enduml

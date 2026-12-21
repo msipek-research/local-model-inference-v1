@@ -1,0 +1,12 @@
+@startuml
+' Partial diagram
+  start
+  :Start with the Loan Application;
+  :Receive Loan Application;
+  :Calculate threshold amount;
+  :Designate the Status (Creditworthiness);
+  :Initialize the Loan Form;
+  :Initialize the Loan Form (again?);
+  note right: Other extracted nodes: n3: Check the Banking Privilege Status, n4: Construct Error Response, n5: Retrieve Customer Information, n6: Construct Error Response, n8: Check Creditworthiness\nOther extracted transitions: n3 -> n4, n4 -> n6, n6 -> n4, n6 -> n6, n11 -> n10
+  stop
+@enduml

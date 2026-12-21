@@ -1,0 +1,14 @@
+@startuml
+' Partial diagram
+  start
+  :Register the order;
+  :Evaluate the order;
+  if (Check if evaluation result is 'NOK') then (NOK)
+    :Order is NOK (end);
+  else (ok)
+    :Installation process;
+    :Billing is prepared;
+    :Everything is in order (ok) -> Mark order ok and complete;
+  endif
+  stop
+@enduml

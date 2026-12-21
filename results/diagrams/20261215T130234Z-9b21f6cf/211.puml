@@ -1,0 +1,12 @@
+@startuml
+  start
+  fork
+    :Assess seizure potential;
+  fork again
+    :Assess hemorrhage potential;
+  fork again
+    :Assess acute respiratory distress;
+  end fork
+  :Administer midazolam 10 mg;
+  stop
+@enduml

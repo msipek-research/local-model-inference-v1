@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  :Provide the userdata for flickr;
+  if (Is the login successful?) then (login_successful)
+    :End the process;
+  else (login_failed)
+    :Continue with the process;
+    :Abort the process;
+  endif
+  note right: Other extracted nodes: n5: Do you want to try again?, n6: Provide the userdata for flickr\nOther extracted transitions: n5 -> n6, n6 -> n1
+  stop
+@enduml

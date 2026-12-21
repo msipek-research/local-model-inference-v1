@@ -1,0 +1,6 @@
+@startuml
+  start
+  :At first, there is HelloWorld.HelloWorld.;
+  :The process comes to an end.;
+  stop
+@enduml

@@ -1,0 +1,18 @@
+@startuml
+' Partial diagram
+  start
+  :Identify the parts;
+  if (Need to elicit customer info?) then (need_customer_info)
+    :Check part availability;
+    :Parts supplied → Continue process;
+  else (no_customer_info_needed)
+    :Proceed with process (no info needed);
+  endif
+  fork
+    :Order & receive part from Disuki;
+  fork again
+    :Contract the customer;
+  end fork
+  :Proceed with payment;
+  stop
+@enduml

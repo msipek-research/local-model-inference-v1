@@ -1,0 +1,15 @@
+@startuml
+  start
+  :BUSINESS PROCESS REQUIREMENTS;
+  :SAP Configuration;
+  :Communications Design;
+  :Learning Design;
+  :Data Conversion Design & Test;
+  :IT Design, Development & Functional Test;
+  :Communications Deployment;
+  :Learning Deployment;
+  :Integration Test;
+  :Deployment;
+  :PRODUCTION SUPPORT;
+  stop
+@enduml

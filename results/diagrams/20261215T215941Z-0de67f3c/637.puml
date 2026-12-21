@@ -1,0 +1,26 @@
+@startuml
+' Partial diagram
+  start
+  :Hold informal meeting;
+  if (Is the meeting successful?) then (meeting_successful)
+    :Schedule another meeting;
+    fork
+      :Web site design;
+      :Web site development;
+    fork again
+      :Prepare initial draft;
+      :Conduct marketing review;
+      :Prepare final version;
+    end fork
+    repeat
+      :Building phase start;
+      :Web site development;
+      fork
+        :Conduct review activity;
+      fork again
+      end fork
+    repeat while (Is site approved?) is (site_not_approved) not (site_approved)
+  else (meeting_not_successful)
+  endif
+  stop
+@enduml

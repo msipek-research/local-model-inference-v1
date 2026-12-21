@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  :Continue process;
+  if (If x > 2, continue) then (value of x)
+  else (value of x)
+  endif
+  :Continue after checking x;
+  note right: Other extracted nodes: n3: If x < 2, continue
+  stop
+@enduml

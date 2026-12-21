@@ -1,0 +1,30 @@
+@startuml
+start
+:Receive customer request;
+:Check current inventory level;
+if (Is inventory level at or below minimum?) then (yes)
+  :Accept customer request;
+  :Create purchase order;
+  if (Is purchase order rejected?) then (yes)
+    :Rework purchase order;
+    if (Is purchase order approved?) then (yes)
+      :Reserve funds;
+      :Send purchase order;
+      fork
+        :Receive packing slip;
+        :Record packing slip;
+        :Receive invoice;
+        :Record invoice;
+      end fork
+      :Release reserved funds;
+      :Issue payment;
+    else (no)
+      stop
+    endif
+  else (no)
+    stop
+  endif
+else (no)
+  stop
+endif
+@enduml

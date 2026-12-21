@@ -1,0 +1,24 @@
+@startuml
+' Partial diagram
+  start
+  if (Check applicant's wish to discuss terms) then (Yes)
+    :Discuss terms with candidate;
+  else (No)
+    :Continue with process;
+  endif
+  :Relay applicant's changes;
+  :Continue with process;
+  :Continue with process;
+  :Seek offer approval;
+  :Modify terms;
+  :Send approval & docs to HR;
+  :Scan & upload form to Cloud Source;
+  :Make formal offer;
+  if (Check changes acceptability) then (Yes)
+    :Select new applicant;
+  else (No)
+    :Select new candidate;
+  endif
+  note right: Other extracted nodes: n4: Check applicant's modification request, n5: Check if change is within limits, n18: Client accepts changes\nOther extracted transitions: n4 -> n3, n18 -> n17
+  stop
+@enduml

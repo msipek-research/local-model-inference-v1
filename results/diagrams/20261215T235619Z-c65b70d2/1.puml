@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  :Check and ship freight;
+  fork
+    :Deliver freight;
+  fork again
+    :Notify delivery;
+  end fork
+  :Invoice customer;
+  note right: Other extracted nodes: n6: Return request lodged, n7: Check 5 days elapsed, n8: Return accepted, n9: Return rejected, n12: Accept and return merchandise, n13: Reject merchandise return, n14: Return merchandise\nOther extracted transitions: n7 -> n8, n8 -> n12, n8 -> n9, n9 -> n13, n9 -> n11, n12 -> n14, n13 -> end, n14 -> end
+  stop
+@enduml

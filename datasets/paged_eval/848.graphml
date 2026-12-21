@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-1A1FE983-10A7-43BC-886F-7738CBBCDECE">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Mac Needs To Manually Count Inventory of Items</data>
+</node>
+<node id="sid-33AF81F4-C943-4B44-AAC2-9E6BC5D7A154">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Inventory Level Is Low</data>
+</node>
+<node id="sid-39F1CFE3-C413-404D-9887-4A6EFB4F4804">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Mac Selects Suppliers For Needed Products</data>
+</node>
+<node id="sid-4BFA8B55-3EA1-4FA2-BA35-7466ECEFCE48">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-4F3DE79C-CF86-4CF2-B42A-1F9E0AEB7DC5">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Mac Counts Each Item Individually</data>
+</node>
+<node id="sid-6851407E-0587-4629-8A2F-956C24BCBA9B">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Mac Checks Inventory Levels In Spreadsheet vs. Sales</data>
+</node>
+<node id="sid-73541FC1-0C3C-429E-A51F-6E6F467FA9D4">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Mac Places Order(s)</data>
+</node>
+<node id="sid-757C36AB-FD7F-429B-934C-F70C09A792E6">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Mac Makes List Of Items That Have Low Stock Count</data>
+</node>
+<node id="sid-75D2C22F-83D8-4E98-AA9A-79C8F81B2EC7">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-91083F6A-EDEE-4F43-8199-3AC1E3A78BCA">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Mac Receives Order</data>
+</node>
+<node id="sid-9815941B-C8B0-428F-8AA4-699C06B5EE45">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-CAB9A8C1-DE4F-4FED-BEEF-2B6E4AA43F3F">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Mac Doesn't Need To Manually Count Inventory</data>
+</node>
+<node id="sid-D1C6E8D5-3E0A-4276-8303-1655B5E1B720">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Inventory Level Is High</data>
+</node>
+<edge source="sid-1A1FE983-10A7-43BC-886F-7738CBBCDECE" target="sid-4F3DE79C-CF86-4CF2-B42A-1F9E0AEB7DC5"/>
+<edge source="sid-33AF81F4-C943-4B44-AAC2-9E6BC5D7A154" target="sid-1A1FE983-10A7-43BC-886F-7738CBBCDECE"/>
+<edge source="sid-39F1CFE3-C413-404D-9887-4A6EFB4F4804" target="sid-73541FC1-0C3C-429E-A51F-6E6F467FA9D4"/>
+<edge source="sid-4F3DE79C-CF86-4CF2-B42A-1F9E0AEB7DC5" target="sid-757C36AB-FD7F-429B-934C-F70C09A792E6"/>
+<edge source="sid-6851407E-0587-4629-8A2F-956C24BCBA9B" target="sid-33AF81F4-C943-4B44-AAC2-9E6BC5D7A154"/>
+<edge source="sid-6851407E-0587-4629-8A2F-956C24BCBA9B" target="sid-D1C6E8D5-3E0A-4276-8303-1655B5E1B720"/>
+<edge source="sid-73541FC1-0C3C-429E-A51F-6E6F467FA9D4" target="sid-91083F6A-EDEE-4F43-8199-3AC1E3A78BCA"/>
+<edge source="sid-757C36AB-FD7F-429B-934C-F70C09A792E6" target="sid-39F1CFE3-C413-404D-9887-4A6EFB4F4804"/>
+<edge source="sid-91083F6A-EDEE-4F43-8199-3AC1E3A78BCA" target="sid-4BFA8B55-3EA1-4FA2-BA35-7466ECEFCE48"/>
+<edge source="sid-9815941B-C8B0-428F-8AA4-699C06B5EE45" target="sid-6851407E-0587-4629-8A2F-956C24BCBA9B"/>
+<edge source="sid-CAB9A8C1-DE4F-4FED-BEEF-2B6E4AA43F3F" target="sid-75D2C22F-83D8-4E98-AA9A-79C8F81B2EC7"/>
+<edge source="sid-D1C6E8D5-3E0A-4276-8303-1655B5E1B720" target="sid-CAB9A8C1-DE4F-4FED-BEEF-2B6E4AA43F3F"/>
+</graph></graphml>

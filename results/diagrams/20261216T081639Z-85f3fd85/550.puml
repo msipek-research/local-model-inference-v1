@@ -1,0 +1,7 @@
+@startuml
+' Partial diagram
+  start
+  :Elicit information from the customer;
+  note right: Other extracted nodes: n2: Check the availability of the parts (if needed)\nOther extracted transitions: n2 -> n3, n3 -> n2
+  stop
+@enduml

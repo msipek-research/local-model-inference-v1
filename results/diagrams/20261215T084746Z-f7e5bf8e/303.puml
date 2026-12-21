@@ -1,0 +1,27 @@
+@startuml
+start
+:Check if process has started?;
+if (Process has started?) then (yes)
+  :Verify completeness of invoices;
+  if (Invoices are marked "Uncompleted") then (yes)
+    :Return invoices to client via postal mail;
+  else (no)
+    :Proceed with process;
+  endif
+else (no)
+  :Return to start;
+endif
+if (Invoices are marked "Completed") then (yes)
+  :Receive completed invoices;
+  :Mark relevant box on invoice entry form;
+  :Check if process has been completed?;
+  if (Process has been completed?) then (yes)
+    :Process ends;
+  else (no)
+    :Continue process;
+  endif
+else (no)
+  :Return to verify completeness of invoices;
+endif
+stop
+@enduml

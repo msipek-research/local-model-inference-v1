@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  :Bill for Purchased Goods/Services;
+  if (Is the invoice incomplete?) then (invoice_incomplete)
+    :Return the invoice;
+  else (invoice_complete)
+    :Pay the invoice;
+    :Give 10-day grace period;
+    :Resolve payment discrepancy;
+  endif
+  stop
+@enduml

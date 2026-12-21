@@ -1,0 +1,24 @@
+@startuml
+start
+:Send Course Packet Information Received;
+:Send Design to Faculty;
+if (Faculty chooses design?) then (yes)
+  :Identify content needing copyright clearance;
+  :Contact publisher for clearance;
+  if (Need to Contact Faculty to inform of denial and ask if new content should be added?) then (yes)
+    :Continue process;
+  else
+    :Obtain clearance from publisher;
+  endif
+else (no)
+  :Calculate Course Packet Cost;
+  :Add Bookstore margin to get retail price;
+  if (Faculty needs to reconsider content to decrease price?) then (yes)
+    :Continue process;
+  else
+    :Notify Bookstore of Course packet, Course number, Faculty name, and sections;
+  endif
+end if
+:Notify Bookstore of Packet information;
+stop
+@enduml

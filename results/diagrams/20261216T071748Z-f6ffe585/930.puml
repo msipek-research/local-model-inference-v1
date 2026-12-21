@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  :Obtain raw material from the received list;
+  if (Is the raw material in stock?) then (raw_material_not_in_stock)
+    :Select a supplier;
+    :Send the material purchase order;
+  else (raw_material_available)
+    :Conclude the process (stock);
+  endif
+  :Check the raw material and conclude;
+  stop
+@enduml

@@ -1,0 +1,18 @@
+@startuml
+' Partial diagram
+  start
+  if (Decided yes?) then (yes)
+    :Choose the travel method;
+    :Booked the tickets;
+    :Packed the luggage;
+    :Taken luggage to the car;
+  else (no)
+    if (no_resign) then (no_resign)
+      :Resign from my job;
+    elseif (resign) then (resign)
+    else (skip_resign)
+      :Shared continuation (after resignation);
+    endif
+  endif
+  stop
+@enduml

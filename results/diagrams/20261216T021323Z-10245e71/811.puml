@@ -1,0 +1,38 @@
+@startuml
+' Partial diagram
+  start
+  :Process incoming orders;
+  :Send the collected order list;
+  :Implement the order list in the database;
+  :Gather all information in an excel-file;
+  :Check the order and customer details;
+  if (Is the 'permit data' option selected?) then (Yes, permit data is selected)
+    :Permit the data;
+    :Release the data;
+  else (No, do not permit data)
+  endif
+  :Contact the selling agency;
+  :Check the worth of the orders;
+  if (Are the orders to be released?) then (Yes, orders are to be released)
+    :Continue with the process;
+    if (Is the value less than 5000?) then (Value is less than 5000)
+      :Continue with the process;
+    else (Value is greater than or equal to 5000)
+      :Sign off by the board of directors;
+    endif
+    :Collect the order;
+    :Start production;
+    :Send the memorandum and invoice;
+    :Send the quality report;
+    :Check the quality of production;
+    :Send the quality report;
+    :Send the memorandum;
+    :Collect the goods;
+    :Sign off on the memo;
+    :Pick the goods;
+    :Send the goods;
+  else (No, order is to be canceled)
+    :End the process;
+  endif
+  stop
+@enduml

@@ -1,0 +1,20 @@
+@startuml
+' Partial diagram
+  start
+  :Begin with the New Resupply Cycle;
+  :Proceed to Check Levels of Inventory;
+  if (Check inventory levels) then (inventory level vs min)
+    :Generate Above Minimum Report;
+  else (inventory level vs min)
+    :Generate Equal to or below minimum Report;
+  endif
+  :End Resupply Cycle (if Above Minimum Report);
+  :Create POs;
+  :POs Review;
+  :Rework POs if rejected;
+  :Printed and released in the system;
+  :Process ends (approved) or rework (rejected);
+  :Create POs again;
+  note right: Other extracted transitions: n12 -> n7
+  stop
+@enduml

@@ -1,0 +1,17 @@
+@startuml
+  start
+  :Place an Order;
+  :Check the Customer;
+  if (Is the task 'Check Customer's Availabilities?') then (Check Customer's Availabilities)
+    :Verify the 'End Customer?';
+  else (Check Credit)
+    if (Is the task 'Check Credit?') then (Enroll Customer)
+      :Enroll Customer;
+    else (Skip (to shared continuation))
+    endif
+    repeat
+      :Check the Credit;
+    repeat while (Is the decision 'Reject?') is (Continue (to shared continuation)) not (Reject)
+  endif
+  stop
+@enduml

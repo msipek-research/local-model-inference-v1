@@ -1,0 +1,56 @@
+@startuml
+' Partial diagram
+  start
+  :Supply the requirement;
+  :Document it;
+  if (Is the order received via mail or phone?) then (Yes (received via mail or phone))
+    :Input the order into Excel;
+  else (No (not via mail or phone))
+  endif
+  :Send the Excel list to the student after a week;
+  :Type the orders into MS-Access;
+  :Ensure the database is completed;
+  fork
+    :Control the incoming order;
+  fork again
+    :Check the order;
+  end fork
+  if (Is the order correct?) then (Yes (order is correct))
+    :Release the order;
+    :Send the Excel list to the student;
+  else (No (order is incorrect))
+  endif
+  :Release the order;
+  :Continue the check;
+  :Contact the selling agency;
+  :Receive the actual issue;
+  :Send the order for sign-off;
+  :Contact the client;
+  :Release the order;
+  :Receive order from PPC;
+  :Initiate production;
+  if (Check if the issue can be solved) then (No (issue cannot be solved))
+    :Cancel the order;
+  else (Yes (issue can be solved))
+    :Release the order;
+    :Goods produced;
+    :Check the quality of the goods;
+    :Create and send a quality report to finance;
+    :Release the order via memo;
+    :Ensure the memo is achieved in the warehouse;
+    :Send the invoice;
+    :Report achievement to finance;
+    fork
+      :Commission the goods;
+    fork again
+      :Sign and send the memo;
+    fork again
+      :Send the goods;
+    end fork
+    :Ensure the signed memo is achieved in logistics;
+    :Archive the memo;
+    :Close the order;
+  endif
+  note right: Other extracted nodes: n3: Is the order received via fax?, n4: Input the order into Excel, n5: fork, n8: join, n18: Is the order incorrect?, n19: Contact the selling agency, n20: Is the order worth less than 5.000 €?, n22: Is the order worth more than 5.000 €?, n23: Send it for sign-off\nOther extracted transitions: n3 -> n4, n4 -> n5, n5 -> n7, n5 -> n8, n18 -> n19, n19 -> n20, n20 -> n21, n20 -> n22, n22 -> n23, n22 -> n24, n23 -> n24
+  stop
+@enduml

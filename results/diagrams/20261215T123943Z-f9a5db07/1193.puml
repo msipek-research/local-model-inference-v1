@@ -1,0 +1,39 @@
+@startuml
+start
+:Place an order;
+:Check the customer;
+if ("not eligible to order") then (yes)
+  :Inform customer;
+  stop
+else (no)
+endif
+
+:Open new order in ERP;
+:Perform availability check;
+if ("product available") then (yes)
+  :Continue process;
+else (no)
+  :Start producing missing parts;
+endif
+
+:Prepare products for shipment;
+fork
+  :Ship products;
+  :Send invoice;
+  :Check for payment;
+end fork
+
+if (Payment received) then (yes)
+  :Close the order;
+else (no)
+  :Send reminder;
+  loop while (Number of reminders < 3)
+    :Continue process;
+  end loop
+  if (Number of reminders == 3) then (yes)
+    :Inform lawyer;
+    stop
+  endif
+endif
+stop
+@enduml

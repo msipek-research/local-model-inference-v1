@@ -1,0 +1,35 @@
+@startuml
+' Partial diagram
+  start
+  :Advise unsuccessful candidates;
+  if (Check if candidate has accepted voluntary redundancy) then (candidate did NOT accept redundancy)
+    :Continue process;
+    :Appointment Approval form;
+    :Receive form by next level manager;
+    :Manager is existing employee of client → continue;
+    :Form approved → send form and docs to client HR;
+    :HR scans completed form & record position in GovSource;
+    :Variations require complete business case;
+    repeat
+      :Otherwise continue;
+      :Carry forward Appointment Approval;
+    repeat while (Medical assessment applicable for 12% rate?) is (not applicable / no rate) not (medical assessment applicable for 12% rate?)
+    :Arrange/complete medical assessment (up to 21 days);
+    :TS HR coordinator informs recruitment manager;
+    :Recruitment manager liaises with HR rep to confirm offer;
+    :Assessment not satisfactory → contact next candidate;
+    :Assessment fine → continue;
+    :Formal verbal offer of employment to candidate;
+    :Create formal written offer;
+    :Candidate accepts → create written offer (already done) → continue;
+  else (candidate accepted redundancy?)
+  endif
+  :Candidate declines → continue;
+  :Simultaneously send commencement pack and letter of appointment;
+  :If not 40%, continue if candidate accepts;
+  :Renegotiation successful → continue;
+  :Renegotiation unsuccessful → identify next candidate;
+  :Process ends;
+  note right: Other extracted nodes: n2: Check if no more candidates, n3: Re-advertise the position, n4: Sort out terms and conditions of the offer, n7: Candidate accepts redundancy? (implied), n10: Manager may not authorize form (external), n28: Renegotiation required if '40%' rate\nOther extracted transitions: n2 -> n3, n2 -> n4, n3 -> n6, n4 -> n5, n7 -> n8
+  stop
+@enduml

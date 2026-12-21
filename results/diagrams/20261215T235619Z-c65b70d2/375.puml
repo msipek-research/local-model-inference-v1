@@ -1,0 +1,15 @@
+@startuml
+  start
+  :Perform Once a Week task;
+  :Run Automated Payment Process;
+  if (Complete Automated Payment Process?) then (Complete Automated Payment Process)
+    repeat
+      :Generate Payment Reports;
+      :Ensure SAP System attention;
+    repeat while (Payment Reports generated?) is (Reports not generated) not (Payment Reports generated)
+    :Pay Invoices;
+    :End process;
+  else (No further action)
+  endif
+  stop
+@enduml

@@ -1,0 +1,37 @@
+@startuml
+start
+:Place an Order;
+:Check the Customer's Credit Limit;
+if (Response is "Okay") then (yes)
+  :Check the Availability of the Article;
+  if (Response is "Okay") then (yes)
+    :Check the Availability of the Article again;
+    if (Response is "Okay") then (yes)
+      :Collect the Goods;
+    else (no)
+      :Produce the Goods;
+    endif
+  else (no)
+    :Send a Denial to the Customer;
+  endif
+else (no)
+  :Send a Denial to the Customer;
+endif
+:Send an Order Confirmation;
+fork
+  :Ship the Goods;
+  :Send the Invoice;
+end fork
+:Check the Payment status;
+if (Payment has been received) then (yes)
+  :Close the Order;
+  :End the process;
+else (no)
+  :Check if Reminder count >= 3;
+  if (Reminder count >= 3) then (yes)
+    :Write off the Order;
+  endif
+  :Send a Reminder;
+endif
+stop
+@enduml

@@ -1,0 +1,23 @@
+@startuml
+' Partial diagram
+  start
+  :Receive the customer request;
+  :Check inventory level;
+  if (Reject the customer request (inventory > min)) then (inventory level vs min)
+    :Create the purchase order;
+  else (customer request rejection)
+    :End process (request rejected);
+    :Review the purchase order;
+    :Review the purchase order again;
+  endif
+  :Send the purchase order;
+  fork
+    :Record packing slip;
+    :Release reserved funds and issue payment;
+  fork again
+    :Record invoice;
+  end fork
+  :Issue the payment;
+  note right: Other extracted nodes: n3: Accept the customer request (inventory ≤ min)
+  stop
+@enduml

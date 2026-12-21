@@ -1,0 +1,22 @@
+@startuml
+start
+:Request material;
+if (Is material in stock?) then (yes)
+  :Manage transfers of material;
+  if (Is material in stock?) then (yes)
+    :Manage transfers of material;
+  else (no)
+    :Place orders to suppliers;
+  endif
+else (no)
+  :Place orders to suppliers;
+endif
+:Place orders to suppliers;
+:Monitor progress of purchase orders;
+:Manage transfers of material;
+:Receive requested material;
+:Monitor progress of purchase orders;
+:Receive incoming material supplies;
+:Release invoices for payment;
+stop
+@enduml

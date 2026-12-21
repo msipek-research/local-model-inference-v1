@@ -1,0 +1,22 @@
+@startuml
+start
+:Pick up the order;
+:Request a stock check;
+if (Inventory check result) then (Rejected)
+  :End process;
+else (Checked)
+  :Request shipping details;
+  :Receive shipping details;
+  :Send the goods;
+  :Send the invoice;
+  :Payment received?
+    if (Yes) then (Yes)
+      :End process;
+    else (No)
+      :End process;
+    endif
+  end
+:Send the goods;
+:Send the invoice;
+stop
+@enduml

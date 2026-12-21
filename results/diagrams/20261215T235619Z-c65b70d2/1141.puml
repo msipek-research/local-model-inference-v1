@@ -1,0 +1,16 @@
+@startuml
+' Partial diagram
+  start
+  :Undergo immigration checks;
+  if (Select exit control method) then (use_biometrics)
+    :Biometric check;
+  else (use_id_documents)
+    :ID check;
+  endif
+  if (Is exit control successful?) then (allowed_continuation)
+    :Proceed to next step;
+  else (denied_permission)
+    :Leave the area;
+  endif
+  stop
+@enduml

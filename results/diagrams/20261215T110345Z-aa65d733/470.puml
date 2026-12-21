@@ -1,0 +1,14 @@
+@startuml
+start
+:Receive applications;
+:Distribute applications;
+:Provide evaluation sheet;
+:Receive filled evaluation sheets;
+:Consolidate ranking sheet;
+:Distribute consolidated ranking sheet;
+:fork
+  :Schedule panel meeting session;
+end fork
+:End process
+stop
+@enduml

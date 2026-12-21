@@ -1,0 +1,10 @@
+@startuml
+  start
+  :Choose a book;
+  :View book details;
+  :View list of new copies;
+  :End process;
+  :View list of used copies;
+  :Select a used copy and end;
+  stop
+@enduml

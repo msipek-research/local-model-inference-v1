@@ -1,0 +1,28 @@
+@startuml
+start
+:Trigger the Resupply Cycle;
+:Check the inventory level;
+if (Inventory level is sufficient?) then (yes)
+  :Create a purchase order;
+  else (no)
+  :Reject the purchase order;
+  end if
+if (Purchase order is good?) then (yes)
+  :Approve the purchase order;
+  :Reserve funds for the purchase;
+  :Send the purchase order to the supplier;
+  :Receive the packing slip;
+  :Record the packing slip;
+  :Receive the invoice;
+  :Record the invoice;
+  :Release funds for payment;
+  :Issue the payment;
+else (no)
+  :Rework the purchase order;
+  :Review the purchase order again;
+  :If still not good? then (reject) -> (loop back to Rework or Reject?)
+  :Reject the purchase order;
+  end if
+:End after payment is issued;
+stop
+@enduml

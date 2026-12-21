@@ -1,0 +1,30 @@
+@startuml
+start
+:Look at the order;
+if (Is the order to be rejected?) then (yes)
+  :Continue to rejection process;
+else (no)
+  if (Is the order to be accepted?) then (yes)
+    :Continue to acceptance process;
+    fork
+      :Prepare assembling order;
+      :Check availability;
+    end fork
+    if (Is there a backorder?) then (yes)
+      :Check availability again;
+      :End process;
+    else (no)
+      if (Can the item be reserved?) then (yes)
+        :Continue to reservation process;
+      else (no)
+        :End process;
+      endif
+    endif
+  else (no)
+    :End process;
+  endif
+endif
+:Assemble the bike;
+:Ship the product;
+stop
+@enduml

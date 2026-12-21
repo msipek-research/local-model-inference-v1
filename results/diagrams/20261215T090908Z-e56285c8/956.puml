@@ -1,0 +1,9 @@
+@startuml
+' Partial diagram
+  start
+  :New Resupply Cycle;
+  :Check Levels of Inventory;
+  :Generate Above Minimum Report;
+  note right: Other extracted nodes: n3: Is inventory <= minimum?, n4: Generate Equal to or below minimum Report, n6: Create Purchase Orders (POs), n7: Print and release POs, n9: Print and release approved PO, n13: fork, n14: Receive Packing Slip, n15: Receive inventory, n17: Receive Packing Slip (repeat)\nOther extracted transitions: n3 -> n4, n4 -> n6, n6 -> n7, n7 -> n9, n9 -> n14, n13 -> n15, n13 -> n17, n14 -> n13, n15 -> n17, n17 -> n13
+  stop
+@enduml

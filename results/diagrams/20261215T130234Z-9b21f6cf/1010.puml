@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  if (Desire new hair?) then (yes)
+    :Visit the hairdresser;
+    :Obtain new hair;
+  else (no)
+  endif
+  :Process complete;
+  stop
+@enduml

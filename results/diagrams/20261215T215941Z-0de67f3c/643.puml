@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  :Choose destination and calculate distance;
+  if (Check if booking (train/flight) is needed) then (no_booking_needed)
+    :Book a train;
+  else (booking_needed)
+  endif
+  note right: Other extracted nodes: n4: Check flight availability within 24 hours, n6: Check if 24 hours have passed, n7: Call travel agency, n8: Book flight and reserve hotel\nOther extracted transitions: n4 -> n6, n6 -> n7, n6 -> n8, n7 -> n4, n8 -> end
+  stop
+@enduml

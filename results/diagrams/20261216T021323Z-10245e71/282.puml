@@ -1,0 +1,14 @@
+@startuml
+' Partial diagram
+  start
+  :Check authority to make a purchase;
+  if (Is response 'okay'?) then (response is 'okay')
+    :Verify the availability;
+    repeat
+      :Check if the item is in stock;
+    repeat while (Is the item in stock?) is (item is not in stock) not (item is in stock)
+  else (response is 'no')
+    :Refuse to fulfill the order;
+  endif
+  stop
+@enduml

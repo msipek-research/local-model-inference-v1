@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  :Customer enters website and searches for the desired item;
+  :Click on the item;
+  :Enter the desired item page;
+  :View the quantity amount;
+  :Enter the quantity amount;
+  note right: Other extracted transitions: n7 -> n6
+  stop
+@enduml

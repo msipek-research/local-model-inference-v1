@@ -1,0 +1,19 @@
+@startuml
+' Partial diagram
+  start
+  :Bill for Purchased Goods/Services;
+  :Receive Invoice;
+  if (Is the invoice incomplete?) then (invoice is incomplete)
+    :Return the invoice;
+  else (invoice is complete)
+    :Conduct further checks;
+    :Return the invoice (alternative);
+    if (Is there no response within 10 days?) then (no response within 10 days)
+      :Send reminder after 10 days;
+    else (response received)
+    endif
+    :End the process;
+  endif
+  note right: Other extracted nodes: n6: Is the invoice non-compliant?, n12: Pay the invoice, n14: Bill the Client\nOther extracted transitions: n6 -> n14, n12 -> n14, n14 -> n12
+  stop
+@enduml

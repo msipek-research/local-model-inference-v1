@@ -1,0 +1,19 @@
+@startuml
+' Partial diagram
+  start
+  :Course Packet Information Received;
+  :Send Course Packet Information;
+  :Send Design to Faculty;
+  :Identify content requiring copyright clearance;
+  repeat
+    :Contact publisher for clearance;
+  repeat while (Entire Course Packet Copyright Cleared) is (Denial/new content needed) not (Entire Course Packet Copyright Cleared)
+  :Calculate the Course Packet Cost;
+  :Add Bookstore margin to determine retail price;
+  repeat
+  repeat while (Price of the Course Packet is finalized) is (Reconsider price) not (Price finalized)
+  :Notify the Bookstore of the Course packet, Course number, Faculty name, and sections;
+  :Packet information notified to the Bookstore;
+  note right: Other extracted nodes: n4: Faculty chooses the design, n7: Need to Contact Faculty to inform of denial and ask if new content should be added, n11: Faculty needs to reconsider the course packet content to decrease the price
+  stop
+@enduml

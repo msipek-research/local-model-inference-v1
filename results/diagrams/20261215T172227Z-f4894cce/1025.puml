@@ -1,0 +1,27 @@
+@startuml
+' Partial diagram
+  start
+  :Check the customer's order;
+  if (Is the customer a registered customer?) then (registered customer)
+    :Check payment morale (registered customer);
+    :Payment morale is good;
+    :Enter wholesaler data and take order;
+    fork
+      :Items out of stock;
+      :Start production;
+    fork again
+      :Items in stock;
+    end fork
+    :Send order confirmation;
+    :Check payment status;
+    repeat
+      :Payment received;
+      backward:Send reminder (3 or fewer reminders);
+    repeat while (No payment received) is (3 or fewer reminders) not (more than 3 reminders)
+    :Engage lawyer (more than 3 reminders);
+  else (new customer)
+    :Check status (new customer);
+    :Reject order (payment bad or end customer);
+  endif
+  stop
+@enduml

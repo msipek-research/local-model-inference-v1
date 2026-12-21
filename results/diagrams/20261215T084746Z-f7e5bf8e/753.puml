@@ -1,0 +1,21 @@
+@startuml
+start
+:Choose a book;
+decision (View book details?) then (yes)
+  :View book details;
+  decision (View list of new copies?) then (yes)
+    :View list of new copies;
+    :Select a copy;
+    stop
+  else (no)
+    :Select a copy;
+    stop
+  end
+else (no)
+  :View list of used copies;
+  :Evaluate list;
+  :Select a copy;
+  stop
+end
+stop
+@enduml

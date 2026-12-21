@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-029FE5A0-82A4-427B-B78E-96C801191DFA">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">brings the form and all the receipts to the Secretay</data>
+</node>
+<node id="sid-28D7E732-9C4D-4906-B613-64EAF295F108">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-3A4D08E1-0333-4617-BE47-63D2B92D8DFD">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-4BA6919D-C81A-4FF5-9EA9-6BCCA08272FF">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<edge source="sid-029FE5A0-82A4-427B-B78E-96C801191DFA" target="sid-28D7E732-9C4D-4906-B613-64EAF295F108"/>
+<edge source="sid-3A4D08E1-0333-4617-BE47-63D2B92D8DFD" target="sid-029FE5A0-82A4-427B-B78E-96C801191DFA"/>
+<edge source="sid-4BA6919D-C81A-4FF5-9EA9-6BCCA08272FF" target="sid-3A4D08E1-0333-4617-BE47-63D2B92D8DFD"/>
+</graph></graphml>

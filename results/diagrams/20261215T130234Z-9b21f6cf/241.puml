@@ -1,0 +1,11 @@
+@startuml
+  start
+  :Inquire about availability;
+  :Wait for invoice;
+  :Review pricing and terms;
+  :Send purchase requisition;
+  :Wait for purchase invoice & shipment;
+  :Receive invoice;
+  :Make payment;
+  stop
+@enduml

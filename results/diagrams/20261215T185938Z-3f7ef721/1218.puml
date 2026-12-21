@@ -1,0 +1,6 @@
+@startuml
+' Partial diagram
+  start
+  :Prepare the shipment;
+  stop
+@enduml

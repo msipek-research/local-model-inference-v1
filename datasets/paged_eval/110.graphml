@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-6A100CB6-D13D-4D5B-9DEE-7711F2E86B23">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-98A08FED-E31A-478F-8BFF-7CD4DDDD3043">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-E744D5F9-F78A-4B6A-A55E-DEF21358C3E2">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Meeting be scheduled</data>
+</node>
+<edge source="sid-6A100CB6-D13D-4D5B-9DEE-7711F2E86B23" target="sid-E744D5F9-F78A-4B6A-A55E-DEF21358C3E2"/>
+<edge source="sid-E744D5F9-F78A-4B6A-A55E-DEF21358C3E2" target="sid-98A08FED-E31A-478F-8BFF-7CD4DDDD3043"/>
+</graph></graphml>

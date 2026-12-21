@@ -1,0 +1,24 @@
+@startuml
+  start
+  :Review the application;
+  :Load the case data;
+  :Review the case;
+  if (Check for new findings) then (new_findings_true)
+    fork
+      :Recalculate the refund;
+    fork again
+    end fork
+  else (new_findings_false)
+    :Send letter of denial;
+  endif
+  if (Check for new findings (second iteration)) then (new_findings_true_second_iteration)
+    fork
+      :Recalculate the refund;
+    fork again
+    end fork
+  else (new_findings_false_second_iteration)
+    :Send another letter of denial;
+  endif
+  :Write back the case data;
+  stop
+@enduml

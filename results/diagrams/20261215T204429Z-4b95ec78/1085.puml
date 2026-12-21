@@ -1,0 +1,15 @@
+@startuml
+' Partial diagram
+  start
+  :Ask 1st Level Support if there is an issue;
+  if (Is the issue resolved?) then (resolved)
+    :Provide feedback for the account manager;
+  else (not_resolved)
+    :Check the result again;
+  endif
+  :Provide feedback for the account manager;
+  :Provide feedback for the account manager;
+  :End the process;
+  note right: Other extracted nodes: n4: Is it a 1st Level issue?, n5: Ask the developer for assistance, n7: Is the issue resolved?, n9: Is it still a 1st Level issue?, n10: Ask the developer for help, n13: Ask the developer, n14: Provide feedback for 1st Level support\nOther extracted transitions: n4 -> n5, n5 -> n13, n7 -> n9, n9 -> n10, n9 -> n6, n10 -> n13, n13 -> n14, n14 -> n3
+  stop
+@enduml

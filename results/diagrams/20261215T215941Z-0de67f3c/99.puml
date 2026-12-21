@@ -1,0 +1,12 @@
+@startuml
+' Partial diagram
+  start
+  :Update the member file;
+  :Update the BNFC account receivable file;
+  if (Is the BNFC account receivable file updated?) then (updated)
+    :Process the order;
+    :Scan the processed order;
+  else (not_updated)
+  endif
+  stop
+@enduml

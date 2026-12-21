@@ -1,0 +1,21 @@
+@startuml
+' Partial diagram
+  start
+  if (Low Inventory) then (No immediate action required beyond inventory check)
+    :Create P.R.;
+    :Submit P.O.;
+    :Ship Material;
+    if (Is shipment okay?) then (Shipment is confirmed okay)
+      :Send Payment;
+    else (Shipment has issues)
+      :Communicate shipment problems;
+      if (Is shipment okay (after communication)?) then (Shipment is okay after addressing issues)
+        :Send Payment (after communication);
+      else (Shipment issues persist)
+        :Communicate shipment problems (again);
+      endif
+    endif
+  else (No further action required (hypothetical skip))
+  endif
+  stop
+@enduml

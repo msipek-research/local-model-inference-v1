@@ -1,0 +1,27 @@
+@startuml
+' Partial diagram
+  start
+  :Start with Loan Application;
+  :Receive Loan Application;
+  if (Check Banking Privilege Status) then (No 'Construct Error Response')
+    :Retrieve Customer Information;
+    if (Check loan conditions fulfillment) then (No 'Construct Error Response')
+      :Continue with process;
+      :Calculate threshold amount;
+      if (Check Creditworthiness) then (Designate Status)
+        :Designate Status;
+        :Designate Status;
+        :Initialize Loan Form;
+        :Initialize Loan Form;
+        if (Is there 'Construct Approve Response'? (Final Check)) then (No Construct Approve Response)
+        else (Construct Approve Response)
+        endif
+      else (Do not Designate Status)
+      endif
+    else (Is there 'Construct Error Response'? (Loan Conditions Check))
+    endif
+  else (Is there 'Construct Error Response'? (Banking Privilege Check))
+  endif
+  note right: Other extracted nodes: n16: Is there 'Construct Reject Response'? (Final Check)
+  stop
+@enduml

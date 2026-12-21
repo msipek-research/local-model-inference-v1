@@ -1,0 +1,15 @@
+@startuml
+' Partial diagram
+  start
+  while (Continue the process (if knows SLA)) is (none needed as per instruction? Actually decision leads to different targets based on label? The label of n1 is )
+  endwhile (none)
+  :Look up;
+  :Enter the date;
+  :Red Stamp;
+  :Continue the process;
+  :Red Stamp;
+  :Look up;
+  :Continue the process;
+  note right: Other extracted transitions: n8 -> n1
+  stop
+@enduml

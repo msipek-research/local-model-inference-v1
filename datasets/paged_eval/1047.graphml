@@ -1,0 +1,147 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-06D63901-8F2B-40EA-B326-9CEB8B63FEA6">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-07861FE7-C18C-485C-B1E1-190E24FC02B2">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-09596DA2-87FD-4B87-96AE-652D4B603143">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-12DC9C88-866D-49ED-8685-69CD881C0D56">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Email customer informing them missing items and replacement charges.</data>
+</node>
+<node id="sid-25AD7F6B-2E04-4606-8C9A-542C621CFB6D">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-32F18A3F-DF76-4E78-A6BE-CA599E072041">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-3E0C03A8-2FB6-4C65-A9DD-316ABB2FB7E5">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-4D57567C-FE19-43B9-9F71-B0583656E04D">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-74279FDD-FE13-4050-9D5F-AC557C5DB4C7">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-8ECFBFEA-C158-43BB-9573-D2AA5A750D13">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Customer is emailed with replacement charges.</data>
+</node>
+<node id="sid-8F84CA25-5527-4672-BEDC-6CA3D25D20EB">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Items taken out of inventory temporarily.</data>
+</node>
+<node id="sid-9B1416F9-B6D7-4709-B8DB-03652E409687">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-A3D8AF05-C60D-43EE-A91F-7348C7B60DB7">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-A903FE6F-83EB-4C46-9187-446A3AC6E0B7">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-B3CCB8C8-4279-415E-8A8F-25BF56DABF6B">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Email customer informing them of damage and additional charges.</data>
+</node>
+<node id="sid-D17BFC7E-7623-4F13-9CC6-0FA3B1CC92B9">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-D4C32703-3CCB-4772-A981-73F65ECA57E2">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">items are counted in and compared to original contract.</data>
+</node>
+<node id="sid-DC449A4D-8E03-45E0-B184-2F579869B160">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-DCB46752-1040-4E78-B649-F96829E65B48">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Items are packed for existing order.</data>
+</node>
+<node id="sid-DD8CF0A4-CAF4-4EDC-AE92-DB8D13C9E59E">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-F18B85F6-29BC-439D-9E98-500BFD100B0C">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-F3500EF1-85AA-43DF-91D9-F25FC87C6D1B">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-F6C6C292-89E6-4100-8DFD-890C01102937">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<edge source="sid-06D63901-8F2B-40EA-B326-9CEB8B63FEA6" target="sid-D17BFC7E-7623-4F13-9CC6-0FA3B1CC92B9"/>
+<edge source="sid-09596DA2-87FD-4B87-96AE-652D4B603143" target="sid-07861FE7-C18C-485C-B1E1-190E24FC02B2"/>
+<edge source="sid-12DC9C88-866D-49ED-8685-69CD881C0D56" target="sid-32F18A3F-DF76-4E78-A6BE-CA599E072041"/>
+<edge source="sid-25AD7F6B-2E04-4606-8C9A-542C621CFB6D" target="sid-A3D8AF05-C60D-43EE-A91F-7348C7B60DB7"/>
+<edge source="sid-32F18A3F-DF76-4E78-A6BE-CA599E072041" target="sid-74279FDD-FE13-4050-9D5F-AC557C5DB4C7">
+  <data key="d3">Customer returns missing items.</data>
+</edge>
+<edge source="sid-32F18A3F-DF76-4E78-A6BE-CA599E072041" target="sid-DC449A4D-8E03-45E0-B184-2F579869B160">
+  <data key="d3">Customer does not return missing items.</data>
+</edge>
+<edge source="sid-3E0C03A8-2FB6-4C65-A9DD-316ABB2FB7E5" target="sid-8ECFBFEA-C158-43BB-9573-D2AA5A750D13">
+  <data key="d3">Items cant be repaired and are discarded</data>
+</edge>
+<edge source="sid-3E0C03A8-2FB6-4C65-A9DD-316ABB2FB7E5" target="sid-F6C6C292-89E6-4100-8DFD-890C01102937">
+  <data key="d3">Items are repaired and added into inventory.</data>
+</edge>
+<edge source="sid-74279FDD-FE13-4050-9D5F-AC557C5DB4C7" target="sid-DCB46752-1040-4E78-B649-F96829E65B48"/>
+<edge source="sid-8ECFBFEA-C158-43BB-9573-D2AA5A750D13" target="sid-F18B85F6-29BC-439D-9E98-500BFD100B0C"/>
+<edge source="sid-8F84CA25-5527-4672-BEDC-6CA3D25D20EB" target="sid-3E0C03A8-2FB6-4C65-A9DD-316ABB2FB7E5"/>
+<edge source="sid-9B1416F9-B6D7-4709-B8DB-03652E409687" target="sid-4D57567C-FE19-43B9-9F71-B0583656E04D"/>
+<edge source="sid-A903FE6F-83EB-4C46-9187-446A3AC6E0B7" target="sid-25AD7F6B-2E04-4606-8C9A-542C621CFB6D">
+  <data key="d3">Items are packed for existing order. | Items are stored for future orders.</data>
+</edge>
+<edge source="sid-B3CCB8C8-4279-415E-8A8F-25BF56DABF6B" target="sid-8F84CA25-5527-4672-BEDC-6CA3D25D20EB"/>
+<edge source="sid-D17BFC7E-7623-4F13-9CC6-0FA3B1CC92B9" target="sid-F3500EF1-85AA-43DF-91D9-F25FC87C6D1B">
+  <data key="d3">Customer returns the items to the store. | Delivery Crew picks-up items at event site.</data>
+</edge>
+<edge source="sid-D4C32703-3CCB-4772-A981-73F65ECA57E2" target="sid-DD8CF0A4-CAF4-4EDC-AE92-DB8D13C9E59E"/>
+<edge source="sid-DC449A4D-8E03-45E0-B184-2F579869B160" target="sid-12DC9C88-866D-49ED-8685-69CD881C0D56"/>
+<edge source="sid-DCB46752-1040-4E78-B649-F96829E65B48" target="sid-09596DA2-87FD-4B87-96AE-652D4B603143"/>
+<edge source="sid-DD8CF0A4-CAF4-4EDC-AE92-DB8D13C9E59E" target="sid-A903FE6F-83EB-4C46-9187-446A3AC6E0B7">
+  <data key="d3">Order is complete. All items were returned.</data>
+</edge>
+<edge source="sid-DD8CF0A4-CAF4-4EDC-AE92-DB8D13C9E59E" target="sid-B3CCB8C8-4279-415E-8A8F-25BF56DABF6B">
+  <data key="d3">Order is complete. Items are damaged.</data>
+</edge>
+<edge source="sid-DD8CF0A4-CAF4-4EDC-AE92-DB8D13C9E59E" target="sid-DC449A4D-8E03-45E0-B184-2F579869B160">
+  <data key="d3">Order is incomplete. Items are missing.</data>
+</edge>
+<edge source="sid-F3500EF1-85AA-43DF-91D9-F25FC87C6D1B" target="sid-D4C32703-3CCB-4772-A981-73F65ECA57E2"/>
+<edge source="sid-F6C6C292-89E6-4100-8DFD-890C01102937" target="sid-9B1416F9-B6D7-4709-B8DB-03652E409687">
+  <data key="d3">Items are packed for existing order. | Items are stored for future orders.</data>
+</edge>
+</graph></graphml>

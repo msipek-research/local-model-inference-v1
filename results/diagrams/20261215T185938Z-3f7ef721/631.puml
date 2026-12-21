@@ -1,0 +1,16 @@
+@startuml
+' Partial diagram
+  start
+  :Create User Task;
+  :Continue process;
+  if (Is the task Service Task 3?) then (Service Task 3)
+    :End process;
+  else (Not Service Task 3)
+    if (Is there a Manual Task?) then (Manual Task present)
+      :End process;
+    else (No Manual Task)
+    endif
+  endif
+  note right: Other extracted nodes: n2: Is the task Service Task 1 or 2?
+  stop
+@enduml

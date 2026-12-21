@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-0C8EB30A-9382-45AD-B3FF-3B7181E587F5">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Enter Country</data>
+</node>
+<node id="sid-1F6DFE8A-78AA-4507-AC1A-68FC3746CD4E">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Country Entered</data>
+</node>
+<node id="sid-37925847-63A0-4863-9D3A-81860ABC8339">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Confirm Account Creation</data>
+</node>
+<node id="sid-4D850043-0BCE-48B8-BF7B-73AC7FFA8F71">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Enter Personal Details</data>
+</node>
+<node id="sid-5FEA1F0F-9BCC-42AE-8C13-44B48951482C">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-6D93289C-17AB-442C-8926-D098FD890ECC">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-6DD46FAC-CB97-4A0A-B0FB-51A497EAD75F">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-6ED077CE-B805-40AA-B6B1-698AF7920FD6">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-717F5414-F759-4E7F-902B-D6C46A589E08">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Credit Card and Bank Details Entered</data>
+</node>
+<node id="sid-8623B460-E7B1-47DA-A2ED-80681BAEC3DD">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Enter Credit Card and Bank Details</data>
+</node>
+<node id="sid-A2C502EA-4DF8-459B-9DCA-C3F70D7E771B">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Personal Details Entered</data>
+</node>
+<node id="sid-B0E07777-0CB5-4401-A352-3082FF0ACEFD">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Verify Personal Account</data>
+</node>
+<node id="sid-B3E827F1-550C-4D87-A4F5-DC8C28B5B87D">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">User Create Account</data>
+</node>
+<node id="sid-C9768D00-4396-4CF8-A39C-40CED2ACC643">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Reject Account Creation</data>
+</node>
+<edge source="sid-0C8EB30A-9382-45AD-B3FF-3B7181E587F5" target="sid-1F6DFE8A-78AA-4507-AC1A-68FC3746CD4E"/>
+<edge source="sid-1F6DFE8A-78AA-4507-AC1A-68FC3746CD4E" target="sid-8623B460-E7B1-47DA-A2ED-80681BAEC3DD"/>
+<edge source="sid-37925847-63A0-4863-9D3A-81860ABC8339" target="sid-6DD46FAC-CB97-4A0A-B0FB-51A497EAD75F"/>
+<edge source="sid-4D850043-0BCE-48B8-BF7B-73AC7FFA8F71" target="sid-A2C502EA-4DF8-459B-9DCA-C3F70D7E771B"/>
+<edge source="sid-5FEA1F0F-9BCC-42AE-8C13-44B48951482C" target="sid-B3E827F1-550C-4D87-A4F5-DC8C28B5B87D"/>
+<edge source="sid-6ED077CE-B805-40AA-B6B1-698AF7920FD6" target="sid-37925847-63A0-4863-9D3A-81860ABC8339">
+  <data key="d3">Account Verified</data>
+</edge>
+<edge source="sid-6ED077CE-B805-40AA-B6B1-698AF7920FD6" target="sid-C9768D00-4396-4CF8-A39C-40CED2ACC643">
+  <data key="d3">Account not Verified</data>
+</edge>
+<edge source="sid-717F5414-F759-4E7F-902B-D6C46A589E08" target="sid-4D850043-0BCE-48B8-BF7B-73AC7FFA8F71"/>
+<edge source="sid-8623B460-E7B1-47DA-A2ED-80681BAEC3DD" target="sid-717F5414-F759-4E7F-902B-D6C46A589E08"/>
+<edge source="sid-A2C502EA-4DF8-459B-9DCA-C3F70D7E771B" target="sid-B0E07777-0CB5-4401-A352-3082FF0ACEFD"/>
+<edge source="sid-B0E07777-0CB5-4401-A352-3082FF0ACEFD" target="sid-6ED077CE-B805-40AA-B6B1-698AF7920FD6"/>
+<edge source="sid-B3E827F1-550C-4D87-A4F5-DC8C28B5B87D" target="sid-0C8EB30A-9382-45AD-B3FF-3B7181E587F5"/>
+<edge source="sid-C9768D00-4396-4CF8-A39C-40CED2ACC643" target="sid-6D93289C-17AB-442C-8926-D098FD890ECC"/>
+</graph></graphml>

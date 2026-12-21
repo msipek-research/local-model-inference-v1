@@ -1,0 +1,23 @@
+@startuml
+start
+:Identify the need for a new client;
+:Prepare a portfolio presentation;
+:Analyze the market;
+:Send an offer to the potential client;
+:Inform management about the potential client's responses;
+:Analyze the responses;
+:Begin negotiations;
+:Detail the offer according to the client's preferences;
+:Receive the client's response;
+if (Response is positive) then
+  :Prepare a contract for signing;
+:End process;
+else (Response is negative)
+  :Analyze the reasons for the rejection;
+:Learn from the experience;
+:Prepare a contract for signing;
+:Sign the contract;
+:End process;
+endif;
+stop
+@enduml

@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  :Note vendor number;
+  :Continue with process;
+  :Process invoices (20 min/100 invoices);
+  :Tick 'invoice entered';
+  :Place invoice batch in Urgent Outbox;
+  while (Collect from Urgent Outbox (hourly)) is (Hourly collection continues)
+  endwhile (End of process)
+  note right: Other extracted nodes: n2: Sort Invoice by vendor or invoice amount?
+  stop
+@enduml

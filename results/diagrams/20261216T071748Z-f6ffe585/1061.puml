@@ -1,0 +1,9 @@
+@startuml
+' Partial diagram
+  start
+  :Request material;
+  :Place orders to suppliers (if out of stock);
+  :Place orders to suppliers (if out of stock);
+  note right: Other extracted nodes: n14: Check stock again, n2: Check if material is in stock, n15: Order suppliers if out of stock\nOther extracted transitions: n6 -> n3, n14 -> n15, n2 -> n14, n15 -> n6, n15 -> n3
+  stop
+@enduml

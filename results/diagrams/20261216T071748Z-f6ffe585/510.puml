@@ -1,0 +1,10 @@
+@startuml
+' Partial diagram
+  start
+  :SAP Configuration;
+  :Deployment;
+  :Deployment;
+  :Deployment;
+  :Production Support;
+  stop
+@enduml

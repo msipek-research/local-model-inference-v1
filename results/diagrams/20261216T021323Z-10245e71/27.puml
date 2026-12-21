@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  :Start the Purchase Order-to-Delivery phase;
+  :Review the purchase invoice;
+  :Ensure its accuracy;
+  if (Is the invoice amount greater than $5000?) then (invoice_amount_greater_than_5000)
+    :Approve the purchase invoice;
+  else (invoice_amount_less_than_or_equal_5000)
+  endif
+  :Trigger the payment;
+  stop
+@enduml

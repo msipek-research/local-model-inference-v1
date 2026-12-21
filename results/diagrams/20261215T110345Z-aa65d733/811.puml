@@ -1,0 +1,33 @@
+@startuml
+start
+:Process incoming orders;
+:Send the collected order list;
+:Implement it in the database;
+:Gather all info in one excel-file;
+:Check order and customer details;
+if (Select "permit data") then (yes)
+  :Permit the data;
+else (no)
+  :Not permit data;
+endif
+:Release the data if permitted;
+:Contact the selling agency if not permitted;
+:Check the worth of the orders;
+if (Value < 5000) then (yes)
+  :Continue with the process;
+else (no)
+  :Order >= 5000;
+  :Sign off by the board of directors;
+endif
+:Collect the order and start production;
+:Send the memorandum and invoice;
+:Send the quality report;
+:Check the quality of the production;
+:Send the quality report;
+:Start production;
+:Send the memorandum and collect the goods;
+:sign off on the memo;
+:pick the goods;
+:After goods are picked, send them to complete the process;
+stop
+@enduml

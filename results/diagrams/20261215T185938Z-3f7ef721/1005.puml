@@ -1,0 +1,9 @@
+@startuml
+' Partial diagram
+  start
+  :MyStart;
+  :MyTask1;
+  :MyTimer;
+  note right: Other extracted transitions: n3 -> n2
+  stop
+@enduml

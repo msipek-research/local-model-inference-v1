@@ -1,0 +1,24 @@
+@startuml
+' Partial diagram
+  start
+  :Place an order;
+  if (Is the customer eligible to order?) then (customer_not_eligible)
+    :Inform customer (not eligible);
+  else (customer_eligible)
+    :Open new order in ERP;
+    if (Check if product is available) then (product_not_available)
+      :Start producing missing parts;
+    else (product_available)
+      :Prepare products for shipment;
+    endif
+    fork
+      :Ship the products;
+    fork again
+      :Send the invoice;
+    fork again
+    end fork
+    :Close the order (payment received);
+  endif
+  note right: Other extracted nodes: n15: Is payment received?, n17: Send reminder, n20: Number of reminders < 3?, n21: Inform lawyer\nOther extracted transitions: n15 -> n17, n17 -> n20, n20 -> n15, n20 -> n21, n21 -> end
+  stop
+@enduml

@@ -1,0 +1,11 @@
+@startuml
+  start
+  :Begin the process;
+  if (Desire new hair?) then (Desire new hair?)
+    :Visit the hairdresser;
+  else (Skip (optional work))
+  endif
+  :Obtain new hair;
+  :Process complete;
+  stop
+@enduml

@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  :Feel hungry;
+  repeat
+    :Go shopping;
+  repeat while (Choose to take a salad?) is (skip) not (salad)
+  :Continue with the process;
+  :Pay for the products;
+  :Have enough to eat;
+  :Process ends;
+  stop
+@enduml

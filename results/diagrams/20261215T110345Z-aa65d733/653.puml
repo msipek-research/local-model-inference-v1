@@ -1,0 +1,21 @@
+@startuml
+start
+:Receive the customer request;
+:Enter the sales order;
+if (Item availability) then (yes)
+  :Confirm the sales order;
+else (no)
+  :Request details;
+endif
+:Outbound delivery;
+:Picking;
+:Packing;
+:Post the goods issue;
+:Update inventory;
+:Update the G/L accounts (cost of goods sold and inventory);
+:Billing;
+:Update the customer account;
+:Update the G/L accounts (revenue, discounts, etc.);
+:Post the payment receipt;
+stop
+@enduml

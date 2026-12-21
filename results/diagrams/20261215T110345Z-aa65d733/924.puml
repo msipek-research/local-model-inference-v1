@@ -1,0 +1,8 @@
+@startuml
+start
+:Receive a sealed shipment;
+:Register the spare parts (using barcode scanners);
+:Clear customs;
+:Enter the information into the IT system;
+stop
+@enduml

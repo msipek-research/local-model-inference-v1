@@ -1,0 +1,36 @@
+@startuml
+start
+:Start with Loan Application;
+:Receive Loan Application;
+if (Banking Privilege Status == "Construct Error Response") then (yes)
+  :End with Error Message;
+else (no)
+  if (Loan Conditions == "Retrieve Customer Information")
+    :Check fulfillment of loan conditions;
+    if (Loan Conditions == "Construct Error Response") then (yes)
+      :End with Error Message;
+    else
+      if (Calculate threshold amount) then (yes)
+        :Check Creditworthiness;
+        :Designate Status;
+      end
+      :Initialize Loan Form;
+    end
+  end
+  if (Check Creditworthiness == true) then (yes)
+    :Designate Status;
+    :Initialize Loan Form;
+  end
+  if (Status designated) then
+    :Initialize Loan Form;
+  end
+  if (Construct Approve Response) then (yes)
+    :End with Approved Message;
+  else
+    if (Construct Reject Response) then (yes)
+      :End with Reject Message;
+    end
+  end;
+end
+stop
+@enduml

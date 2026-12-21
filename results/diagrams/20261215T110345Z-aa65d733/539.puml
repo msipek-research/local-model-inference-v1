@@ -1,0 +1,29 @@
+@startuml
+start
+:Trigger Resupply Cycle for ACME Company;
+:Check Inventory Level;
+if (Inventory Level > Minimum Level) then (yes)
+  :End process;
+else (no)
+  :Create Purchase Order;
+  :Review Purchase Order;
+  if (Purchase Order is rejected) then (yes)
+    :Rework Purchase Order;
+  else (no)
+    :Reserve funds for payment;
+    :Send Purchase Order to Supplier;
+    :Receive Packing Slip;
+    :Record Packing Slip;
+    :Receive Invoice;
+    :Record Invoice;
+    :Release funds for payment;
+    :Issue payment to Supplier;
+  endif
+  :After reserving funds, send PO to supplier (parallel);
+  :Simultaneously receive Packing Slip and Invoice (parallel);
+  :Upon receiving Packing Slip, record it;
+  :Upon receiving Invoice, record it;
+  :Once funds released, issue payment to Supplier;
+  :End with issuing payment to Supplier;
+stop
+@enduml

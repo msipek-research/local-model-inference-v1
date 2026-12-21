@@ -1,0 +1,17 @@
+@startuml
+  start
+  :Proceed to checkout;
+  :Verify the login details;
+  :Select the shipping option;
+  :Choose the payment method option;
+  :Credit card payment method;
+  :Amazon gift card option;
+  :Enter details for the chosen method;
+  :Click 'Confirm';
+  :Review the order;
+  :Confirm the order;
+  :Receive a confirmation email;
+  :Send the results to Amazon;
+  :End process;
+  stop
+@enduml

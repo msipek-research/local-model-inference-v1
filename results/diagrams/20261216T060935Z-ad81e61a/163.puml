@@ -1,0 +1,10 @@
+@startuml
+' Partial diagram
+  start
+  :Produce application packs;
+  :Archive the applications;
+  :Dispose of the applications;
+  :End the process;
+  note right: Other extracted nodes: n2: Verify applications
+  stop
+@enduml

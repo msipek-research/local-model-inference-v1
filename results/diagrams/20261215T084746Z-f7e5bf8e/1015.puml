@@ -1,0 +1,19 @@
+@startuml
+start
+if (Choose "Select one way"?) then (yes)
+  :Proceed with the process;
+elseif (Choose "Select return"?) then (yes)
+  :Proceed with the process;
+endif
+:Select the departure city;
+:Select the destination city;
+if (Destination city selected?) then (yes)
+  :Select the class;
+  :Choose your seat;
+  if (Seat selected?) then (yes)
+    :Enter the type and number of passengers;
+    :Continue to the flight selection;
+    :Process ends;
+  endif
+endif
+@enduml

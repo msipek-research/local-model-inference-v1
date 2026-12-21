@@ -1,0 +1,10 @@
+@startuml
+  start
+  :Create Sales order;
+  :Process Outbound Delivery;
+  :Perform Picking and Post goods issue;
+  :Generate Billing;
+  :Process Payment;
+  :End process;
+  stop
+@enduml

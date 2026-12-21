@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  :Create the offer;
+  :Prepare a message;
+  while (Is the address confirmed as okay?) is (address_not_okay)
+    :Request a valid address;
+  endwhile (address_okay)
+  :Send the offer;
+  stop
+@enduml

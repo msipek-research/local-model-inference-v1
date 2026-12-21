@@ -1,0 +1,15 @@
+@startuml
+' Partial diagram
+  start
+  :Join the team;
+  :Create process model;
+  :Continue with process;
+  :Check process and assign points;
+  :Assign roles in team;
+  :Continue with role-based work;
+  :Check progress;
+  :Present project;
+  :Final presentation;
+  note right: Other extracted nodes: n3: Is process model 'NOT OK'?, n4: Assign negative points, n5: Re-check process model\nOther extracted transitions: n3 -> n4, n4 -> n5, n5 -> n3, n5 -> n6
+  stop
+@enduml

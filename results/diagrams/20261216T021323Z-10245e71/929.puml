@@ -1,0 +1,16 @@
+@startuml
+  start
+  :Acquire a new customer;
+  :Take the contract to Ms. Hannover;
+  :Transfer the contract;
+  :Input into the database;
+  if (Is the contract okay?) then (Contract is okay)
+    fork
+      :Organize a suitable team;
+    fork again
+    end fork
+  else (Missing details)
+    :Contact the customer;
+  endif
+  stop
+@enduml

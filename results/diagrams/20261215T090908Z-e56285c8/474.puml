@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  :Request travel approval;
+  repeat
+    :Receive travel offer from agency;
+    :Assess the proposal;
+  repeat while (Request for changes detected?) is (Request for changes detected?) not (No changes requested)
+  :Approval not granted;
+  :Process ends;
+  note right: Other extracted nodes: n5: No changes requested, n6: Approval granted?, n8: Document finance rejected?, n9: Finance approved?, n10: Director approval rejected?, n11: Director approval approved, n12: Send purchase request to travel agency, n13: Send travel documents to traveler, n14: Confirm receipt of travel documents\nOther extracted transitions: n5 -> n1, n6 -> n1, n8 -> n9, n9 -> n10, n9 -> n8, n10 -> n15, n10 -> n11, n11 -> n12, n12 -> n13, n13 -> n14, n14 -> n15
+  stop
+@enduml

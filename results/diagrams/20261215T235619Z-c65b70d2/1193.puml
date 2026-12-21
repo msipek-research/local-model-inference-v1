@@ -1,0 +1,8 @@
+@startuml
+' Partial diagram
+  start
+  :Place an order;
+  :Inform customer (not eligible);
+  note right: Other extracted nodes: n2: Is the customer eligible to order?, n4: Open new order in ERP, n6: fork, n8: Is the product available?, n9: Start producing missing parts, n11: Prepare products for shipment, n12: fork, n13: Ship the products, n14: Send the invoice, n15: Is payment received?, n16: Close the order (payment received), n17: Send a reminder, n18: join\nOther extracted transitions: n2 -> n4, n4 -> n8, n6 -> n12, n6 -> n11, n8 -> n9, n8 -> n11, n9 -> n11, n11 -> n6, n12 -> n13, n12 -> n14, n13 -> n18, n14 -> n18, n15 -> n16, n15 -> n17, n16 -> n18, n17 -> n15, n18 -> n15
+  stop
+@enduml

@@ -1,0 +1,10 @@
+@startuml
+start
+fork
+  :Receive order;
+  :Send invoice;
+  :Ship products;
+end fork
+:Receive payment;
+stop
+@enduml

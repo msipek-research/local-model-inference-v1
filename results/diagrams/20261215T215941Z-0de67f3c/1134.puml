@@ -1,0 +1,20 @@
+@startuml
+' Partial diagram
+  start
+  :Receive shipment documents;
+  :Verify documents;
+  if (Is verification successful?) then (failed_verification)
+    :Request missing documents;
+  else (successful_verification)
+  endif
+  :Send documents & account invoice;
+  :Verify & account invoice;
+  :Request invoice correction;
+  :Continue process after correction;
+  fork
+    :Wait for payment;
+  fork again
+  end fork
+  :Book payment;
+  stop
+@enduml

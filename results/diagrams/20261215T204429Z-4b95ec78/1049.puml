@@ -1,0 +1,12 @@
+@startuml
+  start
+  :Receive the order;
+  fork
+    :Send the invoice;
+  fork again
+    :Ship the products;
+  end fork
+  :Receive the payment;
+  :Process ends;
+  stop
+@enduml

@@ -1,0 +1,8 @@
+@startuml
+  start
+  :Initiate production;
+  :Process the manufacturing work order notification;
+  :Analyze the notification;
+  :Send confirmation;
+  stop
+@enduml

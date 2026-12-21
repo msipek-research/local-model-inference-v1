@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  :Inquire about availability of products;
+  :Wait for the invoice;
+  :Review pricing and terms;
+  :Send a purchase requisition;
+  :Wait for the purchase invoice and shipment;
+  :Receive the invoice (post-receipt);
+  :Make the payment;
+  :Complete transaction;
+  stop
+@enduml

@@ -1,0 +1,28 @@
+@startuml
+start
+:Send the appointment approval form;
+:Receive the approval;
+if (Check the approval status) then
+  :Contact TS to clarify timing;
+  if (Resource is internal) then
+    :Authorize the appointment;
+  else
+    :Authorize the appointment;
+  endif;
+  :Send mandatory documentation + approval to HR services;
+  :Scan and record into GovSource system;
+  :Check the approval;
+  :Send approval + mandatory documentation to HR services;
+  :HR services receives the documentations;
+  stop
+else
+  if (There are variations) then
+    :Complete the business case;
+    :Attach the business case;
+  else
+    :Continue the process;
+  endif;
+  :Send approval + mandatory documentation to HR services;
+  stop
+fi
+@enduml

@@ -1,0 +1,18 @@
+@startuml
+' Partial diagram
+  start
+  if (Check if input is a 'URN') then (is_URN)
+    :Proceed with 'ONS-Resolving URN to a domain-name';
+  else (is_URL)
+    repeat
+      :Continue with the process;
+    repeat while (Check if input is a 'URN' or 'URL' again) is (is_URL) not (is_URN)
+  endif
+  :Resolve URN to a domain-name;
+  :Send a DNS query;
+  :Use result list of URLs to link to a designated DS;
+  :Link to the designated DS;
+  :Process ends;
+  note right: Other extracted nodes: n3: Check if input is a 'URL'\nOther extracted transitions: n3 -> n2
+  stop
+@enduml

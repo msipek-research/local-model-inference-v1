@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-3A34F9B2-9DE0-4761-B991-B7A4F1E2F730">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Connects to website</data>
+</node>
+<node id="sid-4F54747D-781C-48BA-99D1-3D7906138071">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-67E9AB04-66F6-4971-A846-2D0DE669CF42">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-72B5A7A1-58E4-466B-BFA1-A3CDDBE50348">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-85580AA6-AC3E-4247-9833-E114E3AB33C8">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-882732E8-F7A9-4AA5-B8E8-48F7402AC126">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-A632F03D-FB9E-41BC-A776-2E15EDD10283">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Continue shopping</data>
+</node>
+<node id="sid-F10E95B0-C75E-4882-B546-FCF6DAD33AE9">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Search course books</data>
+</node>
+<edge source="sid-3A34F9B2-9DE0-4761-B991-B7A4F1E2F730" target="sid-85580AA6-AC3E-4247-9833-E114E3AB33C8"/>
+<edge source="sid-67E9AB04-66F6-4971-A846-2D0DE669CF42" target="sid-4F54747D-781C-48BA-99D1-3D7906138071">
+  <data key="d3">Add Items to cart</data>
+</edge>
+<edge source="sid-67E9AB04-66F6-4971-A846-2D0DE669CF42" target="sid-882732E8-F7A9-4AA5-B8E8-48F7402AC126">
+  <data key="d3">Don't add items to cart</data>
+</edge>
+<edge source="sid-72B5A7A1-58E4-466B-BFA1-A3CDDBE50348" target="sid-3A34F9B2-9DE0-4761-B991-B7A4F1E2F730"/>
+<edge source="sid-85580AA6-AC3E-4247-9833-E114E3AB33C8" target="sid-F10E95B0-C75E-4882-B546-FCF6DAD33AE9"/>
+<edge source="sid-882732E8-F7A9-4AA5-B8E8-48F7402AC126" target="sid-A632F03D-FB9E-41BC-A776-2E15EDD10283"/>
+<edge source="sid-A632F03D-FB9E-41BC-A776-2E15EDD10283" target="sid-85580AA6-AC3E-4247-9833-E114E3AB33C8"/>
+<edge source="sid-F10E95B0-C75E-4882-B546-FCF6DAD33AE9" target="sid-67E9AB04-66F6-4971-A846-2D0DE669CF42"/>
+</graph></graphml>

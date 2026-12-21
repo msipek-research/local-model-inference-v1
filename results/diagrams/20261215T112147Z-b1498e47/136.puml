@@ -1,0 +1,10 @@
+@startuml
+' Partial diagram
+  start
+  while (Are you hungry?) is (Is the user hungry?)
+    :Take a shower;
+    :Wake up;
+  endwhile (Breakfast done?)
+  :Get on the bus;
+  stop
+@enduml

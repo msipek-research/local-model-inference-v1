@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  :Go to the hairdresser's;
+  :Dye the hair;
+  :Cut the hair;
+  :Pay the hairdresser;
+  :End the process;
+  note right: Other extracted nodes: n3: Need your hair washed?, n4: Wash the hair, n7: Need a haircut?\nOther extracted transitions: n3 -> n4, n4 -> n3, n7 -> n3
+  stop
+@enduml

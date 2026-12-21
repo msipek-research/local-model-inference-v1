@@ -1,0 +1,10 @@
+@startuml
+  start
+  :Resolve ONS-Resolving URN to domain-name;
+  :Send DNS query;
+  if (DNS query sent?) then (DNS query sent)
+    :Link to DS and send query;
+  else (DNS query failed or not sent)
+  endif
+  stop
+@enduml

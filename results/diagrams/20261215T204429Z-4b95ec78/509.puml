@@ -1,0 +1,11 @@
+@startuml
+  start
+  repeat
+    :Create the board;
+  repeat while (Is the board created?) is (not_board_created) not (board_created)
+  :Place the monsters in the designated area;
+  :Place various items (chests, glyphs, doors);
+  :Give the conquest tokens to the HeroParty;
+  :Draw three overlord cards;
+  stop
+@enduml

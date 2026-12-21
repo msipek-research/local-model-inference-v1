@@ -1,0 +1,16 @@
+@startuml
+' Partial diagram
+  start
+  :Click Start and select Edit Report;
+  :Translate the receipts;
+  :Translate and confirm receipts;
+  :Translate and confirm receipts;
+  if (Evaluate receipts decision) then (receipts acceptance)
+    :Process the expense;
+  else (accepted receipts)
+    :Edit the report;
+  endif
+  :Process and end expense;
+  note right: Other extracted nodes: n2: Is expense > 1000?, n3: Review the report, n7: Evaluate review decision, n8: Edit the report, n9: Need translation?, n11: Evaluate review decision again, n12: Edit the report\nOther extracted transitions: n2 -> n3, n3 -> n8, n7 -> n8, n8 -> n12, n11 -> n12, n12 -> n8
+  stop
+@enduml

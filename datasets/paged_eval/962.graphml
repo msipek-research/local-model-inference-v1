@@ -1,0 +1,151 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-08ECB393-B729-458A-99FC-1B45B6D2B5C7">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">homework assignment</data>
+</node>
+<node id="sid-0D8E5445-6DF0-496B-BB8E-3CEC090CAD60">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">turn in the homework</data>
+</node>
+<node id="sid-1EEF55EC-66D4-4D0D-B63A-238AAA81A5D4">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">attend the exam</data>
+</node>
+<node id="sid-2DDC135C-DA3A-4637-9396-C94899B04EA5">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">evaluate the exam</data>
+</node>
+<node id="sid-2FA38D11-027E-45D5-8099-DBCF0C82B483">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-53E9097B-1FE5-46E3-A4BB-ABF96C060DFC">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Request for the exception</data>
+</node>
+<node id="sid-5BDDF0B2-647B-4CBF-B47D-9985EC979725">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">course enrollment</data>
+</node>
+<node id="sid-6C7C5E03-E03A-40A9-AD96-A6337E50A9B0">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">passed the course</data>
+</node>
+<node id="sid-7AB5B5EA-8897-4A51-A5CE-BE3B9B5A8310">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">seminar group enrollment</data>
+</node>
+<node id="sid-86CFF80C-0B29-4862-BEB0-26624AEFFB2B">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">work on homework</data>
+</node>
+<node id="sid-94DEF198-AB72-4D8F-80B1-ED1B8A854090">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-982932D6-940D-4F0B-A6CC-E5B49002EC93">
+  <data key="d0">join</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-99010F74-6495-48F5-BF87-2C1078F6C92D">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-9C0080F0-7584-45AC-B352-BFFE07E8D265">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Exception approved</data>
+</node>
+<node id="sid-B4980A7E-8F16-45E4-B240-CA62646E6898">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">grant a accreditation</data>
+</node>
+<node id="sid-B5293A7A-A666-4103-9323-49C11A5A058A">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-C1679588-EEA5-4468-9D08-E9E51A33B9D8">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Course registration</data>
+</node>
+<node id="sid-CF549CC7-715E-4B34-8EF5-2DBDDB2A6DF0">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-EB927372-2500-44BC-B613-B3C56403E0D8">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-F2BF2EF1-005C-4C3D-B06A-E5245BEFCC88">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">sign for the exam</data>
+</node>
+<node id="sid-F88FC3D7-7FAB-48F3-AEED-970368CF9D42">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">announce date of the exam</data>
+</node>
+<node id="sid-F8FBFC71-469A-4B7D-B5AA-72682DA1A521">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">evaluate the homework</data>
+</node>
+<node id="sid-FE4EC222-2822-4510-882D-E136E891ED63">
+  <data key="d0">fork</data>
+  <data key="d1">AND</data>
+</node>
+<edge source="sid-08ECB393-B729-458A-99FC-1B45B6D2B5C7" target="sid-86CFF80C-0B29-4862-BEB0-26624AEFFB2B"/>
+<edge source="sid-0D8E5445-6DF0-496B-BB8E-3CEC090CAD60" target="sid-F8FBFC71-469A-4B7D-B5AA-72682DA1A521"/>
+<edge source="sid-1EEF55EC-66D4-4D0D-B63A-238AAA81A5D4" target="sid-2DDC135C-DA3A-4637-9396-C94899B04EA5"/>
+<edge source="sid-2DDC135C-DA3A-4637-9396-C94899B04EA5" target="sid-94DEF198-AB72-4D8F-80B1-ED1B8A854090"/>
+<edge source="sid-2FA38D11-027E-45D5-8099-DBCF0C82B483" target="sid-08ECB393-B729-458A-99FC-1B45B6D2B5C7">
+  <data key="d3">it was NOT the last homework</data>
+</edge>
+<edge source="sid-2FA38D11-027E-45D5-8099-DBCF0C82B483" target="sid-FE4EC222-2822-4510-882D-E136E891ED63">
+  <data key="d3">it was the last homework</data>
+</edge>
+<edge source="sid-53E9097B-1FE5-46E3-A4BB-ABF96C060DFC" target="sid-9C0080F0-7584-45AC-B352-BFFE07E8D265"/>
+<edge source="sid-5BDDF0B2-647B-4CBF-B47D-9985EC979725" target="sid-7AB5B5EA-8897-4A51-A5CE-BE3B9B5A8310"/>
+<edge source="sid-6C7C5E03-E03A-40A9-AD96-A6337E50A9B0" target="sid-CF549CC7-715E-4B34-8EF5-2DBDDB2A6DF0"/>
+<edge source="sid-7AB5B5EA-8897-4A51-A5CE-BE3B9B5A8310" target="sid-08ECB393-B729-458A-99FC-1B45B6D2B5C7"/>
+<edge source="sid-86CFF80C-0B29-4862-BEB0-26624AEFFB2B" target="sid-0D8E5445-6DF0-496B-BB8E-3CEC090CAD60"/>
+<edge source="sid-94DEF198-AB72-4D8F-80B1-ED1B8A854090" target="sid-6C7C5E03-E03A-40A9-AD96-A6337E50A9B0">
+  <data key="d3">passed the exam</data>
+</edge>
+<edge source="sid-94DEF198-AB72-4D8F-80B1-ED1B8A854090" target="sid-F2BF2EF1-005C-4C3D-B06A-E5245BEFCC88">
+  <data key="d3">failed the exam</data>
+</edge>
+<edge source="sid-982932D6-940D-4F0B-A6CC-E5B49002EC93" target="sid-F2BF2EF1-005C-4C3D-B06A-E5245BEFCC88"/>
+<edge source="sid-99010F74-6495-48F5-BF87-2C1078F6C92D" target="sid-5BDDF0B2-647B-4CBF-B47D-9985EC979725"/>
+<edge source="sid-9C0080F0-7584-45AC-B352-BFFE07E8D265" target="sid-99010F74-6495-48F5-BF87-2C1078F6C92D"/>
+<edge source="sid-B4980A7E-8F16-45E4-B240-CA62646E6898" target="sid-982932D6-940D-4F0B-A6CC-E5B49002EC93"/>
+<edge source="sid-B5293A7A-A666-4103-9323-49C11A5A058A" target="sid-53E9097B-1FE5-46E3-A4BB-ABF96C060DFC">
+  <data key="d3">exception is needed</data>
+</edge>
+<edge source="sid-B5293A7A-A666-4103-9323-49C11A5A058A" target="sid-99010F74-6495-48F5-BF87-2C1078F6C92D">
+  <data key="d3">exception is NOT needed</data>
+</edge>
+<edge source="sid-C1679588-EEA5-4468-9D08-E9E51A33B9D8" target="sid-B5293A7A-A666-4103-9323-49C11A5A058A"/>
+<edge source="sid-EB927372-2500-44BC-B613-B3C56403E0D8" target="sid-C1679588-EEA5-4468-9D08-E9E51A33B9D8"/>
+<edge source="sid-F2BF2EF1-005C-4C3D-B06A-E5245BEFCC88" target="sid-1EEF55EC-66D4-4D0D-B63A-238AAA81A5D4"/>
+<edge source="sid-F88FC3D7-7FAB-48F3-AEED-970368CF9D42" target="sid-982932D6-940D-4F0B-A6CC-E5B49002EC93"/>
+<edge source="sid-F8FBFC71-469A-4B7D-B5AA-72682DA1A521" target="sid-2FA38D11-027E-45D5-8099-DBCF0C82B483"/>
+<edge source="sid-FE4EC222-2822-4510-882D-E136E891ED63" target="sid-B4980A7E-8F16-45E4-B240-CA62646E6898"/>
+<edge source="sid-FE4EC222-2822-4510-882D-E136E891ED63" target="sid-F88FC3D7-7FAB-48F3-AEED-970368CF9D42"/>
+</graph></graphml>

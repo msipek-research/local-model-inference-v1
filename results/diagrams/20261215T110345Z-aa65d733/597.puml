@@ -1,0 +1,17 @@
+@startuml
+start
+:Start with Insurance "emergency";
+analyze the insurance agreement;
+if (Is there coverage?) then (yes)
+  :Offer immediate help;
+else (no)
+  :Send out an offer for emergency help;
+endif
+if (Was the offer rejected?) then (yes)
+  :Ask for a rejection notification;
+else (no)
+  :Proceed with internal accounting;
+endif
+repeat (Repeat the same steps if necessary);
+stop
+@enduml

@@ -1,0 +1,7 @@
+@startuml
+  start
+  :Start the Meeting Scheduler process;
+  :Schedule a meeting;
+  :Continue scheduling additional meetings;
+  stop
+@enduml

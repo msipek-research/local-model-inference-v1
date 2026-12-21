@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  :Gather required items;
+  :Inquire about product availability;
+  :Send inquiry;
+  :Review pricing and terms;
+  :Send purchase requisition;
+  :Receive invoice;
+  :Make payment;
+  :Process ends;
+  stop
+@enduml

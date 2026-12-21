@@ -1,0 +1,22 @@
+@startuml
+  start
+  :Trigger the resupply cycle;
+  if (Check the current inventory level) then (inventory above minimum)
+    :Inventory level is above minimum;
+  else (inventory below minimum)
+    :Inventory level is below minimum;
+    repeat
+      :Review the purchase order;
+      backward:Reworked purchase order review;
+    repeat while (Purchase order is rejected) is (purchase order rejected) not (purchase order accepted)
+    :Purchase order is accepted;
+    fork
+      :Reserve funds for the purchase;
+    fork again
+    end fork
+    :Send purchase order to supplier;
+    :Packing slip received;
+  endif
+  :Process ends;
+  stop
+@enduml

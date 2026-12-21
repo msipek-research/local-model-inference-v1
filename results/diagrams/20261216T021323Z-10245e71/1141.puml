@@ -1,0 +1,23 @@
+@startuml
+' Partial diagram
+  start
+  :Undergo immigration checks;
+  :Select exit control method;
+  if (Choose biometrics?) then (biometrics)
+    :Undergo biometric check;
+  else (skip)
+    if (Choose ID documents?) then (ID documents)
+      :Undergo ID checks;
+    else (skip)
+    endif
+  endif
+  if (Exit control check outcome?) then (Denied permission)
+  else (Allowed to continue)
+    if (Allowed to continue) then (Proceed to next step)
+      :Proceed to next step;
+    else (repeat)
+    endif
+  endif
+  note right: Other extracted nodes: n8: Denied permission\nOther extracted transitions: n8 -> n1
+  stop
+@enduml

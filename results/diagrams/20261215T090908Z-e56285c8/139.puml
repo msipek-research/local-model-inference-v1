@@ -1,0 +1,17 @@
+@startuml
+  start
+  :Write the letter;
+  :Obtain the letter;
+  :Check if the applicant is a member (again);
+  if (Is the applicant a member?) then (member)
+    :Proceed to obtain a second letter;
+    :Obtain a second letter;
+    :Pay the fee;
+    :Receive the card;
+  else (not_member)
+    :Process ends;
+    :Process ends;
+  endif
+  :Process ends;
+  stop
+@enduml

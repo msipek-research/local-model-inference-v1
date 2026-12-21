@@ -1,0 +1,27 @@
+@startuml
+' Partial diagram
+  start
+  :Place an order;
+  if (Check the customer) then (customer is not eligible to order)
+    :Inform the customer;
+  else (customer is eligible to order)
+    :Open a new order in the ERP system;
+    if (Check if the product is available) then (product is not available)
+      :Start producing the missing parts;
+    else (product is available)
+    endif
+    :Prepare the products for shipment;
+    :Ship the products;
+    :Send the invoice;
+    if (Check for payment) then (payment is received)
+      :Close the order;
+    else (payment is not received)
+      :Send a reminder;
+      :Close the order;
+      :Inform the lawyer;
+      :End the process;
+    endif
+  endif
+  note right: Other extracted nodes: n13: Check if the payment is received\nOther extracted transitions: n13 -> n11
+  stop
+@enduml

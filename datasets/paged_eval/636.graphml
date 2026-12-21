@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-01A11355-CDFF-40EC-8A4E-7A88834B6184">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-2BBB8F1E-92EC-424F-8961-168605A56DB6">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Payout expenses</data>
+</node>
+<node id="sid-2C304E0D-4993-40DE-AE47-12CE1057C3C8">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Generate spreadsheet</data>
+</node>
+<node id="sid-58D3A77C-BCAE-4DA0-8093-324AA0A0650B">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+  <data key="d2">approved?</data>
+</node>
+<node id="sid-AF965BD4-F473-4F77-9149-5AEE180DD7A6">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Approve or Disapprove request</data>
+</node>
+<node id="sid-B08BDA23-EF3F-4C32-B4DA-2BD03F7857AD">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Enter expenses</data>
+</node>
+<node id="sid-EC504A9B-A7F4-47E4-8E77-48CE0161C9FD">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<edge source="sid-2BBB8F1E-92EC-424F-8961-168605A56DB6" target="sid-01A11355-CDFF-40EC-8A4E-7A88834B6184"/>
+<edge source="sid-2C304E0D-4993-40DE-AE47-12CE1057C3C8" target="sid-AF965BD4-F473-4F77-9149-5AEE180DD7A6"/>
+<edge source="sid-58D3A77C-BCAE-4DA0-8093-324AA0A0650B" target="sid-2BBB8F1E-92EC-424F-8961-168605A56DB6">
+  <data key="d3">yes</data>
+</edge>
+<edge source="sid-58D3A77C-BCAE-4DA0-8093-324AA0A0650B" target="sid-B08BDA23-EF3F-4C32-B4DA-2BD03F7857AD">
+  <data key="d3">no</data>
+</edge>
+<edge source="sid-AF965BD4-F473-4F77-9149-5AEE180DD7A6" target="sid-58D3A77C-BCAE-4DA0-8093-324AA0A0650B"/>
+<edge source="sid-B08BDA23-EF3F-4C32-B4DA-2BD03F7857AD" target="sid-2C304E0D-4993-40DE-AE47-12CE1057C3C8"/>
+<edge source="sid-EC504A9B-A7F4-47E4-8E77-48CE0161C9FD" target="sid-B08BDA23-EF3F-4C32-B4DA-2BD03F7857AD"/>
+</graph></graphml>

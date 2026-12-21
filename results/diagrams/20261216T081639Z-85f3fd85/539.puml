@@ -1,0 +1,25 @@
+@startuml
+  start
+  :Initiate the process for ACME Company (trigger Resupply Cycle);
+  :Check the Inventory Level;
+  if (Inventory Level > Minimum Level?) then (greater_than_minimum)
+    :Process ends (inventory sufficient);
+  else (less_or_equal_to_minimum)
+  endif
+  :Create a Purchase Order;
+  :Review the Purchase Order;
+  if (Purchase Order rejected?) then (rejected)
+    :Rework the Purchase Order;
+  else (accepted)
+  endif
+  :Funds reserved for payment;
+  :Send the Purchase Order to the Supplier;
+  :Receive the Packing Slip;
+  :Record the Packing Slip;
+  :Receive the Invoice;
+  :Record the Invoice;
+  :Release funds for payment;
+  :Issue payment to the Supplier;
+  :End process (payment issued);
+  stop
+@enduml

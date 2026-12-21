@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-096E33E7-1F34-4FB8-B8F2-CB5B86C8A44B">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-693B72A7-AC47-4C09-ACC2-53C9E2E21218">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-90EA83A2-4186-424E-8905-96E5496DE60B">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-974D2441-77F5-464E-884A-DC1BDA5A0605">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">receive info</data>
+</node>
+<node id="sid-9A63650F-D74C-447A-B509-C643A2A4BFAF">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">check availability</data>
+</node>
+<node id="sid-B57FBB4F-1951-4E42-9B41-E2D05FF1B4B5">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<edge source="sid-096E33E7-1F34-4FB8-B8F2-CB5B86C8A44B" target="sid-9A63650F-D74C-447A-B509-C643A2A4BFAF"/>
+<edge source="sid-90EA83A2-4186-424E-8905-96E5496DE60B" target="sid-693B72A7-AC47-4C09-ACC2-53C9E2E21218">
+  <data key="d3">ok</data>
+</edge>
+<edge source="sid-90EA83A2-4186-424E-8905-96E5496DE60B" target="sid-B57FBB4F-1951-4E42-9B41-E2D05FF1B4B5">
+  <data key="d3">nok</data>
+</edge>
+<edge source="sid-974D2441-77F5-464E-884A-DC1BDA5A0605" target="sid-90EA83A2-4186-424E-8905-96E5496DE60B"/>
+<edge source="sid-9A63650F-D74C-447A-B509-C643A2A4BFAF" target="sid-974D2441-77F5-464E-884A-DC1BDA5A0605"/>
+</graph></graphml>

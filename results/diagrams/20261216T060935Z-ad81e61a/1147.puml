@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  :Receive the customer order;
+  :Send a confirmation;
+  :Send the bill;
+  :Mark payment as received;
+  :Conclude the process;
+  note right: Other extracted nodes: n4: Await the payment
+  stop
+@enduml

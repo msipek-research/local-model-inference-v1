@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  :Place an Order;
+  repeat
+    :Check the Customer;
+    backward:Verify the End Customer?;
+  repeat while (Is the task to Check Customer's Availabilities?) is (End Customer?) not (Not End Customer?)
+  :Check Credit;
+  :Check the Credit before Enrolling Customer;
+  note right: Other extracted transitions: n6 -> n2
+  stop
+@enduml

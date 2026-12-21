@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  if (Decide not to go (resign)) then (resign)
+    :Resign from my job;
+  else (none)
+  endif
+  :End process;
+  note right: Other extracted nodes: n1: Make the decision to go on vacation, n2: Choose travel method (yes), n5: Book tickets (plane), n6: Book a hotel (car), n7: Tickets booked, n8: Hotel booked\nOther extracted transitions: n1 -> n2, n2 -> n5, n2 -> n6, n5 -> n7, n6 -> n8, n7 -> n5, n8 -> n6
+  stop
+@enduml

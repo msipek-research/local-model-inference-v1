@@ -1,0 +1,18 @@
+@startuml
+' Partial diagram
+  start
+  :Sell cars;
+  if (Do you get a bonus?) then (get a bonus)
+    :Continue (bonus branch);
+    fork
+    fork again
+    end fork
+  else (no bonus)
+  endif
+  if (Do you get a paycheck?) then (get a paycheck)
+    :Continue (paycheck branch);
+  else (no paycheck)
+  endif
+  note right: Other extracted nodes: join1: join
+  stop
+@enduml

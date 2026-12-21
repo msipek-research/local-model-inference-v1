@@ -1,0 +1,14 @@
+Correct the complete node list using the process description and all validation findings below. Return a flat JSON array containing the complete corrected list. Each node must have `id`, `reasoning`, `label`, and `type`, in that order. Preserve existing IDs for retained nodes. Use `activity` for activities.
+
+Address every finding in the same response, including schema and unsupported-node findings. Keep supported nodes and their IDs wherever possible. Omit unsupported nodes. Do not return an empty list if any supported process nodes remain.
+
+Return only process activities, decisions, forks, and joins. Do not include `start` or `end` nodes; the pipeline inserts one of each. Do not represent a loop or control-flow rule as an activity.
+
+Process description:
+$description
+
+Existing nodes:
+$nodes
+
+Validation findings:
+$findings

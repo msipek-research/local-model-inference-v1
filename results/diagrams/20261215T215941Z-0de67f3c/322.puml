@@ -1,0 +1,23 @@
+@startuml
+' Partial diagram
+  start
+  :Bill for Purchased Goods/Services;
+  if (Is the invoice incomplete?) then (invoice_incomplete)
+    :Return the invoice;
+  else (invoice_complete)
+    if (Can issue be resolved by phone?) then (resolvable_by_phone)
+      :Resolve non-compliance (phone);
+    else (requires_mail_back)
+      if (Check for mail back) then (mail_back_required)
+        :Return the invoice (mail);
+        :Resolve non-compliance (return);
+      else (no_mail_back)
+      endif
+    endif
+    :Pay the invoice;
+    :Give 10-day grace period;
+    :Notify client of payment;
+  endif
+  note right: Other extracted nodes: n4: join, n5: Is the invoice non-compliant?, n6: Conduct further checks, n7: join, n14: fork, n16: Resolve non-compliance (client return), n19: Resolve payment discrepancy, n21: join\nOther extracted transitions: n4 -> n5, n5 -> n6, n5 -> n7, n6 -> n8, n14 -> n19, n14 -> n16, n16 -> n21, n19 -> n16
+  stop
+@enduml

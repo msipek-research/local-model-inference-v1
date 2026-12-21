@@ -1,0 +1,13 @@
+@startuml
+start
+:Customer gathers required items;
+:Customer inquires about product availability;
+:Customer sends inquiry;
+:Customer waits for invoice;
+:Customer reviews pricing and terms;
+:Customer sends purchase requisition;
+:Customer waits for purchase invoice and shipment;
+:Customer receives invoice;
+:Customer makes payment;
+stop
+@enduml

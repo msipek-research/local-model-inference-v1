@@ -1,0 +1,30 @@
+@startuml
+  start
+  :Password Verification;
+  :Verify Password;
+  if (Select Cancel?) then (Direct to iforgot.apple.com)
+    :Direct to iforgot.apple.com;
+  else (Select Reset password?)
+    if (Select Reset password?) then (Direct to iforgot.apple.com)
+      :Direct to iforgot.apple.com;
+    else (Select Retry?)
+      if (Select Retry?) then (Re-enter your password)
+        :Re-enter your password;
+        :Verify re-entered password;
+      else (Skip to shared continuation)
+      endif
+    endif
+  endif
+  :Go to iforgot.apple.com and proceed with Reset Password;
+  :Enter Password;
+  if (Select Apple ID) then (Select Password)
+    :Enter password;
+  else (Select Apple ID)
+  endif
+  :Verify password;
+  :Password is reset;
+  :Select price of item;
+  :Enter Password;
+  :Verify Password;
+  stop
+@enduml

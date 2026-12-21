@@ -1,0 +1,19 @@
+The files in this folder are derived from the PAGED dataset:
+
+  Weihong Du, Wenrui Liao, Hongru Liang and Wenqiang Lei.
+  PAGED: A Benchmark for Procedural Graphs Extraction from Documents.
+  Proceedings of the 62nd Annual Meeting of the Association for Computational
+  Linguistics (Volume 1: Long Papers), pages 10829-10846, 2024.
+  https://github.com/SCUNLP/PAGED
+
+PAGED is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Changes made to the original data (by prepare_paged.py):
+- 200 records were selected from PAGED's train split (see manifest.json).
+- Each record's paragraph was saved as <id>.txt, with <SEP> markers replaced
+  by blank lines.
+- Each record's steps and sequence flows were converted to a graph saved as
+  <id>.graphml: start, end and activity steps keep their type; XOR and OR
+  gateways become decision or merge nodes, AND gateways fork or join nodes;
+  a gateway with several incoming and several outgoing flows is split into
+  two nodes; flow conditions become edge guards.

@@ -1,0 +1,14 @@
+@startuml
+' Partial diagram
+  start
+  if (Is 'research schedule directly' selected?) then (selected)
+    :Research schedule;
+  else (not selected)
+    :Provide indications;
+  endif
+  :Research schedule;
+  :Validate the schedule;
+  :Research schedule;
+  note right: Other extracted transitions: n6 -> n3
+  stop
+@enduml

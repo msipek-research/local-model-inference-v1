@@ -1,0 +1,14 @@
+@startuml
+' Partial diagram
+  start
+  if (Check if input is a URN) then (input type)
+    :ONS-Resolve URN to domain-name;
+  else (resolution result)
+  endif
+  :Send DNS query;
+  :List of URLs from DNS query;
+  :Link to designated DS via URLs;
+  :Link to designated DS and finish;
+  note right: Other extracted nodes: n4: Re-evaluate input type after resolution
+  stop
+@enduml

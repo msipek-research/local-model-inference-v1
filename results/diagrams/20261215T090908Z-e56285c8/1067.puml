@@ -1,0 +1,21 @@
+@startuml
+  start
+  :Go to the Amazon homepage;
+  :Search for a book;
+  :Click on '22 used' link;
+  :Click 'Add to Cart' for the second book;
+  :Click 'Proceed to Checkout';
+  :Enter email address;
+  :Select 'I am a new customer';
+  :Click 'Sign in using our secure server';
+  :Enter customer details;
+  :Click 'Create account';
+  :Enter shipping details;
+  :Select shipping options;
+  :Choose payment method and enter credit card details;
+  :Click 'Add your card';
+  :Click 'Continue' to proceed;
+  :Choose billing address and select the option to use the address you've chosen;
+  :Click 'Place your order in AUD';
+  stop
+@enduml

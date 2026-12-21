@@ -1,0 +1,10 @@
+@startuml
+' Partial diagram
+  start
+  :Receive the shipment;
+  :Register the spare parts;
+  :Use barcode scanners;
+  :Clear customs;
+  :Enter information into IT system;
+  stop
+@enduml

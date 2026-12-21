@@ -1,0 +1,7 @@
+@startuml
+' Partial diagram
+  start
+  :Begin with an informal meeting;
+  note right: Other extracted nodes: n2: Check if the meeting was successful?, n3: Schedule another meeting, n4: Meeting not successful? End., n5: Proceed with website design, prepare content, complete initial draft, n6: Conduct marketing review, prepare final version, n7: Move to building phase, n10: Move to building phase (after final version)\nOther extracted transitions: n2 -> n3, n3 -> n5, n4 -> n10, n5 -> n6, n6 -> n7, n7 -> n10, n10 -> n7
+  stop
+@enduml

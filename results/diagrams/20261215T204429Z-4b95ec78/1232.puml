@@ -1,0 +1,39 @@
+@startuml
+' Partial diagram
+  start
+  :Supply the requirement;
+  :Document the requirement;
+  if (Is the order received via fax?) then (fax)
+    :Input the order into an Excel file;
+  else (other)
+  endif
+  :Input the order into an Excel file;
+  :Wait for a week to complete the Excel list;
+  :Send the Excel list to the student;
+  :Receive the Excel list;
+  :Type the orders into the MS-Access database;
+  :Ensure the database is completed;
+  :Control the incoming order;
+  if (Check if the order is correct) then (correct)
+    :Release the order;
+  else (incorrect)
+    :Send the Excel list to the student;
+    :Receive the Excel list;
+    :Cancel the order;
+    :Release the order;
+    :Check the quality of the goods;
+    :Create and send a quality report to the finance department;
+  endif
+  :Release the order via memo;
+  :Ensure the memo is achieved in the warehouse;
+  :Send the invoice;
+  :Report the achievement to the finance department;
+  :Commission the goods;
+  :Sign and send the memo;
+  :Send the goods;
+  :Ensure the signed memo is achieved in the logistic department;
+  :Archive the memo;
+  :Close the order;
+  note right: Other extracted nodes: n5: Is the order received via mail or phone?, n17: Check if the order is worth less than 5.000 €, n18: Release the order, n19: Check if the order is worth more than 5.000 €, n20: Send the order for sign off, n21: Contact the selling agency, n22: Receive the actual issue from the selling agency, n23: Send the order for sign off, n24: Contact the client, n25: Release the order, n26: Receive the order by PPC, n27: Initiate production, n28: Is the issue unsolvable?\nOther extracted transitions: n17 -> n18, n18 -> n14, n19 -> n20, n20 -> n21, n21 -> n22, n22 -> n23, n23 -> n24, n24 -> n25, n25 -> n26, n26 -> n27, n27 -> n28, n28 -> n29, n28 -> n30
+  stop
+@enduml

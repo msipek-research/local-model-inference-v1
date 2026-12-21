@@ -1,0 +1,10 @@
+@startuml
+' Partial diagram
+  start
+  :Book a hotel;
+  :Luggage packed;
+  :Take luggage to the car;
+  :End the process;
+  note right: Other extracted nodes: n2: Decide to go on vacation?, n3: Choose travel method (plane or car)?, n4: Book the tickets\nOther extracted transitions: n2 -> n3, n3 -> n4, n3 -> n5, n4 -> n6
+  stop
+@enduml

@@ -1,0 +1,12 @@
+@startuml
+  start
+  :Start with CB;
+  :Proceed to CC.CC;
+  :Then move to CD.CD;
+  :Followed by CE.CE;
+  :Then perform CI.CI;
+  :Then execute CK.CK;
+  :Finally, run CL.CL;
+  :Process concludes with CM;
+  stop
+@enduml

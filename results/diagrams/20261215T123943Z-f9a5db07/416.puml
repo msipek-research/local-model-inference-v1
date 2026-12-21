@@ -1,0 +1,19 @@
+@startuml
+start
+:Provide userdata for Flickr;
+if (Is login successful?) then (yes)
+  stop
+else (no)
+  :Continue with process?;
+  if (Try again?) then (yes)
+    :Provide userdata for Flickr;
+    :Loop back to login attempt;
+  else (no)
+    if (Abort?) then (yes)
+      stop
+    else (no)
+      stop
+    endif
+  endif
+endif
+@enduml

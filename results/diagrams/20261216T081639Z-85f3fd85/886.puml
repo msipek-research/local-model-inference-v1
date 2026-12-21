@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  :Review the received application;
+  :Load the case data;
+  :Review the case;
+  while (Check for new findings?) is (no)
+    :Send a letter of denial;
+  endwhile (yes)
+  :Recalculate the refund;
+  note right: Other extracted transitions: n6 -> n5
+  stop
+@enduml

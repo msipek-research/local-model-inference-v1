@@ -1,0 +1,10 @@
+@startuml
+' Partial diagram
+  start
+  :Create the offer;
+  :Prepare a message;
+  :Send the offer;
+  :Conclude the process;
+  note right: Other extracted nodes: n12: Process ends with unknown outcomes
+  stop
+@enduml

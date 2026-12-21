@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-235A36F0-4034-4C7F-A463-E5D49FC5AF43">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-2ED63859-D5A1-47ED-856F-D66FB5DBDA26">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Equal to or below minimum Report</data>
+</node>
+<node id="sid-2EEF96F4-CA85-4936-BDF1-6E60707EB9D8">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-39965D4A-C6A2-4FCD-9611-A7C6DA74EBAE">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">PO reworked</data>
+</node>
+<node id="sid-403CE1FD-1950-4732-9B23-833B77239CF9">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Check Levels of Inventory</data>
+</node>
+<node id="sid-511BDF2C-B7E5-4909-95B8-DD05A69904F1">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">POs Created</data>
+</node>
+<node id="sid-735A7D97-7962-481D-B2B3-75C353A12B4D">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">POs Review</data>
+</node>
+<node id="sid-80D5FCE1-5AD4-4C48-8F11-95030A43249E">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Above Minimum Report</data>
+</node>
+<node id="sid-8EA7BB66-AA1A-4932-B9D9-3FDDC02D95B9">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-A932367C-C964-4F47-84B1-855B7C5B633E">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-FA301689-6E41-4F15-AD9B-06D6683AFB5B">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<edge source="sid-235A36F0-4034-4C7F-A463-E5D49FC5AF43" target="sid-2ED63859-D5A1-47ED-856F-D66FB5DBDA26">
+  <data key="d3">below or =</data>
+</edge>
+<edge source="sid-235A36F0-4034-4C7F-A463-E5D49FC5AF43" target="sid-80D5FCE1-5AD4-4C48-8F11-95030A43249E">
+  <data key="d3">greater than</data>
+</edge>
+<edge source="sid-2ED63859-D5A1-47ED-856F-D66FB5DBDA26" target="sid-511BDF2C-B7E5-4909-95B8-DD05A69904F1"/>
+<edge source="sid-39965D4A-C6A2-4FCD-9611-A7C6DA74EBAE" target="sid-511BDF2C-B7E5-4909-95B8-DD05A69904F1"/>
+<edge source="sid-403CE1FD-1950-4732-9B23-833B77239CF9" target="sid-235A36F0-4034-4C7F-A463-E5D49FC5AF43"/>
+<edge source="sid-511BDF2C-B7E5-4909-95B8-DD05A69904F1" target="sid-735A7D97-7962-481D-B2B3-75C353A12B4D"/>
+<edge source="sid-735A7D97-7962-481D-B2B3-75C353A12B4D" target="sid-FA301689-6E41-4F15-AD9B-06D6683AFB5B"/>
+<edge source="sid-80D5FCE1-5AD4-4C48-8F11-95030A43249E" target="sid-8EA7BB66-AA1A-4932-B9D9-3FDDC02D95B9"/>
+<edge source="sid-A932367C-C964-4F47-84B1-855B7C5B633E" target="sid-403CE1FD-1950-4732-9B23-833B77239CF9"/>
+<edge source="sid-FA301689-6E41-4F15-AD9B-06D6683AFB5B" target="sid-2EEF96F4-CA85-4936-BDF1-6E60707EB9D8">
+  <data key="d3">approved</data>
+</edge>
+<edge source="sid-FA301689-6E41-4F15-AD9B-06D6683AFB5B" target="sid-39965D4A-C6A2-4FCD-9611-A7C6DA74EBAE">
+  <data key="d3">rejected</data>
+</edge>
+</graph></graphml>

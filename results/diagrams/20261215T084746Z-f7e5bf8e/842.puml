@@ -1,0 +1,20 @@
+@startuml
+start
+:Examine the hardware;
+if (Issues identified?) then (yes)
+  :Repair identified issues;
+  if (Test results indicate everything is functioning?) then (yes)
+    stop
+  else (no)
+    :Perform further hardware repairs;
+  endif
+else (no)
+  :Test the functionality of the system;
+  if (Test results indicate everything is functioning?) then (yes)
+    stop
+  else (no)
+    :Perform further hardware repairs;
+  endif
+endif
+stop
+@enduml

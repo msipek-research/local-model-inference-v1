@@ -1,0 +1,17 @@
+@startuml
+  start
+  :Create Temporary ID;
+  :Access eLiving System;
+  :Verify student's identity;
+  if (Is identity confirmed?) then (identity confirmed)
+    :Check if account is frozen;
+    :Unfreeze student account;
+    :Continue with process;
+    :Access Harco System;
+    :Select 'Forgotten Card';
+    :Enter reason code & temporary card;
+    :Scan temporary card;
+  else (identity not confirmed)
+  endif
+  stop
+@enduml

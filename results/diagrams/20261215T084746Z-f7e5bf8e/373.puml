@@ -1,0 +1,9 @@
+@startuml
+start
+:Use the Risk Index;
+:Evaluate the Calculated Risk Index;
+if (Calculated Risk Index requires contract options?) then (yes)
+  :Request the Sales Department to generate contract options;
+endif
+stop
+@enduml

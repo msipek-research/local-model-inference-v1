@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-214450C1-2BB3-4DAF-8F29-216F9846A81B">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Notify Rejection</data>
+</node>
+<node id="sid-494EDA72-C4FC-41EF-B88B-E9A579D129D3">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Register Post Seminar Request</data>
+</node>
+<node id="sid-5564A5BA-C7ED-4E60-92AF-1F5BF3A98474">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Approved Notification</data>
+</node>
+<node id="sid-63666A35-B72E-4716-8A79-3D33D56CDF31">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+  <data key="d2">Purchase request approved?</data>
+</node>
+<node id="sid-9005BD1F-92BA-44B9-9938-76A13022A36F">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-97EC1521-17A5-4EB7-8D7E-9EE556D84CBF">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Register event participation</data>
+</node>
+<node id="sid-9FDA485A-DC94-4F43-AA22-6029D0C179F8">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-D1514E43-A351-41BE-8482-EA84A9CCF5AF">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-E1116011-FA1E-4E3F-888D-604285CBFD0B">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Create Purchase Request</data>
+</node>
+<edge source="sid-214450C1-2BB3-4DAF-8F29-216F9846A81B" target="sid-9FDA485A-DC94-4F43-AA22-6029D0C179F8"/>
+<edge source="sid-494EDA72-C4FC-41EF-B88B-E9A579D129D3" target="sid-9FDA485A-DC94-4F43-AA22-6029D0C179F8"/>
+<edge source="sid-5564A5BA-C7ED-4E60-92AF-1F5BF3A98474" target="sid-494EDA72-C4FC-41EF-B88B-E9A579D129D3"/>
+<edge source="sid-63666A35-B72E-4716-8A79-3D33D56CDF31" target="sid-214450C1-2BB3-4DAF-8F29-216F9846A81B">
+  <data key="d3">Rejected</data>
+</edge>
+<edge source="sid-63666A35-B72E-4716-8A79-3D33D56CDF31" target="sid-5564A5BA-C7ED-4E60-92AF-1F5BF3A98474">
+  <data key="d3">Approved</data>
+</edge>
+<edge source="sid-9005BD1F-92BA-44B9-9938-76A13022A36F" target="sid-494EDA72-C4FC-41EF-B88B-E9A579D129D3">
+  <data key="d3">No fee</data>
+</edge>
+<edge source="sid-9005BD1F-92BA-44B9-9938-76A13022A36F" target="sid-E1116011-FA1E-4E3F-888D-604285CBFD0B">
+  <data key="d3">Yes fee</data>
+</edge>
+<edge source="sid-97EC1521-17A5-4EB7-8D7E-9EE556D84CBF" target="sid-9005BD1F-92BA-44B9-9938-76A13022A36F"/>
+<edge source="sid-D1514E43-A351-41BE-8482-EA84A9CCF5AF" target="sid-97EC1521-17A5-4EB7-8D7E-9EE556D84CBF"/>
+<edge source="sid-E1116011-FA1E-4E3F-888D-604285CBFD0B" target="sid-63666A35-B72E-4716-8A79-3D33D56CDF31"/>
+</graph></graphml>

@@ -1,0 +1,10 @@
+@startuml
+' Partial diagram
+  start
+  :IDIS calculates needs;
+  fork
+    :SAP ET 2000 orders spare parts;
+  fork again
+  end fork
+  stop
+@enduml

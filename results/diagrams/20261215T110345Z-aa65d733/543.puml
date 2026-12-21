@@ -1,0 +1,17 @@
+@startuml
+start
+:Verify the amount;
+if (Amount < 200 €) then (yes)
+  :Approve the expense report;
+else (no)
+  :Evaluate the expense report;
+end if
+:Approved? (Yes/No)
+if (Expense report acceptable) then (yes)
+  :Approve the expense report;
+  stop
+else (no)
+  :Not satisfactory -> End;
+  stop
+endif
+@enduml

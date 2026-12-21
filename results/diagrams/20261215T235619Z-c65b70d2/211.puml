@@ -1,0 +1,13 @@
+@startuml
+  start
+  :Assess patient for seizure/hemorrhage/respiratory distress;
+  fork
+    :Assess for seizure;
+  fork again
+    :Assess for hemorrhage;
+  fork again
+    :Assess respiratory distress;
+  end fork
+  :Administer midazolam 10 mg;
+  stop
+@enduml

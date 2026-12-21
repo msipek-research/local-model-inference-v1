@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-209C4B02-DA7C-4861-8724-EEDD0C1DA9D1">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-2C6B6529-6EEB-4F1E-A5D0-CFFBCEC91ED1">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Review ministerial response</data>
+</node>
+<node id="sid-3AF44F67-3D68-475B-B435-68740C008AEC">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-54BF7C8F-43D6-44FF-A996-AF4FA33E1704">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Assign ministerial enquiry</data>
+</node>
+<node id="sid-56880B47-35D8-4C4B-B6D1-AFFD1C314313">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Investigate ministerial enquiry</data>
+</node>
+<node id="sid-AABC542F-57A9-4FA8-858D-9568BD9F11E0">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-E38BD373-A980-487A-8825-366D9927E770">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Prepare ministerial response</data>
+</node>
+<node id="sid-FD574B54-2661-4DE8-AA24-574526BD5D64">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<edge source="sid-2C6B6529-6EEB-4F1E-A5D0-CFFBCEC91ED1" target="sid-FD574B54-2661-4DE8-AA24-574526BD5D64"/>
+<edge source="sid-3AF44F67-3D68-475B-B435-68740C008AEC" target="sid-E38BD373-A980-487A-8825-366D9927E770"/>
+<edge source="sid-54BF7C8F-43D6-44FF-A996-AF4FA33E1704" target="sid-56880B47-35D8-4C4B-B6D1-AFFD1C314313"/>
+<edge source="sid-56880B47-35D8-4C4B-B6D1-AFFD1C314313" target="sid-3AF44F67-3D68-475B-B435-68740C008AEC"/>
+<edge source="sid-AABC542F-57A9-4FA8-858D-9568BD9F11E0" target="sid-54BF7C8F-43D6-44FF-A996-AF4FA33E1704"/>
+<edge source="sid-E38BD373-A980-487A-8825-366D9927E770" target="sid-2C6B6529-6EEB-4F1E-A5D0-CFFBCEC91ED1"/>
+<edge source="sid-FD574B54-2661-4DE8-AA24-574526BD5D64" target="sid-209C4B02-DA7C-4861-8724-EEDD0C1DA9D1">
+  <data key="d3">response not approved</data>
+</edge>
+<edge source="sid-FD574B54-2661-4DE8-AA24-574526BD5D64" target="sid-3AF44F67-3D68-475B-B435-68740C008AEC">
+  <data key="d3">response approved</data>
+</edge>
+</graph></graphml>

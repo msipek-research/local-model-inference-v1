@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-0697B5BC-6430-4380-A13B-1E09E3B1F8EF">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">client to confirm payment possible</data>
+</node>
+<node id="sid-11132BF0-75B5-47A2-B2B9-573102A9651B">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-1C1DFBED-1CA7-4758-8602-DC1030A07903">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">reject invoice</data>
+</node>
+<node id="sid-6F87A83F-4C89-43B9-A4F7-F89EFEB58F00">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-8AB15A4C-3548-4902-B2FD-75847B52D889">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-E2C19A7B-FD17-4A3F-B098-37A63EE6DD9C">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<edge source="sid-0697B5BC-6430-4380-A13B-1E09E3B1F8EF" target="sid-E2C19A7B-FD17-4A3F-B098-37A63EE6DD9C"/>
+<edge source="sid-1C1DFBED-1CA7-4758-8602-DC1030A07903" target="sid-11132BF0-75B5-47A2-B2B9-573102A9651B"/>
+<edge source="sid-8AB15A4C-3548-4902-B2FD-75847B52D889" target="sid-0697B5BC-6430-4380-A13B-1E09E3B1F8EF"/>
+<edge source="sid-E2C19A7B-FD17-4A3F-B098-37A63EE6DD9C" target="sid-1C1DFBED-1CA7-4758-8602-DC1030A07903">
+  <data key="d3">no</data>
+</edge>
+<edge source="sid-E2C19A7B-FD17-4A3F-B098-37A63EE6DD9C" target="sid-6F87A83F-4C89-43B9-A4F7-F89EFEB58F00">
+  <data key="d3">yes</data>
+</edge>
+</graph></graphml>

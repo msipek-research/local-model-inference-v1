@@ -1,0 +1,25 @@
+@startuml
+' Partial diagram
+  start
+  :Create the offer;
+  :Prepare a message;
+  if (Is address okay?) then (address_okay)
+    :Send the offer;
+    :Conclude;
+  else (address_not_okay)
+    :Request valid address;
+  endif
+  if (Is address okay?) then (address_okay)
+    :Send the offer;
+    :Conclude;
+  else (address_not_okay)
+    :Request valid address;
+  endif
+  if (Is response received?) then (uncertainty)
+    :End with uncertainty;
+  else (response_received)
+    :Send the offer;
+    :Conclude;
+  endif
+  stop
+@enduml

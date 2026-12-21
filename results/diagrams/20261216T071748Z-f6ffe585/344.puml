@@ -1,0 +1,26 @@
+@startuml
+' Partial diagram
+  start
+  :Check if applicant wants to discuss terms and conditions;
+  :Discuss terms and conditions with candidate;
+  :Continue with process if not discussing;
+  :Check if applicant wants to modify terms and conditions;
+  if (Check if modification is within client limits) then (only)
+    :Relay applicant's changes;
+  else (client limits ok)
+    :Continue with process if within limits;
+  endif
+  :Relay changes and continue;
+  :Modify terms and conditions;
+  :Send approval and docs to HR Services;
+  :Upload approval form to Cloud Source;
+  :Make formal offer;
+  while (Check if changes are acceptable) is (acceptance)
+    :Continue with process if acceptable;
+  endwhile (not acceptable)
+  :Select new applicant from list;
+  :Process ends if accepted;
+  :Select new candidate from list;
+  note right: Other extracted nodes: n17: Check if client accepts changes
+  stop
+@enduml

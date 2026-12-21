@@ -1,0 +1,8 @@
+@startuml
+' Partial diagram
+  start
+  :Receive the purchase request;
+  :Order unavailable materials from supplier;
+  note right: Other extracted nodes: n2: Continue or update sales info?, n3: Decide: production order vs update sales info, n5: Place manufacturing order when goods available, n6: Issue goods and produce motorcycles\nOther extracted transitions: n2 -> n3, n2 -> n5, n3 -> n4, n3 -> n5, n5 -> n6, n6 -> partial-end-n6
+  stop
+@enduml

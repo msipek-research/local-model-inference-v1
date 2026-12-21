@@ -1,0 +1,8 @@
+@startuml
+start
+:Prepare to cut the banana;
+:Hold the banana securely;
+:Proceed with cutting it;
+:End the process;
+stop
+@enduml

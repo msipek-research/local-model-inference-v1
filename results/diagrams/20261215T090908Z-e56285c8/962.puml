@@ -1,0 +1,25 @@
+@startuml
+' Partial diagram
+  start
+  :Course registration;
+  if (Is an exception needed?) then (exception_needed)
+    :Request for the exception;
+  else (no_exception)
+    :Proceed without exception;
+  endif
+  :Course enrollment;
+  :Seminar group enrollment;
+  :Start homework assignment;
+  :Turn in homework;
+  :Process continues after homework evaluation;
+  :Give another homework assignment;
+  :Process continues (last homework);
+  fork
+    :Require another exam sign-up (exam failed);
+    :Sign up for the exam;
+  fork again
+  end fork
+  :Evaluate the exam;
+  :Course passed (exam passed);
+  stop
+@enduml

@@ -1,0 +1,9 @@
+@startuml
+' Partial diagram
+  start
+  repeat
+    :Request userdata for Flickr;
+    backward:Request userdata for Flickr (retry);
+  repeat while (Is login successful?) is (login_failed) not (login_success)
+  stop
+@enduml

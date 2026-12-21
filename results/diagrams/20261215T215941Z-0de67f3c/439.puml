@@ -1,0 +1,25 @@
+@startuml
+' Partial diagram
+  start
+  :Join the team;
+  :Create process model;
+  if (Is process model 'NOT OK'?) then (process_model_not_ok)
+    repeat
+      :Assign negative points;
+    repeat while (Recheck and reassign points) is (still_not_ok) not (now_ok)
+  else (process_model_ok)
+  endif
+  :Continue with process;
+  fork
+    :Analyze field and assign roles;
+  fork again
+  end fork
+  repeat
+    :Continue with role-based work;
+    :Check progress and consult;
+    :Present project;
+    backward:Continue working by role;
+  repeat while (Re-present project) is (project_not_accepted) not (project_accepted)
+  :Present final project;
+  stop
+@enduml

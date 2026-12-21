@@ -1,0 +1,21 @@
+@startuml
+' Partial diagram
+  start
+  :Request information about the organization;
+  :Schedule an appointment;
+  while (Is the customer in 'Intake' stage?) is (Yes (in Intake))
+    :Proceed with 'Control and measurement';
+  endwhile (No (not Intake))
+  if (Customer is 'Potential client'?) then (Yes (Potential client))
+    :End the process (potential client);
+  else (No (Not Potential client))
+    while (Target reached?) is (No (Target not reached))
+      while (Customer dissatisfied or other reason?) is (Yes (Dissatisfied/Other))
+        :End the process (dissatisfaction/other);
+      endwhile (No (Not dissatisfied/Other))
+    endwhile (Yes (Target reached))
+  endif
+  :End the process (target reached);
+  note right: Other extracted transitions: n9 -> n10
+  stop
+@enduml

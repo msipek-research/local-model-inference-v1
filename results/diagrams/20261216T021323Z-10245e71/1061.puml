@@ -1,0 +1,23 @@
+@startuml
+' Partial diagram
+  start
+  :Request material;
+  if (Check if material is in stock?) then (Material is not in stock)
+    :Place orders to suppliers;
+  else (Material is in stock)
+    :Manage inventory transfers;
+    if (Check if material is in stock?) then (Material is not in stock)
+      :Place orders to suppliers;
+    else (Material is in stock)
+      :Manage inventory transfers;
+      :Place orders to suppliers;
+    endif
+  endif
+  :Monitor purchase order progress;
+  :Manage material transfers;
+  :Receive material;
+  :Monitor purchase order progress;
+  :Receive incoming material;
+  note right: Other extracted nodes: n4: fork, n6: join, n9: fork, n11: join\nOther extracted transitions: n4 -> n6, n4 -> n12, n9 -> n11, n9 -> n12
+  stop
+@enduml

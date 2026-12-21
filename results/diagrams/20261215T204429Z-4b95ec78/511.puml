@@ -1,0 +1,28 @@
+@startuml
+' Partial diagram
+  start
+  :Look at the order;
+  if (Is the order to be rejected?) then (rejected)
+    :Continue the process;
+  else (accepted)
+    if (Is the order to be accepted?) then (accepted)
+      :Continue the process;
+      fork
+        :Prepare the assembling order;
+      fork again
+      end fork
+      :Check availability;
+      if (Is there a backorder?) then (backorder)
+        :Check availability again;
+        :Process ends;
+      else (no_backorder)
+        :Continue the process;
+        :Assemble the bike;
+        :Ship the product;
+      endif
+    else (rejected)
+    endif
+  endif
+  note right: Other extracted nodes: n13: Can the item be reserved?\nOther extracted transitions: n13 -> n12
+  stop
+@enduml

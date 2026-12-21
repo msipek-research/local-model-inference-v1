@@ -1,0 +1,36 @@
+@startuml
+start
+:Join the team and agree on the team's domain;
+if (Is the process model "NOT OK"? ) then (yes)
+  :Assign negative points;
+  if (Is the process still "NOT OK"? ) then (yes)
+    :Assign negative points again;
+  else (no)
+  endif
+else (no)
+  :Continue with the process;
+  if (Are there any issues? ) then (yes)
+    :Fix issues in the next session;
+    :Extend the process to levels 2 and 3;
+  endif
+endif
+if (Is the process okay? ) then (yes)
+  :Perform work according to your assigned role;
+  if (Check progress and consult problems? ) then (yes)
+    :Proceed with the project;
+    if (Is the project accepted? ) then (yes)
+      :Present the project;
+    else (no)
+      :Continue working according to your role;
+    endif
+  else (no)
+    :Continue working according to your role;
+  endif
+else (no)
+  :Continue working according to your role;
+endif
+if (Is the project accepted? ) then (yes)
+  :Present the project again;
+endif
+stop
+@enduml

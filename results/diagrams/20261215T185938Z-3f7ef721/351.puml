@@ -1,0 +1,16 @@
+@startuml
+  start
+  :Request for Quotation;
+  :Customer submits the RFQ;
+  :Submit the Quotation;
+  :Receive the Quotation;
+  :Submit the Purchase Order;
+  fork
+    :Send the Goods;
+    :Mark Goods as sent;
+  fork again
+    :Send the Invoice;
+    :Mark Invoice as sent;
+  end fork
+  stop
+@enduml

@@ -1,0 +1,8 @@
+@startuml
+  start
+  :Start the WIGGO process;
+  :Check the incoming order;
+  :Check the customer;
+  :End the process;
+  stop
+@enduml

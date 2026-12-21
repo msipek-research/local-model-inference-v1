@@ -1,0 +1,12 @@
+@startuml
+start
+:Gather information about the part (make, model, year) from the customer;
+if (Part available in local inventory?) then (yes)
+  :Retrieve the part from the inventory;
+  stop
+else (no)
+  :Record the customer's details;
+  :Order the part from Disuki;
+  stop
+endif
+@enduml

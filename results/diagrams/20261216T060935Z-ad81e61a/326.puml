@@ -1,0 +1,9 @@
+@startuml
+' Partial diagram
+  start
+  :Check the SLA;
+  :Look up SLA details;
+  :Enter processing date into invoice entry form;
+  :End of process;
+  stop
+@enduml

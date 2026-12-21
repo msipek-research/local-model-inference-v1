@@ -1,0 +1,20 @@
+@startuml
+start
+:Provide userdata for flickr;
+if (Login successful?) then (yes)
+  :End process;
+else (no)
+  :Continue with process;
+endif
+if (Try again? yes) then (yes)
+  :Provide userdata for flickr;
+else (no)
+  :Abort process;
+endif
+if (Abort? yes) then (yes)
+  :End process;
+else (no)
+  :Provide userdata for flickr;
+endif
+stop
+@enduml

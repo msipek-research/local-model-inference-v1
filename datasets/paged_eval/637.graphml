@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-0DC6AAB1-D762-414E-B82C-F67A4C775EFC">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Preparation of Final Version [4]</data>
+</node>
+<node id="sid-1B4DF8EF-7112-4C3F-BE60-E20B7EC2D2BD">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Web Site Design [10]</data>
+</node>
+<node id="sid-2D51A859-B4D1-49F1-A991-EF71E7418A3C">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-36CABDA5-AD20-44BA-802E-0B3C160463E8">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+  <data key="d2">Meeting has been successful?</data>
+</node>
+<node id="sid-4BDEE042-470B-4B78-8D21-BC74D757B6BB">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-5382D3A6-A733-4F43-9A89-ADA7D844188A">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Marketing Review [3]</data>
+</node>
+<node id="sid-9638600B-F640-45AD-B68A-5FFAF10919E4">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">BUILDING [3]</data>
+</node>
+<node id="sid-A5371FCA-C8DA-4EEB-8726-9D469794CA62">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Review Activity [1]</data>
+</node>
+<node id="sid-AEC51A5B-79E6-4643-8B41-5B80757F23FD">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Preparation of Contents &amp; Completion of Initial Draft [5]</data>
+</node>
+<node id="sid-B1D4F767-E1DF-4065-AC22-AA102F6558FE">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Final Activity: APPROVAL [0,5]</data>
+</node>
+<node id="sid-E5EAF7AE-EBB7-4E7A-93DF-51E7654A6927">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+  <data key="d2">Approval of Site?</data>
+</node>
+<node id="sid-F189C542-4199-454B-A119-4440212208E0">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Web Site Development [2]</data>
+</node>
+<node id="sid-F1A78715-E18B-4E13-B503-877C5BBB9894">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Meeting (again) [1]</data>
+</node>
+<edge source="sid-0DC6AAB1-D762-414E-B82C-F67A4C775EFC" target="sid-9638600B-F640-45AD-B68A-5FFAF10919E4"/>
+<edge source="sid-1B4DF8EF-7112-4C3F-BE60-E20B7EC2D2BD" target="sid-F189C542-4199-454B-A119-4440212208E0"/>
+<edge source="sid-36CABDA5-AD20-44BA-802E-0B3C160463E8" target="sid-2D51A859-B4D1-49F1-A991-EF71E7418A3C">
+  <data key="d3">no</data>
+</edge>
+<edge source="sid-36CABDA5-AD20-44BA-802E-0B3C160463E8" target="sid-F1A78715-E18B-4E13-B503-877C5BBB9894">
+  <data key="d3">yes</data>
+</edge>
+<edge source="sid-4BDEE042-470B-4B78-8D21-BC74D757B6BB" target="sid-36CABDA5-AD20-44BA-802E-0B3C160463E8"/>
+<edge source="sid-5382D3A6-A733-4F43-9A89-ADA7D844188A" target="sid-0DC6AAB1-D762-414E-B82C-F67A4C775EFC"/>
+<edge source="sid-9638600B-F640-45AD-B68A-5FFAF10919E4" target="sid-A5371FCA-C8DA-4EEB-8726-9D469794CA62"/>
+<edge source="sid-A5371FCA-C8DA-4EEB-8726-9D469794CA62" target="sid-B1D4F767-E1DF-4065-AC22-AA102F6558FE"/>
+<edge source="sid-AEC51A5B-79E6-4643-8B41-5B80757F23FD" target="sid-0DC6AAB1-D762-414E-B82C-F67A4C775EFC">
+  <data key="d3">40%</data>
+</edge>
+<edge source="sid-AEC51A5B-79E6-4643-8B41-5B80757F23FD" target="sid-5382D3A6-A733-4F43-9A89-ADA7D844188A">
+  <data key="d3">60%</data>
+</edge>
+<edge source="sid-B1D4F767-E1DF-4065-AC22-AA102F6558FE" target="sid-E5EAF7AE-EBB7-4E7A-93DF-51E7654A6927"/>
+<edge source="sid-E5EAF7AE-EBB7-4E7A-93DF-51E7654A6927" target="sid-2D51A859-B4D1-49F1-A991-EF71E7418A3C">
+  <data key="d3">yes</data>
+</edge>
+<edge source="sid-E5EAF7AE-EBB7-4E7A-93DF-51E7654A6927" target="sid-9638600B-F640-45AD-B68A-5FFAF10919E4">
+  <data key="d3">no [20%]</data>
+</edge>
+<edge source="sid-F189C542-4199-454B-A119-4440212208E0" target="sid-9638600B-F640-45AD-B68A-5FFAF10919E4"/>
+<edge source="sid-F1A78715-E18B-4E13-B503-877C5BBB9894" target="sid-1B4DF8EF-7112-4C3F-BE60-E20B7EC2D2BD"/>
+<edge source="sid-F1A78715-E18B-4E13-B503-877C5BBB9894" target="sid-AEC51A5B-79E6-4643-8B41-5B80757F23FD"/>
+</graph></graphml>

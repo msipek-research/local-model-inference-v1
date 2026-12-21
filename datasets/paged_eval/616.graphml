@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-0F8B3DB2-4C4D-4F62-99B5-6B1899571109">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Process Manufacture Work Order Notification</data>
+</node>
+<node id="sid-21CC83E9-DA19-4309-842A-CA385DF9B357">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-694DEBAF-1A52-40AA-AD82-E249C0CB63CA">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-7693D2F1-90AB-49DF-B296-DBFDAF205995">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Trigger Production as per Work Order Instructions and contract terms</data>
+</node>
+<node id="sid-D71F3F45-0742-42FD-9794-44644644A51D">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Analyze Notification and send confirmation</data>
+</node>
+<edge source="sid-0F8B3DB2-4C4D-4F62-99B5-6B1899571109" target="sid-D71F3F45-0742-42FD-9794-44644644A51D"/>
+<edge source="sid-21CC83E9-DA19-4309-842A-CA385DF9B357" target="sid-7693D2F1-90AB-49DF-B296-DBFDAF205995"/>
+<edge source="sid-7693D2F1-90AB-49DF-B296-DBFDAF205995" target="sid-0F8B3DB2-4C4D-4F62-99B5-6B1899571109"/>
+<edge source="sid-D71F3F45-0742-42FD-9794-44644644A51D" target="sid-694DEBAF-1A52-40AA-AD82-E249C0CB63CA"/>
+</graph></graphml>

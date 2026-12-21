@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-0B5B80D2-4873-4369-9784-F5297D8E679C">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-0CD5DAC4-4FA5-4D93-B23A-84638731ED3B">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-2A80886C-BB3D-49F0-B893-B0B96FB5BBC4">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">trigger payment</data>
+</node>
+<node id="sid-601181AF-C900-4161-BD0D-454FC6312AFB">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">check purchase invoice formally</data>
+</node>
+<node id="sid-69B5CA62-6E06-45D1-9486-43589F74A6CC">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">approve purchase invoice</data>
+</node>
+<node id="sid-D1830F54-0EDE-4650-817B-B58B856B3587">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-D2DFDCD9-1814-45D3-A073-609BBBB4EDA7">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">check for factually correct purchase invoice</data>
+</node>
+<node id="sid-F773231D-0C52-45E4-846A-D733CA819886">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<edge source="sid-0B5B80D2-4873-4369-9784-F5297D8E679C" target="sid-0CD5DAC4-4FA5-4D93-B23A-84638731ED3B"/>
+<edge source="sid-0B5B80D2-4873-4369-9784-F5297D8E679C" target="sid-69B5CA62-6E06-45D1-9486-43589F74A6CC">
+  <data key="d3">invoice amount &gt; $5000</data>
+</edge>
+<edge source="sid-0CD5DAC4-4FA5-4D93-B23A-84638731ED3B" target="sid-2A80886C-BB3D-49F0-B893-B0B96FB5BBC4"/>
+<edge source="sid-2A80886C-BB3D-49F0-B893-B0B96FB5BBC4" target="sid-F773231D-0C52-45E4-846A-D733CA819886"/>
+<edge source="sid-601181AF-C900-4161-BD0D-454FC6312AFB" target="sid-D2DFDCD9-1814-45D3-A073-609BBBB4EDA7"/>
+<edge source="sid-69B5CA62-6E06-45D1-9486-43589F74A6CC" target="sid-0CD5DAC4-4FA5-4D93-B23A-84638731ED3B"/>
+<edge source="sid-D1830F54-0EDE-4650-817B-B58B856B3587" target="sid-601181AF-C900-4161-BD0D-454FC6312AFB"/>
+<edge source="sid-D2DFDCD9-1814-45D3-A073-609BBBB4EDA7" target="sid-0B5B80D2-4873-4369-9784-F5297D8E679C"/>
+</graph></graphml>

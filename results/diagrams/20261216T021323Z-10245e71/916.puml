@@ -1,0 +1,25 @@
+@startuml
+' Partial diagram
+  start
+  :Orders Required;
+  :Place a Bulk order;
+  if (Is the condition 'Order with prior internal credit allowance'?) then (Order with prior internal credit allowance)
+    :Process the order for delivery;
+    :Record in Accounts Receivable;
+    if (Payments Received) then (Payments Received)
+      :Continue process;
+      :Identify the order for installation;
+      if (Installation scheduled?) then (Installation scheduled)
+        :Assign Installer;
+      else (No installation needed)
+      endif
+      :Order packed for delivery;
+    else (No Payments Received)
+      :Order dropped;
+    endif
+  else (Order exceeds credit allowance)
+    :End at Warehouse;
+  endif
+  note right: Other extracted nodes: n5: Is the order exceeding the purchaser's credit allowance?, n6: Outstanding Balance, n7: fork, n8: Place a new order, n10: join\nOther extracted transitions: n5 -> n6, n6 -> n8, n7 -> n8, n8 -> n10
+  stop
+@enduml

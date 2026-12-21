@@ -1,0 +1,8 @@
+@startuml
+' Partial diagram
+  start
+  :Look at the order;
+  :End the process;
+  note right: Other extracted nodes: n2: Is the order to be rejected?, n3: Is the order to be accepted?, n4: fork, n5: Prepare the assembling order, n6: Check availability, n7: Is there a backorder?, n9: Reserve the item, n10: Assemble the bike, n11: Ship the product, join-n4: join\nOther extracted transitions: n2 -> n3, n3 -> n4, n3 -> n8, n4 -> n5, n4 -> n6, n5 -> join-n4, n6 -> join-n4, n7 -> n8, n7 -> n9, n9 -> n10, n10 -> n11, n11 -> end, join-n4 -> n7
+  stop
+@enduml

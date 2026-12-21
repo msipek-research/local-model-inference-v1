@@ -1,0 +1,29 @@
+@startuml
+start
+:Conduct Quality control;
+if (Quality control completed?) then (yes)
+  :Seal the script in a bag;
+  :Store bags in alphabetical order;
+  :Wait for the customer to arrive;
+  fork
+    :Search for the correct bag;
+    :Verify the customer's identity;
+  end fork
+  if (Customer has complaints?) then (yes)
+    :Resolve the complaints;
+  else (no)
+    :Collect required payment from the customer;
+  endif
+  if (Customer is satisfied and pays?) then (yes)
+    :Happy customer leaves;
+    :Process concludes;
+  else (no)
+    :Customer refuses to pay;
+    :Sad customer leaves;
+    :Process ends;
+  endif
+else (Quality control not completed?) then (no)
+  :Retry Quality control;
+endif
+stop
+@enduml

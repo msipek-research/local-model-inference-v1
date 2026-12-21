@@ -1,0 +1,23 @@
+@startuml
+' Partial diagram
+  start
+  :Receive order request;
+  :Register and evaluate the order;
+  if (Is evaluation result 'ok'?) then (evaluation_result_is_NOK)
+    :Mark order as 'NOK';
+  else (evaluation_result_is_ok)
+    fork
+      :Attempt installation;
+    fork again
+    end fork
+    :Installation;
+    if (Is installation successful?) then (installation_failed)
+      :Mark order as 'NOK' (installation failure);
+    else (installation_successful)
+      :Verify installation;
+      :Prepare billing;
+      :Mark order as 'ok';
+    endif
+  endif
+  stop
+@enduml

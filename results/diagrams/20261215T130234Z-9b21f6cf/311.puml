@@ -1,0 +1,5 @@
+@startuml
+' Partial diagram
+  start
+  stop
+@enduml

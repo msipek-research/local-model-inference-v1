@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-04840BD2-5E75-437C-AEDD-8D83147036D8">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-1C830A26-E2E4-4291-86E9-0A612190C9F3">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">do you want insurance?</data>
+</node>
+<node id="sid-3CCD06F5-AB03-4653-9093-E123BD97E06B">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Book Insurance</data>
+</node>
+<node id="sid-54E88C92-D0BE-4A1F-868D-5C495BBCD44D">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Calculate Insurance</data>
+</node>
+<node id="sid-85D53B40-E1A0-4213-9A50-93443988A3FD">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-B792C410-796A-40A9-8ED1-CF2A13D37D9D">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Present Insurance Conditions</data>
+</node>
+<node id="sid-B81D3F0C-3B22-4348-9944-F54A2C178EFF">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-BE602231-492C-44C0-8CCD-06E8B4DAF6FB">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<edge source="sid-04840BD2-5E75-437C-AEDD-8D83147036D8" target="sid-BE602231-492C-44C0-8CCD-06E8B4DAF6FB"/>
+<edge source="sid-1C830A26-E2E4-4291-86E9-0A612190C9F3" target="sid-B81D3F0C-3B22-4348-9944-F54A2C178EFF"/>
+<edge source="sid-3CCD06F5-AB03-4653-9093-E123BD97E06B" target="sid-04840BD2-5E75-437C-AEDD-8D83147036D8"/>
+<edge source="sid-54E88C92-D0BE-4A1F-868D-5C495BBCD44D" target="sid-B792C410-796A-40A9-8ED1-CF2A13D37D9D"/>
+<edge source="sid-85D53B40-E1A0-4213-9A50-93443988A3FD" target="sid-54E88C92-D0BE-4A1F-868D-5C495BBCD44D"/>
+<edge source="sid-B792C410-796A-40A9-8ED1-CF2A13D37D9D" target="sid-1C830A26-E2E4-4291-86E9-0A612190C9F3"/>
+<edge source="sid-B81D3F0C-3B22-4348-9944-F54A2C178EFF" target="sid-04840BD2-5E75-437C-AEDD-8D83147036D8">
+  <data key="d3">no</data>
+</edge>
+<edge source="sid-B81D3F0C-3B22-4348-9944-F54A2C178EFF" target="sid-3CCD06F5-AB03-4653-9093-E123BD97E06B">
+  <data key="d3">yes</data>
+</edge>
+</graph></graphml>

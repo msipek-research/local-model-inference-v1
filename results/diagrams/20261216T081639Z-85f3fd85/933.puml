@@ -1,0 +1,8 @@
+@startuml
+' Partial diagram
+  start
+  :Receive the order;
+  :Send a refusal (if customer not permitted);
+  note right: Other extracted nodes: n2: Check the order, n3: Check the customer, n4: Continue with the process (if order ok and customer allowed), n7: Release the order, n8: Transfer the data in the database, n9: Check the worth of the order, n10: Sign off on the order, n11: Forward it to production, n12: fork, n13: Create a material report, n14: Check the product quality and create the material report, n15: Send it to the warehouse, n16: fork, n18: Create the quality report and send the product to shipment., n19: Also, send the order to accounting., n20: Once the report is created, send it to Finance., n21: Ship the product and send the invoice., n22: fork, n24: Check the payment., n25: If the payment is received, close the order., n28: Acquire a lawyer and complete the court proceedings., join-n22: join, join-n16: join, join-n12: join\nOther extracted transitions: n2 -> n3, n3 -> n4, n3 -> n5, n4 -> n7, n7 -> n8, n8 -> n9, n9 -> n10, n9 -> n11, n10 -> n11, n11 -> n12, n12 -> n13, n12 -> n14, n13 -> join-n12, n14 -> join-n12, n15 -> n16, n16 -> n18, n16 -> join-n16, n18 -> n19, n19 -> n20, n20 -> n21, n21 -> n22, n22 -> n24, n22 -> join-n22, n24 -> n25, n24 -> n28, n25 -> join-n22, n28 -> join-n22, join-n22 -> join-n16, join-n16 -> end, join-n12 -> n15
+  stop
+@enduml

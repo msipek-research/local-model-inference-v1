@@ -1,0 +1,17 @@
+@startuml
+' Partial diagram
+  start
+  :Identify trip requirements;
+  if (Choose 'Select return') then (null)
+    :Proceed with trip process;
+  else (continue_after_return)
+  endif
+  :Select departure city;
+  :Select destination city;
+  :Select flight class;
+  :Select seat;
+  :Enter passenger details;
+  :Select flight;
+  note right: Other extracted nodes: n2: Choose 'Select one way'\nOther extracted transitions: n2 -> n4
+  stop
+@enduml

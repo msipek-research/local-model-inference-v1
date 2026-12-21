@@ -1,0 +1,12 @@
+@startuml
+' Partial diagram
+  start
+  :Place an Order;
+  :Check the Customer;
+  :Verify End Customer availability;
+  :Check Credit;
+  :Enroll Customer;
+  :End process;
+  note right: Other extracted nodes: n7: Reject
+  stop
+@enduml

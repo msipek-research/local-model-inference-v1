@@ -1,0 +1,16 @@
+@startuml
+' Partial diagram
+  start
+  :Check Inventory Level;
+  if (Is Inventory Level ≤ Minimum?) then (> Minimum)
+    :Process End (if Inventory > Minimum);
+  else (≤ Minimum)
+    :Create Purchase Order;
+  endif
+  :Review Purchase Order;
+  :Reserve Funds for Purchase;
+  :Send Order to Suppliers;
+  :Review Purchase Order Again (if rework needed);
+  note right: Other extracted transitions: n9 -> n6
+  stop
+@enduml

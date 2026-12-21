@@ -1,0 +1,26 @@
+@startuml
+' Partial diagram
+  start
+  :Identify the business need;
+  :Gather the business requirements;
+  :Create the RFP;
+  :Create a scorecard;
+  :Submit the RFP to vendors;
+  :Score proposals from vendors;
+  if (Request a response from vendors by a set date) then (Response received by set date)
+    fork
+      :Downselect vendors based on scored proposals;
+    fork again
+      :Receive proposals;
+    end fork
+    :Score proposals again;
+    :Attend presentations;
+    :Rescore proposals based on Q&A;
+    :Request pricing/scope adjustments if necessary;
+    :Review and rescore updated proposals;
+    :Notify vendors of selection;
+    :Create a contract based on the winning proposal;
+  else (Response not received by set date)
+  endif
+  stop
+@enduml

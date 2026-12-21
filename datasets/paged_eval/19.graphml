@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-14A2449E-3A5B-45BA-BD75-8FCEC72E15E0">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-28799703-FA4F-4F7E-94E2-3695053FEB30">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Receive and Categorize invoice</data>
+</node>
+<node id="sid-4DA0D6B1-DCF9-4E8E-9761-4870DD0B733B">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Sort Invoice</data>
+</node>
+<node id="sid-7D811D97-2E65-40C9-8409-E15AEB5D5B96">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Forward invoice for validation</data>
+</node>
+<node id="sid-7D97A088-6714-4A32-813A-0B82672D00F3">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-8508AC66-1E13-432B-B68A-7AC353AAC3B2">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-BE35F291-0D4E-4DEC-B6D1-B92C24AC1FC8">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-DAD394B8-31B6-4905-80ED-C5B962E8217A">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<edge source="sid-14A2449E-3A5B-45BA-BD75-8FCEC72E15E0" target="sid-28799703-FA4F-4F7E-94E2-3695053FEB30">
+  <data key="d3">Return invoice to client for completion</data>
+</edge>
+<edge source="sid-14A2449E-3A5B-45BA-BD75-8FCEC72E15E0" target="sid-7D811D97-2E65-40C9-8409-E15AEB5D5B96">
+  <data key="d3">Process Invoice for SAP Entry</data>
+</edge>
+<edge source="sid-28799703-FA4F-4F7E-94E2-3695053FEB30" target="sid-DAD394B8-31B6-4905-80ED-C5B962E8217A"/>
+<edge source="sid-4DA0D6B1-DCF9-4E8E-9761-4870DD0B733B" target="sid-14A2449E-3A5B-45BA-BD75-8FCEC72E15E0"/>
+<edge source="sid-7D811D97-2E65-40C9-8409-E15AEB5D5B96" target="sid-7D97A088-6714-4A32-813A-0B82672D00F3"/>
+<edge source="sid-BE35F291-0D4E-4DEC-B6D1-B92C24AC1FC8" target="sid-28799703-FA4F-4F7E-94E2-3695053FEB30"/>
+<edge source="sid-DAD394B8-31B6-4905-80ED-C5B962E8217A" target="sid-4DA0D6B1-DCF9-4E8E-9761-4870DD0B733B">
+  <data key="d3">Forward Invoice to Admin Officer</data>
+</edge>
+<edge source="sid-DAD394B8-31B6-4905-80ED-C5B962E8217A" target="sid-8508AC66-1E13-432B-B68A-7AC353AAC3B2">
+  <data key="d3">Reject invoice</data>
+</edge>
+</graph></graphml>

@@ -1,0 +1,27 @@
+@startuml
+' Partial diagram
+  start
+  :Gross pathology request;
+  :Registration gross pathology request;
+  :Create barcode scan;
+  :Assign container;
+  :Specimen description;
+  :Scan start;
+  :Scan end;
+  :Scan start (for Registration gross pathology);
+  :Macroscopic description writing;
+  fork
+    :Tissue processing;
+  fork again
+  end fork
+  :Digitalization;
+  :Assign cases to pathologist;
+  :Microscopic examination and diagnosis;
+  :Write pathology report;
+  :Confirm pathology report;
+  :Deliver pathology report;
+  :Post-report processing;
+  :Close pathology procedure;
+  note right: Other extracted nodes: n13: Is 'Digitalization?' required?\nOther extracted transitions: n13 -> n12
+  stop
+@enduml

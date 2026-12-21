@@ -1,0 +1,17 @@
+@startuml
+' Partial diagram
+  start
+  if (Check the offers) then (optional simultaneous actions)
+    :Order a glass of red wine and a salad;
+    :Wait for the order to arrive;
+  else (none)
+  endif
+  :Enjoy the salad and wine;
+  :Ask about dessert;
+  :Order tiramisu;
+  :Serve and enjoy tiramisu;
+  :Ask for the bill and pay;
+  :Leave the restaurant;
+  note right: Other extracted transitions: n12 -> n11
+  stop
+@enduml

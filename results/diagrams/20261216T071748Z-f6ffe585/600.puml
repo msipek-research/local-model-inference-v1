@@ -1,0 +1,19 @@
+@startuml
+' Partial diagram
+  start
+  :Rector's final year (current);
+  :Launch proposal acceptance;
+  if (Candidate meets criteria?) then (Decision: Does candidate meet required criteria?)
+    :Include qualified candidate;
+    :Form candidate list;
+    :Publicize candidate list;
+    :Conduct public meeting;
+    :Conduct election & count votes;
+    :Announce election result;
+    :Conclude meeting & inform candidate;
+  else (Decision: Candidate meets criteria?)
+    :Inform candidate of refusal;
+  endif
+  note right: Other extracted nodes: n11: Re-conduct election if needed
+  stop
+@enduml

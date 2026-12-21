@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  :Check inventory;
+  :Compare inventory levels with sales;
+  :Make list of low stock items;
+  :Select suppliers and place orders;
+  :Receive the order;
+  note right: Other extracted nodes: n3: Inventory level is high?
+  stop
+@enduml

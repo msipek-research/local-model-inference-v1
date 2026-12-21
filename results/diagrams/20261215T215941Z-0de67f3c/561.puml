@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  :Password Verification;
+  :Verify Password;
+  :Go to iforgot.apple.com;
+  :Reset Password;
+  :Return to iTunes purchases page;
+  :Select the price of the item;
+  :Enter and verify password;
+  note right: Other extracted nodes: n3: Is user choosing Cancel?
+  stop
+@enduml

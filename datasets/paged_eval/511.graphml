@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-15A58E3F-D39E-4A2B-959C-FFE39FFEBE9C">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Assemble Bike</data>
+</node>
+<node id="sid-37A48B57-EDDE-4ED5-A036-2FAA676EADBC">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-44156676-1789-4BD5-AC71-E547FE8739DF">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-45FF9D72-BC07-42AE-9668-8ABE2652A39B">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-5246576B-8860-435D-ABC8-A63E1D1844A5">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Check avilibility</data>
+</node>
+<node id="sid-79BE7B3B-3626-4B53-AFD0-3E346DB13C3F">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-AC5B0309-7E7E-4169-8A5B-F53E164C68B0">
+  <data key="d0">fork</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-B1D62CED-E664-4ADB-85E3-F2EDEBA252ED">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Ship Product</data>
+</node>
+<node id="sid-BBFA38C5-8F80-404C-A8BB-02B4398D96B4">
+  <data key="d0">join</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-D072B051-E5E0-4779-9F74-FE1C367B65F8">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-D81DFAAC-958F-4216-9282-7094912AF719">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Look at order</data>
+</node>
+<node id="sid-E0543CE0-7741-4FFE-8D05-D676B384F81B">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Prepare Assembling order</data>
+</node>
+<edge source="sid-15A58E3F-D39E-4A2B-959C-FFE39FFEBE9C" target="sid-B1D62CED-E664-4ADB-85E3-F2EDEBA252ED"/>
+<edge source="sid-37A48B57-EDDE-4ED5-A036-2FAA676EADBC" target="sid-5246576B-8860-435D-ABC8-A63E1D1844A5">
+  <data key="d3">Backorder</data>
+</edge>
+<edge source="sid-37A48B57-EDDE-4ED5-A036-2FAA676EADBC" target="sid-BBFA38C5-8F80-404C-A8BB-02B4398D96B4">
+  <data key="d3">Reserve item</data>
+</edge>
+<edge source="sid-44156676-1789-4BD5-AC71-E547FE8739DF" target="sid-45FF9D72-BC07-42AE-9668-8ABE2652A39B">
+  <data key="d3">Reject order</data>
+</edge>
+<edge source="sid-44156676-1789-4BD5-AC71-E547FE8739DF" target="sid-AC5B0309-7E7E-4169-8A5B-F53E164C68B0">
+  <data key="d3">accept order</data>
+</edge>
+<edge source="sid-45FF9D72-BC07-42AE-9668-8ABE2652A39B" target="sid-D072B051-E5E0-4779-9F74-FE1C367B65F8"/>
+<edge source="sid-5246576B-8860-435D-ABC8-A63E1D1844A5" target="sid-37A48B57-EDDE-4ED5-A036-2FAA676EADBC"/>
+<edge source="sid-79BE7B3B-3626-4B53-AFD0-3E346DB13C3F" target="sid-D81DFAAC-958F-4216-9282-7094912AF719"/>
+<edge source="sid-AC5B0309-7E7E-4169-8A5B-F53E164C68B0" target="sid-5246576B-8860-435D-ABC8-A63E1D1844A5"/>
+<edge source="sid-AC5B0309-7E7E-4169-8A5B-F53E164C68B0" target="sid-E0543CE0-7741-4FFE-8D05-D676B384F81B"/>
+<edge source="sid-B1D62CED-E664-4ADB-85E3-F2EDEBA252ED" target="sid-45FF9D72-BC07-42AE-9668-8ABE2652A39B"/>
+<edge source="sid-BBFA38C5-8F80-404C-A8BB-02B4398D96B4" target="sid-15A58E3F-D39E-4A2B-959C-FFE39FFEBE9C"/>
+<edge source="sid-D81DFAAC-958F-4216-9282-7094912AF719" target="sid-44156676-1789-4BD5-AC71-E547FE8739DF"/>
+<edge source="sid-E0543CE0-7741-4FFE-8D05-D676B384F81B" target="sid-BBFA38C5-8F80-404C-A8BB-02B4398D96B4"/>
+</graph></graphml>

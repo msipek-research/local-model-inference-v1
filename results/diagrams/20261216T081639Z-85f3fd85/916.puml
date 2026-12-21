@@ -1,0 +1,22 @@
+@startuml
+' Partial diagram
+  start
+  :Place a Bulk order;
+  if (Condition: Order with prior internal credit allowance) then (prior internal credit allowance)
+    :Process the order for delivery;
+  else (exceeds credit allowance)
+  endif
+  :Outstanding Balance;
+  :New order placed (Warehouse);
+  :Record in Accounts Receivable;
+  :Payments Received;
+  :No payments received (order dropped);
+  :Identify the order for installation;
+  if (Condition: Installation needs scheduling) then (needs scheduling)
+    :Assign an Installer;
+  else (does not need scheduling)
+    :Order does not require installation (packed for delivery);
+  endif
+  note right: Other extracted nodes: n15: join
+  stop
+@enduml

@@ -1,0 +1,10 @@
+@startuml
+  start
+  repeat
+    :Like the Company;
+  repeat while (Has the user already liked the company?) is (notAlreadyLiked) not (alreadyLiked)
+  :Save the action;
+  :Redirect;
+  :Process ends;
+  stop
+@enduml

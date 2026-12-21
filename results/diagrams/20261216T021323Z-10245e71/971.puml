@@ -1,0 +1,18 @@
+@startuml
+' Partial diagram
+  start
+  :Acquire the pricing;
+  if (Is answer 'no' again?) then (answer is 'no' again)
+    :Acquire the pricing;
+  else (answer is 'yes')
+  endif
+  if (Is answer 'yes' once more?) then (answer is 'yes' once more)
+    :Continue with the process;
+  else (answer is 'no')
+  endif
+  :Calculate the margin;
+  :Prepare the offer;
+  :Calculate the transport rate;
+  note right: Other extracted nodes: n1: Is answer 'no'?, n4: Is answer 'yes'?, n6: Continue with the process\nOther extracted transitions: n1 -> n4, n4 -> n6, n4 -> n2, n4 -> n1, n6 -> n11
+  stop
+@enduml

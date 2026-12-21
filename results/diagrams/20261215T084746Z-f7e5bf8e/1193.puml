@@ -1,0 +1,51 @@
+@startuml
+start
+if (Is customer "not eligible to order?") then (yes)
+  :Inform customer;
+  stop
+else (no)
+  :Check customer eligibility;
+  if (Is customer "eligible to order?") then (yes)
+    :Open new order in ERP;
+    if (Is product "available?") then (no)
+      :Start producing missing parts;
+    else (yes)
+      :Prepare products for shipment;
+      fork
+        :Ship products;
+        :Send invoice;
+        if (Payment received?) then (yes)
+          :Close order;
+          stop
+        else (no)
+          :Send reminder;
+          :if (Number of reminders < 3) then (yes)
+            fork
+              :Ship products;
+              :Send invoice;
+              :Check if Payment received?;
+              if (Payment received?) then (yes)
+                :Close order;
+                stop
+              else (no)
+                :Send reminder;
+                :if (Number of reminders < 3) then (yes)
+                  :Continue process;
+                else (no)
+                  :Inform lawyer;
+                  stop
+              endif
+            endif
+          endif
+        else (no)
+          stop
+        endif
+      endif
+    else (no)
+      stop
+    endif
+  else (no)
+    stop
+  endif
+endif
+@enduml

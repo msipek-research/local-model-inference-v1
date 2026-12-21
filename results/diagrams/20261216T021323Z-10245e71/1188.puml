@@ -1,0 +1,27 @@
+@startuml
+' Partial diagram
+  start
+  :Make a purchase;
+  :Connect to the website;
+  :Search for an item;
+  if (Choose 'Add item to cart') then (Add item to cart)
+    :Proceed to checkout;
+  else (Continue Shopping)
+    if (Choose 'Continue Shopping') then (Continue Shopping)
+      :Continue with the process;
+    else (Skip to shared continuation)
+    endif
+  endif
+  :Authorize credit card;
+  if (Is credit card approved?) then (Credit card approved)
+    :Continue with the process;
+    :Display order confirmation number;
+    :Show final order;
+    :Confirm order;
+    :Email confirmation notice;
+  else (Credit card denied)
+    :Transaction ends;
+  endif
+  note right: Other extracted nodes: n8: fork, n9: Enter address, n10: Select shipping method, n11: Enter payment information, n13: Check inventory levels, n14: join, n16: Is inventory in stock?\nOther extracted transitions: n8 -> n9, n8 -> n10, n8 -> n11, n8 -> n13, n9 -> n14, n10 -> n14, n11 -> n14, n13 -> n16, n14 -> n15, n16 -> n17, n16 -> n18
+  stop
+@enduml

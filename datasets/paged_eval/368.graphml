@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-0A49235F-7F0F-4464-A541-E6FFE47009AB">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-D2EBACCD-73BF-43F6-8BBD-818BAC79243D">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Fill passenger Info</data>
+</node>
+<node id="sid-E0C99944-62CE-401F-B689-FBB9EDBA5534">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">proceed to payment page</data>
+</node>
+<node id="sid-E0DEE5C1-9262-4456-8B60-9A7676E0E31D">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<edge source="sid-D2EBACCD-73BF-43F6-8BBD-818BAC79243D" target="sid-E0C99944-62CE-401F-B689-FBB9EDBA5534"/>
+<edge source="sid-E0C99944-62CE-401F-B689-FBB9EDBA5534" target="sid-0A49235F-7F0F-4464-A541-E6FFE47009AB"/>
+<edge source="sid-E0DEE5C1-9262-4456-8B60-9A7676E0E31D" target="sid-D2EBACCD-73BF-43F6-8BBD-818BAC79243D"/>
+</graph></graphml>

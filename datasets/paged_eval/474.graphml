@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-01AC11C2-A1FC-444C-9E16-F5253236FA42">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+  <data key="d2">Approval?</data>
+</node>
+<node id="sid-1DB79790-C936-4A2E-A6FB-5EE1B64F9602">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Request for travel Approval</data>
+</node>
+<node id="sid-1DBF2282-7F1A-4112-BCC9-4A770D5B61EF">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Travel Offer from agency</data>
+</node>
+<node id="sid-2B47EC88-D0D0-40F8-AF2C-07321648ED63">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Document Director Rejection</data>
+</node>
+<node id="sid-3D6808C9-CD8D-477C-A8AE-E7D516C3A9A0">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Send Travel Documents to Traveler</data>
+</node>
+<node id="sid-476C274A-AE37-4DE4-BFC3-78F9719AB83C">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-6331C192-6A01-44BF-B69F-236A068F0114">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-867426E3-0C22-4ED7-A412-AE447205027C">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-9415D162-A285-4BFB-B26A-8B16B7E38359">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Send Purchase Request to Travel Agency</data>
+</node>
+<node id="sid-D158C539-097F-4BE6-82C4-4DFAD5D4EFA0">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-D543B3F4-1E8B-429C-824C-2BB5BE64EB28">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Assess Proposal</data>
+</node>
+<node id="sid-D7208EA6-6F7F-48A5-AA4F-074543649CC6">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-F776F0D8-9CDB-45CC-9106-EE32A53CD41B">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Confirm travel documents received</data>
+</node>
+<node id="sid-F8053183-28B2-4FAE-8506-3328DD25BBCE">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Create Purchase Request</data>
+</node>
+<edge source="sid-01AC11C2-A1FC-444C-9E16-F5253236FA42" target="sid-1DB79790-C936-4A2E-A6FB-5EE1B64F9602"/>
+<edge source="sid-01AC11C2-A1FC-444C-9E16-F5253236FA42" target="sid-867426E3-0C22-4ED7-A412-AE447205027C">
+  <data key="d3">Yes</data>
+</edge>
+<edge source="sid-1DB79790-C936-4A2E-A6FB-5EE1B64F9602" target="sid-1DBF2282-7F1A-4112-BCC9-4A770D5B61EF"/>
+<edge source="sid-1DBF2282-7F1A-4112-BCC9-4A770D5B61EF" target="sid-D543B3F4-1E8B-429C-824C-2BB5BE64EB28"/>
+<edge source="sid-2B47EC88-D0D0-40F8-AF2C-07321648ED63" target="sid-D158C539-097F-4BE6-82C4-4DFAD5D4EFA0"/>
+<edge source="sid-3D6808C9-CD8D-477C-A8AE-E7D516C3A9A0" target="sid-F776F0D8-9CDB-45CC-9106-EE32A53CD41B"/>
+<edge source="sid-476C274A-AE37-4DE4-BFC3-78F9719AB83C" target="sid-01AC11C2-A1FC-444C-9E16-F5253236FA42">
+  <data key="d3">Yes</data>
+</edge>
+<edge source="sid-476C274A-AE37-4DE4-BFC3-78F9719AB83C" target="sid-1DBF2282-7F1A-4112-BCC9-4A770D5B61EF">
+  <data key="d3">Request changes</data>
+</edge>
+<edge source="sid-6331C192-6A01-44BF-B69F-236A068F0114" target="sid-1DB79790-C936-4A2E-A6FB-5EE1B64F9602"/>
+<edge source="sid-867426E3-0C22-4ED7-A412-AE447205027C" target="sid-2B47EC88-D0D0-40F8-AF2C-07321648ED63">
+  <data key="d3">Director Approval?</data>
+</edge>
+<edge source="sid-867426E3-0C22-4ED7-A412-AE447205027C" target="sid-D158C539-097F-4BE6-82C4-4DFAD5D4EFA0">
+  <data key="d3">Document Finance Rejection</data>
+</edge>
+<edge source="sid-867426E3-0C22-4ED7-A412-AE447205027C" target="sid-F8053183-28B2-4FAE-8506-3328DD25BBCE">
+  <data key="d3">Finance Approval</data>
+</edge>
+<edge source="sid-9415D162-A285-4BFB-B26A-8B16B7E38359" target="sid-3D6808C9-CD8D-477C-A8AE-E7D516C3A9A0"/>
+<edge source="sid-D543B3F4-1E8B-429C-824C-2BB5BE64EB28" target="sid-476C274A-AE37-4DE4-BFC3-78F9719AB83C"/>
+<edge source="sid-F776F0D8-9CDB-45CC-9106-EE32A53CD41B" target="sid-D7208EA6-6F7F-48A5-AA4F-074543649CC6"/>
+<edge source="sid-F8053183-28B2-4FAE-8506-3328DD25BBCE" target="sid-9415D162-A285-4BFB-B26A-8B16B7E38359"/>
+</graph></graphml>

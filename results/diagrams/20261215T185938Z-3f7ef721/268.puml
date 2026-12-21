@@ -1,0 +1,15 @@
+@startuml
+  start
+  :Feel hungry;
+  :Go shopping;
+  if (Choose salad?) then (choose_salad)
+    :Continue with salad;
+  else (skip_decision)
+    if (Choose sausage or meat?) then (choose_sausage_or_meat)
+      :Continue with sausage/meat;
+    else (skip_decision)
+    endif
+  endif
+  :Pay and eat;
+  stop
+@enduml

@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  :BUSINESS PROCESS REQUIREMENTS;
+  :SAP Configuration;
+  :Communications Design;
+  :Communications Deployment;
+  :Deployment;
+  :PRODUCTION SUPPORT;
+  stop
+@enduml

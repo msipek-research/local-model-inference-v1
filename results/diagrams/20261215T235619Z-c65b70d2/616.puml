@@ -1,0 +1,13 @@
+@startuml
+  start
+  :Initiate production;
+  if (Production triggered) then (production_triggered=true)
+    :Process manufacturing work order notification;
+    if (Analyze notification) then (notification_analyzed=true)
+      :Send confirmation;
+    else (notification_analyzed=false)
+    endif
+  else (production_triggered=false)
+  endif
+  stop
+@enduml

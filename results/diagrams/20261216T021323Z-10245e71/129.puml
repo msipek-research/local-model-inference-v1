@@ -1,0 +1,36 @@
+@startuml
+' Partial diagram
+  start
+  :Receive the vacant position profile;
+  :Start the recruitment process;
+  fork
+    :Receive online applications and referee reports;
+  fork again
+    :Archive received information into the system;
+  end fork
+  :Archive applications and referee reports;
+  :Send compiled documents to panelists;
+  :Begin candidate selection process;
+  fork
+    :Scan interview notes and documents into the system;
+  fork again
+    :Inform candidates;
+  end fork
+  :Inform client to decide on terms and conditions;
+  :Make formal verbal offer;
+  if (Is client agreement confirmed?) then (Yes)
+    :Issue formal written offer;
+  else (No)
+    :Renegotiate terms and conditions;
+  endif
+  if (Is client agreement confirmed after renegotiation?) then (Yes)
+    :Issue formal written offer;
+    :Close the vacancy;
+    :Refer candidate to next level management;
+    :Close vacancy and complete recruitment process;
+  else (No)
+    :Send commencement package via online;
+  endif
+  note right: Other extracted nodes: n22: Is client still unwilling?, n25: fork, n27: Is candidate willing?, n29: Identify next best candidate, n31: Is candidate unwilling?, n32: Identify next best candidate\nOther extracted transitions: n22 -> n24, n25 -> n27, n27 -> n28, n27 -> n29, n29 -> n31, n31 -> n32, n31 -> end, n32 -> end
+  stop
+@enduml

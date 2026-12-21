@@ -1,0 +1,16 @@
+@startuml
+' Partial diagram
+  start
+  :Receive the claim;
+  :Create and record the claim;
+  if (Decision: Is the claim accepted?) then (claim_rejected)
+    :Reject the claim;
+    :Review rejection;
+    :Continue process;
+  else (claim_accepted)
+    :Offer the benefit;
+    :Prepare claim discharge;
+  endif
+  :Record benefit payment;
+  stop
+@enduml

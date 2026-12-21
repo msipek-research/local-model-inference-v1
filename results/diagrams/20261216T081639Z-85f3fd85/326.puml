@@ -1,0 +1,7 @@
+@startuml
+  start
+  :Check the SLA;
+  :Look up SLA details (if needed);
+  :Enter required processing date into invoice entry form;
+  stop
+@enduml

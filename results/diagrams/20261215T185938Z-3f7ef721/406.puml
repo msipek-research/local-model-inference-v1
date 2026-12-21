@@ -1,0 +1,19 @@
+@startuml
+  start
+  :Make an appointment at the hairdresser's;
+  :Go to the hairdresser's;
+  if (Do you need your hair washed?) then (need hair washed)
+    :Proceed with hair washing;
+  else (do not need hair washed)
+    if (Do you want your hair dyed?) then (want hair dyed)
+      :Proceed with hair dyeing;
+    else (do not want hair dyed)
+    endif
+  endif
+  if (Do you need a haircut?) then (need a haircut)
+    :Proceed with haircutting;
+  else (do not need a haircut)
+  endif
+  :Pay the hairdresser;
+  stop
+@enduml

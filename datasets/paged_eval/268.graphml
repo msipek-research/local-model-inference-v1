@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-03457BF7-465F-4AD7-9B7B-0FECCB32C64A">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-187A66B0-9EDB-4569-A08E-810BE9024162">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-2B197C7A-B604-49CC-A0C2-8ED0318044B5">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">go shopping</data>
+</node>
+<node id="sid-D215D870-7C68-44F6-9EE9-AA296111444E">
+  <data key="d0">decision</data>
+  <data key="d1">OR</data>
+</node>
+<node id="sid-E2D01D8C-AACF-4BCB-91A0-9E3CD63A4727">
+  <data key="d0">decision</data>
+  <data key="d1">OR</data>
+</node>
+<node id="sid-F21EE4B1-C7E1-4626-BF1A-EBAA2E90AAA1">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">pay products</data>
+</node>
+<edge source="sid-187A66B0-9EDB-4569-A08E-810BE9024162" target="sid-2B197C7A-B604-49CC-A0C2-8ED0318044B5"/>
+<edge source="sid-2B197C7A-B604-49CC-A0C2-8ED0318044B5" target="sid-E2D01D8C-AACF-4BCB-91A0-9E3CD63A4727"/>
+<edge source="sid-D215D870-7C68-44F6-9EE9-AA296111444E" target="sid-F21EE4B1-C7E1-4626-BF1A-EBAA2E90AAA1"/>
+<edge source="sid-E2D01D8C-AACF-4BCB-91A0-9E3CD63A4727" target="sid-D215D870-7C68-44F6-9EE9-AA296111444E">
+  <data key="d3">meat took | salad took | sausages took</data>
+</edge>
+<edge source="sid-F21EE4B1-C7E1-4626-BF1A-EBAA2E90AAA1" target="sid-03457BF7-465F-4AD7-9B7B-0FECCB32C64A"/>
+</graph></graphml>

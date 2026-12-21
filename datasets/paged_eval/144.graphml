@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-2BF6EB26-83CF-408E-A85B-6F5847066A0A">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-660131B0-50EB-47CD-9500-572723FF0984">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Import Audio: Narration, Music and Sound Effects</data>
+</node>
+<node id="sid-6C173823-B52C-4337-BC14-3A1773966CBD">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Record Narration</data>
+</node>
+<node id="sid-6C352C83-27A3-4C07-AB0E-879CFF55750F">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Upload to Youtube</data>
+</node>
+<node id="sid-79BDF26A-DF6B-4D1E-8C58-54635D41BDAB">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Capture Video to Computer</data>
+</node>
+<node id="sid-7A18E29B-E840-471C-9CD9-F7B6F8FEBA35">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Write the Script</data>
+</node>
+<node id="sid-7E926E3C-FF11-4D36-B399-01521E49A4DA">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Create a Storyboard</data>
+</node>
+<node id="sid-824AAB54-04F2-4B72-8D69-B33674272B93">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Find or create Music</data>
+</node>
+<node id="sid-82D7D79C-2026-44AD-B1A8-B4DD08975DDE">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Determine the Form or Style</data>
+</node>
+<node id="sid-8EE4D593-1335-496A-8D25-11FEA121D52A">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Create Titles, Subtitles, Credits</data>
+</node>
+<node id="sid-96C246AC-D381-4EF8-933C-C75B5E5B0293">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Define the Audience</data>
+</node>
+<node id="sid-980FB458-5E09-434F-883B-1FCB86415845">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Shoot Video</data>
+</node>
+<node id="sid-9EBC166A-D50B-49FB-AAE1-48BA12EE1576">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Develop a Concept</data>
+</node>
+<node id="sid-BD41EA96-4D06-4DA0-81BA-54E5BE9DF352">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Edit it all together</data>
+</node>
+<node id="sid-C12DB278-1DDB-44A9-A4A7-15580ADEF02D">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-D650D9DE-6D45-4301-9177-1A5E761C9C30">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Create Graphics</data>
+</node>
+<node id="sid-F94D5100-3852-483B-B306-BE3CC517F172">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Import Graphics</data>
+</node>
+<edge source="sid-2BF6EB26-83CF-408E-A85B-6F5847066A0A" target="sid-96C246AC-D381-4EF8-933C-C75B5E5B0293"/>
+<edge source="sid-660131B0-50EB-47CD-9500-572723FF0984" target="sid-F94D5100-3852-483B-B306-BE3CC517F172"/>
+<edge source="sid-6C173823-B52C-4337-BC14-3A1773966CBD" target="sid-D650D9DE-6D45-4301-9177-1A5E761C9C30"/>
+<edge source="sid-6C352C83-27A3-4C07-AB0E-879CFF55750F" target="sid-C12DB278-1DDB-44A9-A4A7-15580ADEF02D"/>
+<edge source="sid-79BDF26A-DF6B-4D1E-8C58-54635D41BDAB" target="sid-660131B0-50EB-47CD-9500-572723FF0984"/>
+<edge source="sid-7A18E29B-E840-471C-9CD9-F7B6F8FEBA35" target="sid-7E926E3C-FF11-4D36-B399-01521E49A4DA"/>
+<edge source="sid-7E926E3C-FF11-4D36-B399-01521E49A4DA" target="sid-980FB458-5E09-434F-883B-1FCB86415845"/>
+<edge source="sid-824AAB54-04F2-4B72-8D69-B33674272B93" target="sid-79BDF26A-DF6B-4D1E-8C58-54635D41BDAB"/>
+<edge source="sid-82D7D79C-2026-44AD-B1A8-B4DD08975DDE" target="sid-7A18E29B-E840-471C-9CD9-F7B6F8FEBA35"/>
+<edge source="sid-8EE4D593-1335-496A-8D25-11FEA121D52A" target="sid-BD41EA96-4D06-4DA0-81BA-54E5BE9DF352"/>
+<edge source="sid-96C246AC-D381-4EF8-933C-C75B5E5B0293" target="sid-9EBC166A-D50B-49FB-AAE1-48BA12EE1576"/>
+<edge source="sid-980FB458-5E09-434F-883B-1FCB86415845" target="sid-6C173823-B52C-4337-BC14-3A1773966CBD"/>
+<edge source="sid-9EBC166A-D50B-49FB-AAE1-48BA12EE1576" target="sid-82D7D79C-2026-44AD-B1A8-B4DD08975DDE"/>
+<edge source="sid-BD41EA96-4D06-4DA0-81BA-54E5BE9DF352" target="sid-6C352C83-27A3-4C07-AB0E-879CFF55750F"/>
+<edge source="sid-D650D9DE-6D45-4301-9177-1A5E761C9C30" target="sid-824AAB54-04F2-4B72-8D69-B33674272B93"/>
+<edge source="sid-F94D5100-3852-483B-B306-BE3CC517F172" target="sid-8EE4D593-1335-496A-8D25-11FEA121D52A"/>
+</graph></graphml>

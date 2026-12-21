@@ -1,0 +1,16 @@
+@startuml
+start
+create board;
+rectangle "Create Board" [note right: Start]
+rectangle "Place Monsters" [note right: Once board is created]
+rectangle "Place Items" [note right: After monsters placed]
+rectangle "Give Tokens" [note right: After items placed]
+rectangle "Draw Cards" [note right: When done]
+:Place Monsters;
+:Place Chests;
+:Place Glyphs;
+:Place Doors;
+:Give Conquest Tokens;
+:Draw Overlord Cards;
+stop
+@enduml

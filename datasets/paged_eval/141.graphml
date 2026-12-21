@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-01E64903-4738-4862-8BF1-6E17FED49D65">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Sales order</data>
+</node>
+<node id="sid-1269BB4D-AFED-40F2-BBE2-CB08DA2CED15">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Picking and Post goods issue</data>
+</node>
+<node id="sid-17A5E71F-C5C1-4A0E-ADD6-245456225E99">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Billing</data>
+</node>
+<node id="sid-1BB17DB9-EE8D-49EE-9F8B-98F3FF522C6E">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-30D93AF5-FFF3-4729-8890-A1C6A35636B6">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Out bound Delivery</data>
+</node>
+<node id="sid-98A85032-4A5D-48B6-983B-AF963A5A94B0">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<edge source="sid-01E64903-4738-4862-8BF1-6E17FED49D65" target="sid-30D93AF5-FFF3-4729-8890-A1C6A35636B6"/>
+<edge source="sid-1269BB4D-AFED-40F2-BBE2-CB08DA2CED15" target="sid-17A5E71F-C5C1-4A0E-ADD6-245456225E99"/>
+<edge source="sid-17A5E71F-C5C1-4A0E-ADD6-245456225E99" target="sid-1BB17DB9-EE8D-49EE-9F8B-98F3FF522C6E"/>
+<edge source="sid-30D93AF5-FFF3-4729-8890-A1C6A35636B6" target="sid-1269BB4D-AFED-40F2-BBE2-CB08DA2CED15"/>
+<edge source="sid-98A85032-4A5D-48B6-983B-AF963A5A94B0" target="sid-01E64903-4738-4862-8BF1-6E17FED49D65"/>
+</graph></graphml>

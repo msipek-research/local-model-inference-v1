@@ -1,0 +1,14 @@
+@startuml
+' Partial diagram
+  start
+  :Visit the hairdresser;
+  repeat
+    :Have it washed;
+  repeat while (If you want your hair cut?) is (want hair washed?) not (want hair cut?)
+  :Have it cut;
+  while (If you want your hair dried?) is (want hair dried?)
+    :Have it dried;
+  endwhile (process complete?)
+  :Process is complete;
+  stop
+@enduml

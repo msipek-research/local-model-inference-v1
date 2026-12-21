@@ -1,0 +1,10 @@
+@startuml
+' Partial diagram
+  start
+  :Research schedule;
+  :Provide indications;
+  :Research schedule;
+  :Research schedule;
+  note right: Other extracted transitions: n6 -> n4
+  stop
+@enduml

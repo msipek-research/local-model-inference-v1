@@ -1,0 +1,14 @@
+@startuml
+start
+:Fill in the necessary information;
+if (Is the information filled?) then (yes)
+  :Proceed to submit;
+endif
+if (Is submission completed?) then (yes)
+  :Proceed to book the flight;
+  :End of process;
+else (no)
+  :Review submission details;
+endif
+stop
+@enduml

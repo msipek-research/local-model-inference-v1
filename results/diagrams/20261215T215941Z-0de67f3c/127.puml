@@ -1,0 +1,9 @@
+@startuml
+' Partial diagram
+  start
+  :Request a form;
+  :Take the form;
+  :Sign the form;
+  :Process the form;
+  stop
+@enduml

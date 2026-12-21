@@ -1,0 +1,21 @@
+@startuml
+start
+:Identify the parts;
+if (Do they need to elicit information from the customer?) then (yes)
+  :Check the availability of the parts;
+else (no)
+  :Proceed with the process;
+endif
+if (Are the parts supplied to the customer?) then (yes)
+  :Proceed with the process;
+else (no)
+  if (Need to record the customer's details?) then (yes)
+    :Order and receive the part from Disuki;
+  endif
+  :Proceed with contracting the customer;
+endif
+:Collect all necessary parts;
+:Proceed with the payment;
+:Process ends;
+stop
+@enduml

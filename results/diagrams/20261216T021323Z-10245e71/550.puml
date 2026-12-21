@@ -1,0 +1,20 @@
+@startuml
+' Partial diagram
+  start
+  :Identify the parts;
+  if (Check availability of the parts?) then (Elicit information from the customer)
+    :Elicit information from the customer;
+  else (Already have availability information)
+    :Proceed with the process;
+  endif
+  if (Parts supplied to the customer) then (Need to record customer details)
+    :Order and receive the part from Disuki;
+    :Contract the customer;
+  else (Parts supplied to the customer)
+  endif
+  :Collect necessary parts;
+  :Proceed with the payment;
+  :Make the payment;
+  note right: Other extracted nodes: n4: fork\nOther extracted transitions: n4 -> n5
+  stop
+@enduml

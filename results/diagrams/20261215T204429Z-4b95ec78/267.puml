@@ -1,0 +1,8 @@
+@startuml
+  start
+  :Receive the request for information;
+  :Complete the referee report;
+  :Forward the referee report;
+  :End the process;
+  stop
+@enduml

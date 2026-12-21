@@ -1,0 +1,21 @@
+@startuml
+start
+:Passengers undergo immigration checks;
+:Select exit control method;
+if (Passenger chooses biometrics?) then (yes)
+  :Undergo biometric check;
+else (no)
+  :Use ID documents for checks;
+endif
+if (Exit control check outcome is denied?) then (yes)
+  :Leave the area;
+else (no)
+  :Proceed to next step;
+endif
+if (Exit control check outcome is unsuccessful?) then (yes)
+  :Leave the area;
+else (no)
+  :Process ends;
+endif
+stop
+@enduml

@@ -1,0 +1,27 @@
+@startuml
+start
+:Enter metadata;
+fork
+  :Proceed to IN-Patient step;
+  :Send data to suppliers;
+  :Create a claim;
+endif
+:Extract data from suppliers;
+:Transfer data to doctor's phone;
+:Confirm GOP;
+stop
+fork
+  :Register the case;
+  :Handle the claim;
+  :Create a claim;
+  :Extract data from suppliers;
+  :Enter on patient's record or confirm IN-Patient status;
+  :Register the case;
+  :Handle the claim;
+  :Receive payment;
+  :Enter on patient's record or confirm IN-Patient status;
+  :Send data back to suppliers;
+stop
+:Receive payment;
+:Conclude the process;
+@enduml

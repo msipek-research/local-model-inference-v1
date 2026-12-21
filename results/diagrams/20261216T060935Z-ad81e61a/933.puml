@@ -1,0 +1,9 @@
+@startuml
+' Partial diagram
+  start
+  :Check the order;
+  :Order not okay → Refusal;
+  :Order not okay → Refusal;
+  note right: Other extracted nodes: n9: Customer permitted but order issues? → Refusal, n8: Customer permitted → Continue, n7: Customer not permitted → Refusal, n5: Order is okay?\nOther extracted transitions: n9 -> n10, n8 -> n5, n8 -> n9, n10 -> n6, n7 -> n6, n5 -> n8, n5 -> n7
+  stop
+@enduml

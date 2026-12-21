@@ -1,0 +1,17 @@
+@startuml
+  start
+  :Register participation;
+  if (Is there a fee?) then (has fee)
+    :Create a purchase request;
+    :Check if purchase request is approved;
+    if (Is purchase request approved?) then (approved)
+      :Receive approved notification;
+      :Register a post-seminar request;
+    else (rejected)
+      :Receive rejection notification;
+    endif
+  else (no fee)
+    :Register a post-seminar request;
+  endif
+  stop
+@enduml

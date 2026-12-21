@@ -1,0 +1,16 @@
+@startuml
+' Partial diagram
+  start
+  :Write a letter;
+  :Obtain the letter;
+  if (Check if applicant is a member) then (Yes)
+    :Yes;
+    :Obtain a second letter;
+    :Pay the fee;
+    :Receive a card;
+  else (No)
+    :No;
+  endif
+  :Process ends;
+  stop
+@enduml

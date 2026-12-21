@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-2677AB49-E116-45CE-B20A-BFDA79FAC812">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-520CE807-BB89-417C-98DE-F3B9B9E202DA">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Handle Prescirption</data>
+</node>
+<node id="sid-707F24C1-31E3-4ECC-9283-4520E5991856">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Doctor Request</data>
+</node>
+<node id="sid-945D264E-FA46-4AD0-9D79-8DC509CA0C41">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Handle Sympthoms</data>
+</node>
+<node id="sid-BA7D896E-E198-4FD7-A038-7093991A65A3">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-D2235256-D25F-439A-85D3-DD7CD13A52D1">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Handle Medecine</data>
+</node>
+<edge source="sid-2677AB49-E116-45CE-B20A-BFDA79FAC812" target="sid-707F24C1-31E3-4ECC-9283-4520E5991856"/>
+<edge source="sid-520CE807-BB89-417C-98DE-F3B9B9E202DA" target="sid-D2235256-D25F-439A-85D3-DD7CD13A52D1"/>
+<edge source="sid-707F24C1-31E3-4ECC-9283-4520E5991856" target="sid-945D264E-FA46-4AD0-9D79-8DC509CA0C41"/>
+<edge source="sid-945D264E-FA46-4AD0-9D79-8DC509CA0C41" target="sid-520CE807-BB89-417C-98DE-F3B9B9E202DA"/>
+<edge source="sid-D2235256-D25F-439A-85D3-DD7CD13A52D1" target="sid-BA7D896E-E198-4FD7-A038-7093991A65A3"/>
+</graph></graphml>

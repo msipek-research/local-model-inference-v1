@@ -1,0 +1,16 @@
+@startuml
+  start
+  :Gather information about the part from the customer (make, model, year);
+  if (Check the availability of the part in the local inventory) then (available)
+    :Retrieve the part from the local inventory;
+    :End;
+  else (not_available)
+    fork
+      :Record the customer's details;
+    fork again
+    end fork
+    :Order the part from Disuki;
+    :End;
+  endif
+  stop
+@enduml

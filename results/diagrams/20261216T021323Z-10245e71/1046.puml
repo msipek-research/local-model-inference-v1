@@ -1,0 +1,7 @@
+@startuml
+' Partial diagram
+  start
+  :Perform manual activity;
+  :Download the file;
+  stop
+@enduml

@@ -1,0 +1,7 @@
+@startuml
+' Partial diagram
+  start
+  :Gather part information from customer;
+  note right: Other extracted nodes: n2: Check availability of part in local inventory, n3: Retrieve part from local inventory, n4: Record customer details, n6: Record customer details and order from Disuki, n7: Order part from Disuki\nOther extracted transitions: n2 -> n3, n2 -> n6, n3 -> n4, n4 -> n6, n6 -> n7, n7 -> end
+  stop
+@enduml

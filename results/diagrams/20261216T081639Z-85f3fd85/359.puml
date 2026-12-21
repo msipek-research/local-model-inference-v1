@@ -1,0 +1,16 @@
+@startuml
+  start
+  :Record the registration information;
+  if (Check for prerequisites) then (yes)
+    if (Verify if the student is in good standing) then (yes)
+      :Issue the bill for tuition and fees;
+      if (Verify the payment of fees) then (yes)
+        :Record the student as registered;
+      else (no)
+      endif
+    else (no)
+    endif
+  else (no)
+  endif
+  stop
+@enduml

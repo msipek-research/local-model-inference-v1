@@ -1,0 +1,9 @@
+@startuml
+' Partial diagram
+  start
+  while (Check answer (No)) is (answer_is_no)
+    :Continue process (No);
+  endwhile (answer_still_no_after_repeat)
+  :End process (No);
+  stop
+@enduml

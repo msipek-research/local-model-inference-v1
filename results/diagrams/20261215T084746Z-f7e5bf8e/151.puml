@@ -1,0 +1,10 @@
+@startuml
+start
+:Availability of the departing flight;
+if (Is the departing flight available?) then (yes)
+  :Select the return flight;
+  :Complete the flight selection;
+else (no)
+endif
+stop
+@enduml

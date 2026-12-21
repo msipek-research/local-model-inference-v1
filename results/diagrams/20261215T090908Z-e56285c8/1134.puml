@@ -1,0 +1,17 @@
+@startuml
+' Partial diagram
+  start
+  repeat
+    :Receive the shipment documents;
+    :Verify the documents;
+    backward:Send request for missing documents;
+  repeat while (Is verification successful?) is (verification fails) not (verification succeeds)
+  :Receive all required documents;
+  repeat
+    :Prepare the invoice;
+    backward:Send request for correction;
+  repeat while (Is invoice verification correct?) is (invoice verification has errors) not (invoice verification correct)
+  :Send electronic invoice;
+  :Wait for payment receipt;
+  stop
+@enduml

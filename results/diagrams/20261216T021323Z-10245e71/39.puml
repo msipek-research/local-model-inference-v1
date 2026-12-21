@@ -1,0 +1,7 @@
+@startuml
+  start
+  :Primärtumor T;
+  :Lymphknotenstatus N3;
+  :Fernmetastasen M0;
+  stop
+@enduml

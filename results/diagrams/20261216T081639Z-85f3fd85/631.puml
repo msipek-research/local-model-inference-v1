@@ -1,0 +1,12 @@
+@startuml
+' Partial diagram
+  start
+  :End the process (Task 3).;
+  if (After ending, is there a Manual Task?) then (Manual Task)
+    :Manual Task (if exists).;
+    :End the process (Manual Task).;
+  else (End)
+  endif
+  note right: Other extracted nodes: n2: Is the task 'Service Task 1'?, n3: Continue with Service Task 1., n4: Is the task 'Service Task 2'?, n5: Continue with Service Task 2.\nOther extracted transitions: n2 -> n3, n2 -> n5, n3 -> n2, n4 -> n5, n4 -> n7, n5 -> n4
+  stop
+@enduml

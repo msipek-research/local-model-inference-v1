@@ -1,0 +1,24 @@
+@startuml
+' Partial diagram
+  start
+  :Send the appointment approval form;
+  :Receive the approval;
+  :Clarify the timing with TS;
+  :Check the approval;
+  if (Is the resource internal?) then (Yes)
+    :Authorize the appointment (internal);
+  else (No)
+    :Authorize the appointment (external);
+  endif
+  :Send mandatory documentation + approval to HR services;
+  fork
+    :Scan and record into GovSource;
+  fork again
+    :Send approval + documentation to HR services;
+  end fork
+  :Receive documentation from HR services;
+  :Complete the business case;
+  :Attach the business case;
+  note right: Other extracted nodes: n14: Is there any variation?\nOther extracted transitions: n14 -> n12
+  stop
+@enduml

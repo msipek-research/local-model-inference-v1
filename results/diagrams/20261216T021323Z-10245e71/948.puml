@@ -1,0 +1,28 @@
+@startuml
+' Partial diagram
+  start
+  :Customer enters the website;
+  :Customer searches for the desired item;
+  :Customer finds the desired item;
+  :Customer clicks on the item;
+  :Customer enters the desired item page;
+  if (Customer chooses an action (View quantity or Enter quantity)) then (View quantity)
+    :View the quantity amount;
+  else (Enter quantity)
+    :Enter a quantity amount;
+  endif
+  :Customer returns to the desired item page;
+  :Proceed to checkout;
+  :Confirm checkout;
+  if (Proceed to checkout) then (Proceed to checkout)
+    :Proceed to checkout;
+  elseif (Recalculate shipping) then (Recalculate shipping)
+    :Recalculate shipping;
+  else (Enter coupon code)
+    :Enter coupon code;
+  endif
+  :Customer enters check-out page;
+  :Customer enters billing information;
+  note right: Other extracted nodes: n12: Customer chooses another action (Continue shopping or Check out), n14: Check out the current item\nOther extracted transitions: n12 -> n5, n14 -> n10
+  stop
+@enduml

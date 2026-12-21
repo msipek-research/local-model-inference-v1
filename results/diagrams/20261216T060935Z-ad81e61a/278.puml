@@ -1,0 +1,14 @@
+@startuml
+' Partial diagram
+  start
+  :Apply Application Architecture;
+  :Handle Student records and mailing lists;
+  :Accounting;
+  :Use MYOB AccountRight Premier;
+  :Plan program, price, book;
+  :Do Annual Planning with MS Project;
+  :Manage Material Lists with MS Word;
+  :Handle Email with Outlook;
+  :Manage Student records and mailing lists with MS Access;
+  stop
+@enduml

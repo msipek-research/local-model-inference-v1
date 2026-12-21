@@ -1,0 +1,18 @@
+@startuml
+  start
+  :Receive the contract;
+  :Take the contract to the department;
+  :Input the customer's details into NKE;
+  :Contact the customers (missing details);
+  :Create a suitable team (ready details);
+  :Receive additional customer details;
+  :Check previous campaigns for reusable material;
+  :Create a new concept;
+  :Integrate new ideas and add further points;
+  :Integrate the revised campaign into the database;
+  :Present the concept for consideration;
+  :Rework the concept (declined);
+  :Present the concept to the customer (accepted);
+  :End the process;
+  stop
+@enduml

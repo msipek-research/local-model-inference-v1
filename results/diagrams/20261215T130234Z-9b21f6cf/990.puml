@@ -1,0 +1,8 @@
+@startuml
+' Partial diagram
+  start
+  :Receive order request;
+  :Register and evaluate the order;
+  :Mark order 'NOK';
+  stop
+@enduml

@@ -1,0 +1,18 @@
+@startuml
+  start
+  :Create the board;
+  if (Board created) then (continue_with_monsters)
+    :Place monsters;
+    if (Monsters placed) then (continue_with_items)
+      :Place items;
+    else (skip_to_shared_continuation)
+    endif
+  else (skip_to_shared_continuation)
+  endif
+  if (All items placed) then (continue_with_conquest_tokens)
+    :Give conquest tokens;
+    :Draw three overlord cards;
+  else (skip_to_shared_continuation)
+  endif
+  stop
+@enduml

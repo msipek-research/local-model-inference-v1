@@ -1,0 +1,14 @@
+@startuml
+' Partial diagram
+  start
+  :Send the form;
+  :Receive approval;
+  :Check approval;
+  :Clarify timing with TS;
+  if (Are there variations?) then (no variations)
+  else (variations)
+    :Complete business case;
+  endif
+  :Continue (no variations);
+  stop
+@enduml

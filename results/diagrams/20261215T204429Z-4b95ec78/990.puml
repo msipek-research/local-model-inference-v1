@@ -1,0 +1,15 @@
+@startuml
+' Partial diagram
+  start
+  :Receive an order request;
+  :Register the order;
+  if (Evaluate the order) then (NOK)
+    :Consider the order as 'NOK';
+  else (ok)
+    :Installation is not successful;
+    :Consider the order as 'NOK';
+    :End the process;
+  endif
+  note right: Other extracted nodes: n6: Evaluate the order result is 'ok', n7: Start the installation process, n8: Check the installation success, n12: Installation is successful, n13: Verify the installation, n14: Prepare the billing, n15: Mark the order as 'ok', n16: End the process\nOther extracted transitions: n6 -> n7, n7 -> n8, n8 -> n12, n8 -> n9, n12 -> n13, n13 -> n14, n14 -> n15, n15 -> n16, n16 -> end
+  stop
+@enduml

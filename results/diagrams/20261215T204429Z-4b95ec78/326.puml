@@ -1,0 +1,10 @@
+@startuml
+  start
+  repeat
+    :Check the SLA;
+    backward:Look up the SLA details;
+  repeat while (Are the SLA details known from memory?) is (SLA details not known from memory) not (SLA details known from memory)
+  :Proceed without interruption;
+  :Enter the required processing date from the SLA into the invoice entry form;
+  stop
+@enduml

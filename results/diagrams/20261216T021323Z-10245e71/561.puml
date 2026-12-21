@@ -1,0 +1,26 @@
+@startuml
+' Partial diagram
+  start
+  :Password Verification;
+  :Verify Password;
+  if (Is 'Retry' chosen?) then (Retry)
+    :Re-enter password;
+  else (Skip (to shared continuation))
+  endif
+  :Directed to iforgot.apple.com;
+  :Reset Password;
+  :Password reset;
+  :Return to iTunes purchases page;
+  :Select item price;
+  if (Is 'Enter Password' prompted?) then (Enter Password)
+    :Verify password;
+  else (Skip (to shared continuation))
+    if (Is 'Enter Apple ID' prompted?) then (Enter Apple ID)
+      :Enter password;
+    else (Skip (to shared continuation))
+    endif
+  endif
+  :Verify password;
+  note right: Other extracted nodes: n3: Is 'Select Cancel' chosen?, n4: Directed to iforgot.apple.com, n6: Directed to iforgot.apple.com\nOther extracted transitions: n3 -> n4, n3 -> n6, n4 -> n6, n6 -> n9
+  stop
+@enduml

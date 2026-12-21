@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  :Request information about the organization;
+  :Schedule an appointment;
+  :Revisit after two weeks;
+  while (End process (if target reached)) is (Target achieved)
+  endwhile (Dissatisfaction / other reasons)
+  note right: Other extracted nodes: n3: Proceed with Control and measurement (if Intake), n7: End process (if dissatisfied/other reasons)
+  stop
+@enduml

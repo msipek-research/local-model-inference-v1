@@ -1,0 +1,12 @@
+@startuml
+' Partial diagram
+  start
+  :Receive the form;
+  if (Is the form complete?) then (form_incomplete)
+    :End process (sent back);
+  else (form_complete)
+    :Check income;
+  endif
+  note right: Other extracted nodes: n7: fork, n11: Is declaration needed?, n12: Check declaration, n13: join, n14: Invite declarant\nOther extracted transitions: n7 -> n11, n7 -> n12, n11 -> n12, n11 -> n14, n11 -> n13, n12 -> n13, n14 -> n13
+  stop
+@enduml

@@ -1,0 +1,15 @@
+@startuml
+start
+:Set the case to 'In progress' status;
+if (Is the case still in progress?) then (yes)
+  :Investigate the case;
+  :Communicate with the customer;
+  if (Communication successful?) then (yes)
+    :Set the case to 'Solved' state;
+  else (no)
+    :Continue investigation or communication;
+  endif
+else (no)
+  stop
+endif
+@enduml

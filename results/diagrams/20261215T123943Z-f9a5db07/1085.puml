@@ -1,0 +1,21 @@
+@startuml
+start
+:Ask 1st Level Support if there is an issue?;
+if (Is the issue resolved?) then (yes)
+  :Provide feedback for the account manager;
+else (no)
+  :Ask the developer for assistance?;
+  :Check the result again?;
+  if (Is the issue resolved?) then (yes)
+    :Provide feedback for the account manager;
+  else (no)
+    :Ask the developer for help?;
+    :Provide feedback for the account manager;
+    stop
+  endif
+endif
+:Ask the developer for assistance?;
+:Provide feedback for the 1st Level support;
+:Provide feedback for the account manager;
+stop
+@enduml

@@ -1,0 +1,20 @@
+@startuml
+' Partial diagram
+  start
+  :Request to purchase a motorcycle;
+  if (Is a production order received?) then (production_order_received)
+    :Continue the process;
+    :Order materials from the supplier;
+    :Receive materials from the supplier;
+  else (production_order_not_received)
+    :Update the sales information;
+    :Place a manufacturing order;
+  endif
+  :Issue goods;
+  :Produce motorcycles;
+  :Update the stock;
+  :Dispatch the motorcycles;
+  :End the process;
+  note right: Other extracted nodes: n6: Are there unavailable materials?, n8: Are there available goods for production?\nOther extracted transitions: n6 -> n7, n8 -> n4
+  stop
+@enduml

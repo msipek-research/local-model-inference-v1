@@ -1,0 +1,14 @@
+@startuml
+' Partial diagram
+  start
+  :Start with Insurance 'emergency';
+  :Analyze the insurance agreement;
+  if (Is there coverage?) then (coverage?)
+    :Offer immediate help;
+    :Send out an offer for emergency help;
+  else (offer sent?)
+  endif
+  :Ask for a rejection notification;
+  :Proceed with internal accounting;
+  stop
+@enduml

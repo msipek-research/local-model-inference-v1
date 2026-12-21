@@ -1,0 +1,12 @@
+@startuml
+' Partial diagram
+  start
+  :Identify the vacancy;
+  if (Is there a suitable candidate?) then (none)
+    :Select the appropriate applicant;
+  else (none)
+  endif
+  :Appoint the candidate;
+  note right: Other extracted nodes: n3: Advertise the vacancy, n5: Advertise the vacancy again\nOther extracted transitions: n2 -> n3, n2 -> n5, n3 -> n5, n5 -> n3
+  stop
+@enduml

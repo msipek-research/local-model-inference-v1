@@ -1,0 +1,10 @@
+@startuml
+' Partial diagram
+  start
+  :Send a request for correction (if errors);
+  :Continue with the process (if no errors);
+  :Wait for the payment to be received;
+  :Proceed with the payment booking;
+  note right: Other extracted nodes: n2: Verify the documents, n3: Prepare the invoice, n4: Send the shipment documents to the client, n5: Account for the invoice, n6: Check if everything is correct\nOther extracted transitions: n2 -> n3, n3 -> n4, n4 -> n5, n5 -> n6, n6 -> n8, n6 -> n7
+  stop
+@enduml

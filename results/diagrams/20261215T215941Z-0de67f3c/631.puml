@@ -1,0 +1,17 @@
+@startuml
+' Partial diagram
+  start
+  :User Task;
+  if (Is the task 'Service Task 1' or 'Service Task 2'?) then (task_type_in_list(['Service Task 1', 'Service Task 2']))
+    :Continue (Service Task 1/2);
+    if (Is the task 'Service Task 3'?) then (task_type_not('Service Task 3'))
+      if (Is there a Manual Task?) then (manual_task_exists)
+        :End process (Manual Task);
+      else (manual_task_absent)
+      endif
+    else (task_type_is('Service Task 3'))
+    endif
+  else (task_type_is('Service Task 3'))
+  endif
+  stop
+@enduml

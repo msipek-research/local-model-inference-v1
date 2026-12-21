@@ -1,0 +1,9 @@
+@startuml
+' Partial diagram
+  start
+  :Assess the change request;
+  :Check affected systems;
+  :Implement the change;
+  note right: Other extracted nodes: n3: Determine approval, n14: Request more info, n15: fork, n16: Email enquiry to Change Coordinator, n17: Update approval register, n18: join, n19: Check for CAB inquiries, n20: Forward response to CAB, n21: Final approval determination\nOther extracted transitions: n3 -> n14, n14 -> n15, n15 -> n16, n15 -> n17, n16 -> n18, n17 -> n18, n18 -> n19, n19 -> n20, n19 -> end, n20 -> n21, n21 -> end, n21 -> n3
+  stop
+@enduml

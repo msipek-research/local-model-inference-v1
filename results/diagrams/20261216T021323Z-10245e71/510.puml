@@ -1,0 +1,14 @@
+@startuml
+' Partial diagram
+  start
+  :BUSINESS PROCESS REQUIREMENTS;
+  :SAP Configuration;
+  :Communications Design;
+  :Learning Design;
+  :Data Conversion Design & Test;
+  :IT Design, Development & Functional Test;
+  :Integration Test;
+  :Deployment;
+  :PRODUCTION SUPPORT;
+  stop
+@enduml

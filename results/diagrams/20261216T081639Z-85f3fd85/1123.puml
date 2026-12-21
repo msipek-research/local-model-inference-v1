@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  :Place an Order;
+  :Check the Customer;
+  while (Check Customer's Availabilities (End Customer?)) is (Verify End Customer?)
+    :Verify End Customer?;
+  endwhile (Check Credit)
+  :Check Credit;
+  :Enroll Customer;
+  note right: Other extracted nodes: n8: Reject
+  stop
+@enduml

@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-0F97DA40-B4F8-4FAA-AC3B-361EA8C9B05E">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Verify student in good standing</data>
+</node>
+<node id="sid-552987AE-246F-48D1-8F9A-6A9EE2D3E078">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-8B3ACB6A-A249-4DA5-AD3B-F4E0747C9ED0">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Issue bill for tuition and fees</data>
+</node>
+<node id="sid-8F2675A9-E967-4E99-B33D-0B9BFB7AD525">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Check for prerequisites</data>
+</node>
+<node id="sid-A1484C23-5BFF-42AF-84A0-7A169AFAD91C">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Verify fee payment</data>
+</node>
+<node id="sid-B7178630-8293-4518-AF17-F0AFB2FF273E">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<edge source="sid-0F97DA40-B4F8-4FAA-AC3B-361EA8C9B05E" target="sid-8B3ACB6A-A249-4DA5-AD3B-F4E0747C9ED0"/>
+<edge source="sid-552987AE-246F-48D1-8F9A-6A9EE2D3E078" target="sid-8F2675A9-E967-4E99-B33D-0B9BFB7AD525"/>
+<edge source="sid-8B3ACB6A-A249-4DA5-AD3B-F4E0747C9ED0" target="sid-A1484C23-5BFF-42AF-84A0-7A169AFAD91C"/>
+<edge source="sid-8F2675A9-E967-4E99-B33D-0B9BFB7AD525" target="sid-0F97DA40-B4F8-4FAA-AC3B-361EA8C9B05E"/>
+<edge source="sid-A1484C23-5BFF-42AF-84A0-7A169AFAD91C" target="sid-B7178630-8293-4518-AF17-F0AFB2FF273E"/>
+</graph></graphml>

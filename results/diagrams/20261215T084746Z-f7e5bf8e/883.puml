@@ -1,0 +1,17 @@
+@startuml
+start
+:Receive the invoice;
+if (Is the invoice confirmed by the client?) then (yes)
+  :Ask the client to confirm it;
+else (no)
+  :Notify the client and request confirmation;
+endif
+if (Is the client confirmed the service information?) then (yes)
+  :Confirm the service information with the client;
+else (no)
+  :Ask the client to clarify the service information;
+endif
+:Classify the invoices;
+:Forward the invoices to the admin officers;
+stop
+@enduml

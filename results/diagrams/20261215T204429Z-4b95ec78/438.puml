@@ -1,0 +1,13 @@
+@startuml
+  start
+  repeat
+    :Ensure the Invoice is ready for verification;
+  repeat while (Check for invoice completeness) is (incomplete) not (complete)
+  :Check for SLA;
+  :Check for invoice compliance;
+  :Allocate batched invoices to Data Entry Officer;
+  :Process invoice batch;
+  :Take batch to the outbox;
+  :Clear the outbox of Data Entry Officer;
+  stop
+@enduml

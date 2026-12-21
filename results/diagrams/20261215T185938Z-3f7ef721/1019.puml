@@ -1,0 +1,30 @@
+@startuml
+' Partial diagram
+  start
+  :Advise unsuccessful candidates;
+  if (Do terms and conditions need sorting?) then (need to sort terms and conditions)
+    :Candidate has not accepted redundancy;
+  else (do not need to sort terms and conditions)
+  endif
+  :Send Appointment Approval form;
+  :Form is approved;
+  :Scan completed form and record position;
+  if (Are there any variations?) then (variations require business case)
+    :Position requires medical assessment;
+  else (no variations)
+  endif
+  :Medical assessment duration;
+  :Inform recruitment manager;
+  :Liaise with HR representative;
+  if (Assessment not satisfactory) then (assessment not satisfactory)
+    :Candidate has accepted redundancy;
+  else (assessment is fine)
+    :Assessment is fine;
+  endif
+  :Candidate accepts;
+  :Candidate declines;
+  :Send commencement pack and letter;
+  :Renegotiation successful;
+  note right: Other extracted nodes: n2: Are there no more candidates?, n7: Is manager an external resource?, n8: Is approver an existing employee?, n21: Is 40% rate applicable?, n23: Renegotiation unsuccessful\nOther extracted transitions: n2 -> n1, n7 -> n2, n8 -> n2, n21 -> n23, n22 -> n23, n23 -> n5, n23 -> n18
+  stop
+@enduml

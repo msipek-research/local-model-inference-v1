@@ -1,0 +1,15 @@
+@startuml
+' Partial diagram
+  start
+  :Receive and categorize the invoice;
+  if (Is the instruction to 'Forward Invoice to Admin Officer'?) then (forward_to_admin)
+    :Sort the invoice;
+    if (Is the instruction to 'Process Invoice for SAP Entry'?) then (process_for_sap)
+      :Forward for validation;
+      :Validate the invoice;
+    else (not_process_sap)
+    endif
+  else (reject_invoice)
+  endif
+  stop
+@enduml

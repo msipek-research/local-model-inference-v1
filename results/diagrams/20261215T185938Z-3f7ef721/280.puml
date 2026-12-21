@@ -1,0 +1,9 @@
+@startuml
+' Partial diagram
+  start
+  :Like the Company;
+  :Save the action;
+  :Redirect and end the process;
+  note right: Other extracted nodes: n2: Has the user already liked the company?
+  stop
+@enduml

@@ -1,0 +1,14 @@
+@startuml
+' Partial diagram
+  start
+  :User Begin Creating Account;
+  :Enter Country;
+  :Enter Personal Details;
+  if (Account Creation Rejected) then (account creation verified)
+    :Account Successfully Created (end);
+  else (account creation rejected)
+    :Account Creation Rejected (end);
+  endif
+  note right: Other extracted nodes: n8: Account Successfully Created
+  stop
+@enduml

@@ -1,0 +1,29 @@
+@startuml
+' Partial diagram
+  start
+  :Course registration;
+  if (Is an exception needed?) then (exception_needed)
+    :Request for exception;
+  else (no_exception_needed)
+  endif
+  :Continue to enrollment;
+  fork
+    :Course enrollment;
+  fork again
+    :Seminar group enrollment;
+  end fork
+  :Start homework assignment;
+  :Turn in homework;
+  if (Homework evaluated) then (not_last_homework)
+    :Another homework assignment;
+  else (last_homework)
+  endif
+  repeat
+    :Sign up for exam;
+    :Attend exam;
+    backward:Sign up for exam (failed);
+  repeat while (Exam evaluated) is (exam_failed) not (exam_passed)
+  :Exam passed;
+  note right: Other extracted nodes: n13: fork, n15: Grant accreditation, n17: join\nOther extracted transitions: n13 -> n15, n15 -> n17
+  stop
+@enduml

@@ -1,0 +1,26 @@
+@startuml
+' Partial diagram
+  start
+  :Receive the customer request;
+  if (Check the current inventory level) then (inventory_at_or_below_min)
+    :If inventory level is at or below minimum, accept the customer request;
+    :Create a purchase order;
+    :Review the purchase order;
+    :If the purchase order is rejected, rework the purchase order;
+    :If the purchase order is approved, reserve the funds;
+    :Review the purchase order again;
+    :Send the purchase order;
+    :Receive the packing slip;
+    :Receive the invoice;
+    :Record the packing slip;
+    :Record the invoice;
+    :Release the reserved funds;
+    :Issue the payment;
+    :The process ends;
+  else (inventory_above_min)
+    :If inventory level is above minimum, reject the customer request;
+    :If inventory level is above minimum, reject the customer request;
+  endif
+  note right: Other extracted nodes: n8: If the customer request is rejected, the process ends\nOther extracted transitions: n8 -> n9
+  stop
+@enduml

@@ -1,0 +1,19 @@
+@startuml
+' Partial diagram
+  start
+  :Customer enters website;
+  :Search for desired item;
+  :Find desired item;
+  :Click on desired item;
+  :Enter desired item page;
+  :View quantity amount;
+  if (Choose to view quantity amount) then (view quantity amount)
+    :See quantity amount;
+  else (enter quantity amount)
+    :Enter quantity amount;
+  endif
+  :Return to desired item page;
+  :Add item to cart;
+  note right: Other extracted transitions: n12 -> n11
+  stop
+@enduml

@@ -1,0 +1,13 @@
+@startuml
+  start
+  :Receive the invoice;
+  repeat
+    :Ask the client to confirm the invoice;
+  repeat while (Is the invoice confirmed by the client?) is (not_confirmed) not (confirmed)
+  :Proceed to confirm service information with the client;
+  :Confirm the service information with the client;
+  :Categorize the invoices;
+  :Forward the invoices to the admin officers;
+  :Process ends;
+  stop
+@enduml

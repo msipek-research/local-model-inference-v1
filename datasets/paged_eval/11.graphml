@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-01707251-8DA6-476B-ADA3-972D13032346">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Enter Harco System</data>
+</node>
+<node id="sid-34DE2B76-8B44-4585-BEDD-0B4BB49AEB2A">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-451C99E0-3803-4BCA-9DEC-1893BBA1C2C1">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Select "Forgotten Card"</data>
+</node>
+<node id="sid-4B28BAC1-AD93-484F-A33E-95D8DD9332FA">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Enter reason code and temporary card number</data>
+</node>
+<node id="sid-6CA3E94C-B5E4-4060-BEB2-691799DDDC7F">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-79209439-4A8B-4D5C-BBCF-DBB5EA9986C2">
+  <data key="d0">join</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-7D6D12DC-97FA-4E9B-8FC2-E1AFB0ECD2A0">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Unfreeze student account</data>
+</node>
+<node id="sid-80743B99-A04A-46D6-B21D-F65FDAE75128">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Student account frozen?</data>
+</node>
+<node id="sid-92A605EC-6427-4FBB-8927-4A3C55882967">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Select "Cardholder Transactions"</data>
+</node>
+<node id="sid-A50FF605-2CE1-4E1B-B097-62C0F2C2D326">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-B11F7909-C1B0-4BD6-9741-FEFDD187437A">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Enter eLiving System</data>
+</node>
+<node id="sid-C31AA03C-B6F4-4D54-862E-2B71A33B9AA9">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Enter point of sale system</data>
+</node>
+<node id="sid-D013D89E-B4FC-49D8-9DE1-3FA36623001E">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Verify student's identity</data>
+</node>
+<edge source="sid-01707251-8DA6-476B-ADA3-972D13032346" target="sid-92A605EC-6427-4FBB-8927-4A3C55882967"/>
+<edge source="sid-451C99E0-3803-4BCA-9DEC-1893BBA1C2C1" target="sid-4B28BAC1-AD93-484F-A33E-95D8DD9332FA"/>
+<edge source="sid-4B28BAC1-AD93-484F-A33E-95D8DD9332FA" target="sid-C31AA03C-B6F4-4D54-862E-2B71A33B9AA9"/>
+<edge source="sid-6CA3E94C-B5E4-4060-BEB2-691799DDDC7F" target="sid-B11F7909-C1B0-4BD6-9741-FEFDD187437A"/>
+<edge source="sid-79209439-4A8B-4D5C-BBCF-DBB5EA9986C2" target="sid-01707251-8DA6-476B-ADA3-972D13032346"/>
+<edge source="sid-7D6D12DC-97FA-4E9B-8FC2-E1AFB0ECD2A0" target="sid-79209439-4A8B-4D5C-BBCF-DBB5EA9986C2"/>
+<edge source="sid-80743B99-A04A-46D6-B21D-F65FDAE75128" target="sid-A50FF605-2CE1-4E1B-B097-62C0F2C2D326"/>
+<edge source="sid-92A605EC-6427-4FBB-8927-4A3C55882967" target="sid-451C99E0-3803-4BCA-9DEC-1893BBA1C2C1"/>
+<edge source="sid-A50FF605-2CE1-4E1B-B097-62C0F2C2D326" target="sid-79209439-4A8B-4D5C-BBCF-DBB5EA9986C2">
+  <data key="d3">No</data>
+</edge>
+<edge source="sid-A50FF605-2CE1-4E1B-B097-62C0F2C2D326" target="sid-7D6D12DC-97FA-4E9B-8FC2-E1AFB0ECD2A0">
+  <data key="d3">Yes</data>
+</edge>
+<edge source="sid-B11F7909-C1B0-4BD6-9741-FEFDD187437A" target="sid-D013D89E-B4FC-49D8-9DE1-3FA36623001E"/>
+<edge source="sid-C31AA03C-B6F4-4D54-862E-2B71A33B9AA9" target="sid-34DE2B76-8B44-4585-BEDD-0B4BB49AEB2A"/>
+<edge source="sid-D013D89E-B4FC-49D8-9DE1-3FA36623001E" target="sid-80743B99-A04A-46D6-B21D-F65FDAE75128"/>
+</graph></graphml>

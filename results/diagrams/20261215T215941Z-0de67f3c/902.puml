@@ -1,0 +1,25 @@
+@startuml
+' Partial diagram
+  start
+  if (Is 'research schedule directly' selected?) then (yes)
+    :Research schedule;
+    while (Is the schedule satisfactory?) is (no)
+      :Research schedule;
+    endwhile (yes)
+  else (no)
+    :Provide indications;
+    :Proceed with research schedule;
+  endif
+  :Write ticket order to SNCF;
+  :Validate ticket order;
+  if (Is ticket order approved?) then (yes)
+    :Validate ticket order;
+    if (Is ticket order approved?) then (yes)
+      :Validate ticket order;
+    else (no)
+    endif
+  else (no)
+  endif
+  note right: Other extracted nodes: n14: Is ticket order approved?
+  stop
+@enduml

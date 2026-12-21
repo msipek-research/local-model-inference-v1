@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-29E526DE-D5A1-44A9-B15C-47679E11DEA0">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-6650F911-5B23-4B7A-8D69-B3401E9148B4">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-829B2B2B-C26B-43FA-8E01-29A55E90A0F2">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-8D335553-02A3-40A9-BC04-0366D1193A93">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Consider Options</data>
+</node>
+<node id="sid-B5498FA6-59B0-464C-B5E8-58D0485B7A47">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Determine Terms and Conditions</data>
+</node>
+<node id="sid-E7054458-83B1-4A75-9648-AC92435C7BBA">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Develop/Update Position Profile</data>
+</node>
+<node id="sid-F6931673-BD56-4B89-85D2-B9066047E3F7">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Complete Requisition for Staff and Business Case</data>
+</node>
+<node id="sid-FCD9E8C2-2227-4854-8FC2-99DB20A1983E">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<edge source="sid-29E526DE-D5A1-44A9-B15C-47679E11DEA0" target="sid-829B2B2B-C26B-43FA-8E01-29A55E90A0F2"/>
+<edge source="sid-6650F911-5B23-4B7A-8D69-B3401E9148B4" target="sid-29E526DE-D5A1-44A9-B15C-47679E11DEA0"/>
+<edge source="sid-6650F911-5B23-4B7A-8D69-B3401E9148B4" target="sid-F6931673-BD56-4B89-85D2-B9066047E3F7">
+  <data key="d3">Required</data>
+</edge>
+<edge source="sid-8D335553-02A3-40A9-BC04-0366D1193A93" target="sid-E7054458-83B1-4A75-9648-AC92435C7BBA"/>
+<edge source="sid-B5498FA6-59B0-464C-B5E8-58D0485B7A47" target="sid-6650F911-5B23-4B7A-8D69-B3401E9148B4"/>
+<edge source="sid-E7054458-83B1-4A75-9648-AC92435C7BBA" target="sid-B5498FA6-59B0-464C-B5E8-58D0485B7A47"/>
+<edge source="sid-F6931673-BD56-4B89-85D2-B9066047E3F7" target="sid-29E526DE-D5A1-44A9-B15C-47679E11DEA0"/>
+<edge source="sid-FCD9E8C2-2227-4854-8FC2-99DB20A1983E" target="sid-8D335553-02A3-40A9-BC04-0366D1193A93"/>
+</graph></graphml>

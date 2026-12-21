@@ -1,0 +1,9 @@
+@startuml
+' Partial diagram
+  start
+  :Set case status to In progress;
+  :Investigate the case;
+  :Communicate with the customer;
+  :Set case status to Solved;
+  stop
+@enduml

@@ -1,0 +1,14 @@
+@startuml
+start
+:Provide the requested shipping information;
+if (Is "Saved shipping address" selected?) then (yes)
+  :Continue with the process;
+else (no)
+  if (Is "New shipping address" entered?) then (yes)
+    :Continue with the process;
+  endif
+endif
+:Confirm the shipping address and ensure it is correct;
+:Select the desired shipping speed;
+stop
+@enduml

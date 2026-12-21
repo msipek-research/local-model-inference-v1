@@ -1,0 +1,8 @@
+@startuml
+  start
+  repeat
+    :Enter credit card number;
+  repeat while (Is verification number entered?) is (verification_number_missing) not (verification_number_entered)
+  :End process;
+  stop
+@enduml

@@ -1,0 +1,17 @@
+@startuml
+' Partial diagram
+  start
+  :Receive the loan application;
+  fork
+    :Assess the loan risk;
+  fork again
+    :Check the credit history;
+  end fork
+  :Assess eligibility;
+  if (Is the applicant eligible?) then (Is the applicant eligible?)
+    :Prepare the acceptance pack;
+    :Send the acceptance pack;
+  else (Applicant is not eligible)
+  endif
+  stop
+@enduml

@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-21216411-B089-4FDA-9495-DF390084AAAD">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-48136A0F-FFEC-4F56-B78E-C6AA0A8FEABB">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-52DC95D9-820A-4264-ACDA-ACB87C8D5130">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-60B7F63F-0E2A-4B5F-8D82-118C7483BBDA">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Stop Work till parts arrive</data>
+</node>
+<node id="sid-6444883D-5201-4CE5-9CEC-C1D92F38984F">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">PPT requests authorisation for extra Part(s)</data>
+</node>
+<node id="sid-863E16C4-DE12-4095-B5D4-DFD8D3A8E887">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Authorisation geven</data>
+</node>
+<node id="sid-8DB6E636-C897-455B-A4AB-17F952CC476D">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<edge source="sid-48136A0F-FFEC-4F56-B78E-C6AA0A8FEABB" target="sid-6444883D-5201-4CE5-9CEC-C1D92F38984F"/>
+<edge source="sid-60B7F63F-0E2A-4B5F-8D82-118C7483BBDA" target="sid-52DC95D9-820A-4264-ACDA-ACB87C8D5130"/>
+<edge source="sid-6444883D-5201-4CE5-9CEC-C1D92F38984F" target="sid-863E16C4-DE12-4095-B5D4-DFD8D3A8E887"/>
+<edge source="sid-863E16C4-DE12-4095-B5D4-DFD8D3A8E887" target="sid-8DB6E636-C897-455B-A4AB-17F952CC476D"/>
+<edge source="sid-8DB6E636-C897-455B-A4AB-17F952CC476D" target="sid-21216411-B089-4FDA-9495-DF390084AAAD">
+  <data key="d3">Yes</data>
+</edge>
+<edge source="sid-8DB6E636-C897-455B-A4AB-17F952CC476D" target="sid-60B7F63F-0E2A-4B5F-8D82-118C7483BBDA">
+  <data key="d3">No</data>
+</edge>
+</graph></graphml>

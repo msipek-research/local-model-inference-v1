@@ -1,0 +1,7 @@
+@startuml
+' Partial diagram
+  start
+  :Make enquiry;
+  note right: Other extracted nodes: n2: Is the article in stock?, n3: fork, n4: Reserve the article, n5: Calculate price, n6: join, join-n3: join\nOther extracted transitions: n2 -> n3, n3 -> n4, n3 -> join-n3, n4 -> join-n3, n5 -> n6, join-n3 -> n5
+  stop
+@enduml

@@ -1,0 +1,7 @@
+@startuml
+  start
+  :Enter your credit card number;
+  :Prompted to enter verification number;
+  :End the process;
+  stop
+@enduml

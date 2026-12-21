@@ -1,0 +1,15 @@
+@startuml
+' Partial diagram
+  start
+  :Make a request for travel approval;
+  :Receive a travel offer from the agency;
+  :Assess the proposal;
+  :No changes requested;
+  :Approval granted;
+  :Send purchase request to travel agency;
+  :Send travel documents to traveler;
+  :Confirm receipt;
+  :Process ends;
+  note right: Other extracted nodes: n4: Is there a request for changes?, n5: Obtain another travel offer, n7: Check the approval, n9: Approval not granted, n10: Request for travel approval\nOther extracted transitions: n4 -> n5, n5 -> n1, n7 -> n9, n9 -> n10, n10 -> n1
+  stop
+@enduml

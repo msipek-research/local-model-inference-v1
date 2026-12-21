@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-00115F5E-4046-4A7C-AD95-5E2FE6E31EB8">
+  <data key="d0">fork</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-0E8CD599-F541-44FE-B3E9-423DD773E715">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-107A9827-E672-4600-8E41-CC99FF7657D7">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Review Purchase Order</data>
+</node>
+<node id="sid-17EAC019-4FA4-47B1-8867-9B8DE54506AC">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-2071D706-EB99-470B-99F0-4301BBB87AA3">
+  <data key="d0">join</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-21743AFC-4EEB-4401-BE99-CC12814649E3">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-48B825C1-63FE-4CAE-80F0-C117C815EE78">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Release Reserved Funds</data>
+</node>
+<node id="sid-4E3FD3F2-D943-4F67-88C4-C29E8D40ACB0">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Send Purchase Order To Supplier</data>
+</node>
+<node id="sid-58140CCB-6C77-4481-AD7F-77CA0B6B246D">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Create Purchase Order</data>
+</node>
+<node id="sid-5F995168-BD20-43DB-8C00-58183204C23D">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-65B81EB4-DE6A-4FBA-8AE8-AE217A10348E">
+  <data key="d0">fork</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-840082AF-91FC-4DA0-B288-73F3ED4162F0">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-9575D459-9D8E-46D7-B249-D372F4F3D6E0">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Check Current Inventory Level</data>
+</node>
+<node id="sid-B9A0E6A0-E8D2-478D-A384-422547D3B1D2">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Rework Purchase Order</data>
+</node>
+<node id="sid-DB1612C0-FA4D-4FD2-BB15-2F12DBA5765A">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Reserve Funds For Purchase</data>
+</node>
+<node id="sid-FC2D94C1-9C8B-4AF2-B814-4B97125641FA">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Receive Packing Slip</data>
+</node>
+<edge source="sid-00115F5E-4046-4A7C-AD95-5E2FE6E31EB8" target="sid-48B825C1-63FE-4CAE-80F0-C117C815EE78"/>
+<edge source="sid-0E8CD599-F541-44FE-B3E9-423DD773E715" target="sid-9575D459-9D8E-46D7-B249-D372F4F3D6E0"/>
+<edge source="sid-107A9827-E672-4600-8E41-CC99FF7657D7" target="sid-5F995168-BD20-43DB-8C00-58183204C23D"/>
+<edge source="sid-2071D706-EB99-470B-99F0-4301BBB87AA3" target="sid-FC2D94C1-9C8B-4AF2-B814-4B97125641FA"/>
+<edge source="sid-48B825C1-63FE-4CAE-80F0-C117C815EE78" target="sid-17EAC019-4FA4-47B1-8867-9B8DE54506AC"/>
+<edge source="sid-4E3FD3F2-D943-4F67-88C4-C29E8D40ACB0" target="sid-2071D706-EB99-470B-99F0-4301BBB87AA3"/>
+<edge source="sid-58140CCB-6C77-4481-AD7F-77CA0B6B246D" target="sid-107A9827-E672-4600-8E41-CC99FF7657D7"/>
+<edge source="sid-5F995168-BD20-43DB-8C00-58183204C23D" target="sid-65B81EB4-DE6A-4FBA-8AE8-AE217A10348E">
+  <data key="d3">Purchase Order Is Accepted</data>
+</edge>
+<edge source="sid-5F995168-BD20-43DB-8C00-58183204C23D" target="sid-B9A0E6A0-E8D2-478D-A384-422547D3B1D2">
+  <data key="d3">Purchase Order Is Rejected</data>
+</edge>
+<edge source="sid-65B81EB4-DE6A-4FBA-8AE8-AE217A10348E" target="sid-4E3FD3F2-D943-4F67-88C4-C29E8D40ACB0"/>
+<edge source="sid-65B81EB4-DE6A-4FBA-8AE8-AE217A10348E" target="sid-DB1612C0-FA4D-4FD2-BB15-2F12DBA5765A"/>
+<edge source="sid-840082AF-91FC-4DA0-B288-73F3ED4162F0" target="sid-21743AFC-4EEB-4401-BE99-CC12814649E3">
+  <data key="d3">Inventory Level Is Above Minimum</data>
+</edge>
+<edge source="sid-840082AF-91FC-4DA0-B288-73F3ED4162F0" target="sid-58140CCB-6C77-4481-AD7F-77CA0B6B246D">
+  <data key="d3">Inventory Level Is Below Minimum</data>
+</edge>
+<edge source="sid-9575D459-9D8E-46D7-B249-D372F4F3D6E0" target="sid-840082AF-91FC-4DA0-B288-73F3ED4162F0"/>
+<edge source="sid-B9A0E6A0-E8D2-478D-A384-422547D3B1D2" target="sid-107A9827-E672-4600-8E41-CC99FF7657D7"/>
+<edge source="sid-DB1612C0-FA4D-4FD2-BB15-2F12DBA5765A" target="sid-2071D706-EB99-470B-99F0-4301BBB87AA3"/>
+<edge source="sid-FC2D94C1-9C8B-4AF2-B814-4B97125641FA" target="sid-00115F5E-4046-4A7C-AD95-5E2FE6E31EB8"/>
+</graph></graphml>

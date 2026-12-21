@@ -1,0 +1,10 @@
+@startuml
+' Partial diagram
+  start
+  :Identify the parts;
+  :Contract the customer;
+  :Proceed with the payment;
+  :Payment made;
+  note right: Other extracted nodes: n2: Need to elicit information from the customer?, n3: Check the availability of the parts, n4: Already have availability info, n5: Parts supplied to the customer, n6: Order and receive the part from Disuki\nOther extracted transitions: n2 -> n3, n2 -> n4, n2 -> n6, n3 -> n5, n4 -> n5, n5 -> n6, n6 -> n7
+  stop
+@enduml

@@ -1,0 +1,19 @@
+@startuml
+' Partial diagram
+  start
+  :Business Process Requirements;
+  :SAP Configuration;
+  :Communications Design;
+  :Learning Design;
+  :Data Conversion Design & Test;
+  :IT Design;
+  :Development & Functional Test;
+  :Communications Deployment;
+  :Learning Deployment;
+  :Integration Test;
+  fork
+    :Integration Test (after IT Design...);
+  fork again
+  end fork
+  stop
+@enduml

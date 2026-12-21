@@ -1,0 +1,10 @@
+@startuml
+' Partial diagram
+  start
+  :Receive the invoice;
+  :Check for mismatches;
+  :Re-send invoice;
+  :Continue;
+  :Park the invoice;
+  stop
+@enduml

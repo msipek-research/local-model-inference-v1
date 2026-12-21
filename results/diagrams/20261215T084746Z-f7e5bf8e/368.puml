@@ -1,0 +1,10 @@
+@startuml
+start
+:Fill in passenger information;
+if (Is passenger information filled?) then (yes)
+  :Proceed to payment page;
+  :Complete payment;
+else (no)
+endif
+stop
+@enduml

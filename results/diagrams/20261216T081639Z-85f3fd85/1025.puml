@@ -1,0 +1,15 @@
+@startuml
+' Partial diagram
+  start
+  :Check the customer's order;
+  if (Is the customer a registered customer?) then (is registered?)
+    :Check their payment morale;
+  else (new customer)
+    while (Is the customer a new customer?) is (new?)
+    endwhile (status?)
+  endif
+  :Check their status;
+  :Reject the order (end);
+  note right: Other extracted nodes: n6: Payment morale is good?, n7: Continue with the process, n9: Customer is a wholesaler?, n10: Enter their data and take the order, n11: At the same time, check the availability of the items, n12: Are the items out of stock?, n13: Start production, n14: Items are in stock?, n15: Continue with the process, n16: Send the order confirmation, n17: Produce the article, n18: Send the order confirmation (again?)\nOther extracted transitions: n6 -> n7, n7 -> n9, n9 -> n10, n9 -> n11, n10 -> n11, n11 -> n12, n12 -> n13, n12 -> n14, n13 -> n15, n14 -> n15, n14 -> n16, n15 -> n16, n16 -> n17, n17 -> n18, n18 -> n16
+  stop
+@enduml

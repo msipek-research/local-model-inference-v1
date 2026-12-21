@@ -1,0 +1,9 @@
+@startuml
+' Partial diagram
+  start
+  while (Do you desire new hair?) is (desire_new_hair)
+    :Visit the hairdresser;
+  endwhile (do_not_desire_new_hair)
+  note right: Other extracted nodes: n3: Have your hair washed, n4: Do you want your hair washed?, n5: Have your hair cut, n6: Do you want your hair cut?, n7: Have your hair dried, n8: Do you want your hair dried?\nOther extracted transitions: n3 -> n6, n4 -> n3, n5 -> n8, n6 -> n5, n6 -> n6, n7 -> n8, n8 -> n7, n8 -> n6
+  stop
+@enduml

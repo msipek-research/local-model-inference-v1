@@ -1,0 +1,14 @@
+@startuml
+start
+:Receive the expense report;
+:Verify the account;
+:Review the report;
+if (Is the report accepted?) then (yes)
+  :Process the reimbursement;
+  :Proceed with the payment;
+else (no)
+  :Send Expense Rejection Notification;
+  stop
+endif
+stop
+@enduml

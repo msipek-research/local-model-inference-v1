@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-124A2054-6340-4482-9621-0C5512FF20DC">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Place invoice batch in Urgent Outbox</data>
+</node>
+<node id="sid-3722E590-F386-4588-A627-C62BD7D93208">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Tick "invoice entered" on invoice entry form</data>
+</node>
+<node id="sid-4309BD4A-AD80-49AF-9814-D2D5C6218DEA">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-5340F835-15BE-4CDD-926D-7B14905C8BF5">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Enter invoice data</data>
+</node>
+<node id="sid-67D6AFF5-F6EC-4240-A252-2616456D4AB5">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-7E5E7DCF-6055-4A06-B72A-C23ACC775D84">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Collected every hour</data>
+</node>
+<node id="sid-8DF0D5FB-EE8C-4B23-8F2F-DC8CB713222F">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-90F93013-8AF9-4864-B19C-77C12CA9FE27">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">20 minutes per 100 invoices</data>
+</node>
+<node id="sid-CF0EA8FF-D66C-4FEC-8B03-084A26031CFA">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Note vendor number on Invoice entry form</data>
+</node>
+<node id="sid-D4CDA9E0-EAB4-42E4-BA1F-1A253F8D1DBB">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<edge source="sid-124A2054-6340-4482-9621-0C5512FF20DC" target="sid-7E5E7DCF-6055-4A06-B72A-C23ACC775D84"/>
+<edge source="sid-3722E590-F386-4588-A627-C62BD7D93208" target="sid-124A2054-6340-4482-9621-0C5512FF20DC"/>
+<edge source="sid-4309BD4A-AD80-49AF-9814-D2D5C6218DEA" target="sid-90F93013-8AF9-4864-B19C-77C12CA9FE27"/>
+<edge source="sid-5340F835-15BE-4CDD-926D-7B14905C8BF5" target="sid-3722E590-F386-4588-A627-C62BD7D93208"/>
+<edge source="sid-7E5E7DCF-6055-4A06-B72A-C23ACC775D84" target="sid-67D6AFF5-F6EC-4240-A252-2616456D4AB5"/>
+<edge source="sid-8DF0D5FB-EE8C-4B23-8F2F-DC8CB713222F" target="sid-CF0EA8FF-D66C-4FEC-8B03-084A26031CFA"/>
+<edge source="sid-90F93013-8AF9-4864-B19C-77C12CA9FE27" target="sid-5340F835-15BE-4CDD-926D-7B14905C8BF5"/>
+<edge source="sid-CF0EA8FF-D66C-4FEC-8B03-084A26031CFA" target="sid-D4CDA9E0-EAB4-42E4-BA1F-1A253F8D1DBB"/>
+<edge source="sid-D4CDA9E0-EAB4-42E4-BA1F-1A253F8D1DBB" target="sid-4309BD4A-AD80-49AF-9814-D2D5C6218DEA">
+  <data key="d3">Sort Invoice by vendor | Sort invoice by invoice amount</data>
+</edge>
+</graph></graphml>

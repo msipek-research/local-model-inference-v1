@@ -1,0 +1,15 @@
+@startuml
+' Partial diagram
+  start
+  :Place an order;
+  :Open a new order in the ERP system (customer eligible);
+  :Perform availability check on product;
+  :Start producing missing parts;
+  :Prepare the products for shipment;
+  :Ship the products and send the invoice while checking for payment;
+  :Close the order (payment received);
+  :Send a reminder (payment not received);
+  :Close the order (payment not received);
+  note right: Other extracted nodes: n2: Check the customer, n3: Inform the customer if not eligible, n5: Inform the customer if not eligible (again?), n6: fork, n7: Open a new order in the ERP system (customer eligible) again?\nOther extracted transitions: n2 -> n3, n3 -> n5, n5 -> n3, n6 -> n7, n7 -> n8, n17 -> n15
+  stop
+@enduml

@@ -1,0 +1,10 @@
+@startuml
+  start
+  :Request authorisation;
+  if (Is authorisation given?) then (authorisation not given)
+    :Stop work until parts arrive;
+  else (authorisation given)
+    :Resume work;
+  endif
+  stop
+@enduml

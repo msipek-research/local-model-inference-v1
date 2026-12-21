@@ -1,0 +1,10 @@
+@startuml
+' Partial diagram
+  start
+  :Check income;
+  if (Is declaration needed?) then (declaration_needed)
+    :Check declaration;
+  else (declaration_not_needed)
+  endif
+  stop
+@enduml

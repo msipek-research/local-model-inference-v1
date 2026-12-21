@@ -1,0 +1,16 @@
+﻿Run ID,dataset name,pipeline ID,model ID,similarity,embedding model ID,primary threshold,semantic threshold,max repair attempts
+20261215T084746Z-f7e5bf8e,paged_eval,baseline,granite4.1:3b,embedding,embeddinggemma-2:270M,0.8,0.0,5
+20261215T090908Z-e56285c8,paged_eval,ours,granite4.1:3b,embedding,embeddinggemma-2:270M,0.8,0.0,5
+20261215T110345Z-aa65d733,paged_eval,baseline,lfm3:1.7b,embedding,embeddinggemma-2:270M,0.8,0.0,5
+20261215T112147Z-b1498e47,paged_eval,ours,lfm3:1.7b,embedding,embeddinggemma-2:270M,0.8,0.0,5
+20261215T123943Z-f9a5db07,paged_eval,baseline,ministral-3:3b,embedding,embeddinggemma-2:270M,0.8,0.0,5
+20261215T130234Z-9b21f6cf,paged_eval,ours,ministral-3:3b,embedding,embeddinggemma-2:270M,0.8,0.0,5
+20261215T172227Z-f4894cce,paged_eval,ours-no-node-refinement,granite4.1:3b,embedding,embeddinggemma-2:270M,0.8,0.0,5
+20261215T185938Z-3f7ef721,paged_eval,ours-no-edge-refinement,granite4.1:3b,embedding,embeddinggemma-2:270M,0.8,0.0,5
+20261215T204429Z-4b95ec78,paged_eval,ours-no-reasoning,granite4.1:3b,embedding,embeddinggemma-2:270M,0.8,0.0,5
+20261215T215941Z-0de67f3c,paged_eval,ours-no-node-refinement,ministral-3:3b,embedding,embeddinggemma-2:270M,0.8,0.0,5
+20261215T235619Z-c65b70d2,paged_eval,ours-no-edge-refinement,ministral-3:3b,embedding,embeddinggemma-2:270M,0.8,0.0,5
+20261216T021323Z-10245e71,paged_eval,ours-no-reasoning,ministral-3:3b,embedding,embeddinggemma-2:270M,0.8,0.0,5
+20261216T060935Z-ad81e61a,paged_eval,ours-no-node-refinement,lfm3:1.7b,embedding,embeddinggemma-2:270M,0.8,0.0,5
+20261216T071748Z-f6ffe585,paged_eval,ours-no-edge-refinement,lfm3:1.7b,embedding,embeddinggemma-2:270M,0.8,0.0,5
+20261216T081639Z-85f3fd85,paged_eval,ours-no-reasoning,lfm3:1.7b,embedding,embeddinggemma-2:270M,0.8,0.0,5

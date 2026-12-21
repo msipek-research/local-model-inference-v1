@@ -1,0 +1,15 @@
+@startuml
+' Partial diagram
+  start
+  :Assess the change request;
+  :Check the affected systems for impacts on the business unit;
+  if (Determine whether the change request should be approved or not) then (approved)
+    :If approved, approve the change request;
+  else (not approved)
+    :If not approved, evaluate further acceptance with more info;
+  endif
+  :Implement the change request (if approved);
+  :Update the approval register within 3 business days;
+  :Conclude after 3 business days if no further inquiries or issues;
+  stop
+@enduml

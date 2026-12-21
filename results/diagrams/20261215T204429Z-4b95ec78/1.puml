@@ -1,0 +1,26 @@
+@startuml
+' Partial diagram
+  start
+  :Ensure Freights are ready to be shipped;
+  :Ship the freight;
+  :Deliver the freight;
+  :Notify the delivery;
+  while (Check if merchandise return request is lodged) is (return_not_lodged)
+  endwhile (return_lodged)
+  :Continue with the process;
+  if (Check if return is accepted) then (return_accepted)
+    :Proceed with accepting the merchandise return;
+    :Return the merchandise;
+    if (Check if a loss claim report is lodged) then (loss_claim_lodged)
+      :Approve the loss claim;
+    else (loss_claim_not_lodged)
+      :Invoice the customer;
+      :Process ends with customer being invoiced;
+    endif
+  else (return_rejected)
+    :Reject the merchandise return;
+  endif
+  :Process ends;
+  note right: Other extracted nodes: n10: Check if return is rejected\nOther extracted transitions: n10 -> n9
+  stop
+@enduml

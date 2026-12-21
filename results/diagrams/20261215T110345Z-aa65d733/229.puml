@@ -1,0 +1,45 @@
+@startuml
+start
+:Prioritize orders based on receipt date;
+:Check customer's information;
+if (Customer exists?) then (yes)
+  :Check payment history;
+  if (Payment history good?) then (yes)
+    :Continue process;
+  else (no)
+    :Verify customer status;
+  endif
+else (no)
+  :Send declining message to customer;
+endif
+if (Customer is private?) then (yes)
+  :Send declining message;
+else (wholesaler?)
+  :Create new customer;
+  if (Product available?) then (yes)
+    :Produce missing goods;
+    :Send decline message;
+    stop
+  else (no)
+    :Produce missing goods;
+    :Send decline message;
+    stop
+  endif
+  :Send order confirmation;
+  inform "stock" and "accounting";
+  :Pack goods;
+  :Write invoice;
+  :Deliver goods & invoice;
+  if (Order closed?) then (yes)
+    :Close order;
+  else (outstanding payment?)
+    :Check reminder quantity;
+    if (Reminders < 3?) then (yes)
+      :Continue process;
+    else (no)
+      :Activate donning process;
+      stop
+    endif
+  end if
+end if
+@enduml

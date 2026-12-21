@@ -1,0 +1,26 @@
+@startuml
+' Partial diagram
+  start
+  :Return items to the store;
+  :Count and compare items to the original contract;
+  if (Order is complete and all items returned?) then (skip)
+    if (Order is incomplete or items missing?) then (skip)
+    else (Order is incomplete or items missing)
+      :Email customer for missing items/replacement charges;
+      if (Customer returns missing items?) then (Customer returns missing items?)
+      else (skip)
+      endif
+    endif
+  else (Order is complete and all items returned)
+  endif
+  if (Items packed for existing order?) then (skip)
+    if (Items stored for future orders?) then (Items stored for future orders?)
+      :Items stored for future orders;
+    else (skip)
+    endif
+  else (Items packed for existing order?)
+    :Pack items for existing order;
+  endif
+  note right: Other extracted nodes: n2: Customer returns the items to the store?, n14: Customer does not return missing items?\nOther extracted transitions: n14 -> n11
+  stop
+@enduml

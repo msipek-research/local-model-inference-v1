@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  if (Is the request automatic?) then (request type (auto/manual))
+    :Proceed with automatic handling;
+  else (not automatic)
+    :Proceed with manual handling;
+  endif
+  :Book the attraction;
+  :Send confirmation;
+  note right: Other extracted nodes: n1: Check the incoming request, n5: Is the booking OK?, n8: Receive answer as NOK\nOther extracted transitions: n1 -> n3, n5 -> n8, n8 -> n1, n10 -> n1
+  stop
+@enduml

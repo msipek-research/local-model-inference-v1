@@ -1,0 +1,7 @@
+@startuml
+  start
+  :Start the process;
+  :Enter SUBPROCESS;
+  :End the process;
+  stop
+@enduml

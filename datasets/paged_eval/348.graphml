@@ -1,0 +1,122 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-1ED3170A-53CF-4748-A330-79E264C29C83">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">pay item</data>
+</node>
+<node id="sid-3B58B29A-C308-4DD3-BE3F-231F23EA1B75">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">check money</data>
+</node>
+<node id="sid-57CA39E8-F82C-4AF9-8C15-39DE37FAE498">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-86E82653-B49F-4987-A4BE-3CF13D6BB149">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+  <data key="d2">enough for dress?</data>
+</node>
+<node id="sid-A37A8110-3E64-4B55-9665-5094FD25EF3C">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">take the skirt</data>
+</node>
+<node id="sid-A3996102-E65C-4BBE-9555-2D578395816B">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-A5F8B7E4-7196-4D78-827C-F492151C5268">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">try dress on</data>
+</node>
+<node id="sid-B21ABCE6-690F-40A6-9EEF-6798FCA6D94C">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-B9487576-DADB-4D94-938F-F9C1B8A0610D">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">pick another skirt</data>
+</node>
+<node id="sid-BDBE4349-3372-4AA5-8737-700929B036F2">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+  <data key="d2">fits?</data>
+</node>
+<node id="sid-C6EF4834-0384-4E2F-BA30-8274D69CE1F9">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">take the dress</data>
+</node>
+<node id="sid-CB02A84B-AE37-4E3F-8524-D8851B3CEBB8">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">check the clothes</data>
+</node>
+<node id="sid-CC99307F-FDBF-45F4-8336-62DC9DA7D429">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-E25AA1A4-BF56-451B-A26E-6FC840602BE7">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">pick another one</data>
+</node>
+<node id="sid-E2DD2C8D-DA25-48B8-9F1E-5333C9D70876">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+  <data key="d2">fits?</data>
+</node>
+<node id="sid-F7B1C09B-840B-4FAB-BFB4-E71B661B3355">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">try skirt on</data>
+</node>
+<node id="sid-FB5AC453-8AEF-45A7-928D-C790424C9F07">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<edge source="sid-1ED3170A-53CF-4748-A330-79E264C29C83" target="sid-A3996102-E65C-4BBE-9555-2D578395816B"/>
+<edge source="sid-3B58B29A-C308-4DD3-BE3F-231F23EA1B75" target="sid-86E82653-B49F-4987-A4BE-3CF13D6BB149"/>
+<edge source="sid-57CA39E8-F82C-4AF9-8C15-39DE37FAE498" target="sid-CB02A84B-AE37-4E3F-8524-D8851B3CEBB8"/>
+<edge source="sid-86E82653-B49F-4987-A4BE-3CF13D6BB149" target="sid-A37A8110-3E64-4B55-9665-5094FD25EF3C">
+  <data key="d3">no</data>
+</edge>
+<edge source="sid-86E82653-B49F-4987-A4BE-3CF13D6BB149" target="sid-C6EF4834-0384-4E2F-BA30-8274D69CE1F9">
+  <data key="d3">yes</data>
+</edge>
+<edge source="sid-A37A8110-3E64-4B55-9665-5094FD25EF3C" target="sid-FB5AC453-8AEF-45A7-928D-C790424C9F07"/>
+<edge source="sid-A5F8B7E4-7196-4D78-827C-F492151C5268" target="sid-BDBE4349-3372-4AA5-8737-700929B036F2"/>
+<edge source="sid-B21ABCE6-690F-40A6-9EEF-6798FCA6D94C" target="sid-3B58B29A-C308-4DD3-BE3F-231F23EA1B75"/>
+<edge source="sid-B9487576-DADB-4D94-938F-F9C1B8A0610D" target="sid-F7B1C09B-840B-4FAB-BFB4-E71B661B3355"/>
+<edge source="sid-BDBE4349-3372-4AA5-8737-700929B036F2" target="sid-B21ABCE6-690F-40A6-9EEF-6798FCA6D94C">
+  <data key="d3">yes</data>
+</edge>
+<edge source="sid-BDBE4349-3372-4AA5-8737-700929B036F2" target="sid-E25AA1A4-BF56-451B-A26E-6FC840602BE7">
+  <data key="d3">No</data>
+</edge>
+<edge source="sid-C6EF4834-0384-4E2F-BA30-8274D69CE1F9" target="sid-FB5AC453-8AEF-45A7-928D-C790424C9F07"/>
+<edge source="sid-CB02A84B-AE37-4E3F-8524-D8851B3CEBB8" target="sid-CC99307F-FDBF-45F4-8336-62DC9DA7D429"/>
+<edge source="sid-CC99307F-FDBF-45F4-8336-62DC9DA7D429" target="sid-A5F8B7E4-7196-4D78-827C-F492151C5268">
+  <data key="d3">pick a dress</data>
+</edge>
+<edge source="sid-CC99307F-FDBF-45F4-8336-62DC9DA7D429" target="sid-F7B1C09B-840B-4FAB-BFB4-E71B661B3355">
+  <data key="d3">pick a skirt</data>
+</edge>
+<edge source="sid-E25AA1A4-BF56-451B-A26E-6FC840602BE7" target="sid-A5F8B7E4-7196-4D78-827C-F492151C5268"/>
+<edge source="sid-E2DD2C8D-DA25-48B8-9F1E-5333C9D70876" target="sid-B21ABCE6-690F-40A6-9EEF-6798FCA6D94C">
+  <data key="d3">yes</data>
+</edge>
+<edge source="sid-E2DD2C8D-DA25-48B8-9F1E-5333C9D70876" target="sid-B9487576-DADB-4D94-938F-F9C1B8A0610D">
+  <data key="d3">No</data>
+</edge>
+<edge source="sid-F7B1C09B-840B-4FAB-BFB4-E71B661B3355" target="sid-E2DD2C8D-DA25-48B8-9F1E-5333C9D70876"/>
+<edge source="sid-FB5AC453-8AEF-45A7-928D-C790424C9F07" target="sid-1ED3170A-53CF-4748-A330-79E264C29C83"/>
+</graph></graphml>

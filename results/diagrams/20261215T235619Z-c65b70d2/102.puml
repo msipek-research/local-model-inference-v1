@@ -1,0 +1,14 @@
+@startuml
+  start
+  :Send email to SA;
+  if (Receive message for info) then (message_received)
+    :Collect upp info;
+    :Send upp info to Point Sec Admin;
+    :Consolidate upp info from SA Managers;
+    :Enter info into Point Sec share point;
+    :Export info to Excel;
+    :Create Market Place request (11545);
+  else (message_not_received)
+  endif
+  stop
+@enduml

@@ -1,0 +1,12 @@
+@startuml
+start
+:Emergency Determined;
+:Measuring Severity;
+if (Is operation Quick Payment or Approval of operation?) then (yes)
+  :Quick Payment;
+  :Approval of operation;
+else (no)
+  :Proceed to Standard Process;
+endif
+stop
+@enduml

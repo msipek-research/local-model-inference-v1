@@ -1,0 +1,15 @@
+@startuml
+' Partial diagram
+  start
+  :Receive Invoice;
+  if (Check invoice compliance?) then (not compliant)
+    :Phone call resolution?;
+  else (compliant)
+    :Return invoice (mail back/non-compliant);
+  endif
+  :Pay invoice;
+  :No response (10 days);
+  :Non-compliance resolved after return?;
+  note right: Other extracted nodes: n11: Client response?, n6: Invoice is complete?\nOther extracted transitions: n13 -> n10, n11 -> n7, n6 -> n7
+  stop
+@enduml

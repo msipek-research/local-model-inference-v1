@@ -1,0 +1,15 @@
+@startuml
+' Partial diagram
+  start
+  :Understand the BPMN Model;
+  :Write a failing test;
+  :Extend BPMN/mocks;
+  if (Check if level satisfies project requirements) then (requirements_not_met)
+    :Upgrade the test level;
+    while (Check if level satisfies project requirements) is (requirements_not_met)
+    endwhile (requirements_met)
+  else (requirements_met)
+  endif
+  note right: Other extracted nodes: n9: fork
+  stop
+@enduml

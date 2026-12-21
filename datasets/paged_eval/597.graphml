@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-29A16C14-DFC9-4EB8-853B-E0EB32C4A3BC">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-32ABA47A-DED5-45E7-857C-DB8A5098545C">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Do internal accounting</data>
+</node>
+<node id="sid-5AF288F5-9F83-44A3-A1C4-4472210E45F0">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-6E7E2265-8657-4BBD-A78F-54983285274D">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Ask for rejection notification</data>
+</node>
+<node id="sid-8E3C0E09-8AEA-4C33-8A5D-234377285D0C">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-A79C8169-4827-441E-BFED-2559EC6A4395">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Send out offer for emergency help</data>
+</node>
+<node id="sid-C2D85CCB-72B2-422F-89E5-B5F1C9A3FC36">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-C4DAEEC1-9589-4D1D-B008-BCFEFCD7D11A">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Analyze insurance agreement</data>
+</node>
+<node id="sid-D346A47B-7306-4D23-8C4B-6772E8F97168">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Offer immediate help</data>
+</node>
+<node id="sid-EE398141-F947-49B4-AC3F-38142FED54F4">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-FD834CCC-7206-41B1-BD80-0BEAFCB35F72">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<edge source="sid-29A16C14-DFC9-4EB8-853B-E0EB32C4A3BC" target="sid-32ABA47A-DED5-45E7-857C-DB8A5098545C">
+  <data key="d3">accept</data>
+</edge>
+<edge source="sid-29A16C14-DFC9-4EB8-853B-E0EB32C4A3BC" target="sid-6E7E2265-8657-4BBD-A78F-54983285274D">
+  <data key="d3">rejected</data>
+</edge>
+<edge source="sid-32ABA47A-DED5-45E7-857C-DB8A5098545C" target="sid-FD834CCC-7206-41B1-BD80-0BEAFCB35F72"/>
+<edge source="sid-6E7E2265-8657-4BBD-A78F-54983285274D" target="sid-FD834CCC-7206-41B1-BD80-0BEAFCB35F72"/>
+<edge source="sid-8E3C0E09-8AEA-4C33-8A5D-234377285D0C" target="sid-5AF288F5-9F83-44A3-A1C4-4472210E45F0"/>
+<edge source="sid-A79C8169-4827-441E-BFED-2559EC6A4395" target="sid-8E3C0E09-8AEA-4C33-8A5D-234377285D0C"/>
+<edge source="sid-C2D85CCB-72B2-422F-89E5-B5F1C9A3FC36" target="sid-C4DAEEC1-9589-4D1D-B008-BCFEFCD7D11A"/>
+<edge source="sid-C4DAEEC1-9589-4D1D-B008-BCFEFCD7D11A" target="sid-EE398141-F947-49B4-AC3F-38142FED54F4"/>
+<edge source="sid-D346A47B-7306-4D23-8C4B-6772E8F97168" target="sid-29A16C14-DFC9-4EB8-853B-E0EB32C4A3BC"/>
+<edge source="sid-EE398141-F947-49B4-AC3F-38142FED54F4" target="sid-A79C8169-4827-441E-BFED-2559EC6A4395">
+  <data key="d3">No coverage</data>
+</edge>
+<edge source="sid-EE398141-F947-49B4-AC3F-38142FED54F4" target="sid-D346A47B-7306-4D23-8C4B-6772E8F97168">
+  <data key="d3">Coverage exists</data>
+</edge>
+<edge source="sid-FD834CCC-7206-41B1-BD80-0BEAFCB35F72" target="sid-8E3C0E09-8AEA-4C33-8A5D-234377285D0C"/>
+</graph></graphml>

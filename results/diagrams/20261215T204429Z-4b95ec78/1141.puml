@@ -1,0 +1,14 @@
+@startuml
+' Partial diagram
+  start
+  :Undergo immigration checks;
+  if (Select method for exit control checks) then (choose_biometrics)
+    :Leave the area;
+  else (prefer_id_documents)
+    :Undergo checks using identity documents;
+    :Complete exit control checks;
+    :Proceed to the next step;
+  endif
+  note right: Other extracted nodes: n3: Choose to use biometrics, n4: Undergo check using biometrics, n5: Prefer to use ID documents, n8: Is permission denied?\nOther extracted transitions: n3 -> n4, n4 -> n7, n5 -> n9, n8 -> n9
+  stop
+@enduml

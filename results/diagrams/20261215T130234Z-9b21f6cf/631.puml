@@ -1,0 +1,20 @@
+@startuml
+' Partial diagram
+  start
+  :User Task;
+  if (task != 'Service Task 2' and task != 'Service Task 3') then (task != 'Service Task 2' and task != 'Service Task 3')
+  elseif (task == 'Service Task 2') then (task == 'Service Task 2')
+    :Continue with Service Task 2;
+  else (task != 'Service Task 2')
+  endif
+  if (Is the task 'Service Task 3'?) then (task == 'Service Task 3')
+    :End process;
+  else (task != 'Service Task 3')
+    if (Is there a Manual Task?) then (manual_task_exists)
+      :End process;
+    else (manual_task_exists == false)
+    endif
+  endif
+  note right: Other extracted nodes: n2: Is the task 'Service Task 1'?, n3: fork, n4: Continue with Service Task 1, n7: fork, n9: join\nOther extracted transitions: n2 -> n4, n2 -> n3, n3 -> n4, n4 -> n6, n7 -> n9
+  stop
+@enduml

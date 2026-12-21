@@ -1,0 +1,17 @@
+@startuml
+' Partial diagram
+  start
+  :Receive the form;
+  if (Check if the form is complete?) then (needs_to_send_back)
+    :End (send back);
+  else (complete_form)
+    :Check the income;
+  endif
+  :Check deductibles and check the house;
+  if (Decision after completing steps) then (need_declaration_check)
+    :End (check declaration);
+  else (need_invite_declarant)
+    :Invite the declarant;
+  endif
+  stop
+@enduml

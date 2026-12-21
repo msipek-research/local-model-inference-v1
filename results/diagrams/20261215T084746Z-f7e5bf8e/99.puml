@@ -1,0 +1,12 @@
+@startuml
+start
+:Update the member file;
+:Update the BNFC account receivable file;
+if (Is the BNFC account receivable file updated?) then (yes)
+  :Process the order;
+  :Scan the processed order;
+  :End of process;
+else (no)
+endif
+stop
+@enduml

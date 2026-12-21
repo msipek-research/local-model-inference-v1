@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-16D1478B-555D-4505-B52F-39F1562A625C">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Request Material</data>
+</node>
+<node id="sid-239803CC-4F39-4871-9831-0B45F3AC469A">
+  <data key="d0">join</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-35ED61A0-51C1-4BB0-B9B9-3884B6D80440">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Manage Inventory</data>
+</node>
+<node id="sid-3BD08738-82C0-4D74-BE50-6F0E594E3FE0">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-483806F0-39D2-41BA-A118-BD9ADA218E1D">
+  <data key="d0">fork</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-5ABE0980-3D5E-4A14-8F43-BC5104E35AA6">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Place Orders to Suppliers</data>
+</node>
+<node id="sid-6F94F05F-DFBD-4F20-A8B3-29206C4F815B">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Release Invoices for Payment</data>
+</node>
+<node id="sid-733EAC0C-2221-4575-A872-3648A602F5C4">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Manage Transfers of Material</data>
+</node>
+<node id="sid-7F43F571-7161-4E89-826A-D6CF2DE03A8A">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Receive Incoming Material Supplies</data>
+</node>
+<node id="sid-80FCBB31-4F12-44CB-BE07-EA80D7A61973">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+  <data key="d2">In Stock?</data>
+</node>
+<node id="sid-AEB2452B-45B3-4B72-A755-0DD214D910B6">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Receive Requested Material</data>
+</node>
+<node id="sid-CD3A25B2-E786-4BFB-96F1-E6EEE2D53464">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-DF713FCD-8CDC-4A06-A053-C3B6B72A3279">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Monitor Progress of Purchase Orders</data>
+</node>
+<edge source="sid-16D1478B-555D-4505-B52F-39F1562A625C" target="sid-35ED61A0-51C1-4BB0-B9B9-3884B6D80440"/>
+<edge source="sid-239803CC-4F39-4871-9831-0B45F3AC469A" target="sid-3BD08738-82C0-4D74-BE50-6F0E594E3FE0"/>
+<edge source="sid-35ED61A0-51C1-4BB0-B9B9-3884B6D80440" target="sid-80FCBB31-4F12-44CB-BE07-EA80D7A61973"/>
+<edge source="sid-483806F0-39D2-41BA-A118-BD9ADA218E1D" target="sid-6F94F05F-DFBD-4F20-A8B3-29206C4F815B"/>
+<edge source="sid-483806F0-39D2-41BA-A118-BD9ADA218E1D" target="sid-AEB2452B-45B3-4B72-A755-0DD214D910B6"/>
+<edge source="sid-5ABE0980-3D5E-4A14-8F43-BC5104E35AA6" target="sid-DF713FCD-8CDC-4A06-A053-C3B6B72A3279"/>
+<edge source="sid-6F94F05F-DFBD-4F20-A8B3-29206C4F815B" target="sid-239803CC-4F39-4871-9831-0B45F3AC469A"/>
+<edge source="sid-733EAC0C-2221-4575-A872-3648A602F5C4" target="sid-AEB2452B-45B3-4B72-A755-0DD214D910B6"/>
+<edge source="sid-7F43F571-7161-4E89-826A-D6CF2DE03A8A" target="sid-483806F0-39D2-41BA-A118-BD9ADA218E1D"/>
+<edge source="sid-80FCBB31-4F12-44CB-BE07-EA80D7A61973" target="sid-5ABE0980-3D5E-4A14-8F43-BC5104E35AA6">
+  <data key="d3">[No]</data>
+</edge>
+<edge source="sid-80FCBB31-4F12-44CB-BE07-EA80D7A61973" target="sid-733EAC0C-2221-4575-A872-3648A602F5C4">
+  <data key="d3">[Yes]</data>
+</edge>
+<edge source="sid-AEB2452B-45B3-4B72-A755-0DD214D910B6" target="sid-239803CC-4F39-4871-9831-0B45F3AC469A"/>
+<edge source="sid-CD3A25B2-E786-4BFB-96F1-E6EEE2D53464" target="sid-16D1478B-555D-4505-B52F-39F1562A625C"/>
+<edge source="sid-DF713FCD-8CDC-4A06-A053-C3B6B72A3279" target="sid-7F43F571-7161-4E89-826A-D6CF2DE03A8A"/>
+</graph></graphml>

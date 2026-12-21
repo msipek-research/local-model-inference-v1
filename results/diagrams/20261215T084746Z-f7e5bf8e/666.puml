@@ -1,0 +1,20 @@
+@startuml
+start
+:Claim what is requested;
+if (Is the claimant insured?) then (yes)
+  :Evaluate the claim;
+else (no)
+  :Reject the claim;
+  :Notify the claimant;
+  stop
+endif
+if (Is the claim a simple or complex one?) then (yes)
+  if (Form is relevant?) then (yes)
+    :Send relevant forms;
+  else (no)
+    :Inform claimant to complete details;
+  endif
+else (no)
+  :Register the claim;
+stop
+@enduml

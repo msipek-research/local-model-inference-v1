@@ -1,0 +1,146 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-03AA6618-F209-45CC-816A-E6186E4CEC3E">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">. Correction of invoicing or accounting</data>
+</node>
+<node id="sid-106FC13C-D22D-41FD-A21B-1A80D58FA821">
+  <data key="d0">merge</data>
+  <data key="d1">OR</data>
+</node>
+<node id="sid-140F4D98-85C9-4CD5-BF33-EB9DB6A5D3D6">
+  <data key="d0">fork</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-1984A68B-9E3F-4C8E-92E0-F391B8F938D4">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">. Shipment documents verification</data>
+</node>
+<node id="sid-19BDF08C-A6A8-48EB-9783-1BD9D6A44729">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">receiving shipment documents</data>
+</node>
+<node id="sid-25B8346C-B175-446A-8F3B-0509548CEA92">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-2BFC5CF7-F52F-4AD3-97CB-D51817DEDB44">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">. Sending the shipment documents to the client</data>
+</node>
+<node id="sid-4113A37C-3E0D-4EA4-9352-B197FDD1D6D2">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">. Verification of prepared invoice and accounted invoice</data>
+</node>
+<node id="sid-7160EC31-988F-4790-B92A-205FEF737481">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">. Documents complement request sending</data>
+</node>
+<node id="sid-9072547D-E6D6-44BA-9115-F8018F48530E">
+  <data key="d0">join</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-97A2946B-370C-45EA-8773-F5085A77EB60">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-B29C6F78-7C19-4C6F-A052-6D43917F7CF4">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">. Invoice accounting</data>
+</node>
+<node id="sid-C2FA63FA-9051-42D7-BB77-F3D08D0F2920">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-C4155416-20B0-4423-9BFA-73D304E2BB99">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">. Sending of electronic version of invoice</data>
+</node>
+<node id="sid-CB845A40-AC86-4A1C-848E-43B6AC693581">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">. Completed documents reception</data>
+</node>
+<node id="sid-D9A5C5EE-58BE-4985-B31C-222F8C28AA18">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-E195FC28-5D9B-45EA-802C-5BFAE1B54D13">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">. Payment booking</data>
+</node>
+<node id="sid-E507BF8B-B828-4583-AF4D-756E66B77257">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">payment receiving</data>
+</node>
+<node id="sid-EE2419BC-7068-4342-8C83-5E4A75CC169C">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-EF9D4065-21E9-45A6-A59F-8DA16B3E8196">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">. Invoice preparation</data>
+</node>
+<node id="sid-F7212986-0E2D-4207-A337-D50FEE9D179A">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">. Payment order</data>
+</node>
+<node id="sid-FE9B0160-EF69-402B-8FA5-9A146A70F70A">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-FF767994-DA75-4183-9D86-51673DAB7989">
+  <data key="d0">fork</data>
+  <data key="d1">AND</data>
+</node>
+<edge source="sid-03AA6618-F209-45CC-816A-E6186E4CEC3E" target="sid-EE2419BC-7068-4342-8C83-5E4A75CC169C"/>
+<edge source="sid-106FC13C-D22D-41FD-A21B-1A80D58FA821" target="sid-4113A37C-3E0D-4EA4-9352-B197FDD1D6D2"/>
+<edge source="sid-140F4D98-85C9-4CD5-BF33-EB9DB6A5D3D6" target="sid-2BFC5CF7-F52F-4AD3-97CB-D51817DEDB44"/>
+<edge source="sid-140F4D98-85C9-4CD5-BF33-EB9DB6A5D3D6" target="sid-B29C6F78-7C19-4C6F-A052-6D43917F7CF4"/>
+<edge source="sid-140F4D98-85C9-4CD5-BF33-EB9DB6A5D3D6" target="sid-EF9D4065-21E9-45A6-A59F-8DA16B3E8196"/>
+<edge source="sid-1984A68B-9E3F-4C8E-92E0-F391B8F938D4" target="sid-25B8346C-B175-446A-8F3B-0509548CEA92"/>
+<edge source="sid-19BDF08C-A6A8-48EB-9783-1BD9D6A44729" target="sid-1984A68B-9E3F-4C8E-92E0-F391B8F938D4"/>
+<edge source="sid-25B8346C-B175-446A-8F3B-0509548CEA92" target="sid-7160EC31-988F-4790-B92A-205FEF737481">
+  <data key="d3">no</data>
+</edge>
+<edge source="sid-25B8346C-B175-446A-8F3B-0509548CEA92" target="sid-C2FA63FA-9051-42D7-BB77-F3D08D0F2920">
+  <data key="d3">yes</data>
+</edge>
+<edge source="sid-2BFC5CF7-F52F-4AD3-97CB-D51817DEDB44" target="sid-9072547D-E6D6-44BA-9115-F8018F48530E"/>
+<edge source="sid-4113A37C-3E0D-4EA4-9352-B197FDD1D6D2" target="sid-97A2946B-370C-45EA-8773-F5085A77EB60"/>
+<edge source="sid-7160EC31-988F-4790-B92A-205FEF737481" target="sid-CB845A40-AC86-4A1C-848E-43B6AC693581"/>
+<edge source="sid-9072547D-E6D6-44BA-9115-F8018F48530E" target="sid-D9A5C5EE-58BE-4985-B31C-222F8C28AA18"/>
+<edge source="sid-97A2946B-370C-45EA-8773-F5085A77EB60" target="sid-03AA6618-F209-45CC-816A-E6186E4CEC3E">
+  <data key="d3">no</data>
+</edge>
+<edge source="sid-97A2946B-370C-45EA-8773-F5085A77EB60" target="sid-EE2419BC-7068-4342-8C83-5E4A75CC169C">
+  <data key="d3">yes</data>
+</edge>
+<edge source="sid-B29C6F78-7C19-4C6F-A052-6D43917F7CF4" target="sid-106FC13C-D22D-41FD-A21B-1A80D58FA821"/>
+<edge source="sid-C2FA63FA-9051-42D7-BB77-F3D08D0F2920" target="sid-140F4D98-85C9-4CD5-BF33-EB9DB6A5D3D6"/>
+<edge source="sid-C4155416-20B0-4423-9BFA-73D304E2BB99" target="sid-E507BF8B-B828-4583-AF4D-756E66B77257"/>
+<edge source="sid-CB845A40-AC86-4A1C-848E-43B6AC693581" target="sid-C2FA63FA-9051-42D7-BB77-F3D08D0F2920"/>
+<edge source="sid-E195FC28-5D9B-45EA-802C-5BFAE1B54D13" target="sid-9072547D-E6D6-44BA-9115-F8018F48530E"/>
+<edge source="sid-E507BF8B-B828-4583-AF4D-756E66B77257" target="sid-E195FC28-5D9B-45EA-802C-5BFAE1B54D13"/>
+<edge source="sid-EE2419BC-7068-4342-8C83-5E4A75CC169C" target="sid-FF767994-DA75-4183-9D86-51673DAB7989"/>
+<edge source="sid-EF9D4065-21E9-45A6-A59F-8DA16B3E8196" target="sid-106FC13C-D22D-41FD-A21B-1A80D58FA821"/>
+<edge source="sid-F7212986-0E2D-4207-A337-D50FEE9D179A" target="sid-9072547D-E6D6-44BA-9115-F8018F48530E"/>
+<edge source="sid-FE9B0160-EF69-402B-8FA5-9A146A70F70A" target="sid-19BDF08C-A6A8-48EB-9783-1BD9D6A44729"/>
+<edge source="sid-FF767994-DA75-4183-9D86-51673DAB7989" target="sid-C4155416-20B0-4423-9BFA-73D304E2BB99"/>
+<edge source="sid-FF767994-DA75-4183-9D86-51673DAB7989" target="sid-F7212986-0E2D-4207-A337-D50FEE9D179A"/>
+</graph></graphml>

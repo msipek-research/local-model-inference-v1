@@ -1,0 +1,31 @@
+@startuml
+start
+:Identify the business need;
+if (Business need identified?) then (yes)
+  :Gather the business requirements;
+  :Create a scorecard using business requirements;
+else (no)
+endif
+:Create the RFP;
+:Submit the RFP to vendors;
+while (Proposals received?) do
+  :Score the proposals;
+  :Request response from vendors by set date;
+  if (All required responses received?) then (yes)
+    :Downselect vendors to present proposals;
+  else (no)
+    continue
+  endif
+  :Attend presentations;
+  :Rescore proposals based on Q&A sessions;
+  if (Pricing and scope adjustments needed?) then (yes)
+    :Request adjustments;
+    :Re-score updated proposals;
+  else (no)
+    continue
+  endif
+end while
+:Notify vendors of selection;
+:Create contract based on winning proposal;
+stop
+@enduml

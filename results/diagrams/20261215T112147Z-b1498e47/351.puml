@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  :Submit RFQ to customer;
+  :Submit the quotation;
+  :Receive the quotation;
+  :Submit the purchase order;
+  :Send the goods;
+  :Mark goods as sent;
+  stop
+@enduml

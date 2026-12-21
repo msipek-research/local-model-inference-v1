@@ -1,0 +1,125 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-01071FAA-B405-4DB1-AF2F-BF63263655DE">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Record Packing Slip</data>
+</node>
+<node id="sid-03F6636D-7970-4E36-803B-A5360342508C">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-0C963BDA-744C-4401-8EE5-884A1BE31F16">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Issue Payment to Supplier</data>
+</node>
+<node id="sid-0D6DE28D-52B1-42C7-B939-FD72D9DD3153">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Receive Invoice</data>
+</node>
+<node id="sid-1F8B5910-A9E6-42DE-A2B9-9B2B44A10B6B">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Rework Purchase Order</data>
+</node>
+<node id="sid-256C86F2-15AF-4687-9A6A-1C6CA5B1A679">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-299B4FC8-EEBD-449B-A615-5FAE4754EE9B">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-41729459-D8BE-4F64-8C80-4F1004F8B7FC">
+  <data key="d0">join</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-419654C0-3A2D-4B8E-9908-B2890309004C">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Record Invoice</data>
+</node>
+<node id="sid-578B974F-D0C8-436B-BB2D-BDA3AEDC4791">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Check Inventory Level</data>
+</node>
+<node id="sid-6FB8EAD6-6586-4F1C-A81D-ADEF2E893358">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-90B5F609-6D8D-4F85-AA98-1A6EA8605C8A">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Send Purchase Order To Supplier</data>
+</node>
+<node id="sid-928348AE-D6E8-4FD4-88B8-BA013DC644DF">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Create Purchase Order</data>
+</node>
+<node id="sid-9513F7E6-2932-4791-B458-3BD9DB397B3D">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Release Funds For Payment</data>
+</node>
+<node id="sid-A3C17359-E227-44A1-B958-4871DE8BE66A">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-ADA7C6E9-4B85-48EC-A83A-57A75BA85DC2">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Reserve Funds For Payment</data>
+</node>
+<node id="sid-B65631CC-8951-460B-8EA7-2B59414FBAF3">
+  <data key="d0">fork</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-C4DB7037-A05A-4037-A57B-34F33E9D1783">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Receive Packing Slip</data>
+</node>
+<node id="sid-D29B53B4-573D-4163-8A4E-95257601950C">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Review Purchase Order</data>
+</node>
+<node id="sid-F300B271-A2F7-4C80-9A74-829A0184AAF6">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<edge source="sid-01071FAA-B405-4DB1-AF2F-BF63263655DE" target="sid-41729459-D8BE-4F64-8C80-4F1004F8B7FC"/>
+<edge source="sid-0C963BDA-744C-4401-8EE5-884A1BE31F16" target="sid-03F6636D-7970-4E36-803B-A5360342508C"/>
+<edge source="sid-0D6DE28D-52B1-42C7-B939-FD72D9DD3153" target="sid-419654C0-3A2D-4B8E-9908-B2890309004C"/>
+<edge source="sid-1F8B5910-A9E6-42DE-A2B9-9B2B44A10B6B" target="sid-256C86F2-15AF-4687-9A6A-1C6CA5B1A679"/>
+<edge source="sid-256C86F2-15AF-4687-9A6A-1C6CA5B1A679" target="sid-D29B53B4-573D-4163-8A4E-95257601950C"/>
+<edge source="sid-299B4FC8-EEBD-449B-A615-5FAE4754EE9B" target="sid-1F8B5910-A9E6-42DE-A2B9-9B2B44A10B6B">
+  <data key="d3">Purchase Order Rejected</data>
+</edge>
+<edge source="sid-299B4FC8-EEBD-449B-A615-5FAE4754EE9B" target="sid-ADA7C6E9-4B85-48EC-A83A-57A75BA85DC2">
+  <data key="d3">Purchase Order Accepted</data>
+</edge>
+<edge source="sid-41729459-D8BE-4F64-8C80-4F1004F8B7FC" target="sid-9513F7E6-2932-4791-B458-3BD9DB397B3D"/>
+<edge source="sid-419654C0-3A2D-4B8E-9908-B2890309004C" target="sid-41729459-D8BE-4F64-8C80-4F1004F8B7FC"/>
+<edge source="sid-578B974F-D0C8-436B-BB2D-BDA3AEDC4791" target="sid-A3C17359-E227-44A1-B958-4871DE8BE66A"/>
+<edge source="sid-6FB8EAD6-6586-4F1C-A81D-ADEF2E893358" target="sid-578B974F-D0C8-436B-BB2D-BDA3AEDC4791"/>
+<edge source="sid-90B5F609-6D8D-4F85-AA98-1A6EA8605C8A" target="sid-B65631CC-8951-460B-8EA7-2B59414FBAF3"/>
+<edge source="sid-928348AE-D6E8-4FD4-88B8-BA013DC644DF" target="sid-256C86F2-15AF-4687-9A6A-1C6CA5B1A679"/>
+<edge source="sid-9513F7E6-2932-4791-B458-3BD9DB397B3D" target="sid-0C963BDA-744C-4401-8EE5-884A1BE31F16"/>
+<edge source="sid-A3C17359-E227-44A1-B958-4871DE8BE66A" target="sid-928348AE-D6E8-4FD4-88B8-BA013DC644DF"/>
+<edge source="sid-A3C17359-E227-44A1-B958-4871DE8BE66A" target="sid-F300B271-A2F7-4C80-9A74-829A0184AAF6">
+  <data key="d3">Inventory &gt; Minimum Level</data>
+</edge>
+<edge source="sid-ADA7C6E9-4B85-48EC-A83A-57A75BA85DC2" target="sid-90B5F609-6D8D-4F85-AA98-1A6EA8605C8A"/>
+<edge source="sid-B65631CC-8951-460B-8EA7-2B59414FBAF3" target="sid-0D6DE28D-52B1-42C7-B939-FD72D9DD3153"/>
+<edge source="sid-B65631CC-8951-460B-8EA7-2B59414FBAF3" target="sid-C4DB7037-A05A-4037-A57B-34F33E9D1783"/>
+<edge source="sid-C4DB7037-A05A-4037-A57B-34F33E9D1783" target="sid-01071FAA-B405-4DB1-AF2F-BF63263655DE"/>
+<edge source="sid-D29B53B4-573D-4163-8A4E-95257601950C" target="sid-299B4FC8-EEBD-449B-A615-5FAE4754EE9B"/>
+</graph></graphml>

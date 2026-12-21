@@ -1,0 +1,30 @@
+@startuml
+start
+:Receive Loan Application;
+if (Is Banking Privilege Status "Construct Error Response?") then (yes)
+  stop :Error Message;
+else (no)
+  if (Is Retrieve Customer Information "Construct Error Response?") then (yes)
+    stop :Error Message;
+  else (no)
+    :Calculate threshold amount;
+  endif
+  if (Is Check Creditworthiness "Construct Error Response?") then (yes)
+    stop :Error Message;
+  else (no)
+    :Designate the Status;
+  endif
+  loop (Designate the Status) repeat 2 times
+    :Initialize the Loan Form;
+  endloop
+  if (Is Construct Approve Response?) then (yes)
+    stop :Approved Message;
+  else (no)
+    if (Is Construct Reject Response?) then (yes)
+      stop :Reject Message;
+    else (no)
+      // Loop for repeated checks or actions can be added here if needed
+    endif
+  endif
+endif
+@enduml

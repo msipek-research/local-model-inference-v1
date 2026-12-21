@@ -1,0 +1,25 @@
+@startuml
+' Partial diagram
+  start
+  :Begin with the rector's final year;
+  :Launch the acceptance of proposals for candidates;
+  :Rector nominates themselves as a candidate;
+  if (Stop the acceptance of proposals) then (candidate_meets_criteria)
+    :Include candidate in the list of candidates;
+    :Make the list of candidates public;
+    :Candidates promote ideas to the public;
+    :Organize a public meeting of the Academic Senate;
+    fork
+      :Conduct the public meeting;
+    fork again
+    end fork
+    repeat
+      :Conduct the election and count the votes;
+    repeat while (If voting fails, conduct another election) is (voting_fails) not (voting_successful)
+    :Announce the election result;
+    :Conclude the public meeting and inform candidate of results;
+  else (candidate_does_not_meet_criteria)
+    :Inform candidate of refusal and end process;
+  endif
+  stop
+@enduml

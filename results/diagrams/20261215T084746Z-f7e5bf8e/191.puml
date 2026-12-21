@@ -1,0 +1,10 @@
+@startuml
+start
+:Enter credit card number;
+if (Is verification number entered?) then (yes)
+  :End process;
+else (no)
+  :Enter verification number;
+endif
+stop
+@enduml

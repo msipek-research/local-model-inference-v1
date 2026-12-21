@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  :Review the purchase invoice;
+  repeat
+    :Approve the purchase invoice;
+  repeat while (Invoice amount > $5000?) is (invoice_amount_gt_5000) not (amount_not_gt_5000)
+  :Continue with the process;
+  note right: Other extracted transitions: n5 -> n3
+  stop
+@enduml

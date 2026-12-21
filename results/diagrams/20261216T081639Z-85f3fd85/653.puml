@@ -1,0 +1,19 @@
+@startuml
+' Partial diagram
+  start
+  :Enter the sales order;
+  :Confirm the sales order;
+  :Outbound delivery;
+  :Picking;
+  :Packing;
+  :Post the goods issue;
+  :Update inventory;
+  :Update G/L accounts (cost of goods sold and inventory);
+  :Billing;
+  :Update customer account;
+  :Update G/L accounts (revenue, discounts, etc.);
+  :Post the payment receipt;
+  :End of process;
+  note right: Other extracted nodes: n3: Check item availability
+  stop
+@enduml

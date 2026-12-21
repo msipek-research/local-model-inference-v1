@@ -1,0 +1,22 @@
+@startuml
+' Partial diagram
+  start
+  :Enter and ask for the menu;
+  :Check the offers;
+  fork
+    :Order red wine;
+  fork again
+    :Order salad;
+  end fork
+  :Wait for order;
+  repeat
+    :Enjoy salad and wine;
+    backward:Decline dessert;
+  repeat while (Would you like dessert?) is (no) not (yes)
+  :Order tiramisu;
+  :Wait for tiramisu;
+  :Enjoy tiramisu;
+  :Ask for the bill;
+  :Pay the bill;
+  stop
+@enduml

@@ -1,0 +1,27 @@
+@startuml
+start
+:Informational meeting (half a day) with customer and web design team;
+if (Meeting successful?) then (yes)
+  :Work on storyboard (full day) with customer and web design team;
+  fork
+    :Site design (10 days) by web design team;
+    :Prepare content;
+  end fork
+  :Site development (2 days) by web design team;
+  :Review process (1 day);
+  if (Review successful?) then (yes)
+    :Approval stage (half a day);
+    :End process;
+  else (no)
+    :Rebuild site (3 days);
+    if (Rebuild successful?) then (yes)
+      :End process;
+    else (no)
+      :Rebuild site again (3 days);
+    end
+  endif
+end if
+else (Meeting not successful?)
+:End process;
+stop
+@enduml

@@ -1,0 +1,23 @@
+@startuml
+' Partial diagram
+  start
+  :Informational meeting;
+  if (Is the meeting successful?) then (successful)
+    :Work on the storyboard;
+    :Storyboard successful;
+    :Site design;
+    :Preparing the content;
+    :Site development;
+    :Review process;
+    if (Is the review successful?) then (successful)
+      :Approval stage;
+    else (unsuccessful)
+      :Approval unsuccessful (rebuild needed);
+    endif
+    :Rebuild site;
+    :Process ends (after rebuild success);
+  else (unsuccessful)
+    :Meeting unsuccessful (process ends);
+  endif
+  stop
+@enduml

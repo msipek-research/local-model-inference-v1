@@ -1,0 +1,9 @@
+@startuml
+' Partial diagram
+  start
+  :Initiate production;
+  :Process the manufacturing work order notification;
+  :Analyze the notification;
+  :Send a confirmation;
+  stop
+@enduml

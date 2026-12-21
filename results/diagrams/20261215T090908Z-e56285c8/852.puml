@@ -1,0 +1,25 @@
+@startuml
+' Partial diagram
+  start
+  if (Check if data can be captured from FMA) then (data captured from FMA)
+    :Continue the process;
+  else (data NOT captured from FMA)
+    if (Check if data can be captured from Jamendo) then (data captured from Jamendo)
+      :Continue the process;
+    else (data NOT captured from Jamendo)
+    endif
+  endif
+  :Get music ids for the genre;
+  if (Check if the genre is missing) then (genre is missing)
+    :Continue the process;
+  else (genre is NOT missing)
+  endif
+  :Continue the process;
+  :Download the sample;
+  if (Check if the sample is missing) then (sample is missing)
+    :Continue the process;
+  else (sample is NOT missing)
+  endif
+  note right: Other extracted nodes: n8: Check if there are no additional genres, n13: Check if there are no additional samples\nOther extracted transitions: n8 -> n5, n13 -> n10
+  stop
+@enduml

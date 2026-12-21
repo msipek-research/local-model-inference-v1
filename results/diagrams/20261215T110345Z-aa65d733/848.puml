@@ -1,0 +1,14 @@
+@startuml
+start
+:Check the inventory;
+:Compare inventory levels in spreadsheet with sales;
+if (Inventory level is high) then
+  :Do not manually count;
+else
+  :Manually count each item;
+  :Make a list of items with low stock;
+endif
+:Select suppliers for needed products;
+:Place the order(s);
+stop
+@enduml

@@ -1,0 +1,19 @@
+@startuml
+' Partial diagram
+  start
+  :Request for Quotation;
+  :Customer submits the RFQ;
+  :Quotation is submitted;
+  :Receive the Quotation;
+  :Submit the Purchase Order;
+  repeat
+    fork
+      :Send the Goods;
+      :Mark Goods as sent;
+    fork again
+      :Send the Invoice;
+      :Mark Invoice as sent;
+    end fork
+  repeat while (Process ends when Goods are sent) is (invoice_not_sent) not (goods_sent)
+  stop
+@enduml

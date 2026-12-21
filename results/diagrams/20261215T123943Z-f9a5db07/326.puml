@@ -1,0 +1,11 @@
+@startuml
+start
+:Check SLA details;
+if (Are SLA details known from memory?) then (yes)
+  :Continue without interruption;
+else (no)
+  :Look up SLA details;
+endif
+:Enter required processing date from SLA into invoice entry form;
+stop
+@enduml

@@ -1,0 +1,10 @@
+@startuml
+' Partial diagram
+  start
+  :Examine the hardware;
+  :Repair identified issues;
+  :Conclude hardware inspection;
+  :Test system functionality;
+  :Conclude hardware inspection (test passed);
+  stop
+@enduml

@@ -1,0 +1,10 @@
+@startuml
+  start
+  :Start with Food Preparation;
+  :Employee Checks Food for Any Problems;
+  :Employee Readies Ovens/Stoves;
+  :If the "Food is OK for Trays", then Employee Places Food Into Appropriate Trays;
+  :After that, Employee Places Food Into Appropriate Trays;
+  :Service Processing;
+  stop
+@enduml

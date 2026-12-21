@@ -1,0 +1,29 @@
+Repair the immediate transitions in this process. Return JSON {"groups":[{"edits":[...]}]}. Put related changes in one group, independent fixes in separate groups. Use {"groups":[]} if the text supports no fix.
+
+Address only the listed defects. Keep unrelated edges unchanged. Connectivity is checked separately after these fixes.
+
+Rules:
+- start, activities and joins each have one successor. Connect a terminal route to end. A retry returns to the first repeated step.
+- Each decision needs at least two different targets. Give EVERY edge leaving a decision a distinct nonempty guard. For a skipped activity, route that outcome to the shared continuation or end. Use null guards everywhere else.
+- Each fork starts at least two branches. Each branch reaches the same join. Keep the branches separate.
+
+Edits:
+- add_edge requires source, target and guard. Use listed IDs, touch an affected node and use each directed pair once.
+- remove_edge requires edge_id. To reroute an edge, remove and replace it in one group.
+- set_guard requires edge_id and guard. Keep both endpoints.
+- Only if essential, include node_edits before edits in the group. Each entry has id, type (activity or decision), and label. Reclassify an affected step or use id "new" for one missing step and connect it in the same group. Keep start and end fixed.
+
+Process:
+$description
+
+Nodes:
+$nodes
+
+Affected node IDs:
+$affected
+
+Neighboring edges by ID [source, target, guard]:
+$edges
+
+Findings:
+$findings

@@ -1,0 +1,29 @@
+@startuml
+' Partial diagram
+  start
+  :Receive the invoice;
+  :Sort invoice per client;
+  :Sort invoice per vendor;
+  :Attach invoice entry form;
+  :Enter information onto the form;
+  if (Check invoice completeness) then (Invoice not complete)
+    :Invoice not complete;
+  else (Invoice is complete)
+    :Enter SLA information;
+    :Enter completion date;
+    if (Check invoice priority) then (Priority is high)
+      :Priority is high;
+    else (Priority is low)
+      :Priority is low;
+    endif
+    if (Check invoice compliance) then (Compliance not complete)
+      :Compliance not complete;
+    else (Compliance complete)
+      :Compliance complete;
+      :Send to experienced staff;
+      :Send postal mail and end;
+    endif
+  endif
+  :Process ends;
+  stop
+@enduml

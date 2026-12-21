@@ -1,0 +1,10 @@
+@startuml
+' Partial diagram
+  start
+  :Rental Items are returned to the store;
+  :Count and compare items to original contract;
+  :Items are packed for an existing order;
+  :Items are packed for an existing order;
+  note right: Other extracted nodes: n18: Items are packed for an existing order\nOther extracted transitions: n18 -> n17, n17 -> n18
+  stop
+@enduml

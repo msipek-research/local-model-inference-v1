@@ -1,0 +1,39 @@
+@startuml
+start
+if (Customer returns the items to the store) then (yes)
+  if (Delivery Crew picks-up items at the event site) then (yes)
+    :Count and compare items to original contract;
+    if (Order is complete and all items were returned) then (yes)
+      :Proceed with the process;
+    else if (Order is incomplete and items are missing) then (yes)
+      :Email customer about missing items and replacement charges;
+      if (Customer returns the missing items) then (yes)
+        :Proceed with the process;
+      else (no)
+        :Proceed with the process;
+    else if (Order is complete but items are damaged) then (yes)
+      :Email customer about damage and additional charges;
+      :Temporarily take damaged items out of inventory;
+      if (Customer returns the missing items) then (yes)
+        :Proceed with the process;
+      else (no)
+        :Proceed with the process;
+    endif
+    endif
+  else (no)
+  endif
+else (no)
+endif
+if (Items are packed for an existing order) then (yes)
+  :Proceed with the process;
+else if (Items are stored for future orders) then (yes)
+  :Proceed with the process;
+endif
+if (Items are repaired and added into inventory) then (yes)
+  :Proceed with the process;
+else if (Items can't be repaired and are discarded) then (yes)
+  :Email customer with replacement charges;
+  :Proceed with the process;
+endif
+stop
+@enduml

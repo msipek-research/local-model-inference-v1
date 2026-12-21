@@ -1,0 +1,16 @@
+@startuml
+' Partial diagram
+  start
+  :Ensure Invoice is ready for verification;
+  if (Is the Invoice complete?) then (Invoice completeness confirmed)
+    :Proceed to check SLA after invoice completeness;
+  else (N/A)
+  endif
+  :Check invoice compliance;
+  :Allocate batched invoices to Data Entry Officer;
+  :Allocation deadline 9 am next working day;
+  :Process the invoice batch;
+  :Repeat process invoice batch until all processed;
+  note right: Other extracted nodes: n4: Is SLA complete?\nOther extracted transitions: n12 -> n8
+  stop
+@enduml

@@ -1,0 +1,18 @@
+@startuml
+  start
+  :Receive the customer request;
+  :Enter the sales order;
+  :Check item availability;
+  :Confirm the sales order;
+  :Outbound delivery;
+  :Picking;
+  :Packing;
+  :Post the goods issue;
+  :Update inventory;
+  :Update G/L accounts;
+  :Billing;
+  :Update customer account;
+  :Update G/L accounts;
+  :Post the payment receipt;
+  stop
+@enduml

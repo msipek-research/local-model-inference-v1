@@ -1,0 +1,9 @@
+@startuml
+  start
+  repeat
+    :Review purchase invoice;
+  repeat while (Is the invoice amount greater than $5000?) is (amount <= 5000) not (amount > 5000)
+  :Approve purchase invoice;
+  :Trigger payment;
+  stop
+@enduml

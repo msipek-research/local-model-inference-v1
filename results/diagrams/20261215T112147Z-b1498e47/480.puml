@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  :Check the availability of the article;
+  :Initiate the procurement process;
+  :Ship the article;
+  :Check the availability after shipping;
+  :Initiate the procurement process;
+  note right: Other extracted transitions: n8 -> n4
+  stop
+@enduml

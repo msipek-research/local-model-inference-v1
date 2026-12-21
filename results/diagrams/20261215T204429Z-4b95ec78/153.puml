@@ -1,0 +1,8 @@
+@startuml
+  start
+  repeat
+    :Initiate the Start;
+  repeat while (First Task completed?) is (task_not_completed) not (task_completed)
+  :Proceed to the End;
+  stop
+@enduml

@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  :Check the received invoice for errors;
+  if (Is there an error?) then (no_error)
+    :Mark 'invoice entered correctly';
+    :Invoice checked;
+  else (error_exists)
+  endif
+  stop
+@enduml

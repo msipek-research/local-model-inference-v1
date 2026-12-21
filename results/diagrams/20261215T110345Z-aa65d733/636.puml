@@ -1,0 +1,19 @@
+@startuml
+start
+:Enter expenses;
+:Generate spreadsheet;
+:Check approval status;
+if (Approved?) then (yes)
+  :Pay expenses;
+else (no)
+  :Go back to Enter expenses;
+endif
+:Check approval status;
+if (Approved?) then (yes)
+  :Pay expenses;
+else (no)
+  :Go back to Enter expenses;
+endif
+:End process;
+stop
+@enduml

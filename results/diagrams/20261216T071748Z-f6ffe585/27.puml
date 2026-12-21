@@ -1,0 +1,9 @@
+@startuml
+' Partial diagram
+  start
+  :Review the purchase invoice;
+  :Approve the purchase invoice;
+  :Payment triggered;
+  :Process ends;
+  stop
+@enduml

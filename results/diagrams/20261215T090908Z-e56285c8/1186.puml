@@ -1,0 +1,11 @@
+@startuml
+  start
+  repeat
+    :Resolve ONS-Resolving URN to domain-name;
+  repeat while (Is ONS-Resolving URN resolved?) is (not resolved) not (resolved)
+  :Send DNS query;
+  :Receive list of URLs;
+  :Link to designated DS and send query;
+  :End process;
+  stop
+@enduml

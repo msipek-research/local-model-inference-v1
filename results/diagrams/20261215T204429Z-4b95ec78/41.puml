@@ -1,0 +1,25 @@
+@startuml
+' Partial diagram
+  start
+  :Enter and ask for the menu;
+  :Check the offers;
+  fork
+    :Order a glass of red wine;
+  fork again
+    :Order a salad;
+  end fork
+  :Wait for the order to arrive;
+  :Enjoy the salad and wine;
+  if (Answer 'yes' to tiramisu) then (yes)
+    :Order tiramisu;
+    :Wait for tiramisu to be served;
+    :Enjoy tiramisu;
+  else (no)
+    :Decline any dessert;
+  endif
+  :Ask for the bill;
+  :Pay the bill;
+  :Leave the restaurant;
+  note right: Other extracted nodes: n9: You will be asked if you would like a dessert, n14: Answer 'no' to tiramisu\nOther extracted transitions: n9 -> n14, n14 -> n15
+  stop
+@enduml

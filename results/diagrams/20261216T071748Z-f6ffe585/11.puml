@@ -1,0 +1,17 @@
+@startuml
+  start
+  :Create a Temporary ID;
+  :Access the eLiving System;
+  :Verify the student's identity;
+  if (Check if the account is frozen) then (Is the account frozen?)
+    :Unfreeze the student account;
+  else (Account not frozen)
+  endif
+  :Continue with the process;
+  :Navigate to Harco System and select Cardholder Transactions;
+  :Choose Forgotten Card option;
+  :Enter reason code and temporary card number;
+  :Move to point of sale system;
+  :Scan the temporary card;
+  stop
+@enduml

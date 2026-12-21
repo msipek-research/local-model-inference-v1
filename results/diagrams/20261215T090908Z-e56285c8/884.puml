@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  :Provide the requested shipping information;
+  repeat
+    :Determine the shipping details;
+  repeat while (Is a 'Saved shipping address' selected?) is (No) not (Yes)
+  :Yes - continue with the process;
+  :Confirm the shipping address and ensure it is correct;
+  :Select the desired shipping speed;
+  :Process comes to an end;
+  stop
+@enduml

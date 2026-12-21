@@ -1,0 +1,14 @@
+@startuml
+' Partial diagram
+  start
+  :Receive a Ministerial enquiry;
+  :Assign the enquiry to a minister;
+  :Investigate the enquiry;
+  :Prepare the ministerial response;
+  if (Review the ministerial response) then (not approved)
+    :Address the Ministerial correspondence;
+  else (approved)
+    :Process continues;
+  endif
+  stop
+@enduml

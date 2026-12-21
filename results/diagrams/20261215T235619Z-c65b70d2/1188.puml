@@ -1,0 +1,20 @@
+@startuml
+' Partial diagram
+  start
+  :Make purchase and connect to website;
+  repeat
+    :Search for an item;
+  repeat while (Choose action (Add item to cart or Continue Shopping)) is (Continue Shopping (optional)) not (Add item to cart)
+  :Enter checkout details;
+  :Authorize credit card;
+  if (Credit card approved & inventory available?) then (Credit card approved & inventory available)
+    :Complete checkout;
+  else (Credit card denied or inventory unavailable)
+    :End transaction;
+    :Display order confirmation number;
+    :Show final order;
+  endif
+  :Confirm order & email;
+  note right: Other extracted nodes: n4: fork, n10: fork\nOther extracted transitions: n4 -> n5, n10 -> n14
+  stop
+@enduml

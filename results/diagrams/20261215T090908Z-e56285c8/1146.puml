@@ -1,0 +1,32 @@
+@startuml
+' Partial diagram
+  start
+  :Place an Order;
+  if (Check Customer's Credit Limit) then (Response is 'Okay')
+    if (Response is 'Okay') then (Availability check result is 'Okay')
+      :Availability check result is 'Okay';
+      :Article is available;
+      :Send Order Confirmation;
+      fork
+        :Send the Invoice;
+        :Article not available;
+      fork again
+      end fork
+      :Ship the Goods;
+      if (Check Payment status) then (Payment received)
+        :Payment received;
+      else (Payment not received)
+        while (Payment not received) is (Reminder count < 3)
+          :Send Reminder;
+        endwhile (Reminder count >= 3)
+        :Reminder count >= 3;
+        :Write off Order;
+      endif
+    else (Availability check result is 'No')
+      :Availability check result is 'No';
+    endif
+  else (Response is 'No')
+    :Response is 'No';
+  endif
+  stop
+@enduml

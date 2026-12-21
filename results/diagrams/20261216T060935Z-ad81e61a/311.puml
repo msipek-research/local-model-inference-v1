@@ -1,0 +1,6 @@
+@startuml
+' Partial diagram
+  start
+  :Cancel the activity;
+  stop
+@enduml

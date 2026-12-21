@@ -1,0 +1,9 @@
+@startuml
+' Partial diagram
+  start
+  :Password Verification;
+  :Verify Password;
+  :Return to iTunes Purchases;
+  note right: Other extracted nodes: n3: Is 'Select Cancel' chosen?, n11: join\nOther extracted transitions: n8 -> n11
+  stop
+@enduml

@@ -1,0 +1,22 @@
+@startuml
+start
+:Customer requests information about the organization;
+:Customer schedules an appointment;
+if (Is the customer in the "Intake" stage?) then (yes)
+  :Proceed with "Control and measurement";
+  if (Is the customer a "Potential client"?) then (yes)
+    stop
+  else (no)
+    :Revisit after two weeks;
+    if (Target has been reached?) then (yes)
+      stop
+    else (no)
+      if (Customer is dissatisfied or any other reason?) then (yes)
+        stop
+      else (no)
+    endif
+  endif
+else (no)
+  stop
+endif
+@enduml

@@ -1,0 +1,25 @@
+@startuml
+' Partial diagram
+  start
+  :Course registration;
+  :Make a request for the exception;
+  :Proceed without exception;
+  :Course enrollment;
+  :Seminar group enrollment;
+  :Start homework assignment;
+  :Work on homework;
+  :Turn in homework;
+  :Evaluate homework;
+  :Assign another homework assignment (if not last);
+  :Continue after final homework;
+  :Grant accreditation and announce exam date;
+  :Sign up for the exam;
+  :Attend the exam;
+  :Evaluate the exam;
+  :Pass the exam;
+  :Re-sign up for the exam (if failed);
+  :Continue after passing exam;
+  :Re-request exam sign-up (if failed repeatedly);
+  note right: Other extracted nodes: n2: Is an exception needed?
+  stop
+@enduml

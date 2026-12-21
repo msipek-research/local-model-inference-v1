@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-4F80F124-FFEE-48F4-9768-FDB84A77BDFB">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-6AB46C77-61D7-4048-B60F-47D9A8C8E498">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Give bouquet to auntie</data>
+</node>
+<node id="sid-A9392BA4-77EF-45B6-B10B-4828A9BDB25C">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Create bouquet</data>
+</node>
+<node id="sid-CE8D14FC-9A49-4277-BD90-D94CB6CAA1F1">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-D31FDC27-E58A-4EDB-84AB-A6C06CD953DD">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Pick Flowers</data>
+</node>
+<edge source="sid-4F80F124-FFEE-48F4-9768-FDB84A77BDFB" target="sid-D31FDC27-E58A-4EDB-84AB-A6C06CD953DD"/>
+<edge source="sid-6AB46C77-61D7-4048-B60F-47D9A8C8E498" target="sid-CE8D14FC-9A49-4277-BD90-D94CB6CAA1F1"/>
+<edge source="sid-A9392BA4-77EF-45B6-B10B-4828A9BDB25C" target="sid-6AB46C77-61D7-4048-B60F-47D9A8C8E498"/>
+<edge source="sid-D31FDC27-E58A-4EDB-84AB-A6C06CD953DD" target="sid-A9392BA4-77EF-45B6-B10B-4828A9BDB25C"/>
+</graph></graphml>

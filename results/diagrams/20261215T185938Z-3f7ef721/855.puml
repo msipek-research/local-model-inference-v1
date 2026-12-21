@@ -1,0 +1,24 @@
+@startuml
+  start
+  :Receive the contract for the marketing campaign;
+  :Take the contract to the department;
+  :Input customer's details into NKE;
+  if (Are customer's details missing?) then (details_missing)
+    :Contact the customers;
+    :Receive additional customer details;
+  else (details_ready)
+    :Customer's details are ready;
+  endif
+  :Create a suitable team;
+  :Check previous campaigns for reusable material;
+  :Find reusable ideas from previous campaigns;
+  :Integrate new ideas and add further points;
+  :Integrate the revised campaign into the database;
+  repeat
+    :Present the concept to the relevant party;
+    backward:Concept is declined;
+  repeat while (Is the concept accepted?) is (concept_declined) not (concept_accepted)
+  :Concept is accepted;
+  :End of the process;
+  stop
+@enduml

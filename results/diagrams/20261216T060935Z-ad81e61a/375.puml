@@ -1,0 +1,9 @@
+@startuml
+' Partial diagram
+  start
+  :Run the Automated Payment Process;
+  :Generate the Payment Reports;
+  :Pay the Invoices;
+  note right: Other extracted nodes: n5: Check SAP System during Generate Payment Reports
+  stop
+@enduml

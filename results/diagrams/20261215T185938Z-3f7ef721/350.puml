@@ -1,0 +1,17 @@
+@startuml
+' Partial diagram
+  start
+  :Note the vendor number;
+  if (Choose sorting method?) then (Sort Invoice by vendor)
+    :Proceed with vendor sorting;
+  else (Sort invoice by invoice amount)
+    :Proceed with amount sorting;
+  endif
+  :Process each invoice;
+  :Tick 'invoice entered';
+  :Proceed after ticking;
+  :Place in Urgent Outbox;
+  :Hourly collection loop;
+  note right: Other extracted transitions: n9 -> n2
+  stop
+@enduml

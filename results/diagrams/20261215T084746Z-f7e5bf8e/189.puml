@@ -1,0 +1,9 @@
+@startuml
+start
+:Fetch sources;
+:Build the deployment;
+:Deploy the deployment;
+:Execute tests;
+:Report the results;
+stop
+@enduml

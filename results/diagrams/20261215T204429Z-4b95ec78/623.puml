@@ -1,0 +1,29 @@
+@startuml
+' Partial diagram
+  start
+  :Resupply Cycle Triggered;
+  if (Check the Inventory Level) then (Inventory level is at or below the minimum)
+    if (Inventory level is at or below the minimum) then (Purchase Order is approved)
+      :Create Purchase Order;
+    else (Purchase Order is rejected)
+      :Rework the order;
+    endif
+    :Review the Purchase Order;
+    if (Purchase Order is approved) then (Purchase Order is rejected)
+    else (Purchase Order is approved)
+      :Reserve the funds for the purchase;
+    endif
+    :Send the Order to Suppliers;
+    :Supplier sends a packing slip;
+    :Record the packing slip;
+    :Supplier sends an invoice;
+    :Record the invoice;
+    :Release the reserved funds;
+    :Issue the payment to the supplier;
+  else (Inventory Level is above the minimum)
+    :Process ends;
+  endif
+  :Process ends;
+  note right: Other extracted nodes: n9: Purchase Order is rejected\nOther extracted transitions: n9 -> n10
+  stop
+@enduml

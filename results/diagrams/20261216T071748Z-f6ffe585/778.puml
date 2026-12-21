@@ -1,0 +1,10 @@
+@startuml
+' Partial diagram
+  start
+  :Register participation for the event;
+  :No fee → Register post-seminar request;
+  :Registered post-seminar request → End;
+  :Rejection notification → End;
+  note right: Other extracted nodes: n5: Purchase request approval status, n6: Approved → Receive approved notification, n8: Approved notification → Register post-seminar request\nOther extracted transitions: n5 -> n6, n6 -> n8, n8 -> n6
+  stop
+@enduml

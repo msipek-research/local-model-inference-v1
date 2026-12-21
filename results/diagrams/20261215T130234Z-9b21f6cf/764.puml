@@ -1,0 +1,7 @@
+@startuml
+' Partial diagram
+  start
+  :Identify the vacancy;
+  note right: Other extracted nodes: n2: Consider options, n3: Develop/update position profile, n4: Determine terms and conditions, n5: Is position 'required'?, n6: Complete requisition for staff and business case, join1: join, fork2: fork\nOther extracted transitions: n2 -> n3, n3 -> n4, n4 -> n5, n5 -> n6, n5 -> join1, n6 -> end, fork2 -> n4
+  stop
+@enduml

@@ -1,0 +1,18 @@
+@startuml
+' Partial diagram
+  start
+  if (If 'Select one way') then (Proceed with the process (one way))
+    :Proceed with the process (one way);
+  else (Select return)
+    :Continue with the process (return);
+  endif
+  :Select the departure city;
+  :Select the destination city;
+  :Select the class;
+  :Choose your seat;
+  :Enter passenger type and number;
+  :Flight selection;
+  :End process;
+  note right: Other extracted nodes: n4: If 'Select return'
+  stop
+@enduml

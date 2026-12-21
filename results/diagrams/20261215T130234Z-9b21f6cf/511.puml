@@ -1,0 +1,22 @@
+@startuml
+' Partial diagram
+  start
+  :Review the order;
+  if (Is the order to be rejected?) then (reject)
+    :Continue (rejected);
+  else (accept)
+    :Continue (accepted);
+  endif
+  fork
+    :Prepare assembling order;
+  fork again
+  end fork
+  :Check availability;
+  if (Is there a backorder?) then (backorder)
+    :End process;
+  else (no_backorder)
+    :Availability confirmed;
+  endif
+  note right: Other extracted nodes: n11: Is the item reservable?, n12: Continue (reserved), n14: Assemble the bike, n15: Ship the product\nOther extracted transitions: n11 -> n12, n11 -> n14, n12 -> n14, n14 -> n15, n15 -> end
+  stop
+@enduml

@@ -1,0 +1,10 @@
+@startuml
+' Partial diagram
+  start
+  :Make a purchase and connect to the website;
+  :Search for course books;
+  :Go to check out;
+  :Go to check out;
+  note right: Other extracted nodes: n3: Choose to Add Items to cart?\nOther extracted transitions: n7 -> n4
+  stop
+@enduml

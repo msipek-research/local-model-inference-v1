@@ -1,0 +1,18 @@
+@startuml
+' Partial diagram
+  start
+  :Request shipping information;
+  :Determine shipping details;
+  if (Is 'Saved shipping address' selected?) then (Yes)
+    :Continue with process;
+  else (No)
+    if (Is 'New shipping address' entered?) then (Yes)
+    else (No)
+    endif
+  endif
+  :Confirm shipping address;
+  :Select shipping speed;
+  :End process;
+  note right: Other extracted nodes: n8: join
+  stop
+@enduml

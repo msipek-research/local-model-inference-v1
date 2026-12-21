@@ -1,0 +1,12 @@
+@startuml
+  start
+  :Check the received invoice for any errors;
+  if (Are there any errors found?) then (errors_found)
+    :Continue with the process;
+  else (no_errors)
+    :Mark the 'invoice entered correctly' box;
+    :Highlight any errors on the invoice entry form and keep a record of the DEO's performance;
+  endif
+  :Check and end the process;
+  stop
+@enduml

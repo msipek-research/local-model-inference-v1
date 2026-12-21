@@ -1,0 +1,9 @@
+@startuml
+  start
+  :Visit the hairdresser;
+  :Wash the hair;
+  :Cut the hair;
+  :Dry the hair;
+  :Process complete;
+  stop
+@enduml

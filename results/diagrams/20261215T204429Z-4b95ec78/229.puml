@@ -1,0 +1,37 @@
+@startuml
+' Partial diagram
+  start
+  :Prioritize orders based on when they were received;
+  :Check the customer's information;
+  if (Does the customer exist?) then (customer_not_exists)
+    :Verify the customer status;
+  else (customer_exists)
+  endif
+  :Check the payment history;
+  if (Is the payment history good?) then (payment_history_bad)
+    repeat
+      :Send declining message to the customer;
+    repeat while (Is the customer a private customer?) is (customer_is_private) not (customer_is_not_private)
+    :Create a new customer for the wholesaler;
+  else (payment_history_good)
+  endif
+  :Check for product availability;
+  :Produce missing goods;
+  :Send declining message;
+  :End the process;
+  :Inform the stock department;
+  :Inform the accounting department;
+  :Pack the goods;
+  :Write the invoice;
+  :Goods are ready for delivery;
+  :Send the invoice to the customer;
+  :Close the order;
+  :Deliver goods and invoice to the customer;
+  if (Is payment received?) then (payment_received)
+    :Check the quantity of payment reminders;
+  else (payment_not_received)
+  endif
+  :End the process;
+  note right: Other extracted nodes: n11: Are the products available?, n25: Are there less than three reminders?
+  stop
+@enduml

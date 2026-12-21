@@ -1,0 +1,8 @@
+@startuml
+' Partial diagram
+  start
+  :Acquire pricing (if no again);
+  :Calculate transport rate;
+  note right: Other extracted nodes: n1: Acquire pricing (if no)
+  stop
+@enduml

@@ -1,0 +1,20 @@
+@startuml
+' Partial diagram
+  start
+  :Claim what is requested;
+  if (Check the insured status of the claimant) then (insured)
+    :Send the relevant forms;
+    repeat
+      :Check forms for completeness;
+      backward:Inform the claimant to complete details;
+    repeat while (Is all relevant detail provided?) is (no) not (yes)
+    :Register the claim;
+    :Process comes to an end;
+  else (not_insured)
+    :Reject the claim;
+    :Notify the claimant;
+    :Process comes to an end;
+  endif
+  note right: Other extracted nodes: n3: Is the claimant insured?
+  stop
+@enduml

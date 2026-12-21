@@ -1,0 +1,14 @@
+@startuml
+' Partial diagram
+  start
+  :Conduct quality control;
+  :Seal the script in a bag;
+  :Store the bags in alphabetical order;
+  :Wait until the customer arrives;
+  :Search for the correct bag;
+  :Verify the customer's identity;
+  :Resolve customer complaints (if any);
+  :Collect the required payment from the customer;
+  :Customer leaves (happy);
+  stop
+@enduml

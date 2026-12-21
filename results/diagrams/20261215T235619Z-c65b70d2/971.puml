@@ -1,0 +1,14 @@
+@startuml
+  start
+  while (Is the answer 'yes'?) is (no)
+    :Acquire pricing;
+  endwhile (yes)
+  fork
+    :Acquire pricing;
+  fork again
+  end fork
+  :Calculate margin;
+  :Prepare offer;
+  :Calculate transport rate;
+  stop
+@enduml

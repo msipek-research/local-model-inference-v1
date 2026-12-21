@@ -1,0 +1,27 @@
+@startuml
+' Partial diagram
+  start
+  :Review the order;
+  if (Is the order to be rejected?) then (reject)
+    :Continue (rejected);
+  else (accept)
+    :Continue (accepted);
+  endif
+  fork
+    :Prepare assembling order;
+  fork again
+  end fork
+  :Check availability;
+  if (Is there a backorder?) then (backorder)
+    :End process;
+  else (no_backorder)
+    :Availability confirmed;
+    if (Is the item reservable?) then (reservable)
+      :Continue (reservable);
+      :Assemble the bike;
+      :Ship the product;
+    else (not_reservable)
+    endif
+  endif
+  stop
+@enduml

@@ -1,0 +1,8 @@
+@startuml
+' Partial diagram
+  start
+  :Receive and categorize the invoice;
+  :End process;
+  note right: Other extracted nodes: n2: Is instruction to Forward Invoice to Admin Officer?, n3: Sort the invoice, n4: Is instruction to Reject invoice?, n7: Receive and categorize the invoice, n8: Is instruction to Process Invoice for SAP Entry?, n9: Forward for validation, n10: Validate invoice\nOther extracted transitions: n2 -> n3, n2 -> n7, n2 -> n8, n3 -> n4, n4 -> n5, n4 -> end, n7 -> n1, n8 -> n9, n8 -> end, n9 -> n10, n10 -> end
+  stop
+@enduml

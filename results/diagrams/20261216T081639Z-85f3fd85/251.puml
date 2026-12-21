@@ -1,0 +1,13 @@
+@startuml
+  start
+  :Receive the invoice;
+  if (re-send the invoice to the customer) then (re-send the invoice to the customer)
+    :Re-send the invoice to the customer;
+  elseif (post the invoice) then (post the invoice)
+    :Post the invoice;
+  else (block the invoice)
+    :Block the invoice;
+  endif
+  :Park the invoice;
+  stop
+@enduml

@@ -1,0 +1,9 @@
+@startuml
+' Partial diagram
+  start
+  :Claim what is requested;
+  :Reject the claim;
+  :Notify claimant and end process;
+  note right: Other extracted nodes: n2: Is the claimant insured?, n3: Evaluate the claim, n6: Send relevant forms, n7: Check forms for completeness, n8: Register the claim, n9: Inform claimant to complete details\nOther extracted transitions: n2 -> n3, n3 -> n6, n6 -> n7, n7 -> n8, n8 -> n9, n9 -> n7
+  stop
+@enduml

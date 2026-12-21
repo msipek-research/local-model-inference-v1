@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-17E21229-851F-4525-97F2-012C3889A8DE">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Review report</data>
+</node>
+<node id="sid-2BAD5E32-AB5E-4DFF-BBD7-C9031318AA57">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-76D88AAF-F0B1-4340-8735-1A95307548A3">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-C9DECBD3-4D08-4309-92F7-AA88D210D4D0">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-D915384F-5C7F-4DD3-80E8-D46221891B19">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Verify account</data>
+</node>
+<node id="sid-F4E95938-5109-48AA-AB90-3AB6CFCFB16F">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Process reimbursement</data>
+</node>
+<node id="sid-FFA6662F-92E8-42CC-B941-B8F8568584FB">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<edge source="sid-17E21229-851F-4525-97F2-012C3889A8DE" target="sid-76D88AAF-F0B1-4340-8735-1A95307548A3"/>
+<edge source="sid-2BAD5E32-AB5E-4DFF-BBD7-C9031318AA57" target="sid-D915384F-5C7F-4DD3-80E8-D46221891B19"/>
+<edge source="sid-76D88AAF-F0B1-4340-8735-1A95307548A3" target="sid-C9DECBD3-4D08-4309-92F7-AA88D210D4D0">
+  <data key="d3">rejected</data>
+</edge>
+<edge source="sid-76D88AAF-F0B1-4340-8735-1A95307548A3" target="sid-F4E95938-5109-48AA-AB90-3AB6CFCFB16F">
+  <data key="d3">accepted</data>
+</edge>
+<edge source="sid-D915384F-5C7F-4DD3-80E8-D46221891B19" target="sid-17E21229-851F-4525-97F2-012C3889A8DE"/>
+<edge source="sid-F4E95938-5109-48AA-AB90-3AB6CFCFB16F" target="sid-FFA6662F-92E8-42CC-B941-B8F8568584FB"/>
+</graph></graphml>

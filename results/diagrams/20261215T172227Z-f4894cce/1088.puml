@@ -1,0 +1,7 @@
+@startuml
+  start
+  :Produce the end product according to the product rule;
+  :Move the product to the inventory;
+  :End process;
+  stop
+@enduml

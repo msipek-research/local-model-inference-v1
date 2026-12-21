@@ -1,0 +1,14 @@
+@startuml
+@begin
+left to right
+start
+:Start process;
+subprocess
+:Subprocess A;
+right
+:End subprocess A;
+subprocess
+:Subprocess B;
+end
+:Finish process;
+@enduml

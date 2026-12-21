@@ -1,0 +1,17 @@
+@startuml
+' Partial diagram
+  start
+  :Check Referee Reports;
+  :Proceed with process;
+  :Proceed with process;
+  :Organize interviews;
+  :Receive feedback;
+  if (Check if HR Specialist is required) then (required)
+    :Schedule test with third party;
+  else (not_required)
+  endif
+  :Complete Psychometric Test;
+  :Request final ranking;
+  note right: Other extracted nodes: n2: fork, n3: Monitor completion, n4: Are Referee Reports completed?, n6: Flag and send reminder, n8: Check completion again, n9: Are Referee Reports completed?, n11: Flag again and send reminder, n14: Check if Psychometric Test is required\nOther extracted transitions: n2 -> n3, n2 -> n1, n3 -> n4, n4 -> n5, n4 -> n6, n6 -> n8, n8 -> n9, n9 -> n10, n9 -> n11, n11 -> n12, n14 -> n10
+  stop
+@enduml

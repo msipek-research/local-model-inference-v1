@@ -1,0 +1,23 @@
+@startuml
+' Partial diagram
+  start
+  :Trigger the resupply cycle;
+  while (Check the inventory level) is (inventory level <= min)
+    repeat
+      :Process ends (inventory <= min);
+    repeat while (Repeat inventory check? Actually we need to parse carefully... Let me rewrite based on input.) is (process ends (inventory <= min)?) not (repeat inventory check?)
+  endwhile (inventory level > min)
+  :End process (inventory > min);
+  :Create a purchase order;
+  if (Review purchase status) then (purchase status rejected)
+    :Rework the purchase order (if rejected);
+    :Send the order to the supplier;
+  else (purchase status approved)
+    :Reserve the funds (if approved);
+  endif
+  fork
+  fork again
+  end fork
+  note right: Other extracted nodes: n18: fork
+  stop
+@enduml

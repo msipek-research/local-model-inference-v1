@@ -1,0 +1,11 @@
+@startuml
+  start
+  :Make a purchase;
+  :Connect to the website;
+  while (Add Items to cart?) is (Do not add Items to cart)
+    :Continue shopping;
+    :Search for course books;
+  endwhile (Add Items to cart)
+  :Go to check out;
+  stop
+@enduml

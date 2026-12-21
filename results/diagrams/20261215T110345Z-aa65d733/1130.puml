@@ -1,0 +1,26 @@
+@startuml
+start
+:Create the offer;
+:Prepare a message;
+if (Is the address confirmed as okay?) then (yes)
+  :Send the offer;
+  stop
+else (no)
+  :Request a valid address;
+  if (Address is confirmed as okay?) then (yes)
+    :Send the offer;
+    stop
+  else (no)
+    :Request a valid address;
+  endif
+  if (Response is received?) then (yes)
+    :Send the offer;
+    stop
+  else (no)
+    :Uncertainty - process ends with unknown outcomes;
+  endif
+end if
+:Wait for an answer (if no response yet);
+:Send the offer;
+stop
+@enduml

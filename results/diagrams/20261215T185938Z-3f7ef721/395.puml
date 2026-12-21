@@ -1,0 +1,12 @@
+@startuml
+' Partial diagram
+  start
+  :Check the received invoice for errors;
+  if (Are there any errors found?) then (no_errors)
+    :Mark 'invoice entered correctly' box;
+    :Check the 'invoice entered correctly' box;
+  else (errors_found)
+  endif
+  note right: Other extracted nodes: n7: Are there any errors found?\nOther extracted transitions: n7 -> n3
+  stop
+@enduml

@@ -1,0 +1,12 @@
+@startuml
+' Partial diagram
+  start
+  if (Is translation required?) then (translation required)
+    :Translate receipts;
+  else (translation not required)
+  endif
+  :Confirm receipts;
+  :Process the expense;
+  note right: Other extracted nodes: n3: Is expense > 1000?, n5: Review the report, n6: Evaluate review decision, n17: Evaluate receipts decision, n19: Edit the report\nOther extracted transitions: n3 -> n5, n5 -> n6, n6 -> n19, n6 -> n8, n17 -> n19, n19 -> n17
+  stop
+@enduml

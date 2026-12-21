@@ -1,0 +1,50 @@
+@startuml
+start
+:Supply the requirement and document it;
+fork
+  :If order via fax, input into Excel;
+  :If order via mail/phone, input into Excel;
+end fork
+:After a week, send Excel list to student;
+:Receive Excel list;
+:Type orders into MS-Access database;
+:Ensure database is completed;
+:Control incoming order;
+fork
+  :Check order correctness;
+  :Perform check concurrently;
+end fork
+if (Is order correct?) then (yes)
+  :Release order;
+  :Send Excel list to student;
+  :Receive Excel list;
+else (no)
+  if (Order value < 5000€) then (yes)
+    :Release order;
+  else (no)
+    :Send for sign-off;
+    :Perform check;
+    :Contact selling agency;
+    :Receive signed order;
+    :Contact client and release order;
+  endif
+endif
+:If order received by PPC, initiate production;
+if (Issue cannot be solved) then (yes)
+  :Cancel order;
+  :End process;
+else (no)
+  :Release order;
+  :Check quality of goods;
+  :Create and send quality report to finance;
+  :Release order via memo;
+  :Ensure memo is achieved in warehouse;
+  :Send invoice;
+  :Report achievement to finance;
+  :Commission goods and sign memo;
+  :Send goods;
+  :Ensure signed memo is in logistic department;
+  :Archive memo and close order;
+endif
+stop
+@enduml

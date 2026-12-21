@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-20CCB86D-AE9E-4E24-9F77-4BE16A7FDB48">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">ONS-Resolving URN to a domain-name</data>
+</node>
+<node id="sid-20D492F9-BAB9-44A9-90AF-2A90AE13BC92">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-268E5824-2C8E-4064-8D7F-F95A212B83CD">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-4207E4A6-F71A-4DDA-8761-023013FDEC46">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Linking to a designated DS</data>
+</node>
+<node id="sid-534DEB0A-C0D0-458C-ABF1-2E6F4863EB9C">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Receiving a list of URLs in return</data>
+</node>
+<node id="sid-69DA92C5-2F96-4B71-93B2-96650EBA09BD">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-92DC2653-5CA3-43DD-96D0-202E24313414">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-F792B821-8D3E-4A4D-A423-42E05DC65B18">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Sending a DNS query</data>
+</node>
+<edge source="sid-20CCB86D-AE9E-4E24-9F77-4BE16A7FDB48" target="sid-F792B821-8D3E-4A4D-A423-42E05DC65B18"/>
+<edge source="sid-268E5824-2C8E-4064-8D7F-F95A212B83CD" target="sid-20CCB86D-AE9E-4E24-9F77-4BE16A7FDB48">
+  <data key="d3">URN</data>
+</edge>
+<edge source="sid-268E5824-2C8E-4064-8D7F-F95A212B83CD" target="sid-69DA92C5-2F96-4B71-93B2-96650EBA09BD">
+  <data key="d3">URL</data>
+</edge>
+<edge source="sid-4207E4A6-F71A-4DDA-8761-023013FDEC46" target="sid-20D492F9-BAB9-44A9-90AF-2A90AE13BC92"/>
+<edge source="sid-534DEB0A-C0D0-458C-ABF1-2E6F4863EB9C" target="sid-4207E4A6-F71A-4DDA-8761-023013FDEC46"/>
+<edge source="sid-69DA92C5-2F96-4B71-93B2-96650EBA09BD" target="sid-534DEB0A-C0D0-458C-ABF1-2E6F4863EB9C"/>
+<edge source="sid-92DC2653-5CA3-43DD-96D0-202E24313414" target="sid-268E5824-2C8E-4064-8D7F-F95A212B83CD"/>
+<edge source="sid-F792B821-8D3E-4A4D-A423-42E05DC65B18" target="sid-69DA92C5-2F96-4B71-93B2-96650EBA09BD"/>
+</graph></graphml>

@@ -1,0 +1,15 @@
+@startuml
+' Partial diagram
+  start
+  :Start with the Loan Application;
+  :Receive Loan Application;
+  while (Retrieve Customer Information) is (false)
+  endwhile (info_retrieve)
+  while (Check Creditworthiness) is (none)
+  endwhile (credit_check)
+  :Designate the Status (Creditworthiness);
+  :Initialize the Loan Form;
+  :Initialize the Loan Form (again?);
+  note right: Other extracted nodes: n3: Check the Banking Privilege Status, n4: Construct Error Response, n6: Construct Error Response\nOther extracted transitions: n3 -> n4, n4 -> n6, n4 -> n4, n6 -> n4, n6 -> n6, n11 -> n10
+  stop
+@enduml

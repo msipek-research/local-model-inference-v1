@@ -1,0 +1,9 @@
+@startuml
+  start
+  :Start the process;
+  :Use the Risk Index;
+  :Evaluate the Calculated Risk Index;
+  :Request Sales Department to generate contract options;
+  :End the process;
+  stop
+@enduml

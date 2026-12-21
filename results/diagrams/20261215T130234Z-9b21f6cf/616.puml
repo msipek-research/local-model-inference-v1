@@ -1,0 +1,10 @@
+@startuml
+  start
+  :Initiate production;
+  :Process manufacturing work order notification;
+  if (Analyze the notification) then (Notification requires confirmation)
+    :Send confirmation;
+  else (Notification does not require confirmation)
+  endif
+  stop
+@enduml

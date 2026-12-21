@@ -1,0 +1,48 @@
+@startuml
+start
+:New Resupply Cycle;
+:Check Levels of Inventory;
+if (Is inventory below or equal to minimum?) then (yes)
+  :Generate Equal to or below minimum Report;
+  :Create Purchase Orders (POs);
+  if (PO is rejected?) then (yes)
+    :Rework the PO;
+    :Create PO again;
+  else (no)
+    :Review the PO;
+    :Print and release PO in the system;
+  endif
+else (no)
+  :Generate Above Minimum Report;
+  :End process;
+endif
+
+fork
+  :Reserve funds for released POs;
+  :Mail POs to the supplier;
+end fork
+
+if (Funds reserved?) then (yes)
+  :Receive Packing Slip;
+  if (Packing Slip received?) then (yes)
+    :Receive Invoice;
+    if (Invoice received?) then (yes)
+      :Three-way match;
+      if (Three-way match successful?) then (yes)
+        :Release the funds;
+        :Issue the payment;
+      else (no)
+        :End process;
+      endif
+    else (no)
+      :End process;
+    endif
+  else (no)
+    :End process;
+  endif
+else (no)
+  :End process;
+endif
+
+stop
+@enduml

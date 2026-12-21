@@ -1,0 +1,25 @@
+@startuml
+' Partial diagram
+  start
+  :Empty the mailbox;
+  if (Is the mailbox empty?) then (mailbox_not_empty)
+    if (Is the mailbox empty?) then (mailbox_not_empty)
+      :Make a telephone call;
+      :Complete data and record;
+      :Take letter book and register to Miranda;
+      :Stamp and date letter;
+      :Write data;
+      fork
+        :Charles writes amount;
+        :Print and send card;
+      fork again
+        :Prepare invoice;
+        :Charles writes amount and write fee;
+      end fork
+    else (mailbox_empty)
+    endif
+  else (mailbox_empty)
+  endif
+  note right: Other extracted nodes: n7: fork, n8: Is the information complete?, n9: Add mail details and record\nOther extracted transitions: n7 -> n8, n8 -> n9, n8 -> n10, n9 -> n11
+  stop
+@enduml

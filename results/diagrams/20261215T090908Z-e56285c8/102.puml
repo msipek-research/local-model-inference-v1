@@ -1,0 +1,13 @@
+@startuml
+  start
+  repeat
+    :Send email requesting upp info;
+  repeat while (Receive message to collect upp info) is (!message_received) not (message_received)
+  :Collect upp info;
+  :Send collected upp info to Point Sec Admin;
+  :Consolidate upp info from SA Managers;
+  :Enter info into Point Sec share point;
+  :Export info into Excel spreadsheet;
+  :Create Market Place request (11545);
+  stop
+@enduml

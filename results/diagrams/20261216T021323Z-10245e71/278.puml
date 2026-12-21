@@ -1,0 +1,18 @@
+@startuml
+  start
+  :Application Architecture;
+  :Student records;
+  :Mailing lists;
+  :Accounting;
+  :Use MYOB AccountRight Premier for Accounting;
+  :Program planning, pricing, and booking;
+  :Handle Program planning, pricing, and booking using MS Excel Worksheet;
+  :Annual Planning;
+  :Do Annual Planning using MS Project;
+  :Materials Lists;
+  :Manage Materials Lists using MS Word;
+  :Email;
+  :Handle Email using Outlook;
+  :Manage Student records and mailing lists using MS Access;
+  stop
+@enduml

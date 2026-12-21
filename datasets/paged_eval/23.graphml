@@ -1,0 +1,178 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-0371BF96-A35B-47A7-B9D9-B0C9B51B465C">
+  <data key="d0">join</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-0901957F-3D3F-4923-8272-D15F752C2D97">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">stamps "new Member" on the letter and writes date on it</data>
+</node>
+<node id="sid-1B076426-E1E7-4AF9-A886-827922C35B9A">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">take letter book and member register to Miranda</data>
+</node>
+<node id="sid-255B55AD-47C2-427B-8B24-42BDF7D06979">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+  <data key="d2">Mailbox leer?</data>
+</node>
+<node id="sid-2FCA12D3-0C60-400F-B400-FAE8EAB2595D">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-30D2953B-1E46-4EBB-809D-4879305EC69B">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-3F6BBB15-7558-4FCE-B346-C6EADD86C057">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">complete data</data>
+</node>
+<node id="sid-491A0BEA-4241-4629-8AC3-52584C6409D1">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Telephone call to sender</data>
+</node>
+<node id="sid-53F990BD-606D-4C58-AA28-4373242CEF92">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">print membership card with all data</data>
+</node>
+<node id="sid-56CDD95E-593B-40CA-9DDF-5C8E7BF38AF3">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">every wednesday evening</data>
+</node>
+<node id="sid-5EE1D538-E8AB-41D5-98B5-19A012EB8C5E">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">add incoming mail number, date and record in the letter book</data>
+</node>
+<node id="sid-758642BD-C396-43B6-997B-F43B500A65AF">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">ask Charles to write amount in register</data>
+</node>
+<node id="sid-78B5DDD5-3B15-4B09-964C-78C9434CC8C3">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">add new member to register</data>
+</node>
+<node id="sid-7944273C-144B-419C-978C-AD38827CF3ED">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-79FCF658-EBC4-42FA-8386-3A0AE3E1E7DC">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">überprüfe ob informationen komplett sind</data>
+</node>
+<node id="sid-7B7C35A6-3313-4B36-94CF-A7C167586AD9">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">prepare invoice for new members</data>
+</node>
+<node id="sid-991AA4E4-B28F-4CD0-BB03-C2178B6D1497">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Mailbox leeren</data>
+</node>
+<node id="sid-A6244F9F-C26E-45A0-8940-38CA624AC7A9">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">write applicant that he cannot become a member</data>
+</node>
+<node id="sid-B7A481E7-6DF6-4156-9DA1-62D8BB88C4CD">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-BE4CCDC9-899F-4F41-8BB3-CD7615E1AED0">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-C3FAB147-21B9-485A-8EDC-79EADC521FF7">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">hands letter to Charles</data>
+</node>
+<node id="sid-D7910995-3C08-4842-891F-9D7CDACB799A">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-E61E19F0-49E2-4836-B183-6D57DF650B1B">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-E66CC7F8-0B51-45AB-BCA9-AE559CDBB1A1">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">write data</data>
+</node>
+<node id="sid-EB5CBF15-2134-4697-8DF8-63539C6468CC">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">write fee-amount to register</data>
+</node>
+<node id="sid-F8BE11B8-23DC-41C9-BDB6-B256AA4AF47F">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">calculate fee</data>
+</node>
+<node id="sid-FB0A4EC5-5783-4FD6-A559-78021E895125">
+  <data key="d0">fork</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-FB97D5FD-2D27-4737-BD1E-1B9A30D7FECB">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">applicant became member</data>
+</node>
+<edge source="sid-0371BF96-A35B-47A7-B9D9-B0C9B51B465C" target="sid-7B7C35A6-3313-4B36-94CF-A7C167586AD9"/>
+<edge source="sid-0901957F-3D3F-4923-8272-D15F752C2D97" target="sid-E66CC7F8-0B51-45AB-BCA9-AE559CDBB1A1"/>
+<edge source="sid-1B076426-E1E7-4AF9-A886-827922C35B9A" target="sid-FB97D5FD-2D27-4737-BD1E-1B9A30D7FECB"/>
+<edge source="sid-255B55AD-47C2-427B-8B24-42BDF7D06979" target="sid-B7A481E7-6DF6-4156-9DA1-62D8BB88C4CD">
+  <data key="d3">Nein</data>
+</edge>
+<edge source="sid-255B55AD-47C2-427B-8B24-42BDF7D06979" target="sid-BE4CCDC9-899F-4F41-8BB3-CD7615E1AED0">
+  <data key="d3">Ja</data>
+</edge>
+<edge source="sid-2FCA12D3-0C60-400F-B400-FAE8EAB2595D" target="sid-0901957F-3D3F-4923-8272-D15F752C2D97">
+  <data key="d3">Yes</data>
+</edge>
+<edge source="sid-2FCA12D3-0C60-400F-B400-FAE8EAB2595D" target="sid-A6244F9F-C26E-45A0-8940-38CA624AC7A9">
+  <data key="d3">No</data>
+</edge>
+<edge source="sid-30D2953B-1E46-4EBB-809D-4879305EC69B" target="sid-991AA4E4-B28F-4CD0-BB03-C2178B6D1497"/>
+<edge source="sid-3F6BBB15-7558-4FCE-B346-C6EADD86C057" target="sid-B7A481E7-6DF6-4156-9DA1-62D8BB88C4CD"/>
+<edge source="sid-491A0BEA-4241-4629-8AC3-52584C6409D1" target="sid-3F6BBB15-7558-4FCE-B346-C6EADD86C057"/>
+<edge source="sid-53F990BD-606D-4C58-AA28-4373242CEF92" target="sid-E61E19F0-49E2-4836-B183-6D57DF650B1B"/>
+<edge source="sid-56CDD95E-593B-40CA-9DDF-5C8E7BF38AF3" target="sid-1B076426-E1E7-4AF9-A886-827922C35B9A"/>
+<edge source="sid-5EE1D538-E8AB-41D5-98B5-19A012EB8C5E" target="sid-56CDD95E-593B-40CA-9DDF-5C8E7BF38AF3"/>
+<edge source="sid-758642BD-C396-43B6-997B-F43B500A65AF" target="sid-EB5CBF15-2134-4697-8DF8-63539C6468CC"/>
+<edge source="sid-78B5DDD5-3B15-4B09-964C-78C9434CC8C3" target="sid-0371BF96-A35B-47A7-B9D9-B0C9B51B465C"/>
+<edge source="sid-7944273C-144B-419C-978C-AD38827CF3ED" target="sid-491A0BEA-4241-4629-8AC3-52584C6409D1">
+  <data key="d3">Nein</data>
+</edge>
+<edge source="sid-7944273C-144B-419C-978C-AD38827CF3ED" target="sid-5EE1D538-E8AB-41D5-98B5-19A012EB8C5E">
+  <data key="d3">Ja</data>
+</edge>
+<edge source="sid-79FCF658-EBC4-42FA-8386-3A0AE3E1E7DC" target="sid-7944273C-144B-419C-978C-AD38827CF3ED"/>
+<edge source="sid-7B7C35A6-3313-4B36-94CF-A7C167586AD9" target="sid-53F990BD-606D-4C58-AA28-4373242CEF92"/>
+<edge source="sid-991AA4E4-B28F-4CD0-BB03-C2178B6D1497" target="sid-255B55AD-47C2-427B-8B24-42BDF7D06979"/>
+<edge source="sid-A6244F9F-C26E-45A0-8940-38CA624AC7A9" target="sid-D7910995-3C08-4842-891F-9D7CDACB799A"/>
+<edge source="sid-B7A481E7-6DF6-4156-9DA1-62D8BB88C4CD" target="sid-79FCF658-EBC4-42FA-8386-3A0AE3E1E7DC"/>
+<edge source="sid-C3FAB147-21B9-485A-8EDC-79EADC521FF7" target="sid-78B5DDD5-3B15-4B09-964C-78C9434CC8C3"/>
+<edge source="sid-E66CC7F8-0B51-45AB-BCA9-AE559CDBB1A1" target="sid-FB0A4EC5-5783-4FD6-A559-78021E895125"/>
+<edge source="sid-EB5CBF15-2134-4697-8DF8-63539C6468CC" target="sid-0371BF96-A35B-47A7-B9D9-B0C9B51B465C"/>
+<edge source="sid-F8BE11B8-23DC-41C9-BDB6-B256AA4AF47F" target="sid-758642BD-C396-43B6-997B-F43B500A65AF"/>
+<edge source="sid-FB0A4EC5-5783-4FD6-A559-78021E895125" target="sid-C3FAB147-21B9-485A-8EDC-79EADC521FF7"/>
+<edge source="sid-FB0A4EC5-5783-4FD6-A559-78021E895125" target="sid-F8BE11B8-23DC-41C9-BDB6-B256AA4AF47F"/>
+<edge source="sid-FB97D5FD-2D27-4737-BD1E-1B9A30D7FECB" target="sid-2FCA12D3-0C60-400F-B400-FAE8EAB2595D"/>
+</graph></graphml>

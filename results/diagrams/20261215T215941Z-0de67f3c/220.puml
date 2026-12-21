@@ -1,0 +1,16 @@
+@startuml
+' Partial diagram
+  start
+  :User Begin Creating Account;
+  :User Create Account;
+  :Enter Country;
+  :Enter Credit Card and Bank Details;
+  :Enter Personal Details;
+  :Verify Personal Account;
+  if (Is the account verified?) then (account_not_verified)
+    :Account Creation is rejected;
+  else (account_verified)
+    :Account Successfully Created;
+  endif
+  stop
+@enduml

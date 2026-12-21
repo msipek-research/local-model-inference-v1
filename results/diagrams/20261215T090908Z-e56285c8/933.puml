@@ -1,0 +1,26 @@
+@startuml
+' Partial diagram
+  start
+  :Receive the order;
+  if (Check the order) then (order is okay)
+    :Release the order and transfer data;
+    if (Is the order worth >10.000 €?) then (order worth > 10,000 €)
+      :Sign off on the order;
+    else (order worth <= 10,000 €)
+      :Sign off on the order (alternative);
+    endif
+    :Check product quality;
+    :Start production;
+    :Create material report;
+    :Send order to accounting;
+    :Send report to warehouse;
+    :Create quality report;
+    :Send order to accounting (repeat);
+    :Send report to Finance;
+    :Ship the product and send invoice;
+    :Archive the report;
+    :Archive and end process;
+  else (order is not okay)
+  endif
+  stop
+@enduml

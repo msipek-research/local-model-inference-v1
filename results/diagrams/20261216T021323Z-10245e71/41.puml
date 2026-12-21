@@ -1,0 +1,23 @@
+@startuml
+  start
+  :Enter and ask for the menu;
+  :Check the offers;
+  fork
+    :Order a glass of red wine;
+  fork again
+    :Order a salad;
+  end fork
+  :Place the order;
+  :Wait for the order to arrive;
+  :Enjoy the salad and wine;
+  if (Ask if you would like a dessert) then (yes to tiramisu)
+    :Order tiramisu;
+    :Wait for tiramisu to be served;
+    :Enjoy tiramisu;
+    :Ask for the bill;
+  else (no to tiramisu)
+  endif
+  :Pay the bill;
+  :Leave the restaurant;
+  stop
+@enduml

@@ -1,0 +1,21 @@
+@startuml
+start
+:Receive order request;
+:Register the order;
+:Evaluate the order;
+if (Is evaluation result "NOK"?) then (yes)
+  :Mark order as "NOK";
+  stop
+else (no)
+  :Evaluate installation result;
+if (Is installation successful?) then (yes)
+  :Verify installation;
+  :Prepare billing;
+  :Mark order as "ok";
+  stop
+else (no)
+  :Mark order as "NOK";
+  stop
+endif
+endif
+@enduml

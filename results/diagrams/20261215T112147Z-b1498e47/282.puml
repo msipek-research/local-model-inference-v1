@@ -1,0 +1,12 @@
+@startuml
+  start
+  :Check authority to make a purchase;
+  if (Is the response 'okay'?,) then (response == 'okay')
+    :Verify the availability;
+    :Check if the item is in stock;
+    :Process ends (stock confirmed);
+  else (response != 'okay')
+    :Refuse to fulfill the order;
+  endif
+  stop
+@enduml

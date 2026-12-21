@@ -1,0 +1,15 @@
+@startuml
+start
+:User Task;
+if (Is the task "Service Task 1"?) then (yes)
+  :Continue;
+elseif (Is the task "Service Task 2"?) then (yes)
+  :Continue;
+else (Is the task "Service Task 3?") then (yes)
+  :End process;
+endif
+if (Is there a Manual Task?) then (yes)
+  :End process;
+endif
+stop
+@enduml

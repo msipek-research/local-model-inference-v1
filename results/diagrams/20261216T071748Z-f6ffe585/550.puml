@@ -1,0 +1,9 @@
+@startuml
+' Partial diagram
+  start
+  :Identify the parts;
+  :Check the availability of the parts;
+  :Parts supplied to the customer;
+  note right: Other extracted nodes: n4: Already have availability info\nOther extracted transitions: n2 -> n3, n4 -> n5, n4 -> n2, n5 -> n4
+  stop
+@enduml

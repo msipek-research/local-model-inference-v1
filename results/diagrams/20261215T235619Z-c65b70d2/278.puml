@@ -1,0 +1,14 @@
+@startuml
+' Partial diagram
+  start
+  :Application Architecture;
+  :Student records and mailing lists;
+  fork
+    :Accounting (MYOB AccountRight Premier);
+  fork again
+    :Program planning, pricing, booking (Excel);
+  end fork
+  :Annual Planning (MS Project);
+  :Email (Outlook);
+  stop
+@enduml

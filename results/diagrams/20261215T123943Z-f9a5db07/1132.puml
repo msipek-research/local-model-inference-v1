@@ -1,0 +1,13 @@
+@startuml
+start
+:Start booking service;
+:Book a bus;
+:Check availability;
+if (Is availability "ok") then (yes)
+  :Receive necessary information;
+  :Proceed to book the bus;
+else (no)
+  :End booking process;
+endif
+stop
+@enduml

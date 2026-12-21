@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  while (Is the input a URN?) is (not_URN)
+    :Continue with process;
+  endwhile (is_URN)
+  :ONS-Resolving URN to a domain-name;
+  :Send DNS query;
+  :Link to designated DS;
+  stop
+@enduml

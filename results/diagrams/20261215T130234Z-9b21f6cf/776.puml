@@ -1,0 +1,9 @@
+@startuml
+' Partial diagram
+  start
+  :Prepare to cut the banana;
+  :Hold the banana securely;
+  :Cut the banana;
+  note right: Other extracted nodes: n5: Banana cut?
+  stop
+@enduml

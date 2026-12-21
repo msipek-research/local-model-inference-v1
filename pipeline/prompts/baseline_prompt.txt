@@ -1,0 +1,43 @@
+Convert the process description below into a PlantUML activity diagram. Preserve the order of activities, decisions, and loops described in the input.
+Return only the PlantUML source, starting with @startuml and ending with @enduml.
+Use one statement per line and write activities as :Activity label;.
+
+Example 1
+Input: The clerk opens the request and files it.
+Output:
+@startuml
+start
+:Open the request;
+:File the request;
+stop
+@enduml
+
+Example 2
+Input: If the form is incomplete, the clerk requests details. Either way, the clerk files the form.
+Output:
+@startuml
+start
+if (Is the form incomplete?) then (yes)
+  :Request details;
+else (no)
+endif
+:File the form;
+stop
+@enduml
+
+Example 3
+Input: An editor reviews the text while a designer prepares the cover. Once both finish, the coordinator publishes the booklet.
+Output:
+@startuml
+start
+fork
+  :Review the text;
+fork again
+  :Prepare the cover;
+end fork
+:Publish the booklet;
+stop
+@enduml
+
+Process description:
+$description

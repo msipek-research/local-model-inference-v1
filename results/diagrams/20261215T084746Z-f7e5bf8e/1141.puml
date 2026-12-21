@@ -1,0 +1,36 @@
+@startuml
+start
+:Undergo immigration checks;
+if (Choose exit control method?) then (yes)
+  if (Choose biometrics?) then (yes)
+    :Undergo biometrics check;
+  else (no)
+    if (Choose ID documents?) then (yes)
+      :Undergo ID document check;
+    else (no)
+      :Error - invalid choice;
+      stop
+    endif
+  endif
+else (no)
+  :Error - invalid choice;
+  stop
+endif
+if (Exit control check outcome?) then (yes)
+  if (Denied permission?) then (yes)
+    :Leave the area;
+    stop
+  else (no)
+    :Proceed to next step;
+    stop
+  endif
+else (no)
+  if (Denied permission?) then (yes)
+    :Leave the area;
+    stop
+  else (no)
+    :Error - unexpected outcome;
+    stop
+  endif
+endif
+@enduml

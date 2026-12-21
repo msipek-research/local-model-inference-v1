@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-6521B752-CD8D-450E-9EED-7EE6D3320E4D">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-9172644D-F694-4A85-9068-06BB6A1E7B68">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">test system functionality</data>
+</node>
+<node id="sid-9D48F1AC-53E5-474B-91A5-1B6B91BA469C">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">check hardware</data>
+</node>
+<node id="sid-B5FEA9D8-2A57-4EAF-9B6C-8980C7D46D18">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">repair hardware</data>
+</node>
+<node id="sid-D5A926BD-E851-487B-94B0-0A64EFCDC232">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-EAB01FCE-CBAD-46AA-9266-1E375273E16E">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<edge source="sid-6521B752-CD8D-450E-9EED-7EE6D3320E4D" target="sid-B5FEA9D8-2A57-4EAF-9B6C-8980C7D46D18">
+  <data key="d3">not ok</data>
+</edge>
+<edge source="sid-6521B752-CD8D-450E-9EED-7EE6D3320E4D" target="sid-D5A926BD-E851-487B-94B0-0A64EFCDC232">
+  <data key="d3">ok</data>
+</edge>
+<edge source="sid-9172644D-F694-4A85-9068-06BB6A1E7B68" target="sid-6521B752-CD8D-450E-9EED-7EE6D3320E4D"/>
+<edge source="sid-9D48F1AC-53E5-474B-91A5-1B6B91BA469C" target="sid-B5FEA9D8-2A57-4EAF-9B6C-8980C7D46D18">
+  <data key="d3">problem</data>
+</edge>
+<edge source="sid-9D48F1AC-53E5-474B-91A5-1B6B91BA469C" target="sid-D5A926BD-E851-487B-94B0-0A64EFCDC232">
+  <data key="d3">no problem</data>
+</edge>
+<edge source="sid-B5FEA9D8-2A57-4EAF-9B6C-8980C7D46D18" target="sid-9172644D-F694-4A85-9068-06BB6A1E7B68"/>
+<edge source="sid-EAB01FCE-CBAD-46AA-9266-1E375273E16E" target="sid-9D48F1AC-53E5-474B-91A5-1B6B91BA469C"/>
+</graph></graphml>

@@ -1,0 +1,19 @@
+@startuml
+' Partial diagram
+  start
+  :Identify client need;
+  fork
+    :Prepare portfolio presentation;
+  fork again
+    :Analyze market;
+  end fork
+  :Send offer to client;
+  :Inform management of responses;
+  :Analyze responses;
+  :Start negotiations;
+  :Detail offer according to preferences;
+  :Receive client response;
+  :Sign contract;
+  note right: Other extracted nodes: n12: Prepare contract, n13: Analyze rejection reasons\nOther extracted transitions: n12 -> n13, n13 -> n14, n13 -> n12
+  stop
+@enduml

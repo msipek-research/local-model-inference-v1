@@ -1,0 +1,32 @@
+@startuml
+start
+:Receive purchase request;
+choice
+    :Is a production order received?
+    :Yes
+    :No
+    :Update sales information;
+    :Proceed to order dispatch;
+end
+
+fork
+    :Check for unavailable materials?
+    :If unavailable:
+        :Order materials from supplier;
+    :If available:
+        :Place manufacturing order;
+end fork
+
+:Materials received from supplier?;
+if (yes) then (yes)
+    :Issue goods;
+    :Update stock;
+    :Produce motorcycles;
+    :Dispatch motorcycles;
+else (no)
+    :Wait for materials;
+end if
+
+:Update stock and sales information;
+stop
+@enduml

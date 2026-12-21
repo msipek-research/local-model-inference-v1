@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-0A855664-A445-4E0E-90D3-B1FB5DA2789D">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-5BF56720-8D2C-47EE-B225-56472CBAF7D9">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-816FAAEE-5060-4D91-8755-37636475DFB3">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Check SLA</data>
+</node>
+<node id="sid-A0C1A999-8AD2-4A8F-834A-3FB928986F80">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Lookup SLA details</data>
+</node>
+<node id="sid-A2DB93C0-2FE7-416F-B3F1-696A1BE18942">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Enter Required processing date from SLA to invoice entry form</data>
+</node>
+<node id="sid-A55339E4-695C-456A-A650-A42A50AA38CE">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-CD421B6E-FEAF-4A33-9FDB-D4D0D6D447ED">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<edge source="sid-0A855664-A445-4E0E-90D3-B1FB5DA2789D" target="sid-816FAAEE-5060-4D91-8755-37636475DFB3"/>
+<edge source="sid-816FAAEE-5060-4D91-8755-37636475DFB3" target="sid-CD421B6E-FEAF-4A33-9FDB-D4D0D6D447ED"/>
+<edge source="sid-A0C1A999-8AD2-4A8F-834A-3FB928986F80" target="sid-A55339E4-695C-456A-A650-A42A50AA38CE"/>
+<edge source="sid-A2DB93C0-2FE7-416F-B3F1-696A1BE18942" target="sid-5BF56720-8D2C-47EE-B225-56472CBAF7D9"/>
+<edge source="sid-A55339E4-695C-456A-A650-A42A50AA38CE" target="sid-A2DB93C0-2FE7-416F-B3F1-696A1BE18942"/>
+<edge source="sid-CD421B6E-FEAF-4A33-9FDB-D4D0D6D447ED" target="sid-A0C1A999-8AD2-4A8F-834A-3FB928986F80">
+  <data key="d3">Don't know SLA details from memory</data>
+</edge>
+<edge source="sid-CD421B6E-FEAF-4A33-9FDB-D4D0D6D447ED" target="sid-A55339E4-695C-456A-A650-A42A50AA38CE">
+  <data key="d3">Know the SLA details from memory</data>
+</edge>
+</graph></graphml>

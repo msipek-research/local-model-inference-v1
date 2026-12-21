@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-0C584446-74D1-425C-9110-4C308BF61A1F">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Create bill</data>
+</node>
+<node id="sid-0DBA4796-1C1D-4F00-9528-CEE373475AF0">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-2BC81502-CEC0-43D0-8709-C7D9B0E36C9A">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+  <data key="d2">Sum of order?</data>
+</node>
+<node id="sid-74EB11CD-AB1E-4A50-918B-19751C9024CE">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Compute discount 2%</data>
+</node>
+<node id="sid-A1B74CAC-2C7E-4B90-A75E-B8727FC9874B">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Compute discount 3%</data>
+</node>
+<node id="sid-A23E3109-7B45-4404-BCB9-1D5228D98FD5">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Compute discount 4%</data>
+</node>
+<node id="sid-B0D423B5-6A50-4B93-AFEB-5102451361F1">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-C079FF33-AD1A-40EE-9169-482718FDF833">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<edge source="sid-0C584446-74D1-425C-9110-4C308BF61A1F" target="sid-0DBA4796-1C1D-4F00-9528-CEE373475AF0"/>
+<edge source="sid-2BC81502-CEC0-43D0-8709-C7D9B0E36C9A" target="sid-74EB11CD-AB1E-4A50-918B-19751C9024CE">
+  <data key="d3">500-999</data>
+</edge>
+<edge source="sid-2BC81502-CEC0-43D0-8709-C7D9B0E36C9A" target="sid-A1B74CAC-2C7E-4B90-A75E-B8727FC9874B">
+  <data key="d3">1000-1500</data>
+</edge>
+<edge source="sid-2BC81502-CEC0-43D0-8709-C7D9B0E36C9A" target="sid-A23E3109-7B45-4404-BCB9-1D5228D98FD5">
+  <data key="d3">&gt;2000</data>
+</edge>
+<edge source="sid-2BC81502-CEC0-43D0-8709-C7D9B0E36C9A" target="sid-B0D423B5-6A50-4B93-AFEB-5102451361F1">
+  <data key="d3">&lt;500</data>
+</edge>
+<edge source="sid-74EB11CD-AB1E-4A50-918B-19751C9024CE" target="sid-B0D423B5-6A50-4B93-AFEB-5102451361F1"/>
+<edge source="sid-A1B74CAC-2C7E-4B90-A75E-B8727FC9874B" target="sid-B0D423B5-6A50-4B93-AFEB-5102451361F1"/>
+<edge source="sid-A23E3109-7B45-4404-BCB9-1D5228D98FD5" target="sid-B0D423B5-6A50-4B93-AFEB-5102451361F1"/>
+<edge source="sid-B0D423B5-6A50-4B93-AFEB-5102451361F1" target="sid-0C584446-74D1-425C-9110-4C308BF61A1F"/>
+<edge source="sid-C079FF33-AD1A-40EE-9169-482718FDF833" target="sid-2BC81502-CEC0-43D0-8709-C7D9B0E36C9A"/>
+</graph></graphml>

@@ -1,0 +1,44 @@
+@startuml
+start
+:Send a letter;
+if (Check for correctness?) then (no)
+  :Make a phone call;
+else (yes)
+  :Add the mail number and date;
+endif
+check for correctness again
+if (no) then
+  :Make another phone call;
+else
+  :Record and archive the letter;
+  :Add the mail number and date;
+  :Record and archive the letter;
+endif
+transmit the letter
+:Register it with Miranda;
+make a membership decision
+if (yes) then
+  :Stamp "new member" and the date;
+  :Add the mail number and date;
+else
+  :Provide a negative answer;
+  stop
+endif
+add the mail number and date
+check for membership again
+if (yes) then
+  :Stamp "new member" and the date;
+else
+  :Provide a negative answer;
+  stop
+endif
+:Transmit the letter to Charles;
+add the new member;
+calculate the membership fee;
+write down the amount;
+prepare the invoice at home;
+send the membership card;
+end
+:Print the membership card;
+send the invoices;
+@enduml

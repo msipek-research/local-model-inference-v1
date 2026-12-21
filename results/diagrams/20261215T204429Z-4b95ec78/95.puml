@@ -1,0 +1,14 @@
+@startuml
+' Partial diagram
+  start
+  repeat
+    :Send the appointment approval form;
+    :Receive the approval;
+    :Contact TS to clarify the timing;
+  repeat while (Check if the approval is received) is (approval_not_received) not (approval_received)
+  :Authorize the appointment;
+  :Send mandatory documentation and approval to HR services;
+  :Scan and record into GovSource system;
+  :Send approval and mandatory documentation to HR services;
+  stop
+@enduml

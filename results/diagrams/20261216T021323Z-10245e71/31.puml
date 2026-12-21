@@ -1,0 +1,25 @@
+@startuml
+' Partial diagram
+  start
+  repeat
+    :Conduct Quality control;
+  repeat while (Is Quality control completed?) is (Quality control not completed) not (Quality control completed?)
+  :Seal the script in a bag;
+  :Store the bags in alphabetical order;
+  fork
+    :Wait for the customer to arrive;
+  fork again
+    :Search for the correct bag;
+  fork again
+    :Verify the customer's identity;
+  end fork
+  if (Is there a complaint?) then (Is there a complaint?)
+    :Resolve the complaint;
+  elseif (No complaint) then (No complaint)
+  else (Skip resolution attempt)
+    :Skip resolution attempt;
+  endif
+  :Collect payment;
+  :Customer leaves;
+  stop
+@enduml

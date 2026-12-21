@@ -1,0 +1,12 @@
+@startuml
+' Partial diagram
+  start
+  :Provide the requested shipping information.;
+  :Determine the shipping details.;
+  :Continue with the process (if Saved or New).;
+  :Confirm the shipping address and ensure it is correct.;
+  :Select the desired shipping speed.;
+  :End the process.;
+  note right: Other extracted nodes: n3: Check if 'Saved shipping address' has been selected?
+  stop
+@enduml

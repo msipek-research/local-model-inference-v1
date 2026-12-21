@@ -1,0 +1,10 @@
+@startuml
+' Partial diagram
+  start
+  :Create the offer;
+  :Prepare a message;
+  :Send the offer;
+  :Conclude the process;
+  note right: Other extracted transitions: n5 -> n4
+  stop
+@enduml

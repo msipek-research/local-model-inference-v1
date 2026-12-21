@@ -1,0 +1,8 @@
+@startuml
+  start
+  :Identify the vacancy;
+  :Advertise the vacancy;
+  :Select the appropriate applicant;
+  :End the process;
+  stop
+@enduml

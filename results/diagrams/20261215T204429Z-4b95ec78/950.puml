@@ -1,0 +1,16 @@
+@startuml
+  start
+  :Identify the business need;
+  :Gather the business requirements;
+  :Create the RFP;
+  :Use business requirements to create a scorecard;
+  :Submit the RFP to vendors;
+  :Score the proposals received from vendors;
+  :Downselect vendors to present their proposals;
+  :Attend presentations and rescore proposals based on Q&A;
+  :Request pricing and scope adjustments if necessary;
+  :Review and rescore final proposals;
+  :Notify vendors of the selection;
+  :Create a contract based on the winning proposal;
+  stop
+@enduml

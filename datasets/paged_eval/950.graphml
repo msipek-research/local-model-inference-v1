@@ -1,0 +1,111 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-0026C572-274D-4839-8CAC-16EFE7D22024">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Rescore based on final proposals</data>
+</node>
+<node id="sid-028746A8-4D44-4529-889C-C96DA46A945D">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Request Response by set date</data>
+</node>
+<node id="sid-0766A890-AFC5-43F8-9978-4042581891C1">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Score proposals</data>
+</node>
+<node id="sid-09448F0B-E2F4-4958-9519-C2F5A542325A">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Identify Business Need</data>
+</node>
+<node id="sid-12E08665-E4E9-426B-ACFD-65EB2F3184DE">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Create RFP</data>
+</node>
+<node id="sid-2FEEF17C-9566-4569-950B-2DAB69B50843">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Review updated proposals</data>
+</node>
+<node id="sid-328F85BA-751C-41E2-9E79-9BB0E71DA5C6">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-354B05E7-9BA1-4A71-9858-CB5BCBA2B6EC">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Attend presentations</data>
+</node>
+<node id="sid-37D625ED-0288-44DE-9CE0-93FBA9897006">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Gather Business Requirements</data>
+</node>
+<node id="sid-3CBC76F0-B5A6-4AC1-AF8C-2B54FC72EFEC">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Downselect vendors to present proposals</data>
+</node>
+<node id="sid-3EA982D1-07AC-4086-BBD4-C5A34989F857">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Create scorecard</data>
+</node>
+<node id="sid-421A87A1-A08C-4AEF-8822-1136CBA9AD3E">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Notify vendors of selection</data>
+</node>
+<node id="sid-52FA958F-B111-469E-A25C-DCA353362E44">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-735B2FC6-E916-4AE1-9039-7CB2FF7E58A7">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Request pricing and scope adjustments as needed</data>
+</node>
+<node id="sid-9C6ADA11-12A3-46EE-84C5-A1181FFED8C1">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Receive Proposal</data>
+</node>
+<node id="sid-ACB60906-08B4-42FA-A360-3F431A032A8B">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">create contract based on winning proposal</data>
+</node>
+<node id="sid-DBB46EFC-258C-4492-8D77-804F25D53418">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Submit RFP to Vendors</data>
+</node>
+<node id="sid-FF6DB742-2FDA-4F36-AA48-F91D1C16BF23">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Rescore based on Q&amp;A sessions at presentations</data>
+</node>
+<edge source="sid-0026C572-274D-4839-8CAC-16EFE7D22024" target="sid-421A87A1-A08C-4AEF-8822-1136CBA9AD3E"/>
+<edge source="sid-028746A8-4D44-4529-889C-C96DA46A945D" target="sid-9C6ADA11-12A3-46EE-84C5-A1181FFED8C1"/>
+<edge source="sid-0766A890-AFC5-43F8-9978-4042581891C1" target="sid-3CBC76F0-B5A6-4AC1-AF8C-2B54FC72EFEC"/>
+<edge source="sid-09448F0B-E2F4-4958-9519-C2F5A542325A" target="sid-37D625ED-0288-44DE-9CE0-93FBA9897006"/>
+<edge source="sid-12E08665-E4E9-426B-ACFD-65EB2F3184DE" target="sid-DBB46EFC-258C-4492-8D77-804F25D53418"/>
+<edge source="sid-2FEEF17C-9566-4569-950B-2DAB69B50843" target="sid-0026C572-274D-4839-8CAC-16EFE7D22024"/>
+<edge source="sid-328F85BA-751C-41E2-9E79-9BB0E71DA5C6" target="sid-09448F0B-E2F4-4958-9519-C2F5A542325A"/>
+<edge source="sid-354B05E7-9BA1-4A71-9858-CB5BCBA2B6EC" target="sid-FF6DB742-2FDA-4F36-AA48-F91D1C16BF23"/>
+<edge source="sid-37D625ED-0288-44DE-9CE0-93FBA9897006" target="sid-12E08665-E4E9-426B-ACFD-65EB2F3184DE"/>
+<edge source="sid-37D625ED-0288-44DE-9CE0-93FBA9897006" target="sid-3EA982D1-07AC-4086-BBD4-C5A34989F857"/>
+<edge source="sid-3CBC76F0-B5A6-4AC1-AF8C-2B54FC72EFEC" target="sid-354B05E7-9BA1-4A71-9858-CB5BCBA2B6EC"/>
+<edge source="sid-3EA982D1-07AC-4086-BBD4-C5A34989F857" target="sid-0766A890-AFC5-43F8-9978-4042581891C1"/>
+<edge source="sid-421A87A1-A08C-4AEF-8822-1136CBA9AD3E" target="sid-ACB60906-08B4-42FA-A360-3F431A032A8B"/>
+<edge source="sid-735B2FC6-E916-4AE1-9039-7CB2FF7E58A7" target="sid-2FEEF17C-9566-4569-950B-2DAB69B50843"/>
+<edge source="sid-9C6ADA11-12A3-46EE-84C5-A1181FFED8C1" target="sid-0766A890-AFC5-43F8-9978-4042581891C1"/>
+<edge source="sid-ACB60906-08B4-42FA-A360-3F431A032A8B" target="sid-52FA958F-B111-469E-A25C-DCA353362E44"/>
+<edge source="sid-DBB46EFC-258C-4492-8D77-804F25D53418" target="sid-028746A8-4D44-4529-889C-C96DA46A945D"/>
+<edge source="sid-FF6DB742-2FDA-4F36-AA48-F91D1C16BF23" target="sid-735B2FC6-E916-4AE1-9039-7CB2FF7E58A7"/>
+</graph></graphml>

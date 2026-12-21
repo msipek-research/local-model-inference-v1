@@ -1,0 +1,9 @@
+@startuml
+' Partial diagram
+  start
+  :Start with Food Preparation;
+  :Contaminated/Out of Date Food is Composted;
+  :Process ends;
+  note right: Other extracted nodes: n2: fork, n5: Is the Food OK for Trays?, n6: Employee Places Food Into Appropriate Trays, n7: join, n9: Service Processing\nOther extracted transitions: n2 -> n5, n2 -> n7, n5 -> n6, n5 -> n8, n6 -> n7, n7 -> n9, n9 -> n10
+  stop
+@enduml

@@ -1,0 +1,17 @@
+@startuml
+start
+:Periodic planning needs and events impact demand;
+:Sales and Operations Plan;
+:Operations Plan;
+:Disaggregation stage;
+:Planned Independent Requirements (PIR);
+if (Changes to MRP elements?) then (yes)
+  :Address changes to MRP elements;
+else (no)
+endif
+:Material Requirements Planning (MRP);
+:Purchase Requisitions;
+:Planned Orders;
+:Dependent Requirements;
+stop
+@enduml

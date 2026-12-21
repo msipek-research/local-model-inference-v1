@@ -1,0 +1,12 @@
+@startuml
+' Partial diagram
+  start
+  :Continue from the beginning;
+  if (Is the value of 'x' greater than 2?) then (x > 2)
+    :Continue the process;
+  else (x < 2)
+  endif
+  :Continue the process;
+  note right: Other extracted nodes: n4: Is the value of 'x' less than 2?\nOther extracted transitions: n4 -> n3
+  stop
+@enduml

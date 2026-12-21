@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-1D91748A-CA71-4617-813A-0B97CB918C0F">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-413CE0AE-E41D-4BC6-9CF9-EB907ED240B2">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">provide userdata (flickr)</data>
+</node>
+<node id="sid-688EEF24-3AE8-4F7D-82F2-B3F52C247FBE">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-AA80B987-C0AE-44BE-B812-EBC481BAF3EB">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-B01E8997-4015-48FF-9CAD-3C7611E9EF76">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<edge source="sid-1D91748A-CA71-4617-813A-0B97CB918C0F" target="sid-AA80B987-C0AE-44BE-B812-EBC481BAF3EB">
+  <data key="d3">login failed</data>
+</edge>
+<edge source="sid-1D91748A-CA71-4617-813A-0B97CB918C0F" target="sid-B01E8997-4015-48FF-9CAD-3C7611E9EF76">
+  <data key="d3">login succeeded</data>
+</edge>
+<edge source="sid-413CE0AE-E41D-4BC6-9CF9-EB907ED240B2" target="sid-1D91748A-CA71-4617-813A-0B97CB918C0F"/>
+<edge source="sid-688EEF24-3AE8-4F7D-82F2-B3F52C247FBE" target="sid-413CE0AE-E41D-4BC6-9CF9-EB907ED240B2"/>
+<edge source="sid-AA80B987-C0AE-44BE-B812-EBC481BAF3EB" target="sid-413CE0AE-E41D-4BC6-9CF9-EB907ED240B2">
+  <data key="d3">try again</data>
+</edge>
+<edge source="sid-AA80B987-C0AE-44BE-B812-EBC481BAF3EB" target="sid-B01E8997-4015-48FF-9CAD-3C7611E9EF76">
+  <data key="d3">abort</data>
+</edge>
+</graph></graphml>

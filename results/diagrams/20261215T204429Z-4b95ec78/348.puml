@@ -1,0 +1,27 @@
+@startuml
+' Partial diagram
+  start
+  :Enter Mango;
+  :Check the clothes;
+  if (Do you pick a skirt?) then (pick_skirt)
+    :Try on the skirt;
+  else (pick_dress)
+    :Try on the dress;
+  endif
+  if (Does the item fit?) then (does_not_fit)
+    :Select another skirt;
+    if (Does the new skirt fit?) then (new_skirt_does_not_fit)
+      :Try on another item;
+    else (new_skirt_fits)
+    endif
+  else (does_fit)
+  endif
+  repeat
+    :Take the skirt;
+  repeat while (Do you have enough money?) is (do_not_have_enough_money) not (have_enough_money)
+  :Take the dress;
+  :Pay for the item;
+  :Leave Mango;
+  note right: Other extracted nodes: n5: Do you choose a dress?, n11: Does the new item fit?\nOther extracted transitions: n5 -> n4, n11 -> n8
+  stop
+@enduml

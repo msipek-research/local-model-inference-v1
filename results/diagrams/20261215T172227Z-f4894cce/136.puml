@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  :Wake up;
+  while (Are you hungry?) is (hungry)
+    :Have breakfast;
+  endwhile (not hungry)
+  :Take a shower;
+  note right: Other extracted transitions: n3 -> n2
+  stop
+@enduml

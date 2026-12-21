@@ -1,0 +1,18 @@
+@startuml
+' Partial diagram
+  start
+  :Select a filter;
+  :Apply the selected filter;
+  :Click Submit button;
+  repeat
+    if (Is submit option 'false?') then (submit option is 'false')
+      :Apply another filter;
+      repeat
+      repeat while (Is there another filter to apply?) is (Is there another filter to apply?) not (No additional filters to apply)
+    else (submit option is not 'false')
+    endif
+  repeat while (Is submit option 'true?') is (submit option is not 'true') not (submit option is 'true')
+  :Process ends;
+  note right: Other extracted nodes: n6: join
+  stop
+@enduml

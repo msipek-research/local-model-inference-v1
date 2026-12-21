@@ -1,0 +1,16 @@
+@startuml
+' Partial diagram
+  start
+  :Receive the shipment documents;
+  :Verify the documents;
+  if (Verification success leads to next steps) then (none)
+    :Send request for missing documents;
+    :Send request for correction;
+    :Continue with the process after correction;
+  else (verification result)
+  endif
+  :Wait for payment receipt;
+  :Book the payment;
+  note right: Other extracted nodes: n8: Everything correct proceeds to next steps\nOther extracted transitions: n8 -> n9
+  stop
+@enduml

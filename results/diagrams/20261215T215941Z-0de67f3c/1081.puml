@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  :Start CB;
+  :CC.CC;
+  :CD.CD;
+  :CE.CE;
+  :CI.CI;
+  :CK.CK;
+  :CL.CL;
+  :Conclude with CM;
+  stop
+@enduml

@@ -1,0 +1,13 @@
+Replace the malformed extraction with a JSON object keyed by source ID. For every node except end give a list of immediate routes. Each route contains a short reasoning phrase, a guard for decisions only, and the target ID. Use distinct targets and outcomes for each decision. Include one route per parallel branch at a fork. All other sources have just one successor.
+
+Process:
+$description
+
+Nodes:
+$nodes
+
+Rejected extraction:
+$edges
+
+Findings:
+$findings

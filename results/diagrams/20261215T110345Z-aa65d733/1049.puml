@@ -1,0 +1,8 @@
+@startuml
+start
+:Receive an order;
+:Send an invoice;
+:Ship the products;
+:Receive the payment;
+stop
+@enduml

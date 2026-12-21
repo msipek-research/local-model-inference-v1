@@ -1,0 +1,6 @@
+@startuml
+' Partial diagram
+  start
+  note right: Other extracted nodes: n1: Check answer, n2: Answer is No (first), n4: Answer is Yes, n5: Lookup Vendor on SAP, n6: SAP answer No (Vendor lookup), n7: SAP answer Yes (Vendor lookup), n10: Place invoice in normal Outbox\nOther extracted transitions: n1 -> n4, n2 -> n1, n4 -> n5, n5 -> n6, n6 -> end, n6 -> n7, n7 -> n10, n10 -> end
+  stop
+@enduml

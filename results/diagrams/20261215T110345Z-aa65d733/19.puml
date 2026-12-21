@@ -1,0 +1,15 @@
+@startuml
+start
+:Receive and categorize the invoice;
+if (Instruction = "Forward Invoice to Admin Officer") then (true)
+  :Sort the invoice;
+else if (Instruction = "Reject invoice")
+  :End process;
+else if (Instruction = "Return invoice to client for completion")
+  :Receive and categorize the invoice again;
+else if (Instruction = "Process Invoice for SAP Entry")
+  :Forward invoice for validation;
+endif
+:Validate the invoice;
+stop
+@enduml

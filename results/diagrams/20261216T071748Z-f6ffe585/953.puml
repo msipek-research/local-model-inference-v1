@@ -1,0 +1,20 @@
+@startuml
+' Partial diagram
+  start
+  if (Determine approval status of the change request) then (Approval result)
+    :Change request approved;
+  else (Outcome of n3)
+    :Further evaluation needed;
+  endif
+  :Implement the change;
+  :Reject the change;
+  :Make request for more info;
+  :Email enquiry to Change Coordinator;
+  :Update approval register;
+  :Forward email enquiry to Change Requester;
+  :Process concludes (no issues);
+  :Forward response to CAB;
+  :Final determination on approval;
+  note right: Other extracted nodes: n13: CAB expects response\nOther extracted transitions: n15 -> n13
+  stop
+@enduml

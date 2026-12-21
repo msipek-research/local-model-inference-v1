@@ -1,0 +1,18 @@
+@startuml
+' Partial diagram
+  start
+  :Ask the 1st Level Support if there is an issue.;
+  if (Check the result.) then (resolved)
+    repeat
+      :Provide feedback for the account manager (if issue resolved).;
+    repeat while (Is the issue resolved?) is (resolved) not (still 1st level issue)
+  else (not resolved / 1st level issue)
+  endif
+  :Ask the developer for assistance (if 1st Level issue).;
+  :Provide feedback for the account manager (if still unresolved after first developer attempt).;
+  :Ask the developer for help (if still 1st Level issue).;
+  :Skip to shared continuation after n8 (unresolved after n8) - from n9 -> n10 edge e14 guard changed to 'shared continuation'?;
+  :End the process.;
+  note right: Other extracted nodes: n6: Check the result again., n9: Check the result again., n12: Shared continuation after n8 (from n12), n13: Provide feedback for 1st Level support, n14: Provide feedback for 1st Level support (again?) - reclassify missing step\nOther extracted transitions: n6 -> n12, n9 -> n12, n12 -> n13, n13 -> n14, n14 -> n12
+  stop
+@enduml

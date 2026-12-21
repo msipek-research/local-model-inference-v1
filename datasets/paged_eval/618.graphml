@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-6EFBCE87-D536-49F0-AEBA-A164B59CCE54">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Create P.R.</data>
+</node>
+<node id="sid-77E454DE-1BD2-4575-AB6B-D75F3D2F5E32">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-89FEE5F1-8CEE-4E65-B8FF-8246A9CEF19B">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Ship Material</data>
+</node>
+<node id="sid-8F93EE23-4B83-475C-9D44-26955F6C2FDF">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+  <data key="d2">Shipment OK?</data>
+</node>
+<node id="sid-9830D8CB-40AF-4D02-A467-98A97B17C830">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-CBF2F160-0A35-4E72-A5C8-C25CA7609C9E">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Communicate Shipment Problems</data>
+</node>
+<node id="sid-DEBB8D86-D5E1-4BA8-990C-6E948B3FA18C">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Send Payment</data>
+</node>
+<node id="sid-FF2A5C43-748D-48AD-9994-593F4C60916E">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Submit P.O.</data>
+</node>
+<edge source="sid-6EFBCE87-D536-49F0-AEBA-A164B59CCE54" target="sid-FF2A5C43-748D-48AD-9994-593F4C60916E"/>
+<edge source="sid-89FEE5F1-8CEE-4E65-B8FF-8246A9CEF19B" target="sid-8F93EE23-4B83-475C-9D44-26955F6C2FDF"/>
+<edge source="sid-8F93EE23-4B83-475C-9D44-26955F6C2FDF" target="sid-CBF2F160-0A35-4E72-A5C8-C25CA7609C9E">
+  <data key="d3">No</data>
+</edge>
+<edge source="sid-8F93EE23-4B83-475C-9D44-26955F6C2FDF" target="sid-DEBB8D86-D5E1-4BA8-990C-6E948B3FA18C">
+  <data key="d3">Yes</data>
+</edge>
+<edge source="sid-9830D8CB-40AF-4D02-A467-98A97B17C830" target="sid-6EFBCE87-D536-49F0-AEBA-A164B59CCE54"/>
+<edge source="sid-CBF2F160-0A35-4E72-A5C8-C25CA7609C9E" target="sid-89FEE5F1-8CEE-4E65-B8FF-8246A9CEF19B"/>
+<edge source="sid-DEBB8D86-D5E1-4BA8-990C-6E948B3FA18C" target="sid-77E454DE-1BD2-4575-AB6B-D75F3D2F5E32"/>
+<edge source="sid-FF2A5C43-748D-48AD-9994-593F4C60916E" target="sid-89FEE5F1-8CEE-4E65-B8FF-8246A9CEF19B"/>
+</graph></graphml>

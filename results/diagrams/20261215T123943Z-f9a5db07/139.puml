@@ -1,0 +1,20 @@
+@startuml
+start
+:Write a letter;
+:Obtain the letter;
+:Check if member?;
+if (yes) then (yes)
+  :Obtain second letter;
+  :Check if member?;
+  if (yes) then (yes)
+    :Obtain second letter;
+  else (no)
+    :Process ends;
+  endif
+else (no)
+  :Process ends;
+endif
+:Pay the fee;
+:Receive a card;
+stop
+@enduml

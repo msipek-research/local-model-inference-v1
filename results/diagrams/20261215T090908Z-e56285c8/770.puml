@@ -1,0 +1,14 @@
+@startuml
+' Partial diagram
+  start
+  :Enter the kitchen;
+  if (Is pesto available?) then (Pesto available)
+    :Retrieve pesto from cupboard;
+    :Cook spaghetti;
+  else (Pesto not available)
+    :Take tomato sauce from roommate;
+    :Cook tomato sauce;
+  endif
+  :Combine meal components and prepare;
+  stop
+@enduml

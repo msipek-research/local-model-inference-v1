@@ -1,0 +1,20 @@
+@startuml
+' Partial diagram
+  start
+  :Click on 'Start';
+  :Select 'Edit Report';
+  if (Is the expense greater than 1000?) then (expense_gt_1000)
+    :Review the report;
+  else (expense_le_1000)
+    if (Is there a need for translation?) then (translation_required)
+      :Translate the receipts;
+      :Translate the receipts;
+    else (no_translation_required)
+      :Confirm the receipts;
+    endif
+    :Confirm the receipts;
+  endif
+  :Edit the report;
+  note right: Other extracted nodes: n8: Evaluate the review decision\nOther extracted transitions: n8 -> n5, n9 -> n2
+  stop
+@enduml

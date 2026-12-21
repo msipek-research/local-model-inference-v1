@@ -1,0 +1,8 @@
+@startuml
+' Partial diagram
+  start
+  :Rental Items are returned to the store;
+  :Count and compare items to original contract;
+  note right: Other extracted nodes: n17: Items are packed for an existing order, n18: Items are packed for an existing order, n6: Order is incomplete and items missing, n3: Delivery Crew picks up items at the event site, n5: Order is complete and items returned, n2: Customer returns the items to the store, n12: Customer returns missing items, n13: Customer does not return missing items\nOther extracted transitions: n17 -> n18, n18 -> n18, n18 -> n17, n4 -> n5, n6 -> n12, n6 -> n13, n3 -> n5, n5 -> n6, n2 -> n5, n12 -> n12, n12 -> n13, n13 -> n13, n13 -> n17
+  stop
+@enduml

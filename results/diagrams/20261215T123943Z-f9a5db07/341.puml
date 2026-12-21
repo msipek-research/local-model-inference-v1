@@ -1,0 +1,24 @@
+@startuml
+start
+fork
+  :Identify the need for a new client;
+  :Prepare a portfolio presentation;
+  :Analyze the market;
+end fork
+:Send an offer to the potential client;
+:Inform management about the potential client's responses;
+fork
+  :Analyze responses;
+  :Begin negotiations;
+end fork
+if (Response is positive?) then (yes)
+  :Detail the offer according to client preferences;
+  :Receive client's response;
+  :Prepare a contract for signing;
+else (no)
+  :Analyze reasons for rejection;
+  :Learn from the experience;
+endif
+:Sign the contract;
+stop
+@enduml

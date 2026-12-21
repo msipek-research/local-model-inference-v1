@@ -1,0 +1,15 @@
+@startuml
+' Partial diagram
+  start
+  :Enter the kitchen;
+  if (Is pesto available?) then (pesto available?)
+    :Retrieve pesto from the cupboard;
+  else (pesto unavailable)
+    :Take tomato sauce from your roommate;
+    :Stolen tomato sauce? Cook it.;
+  endif
+  :Cook the spaghetti;
+  :Cook the spaghetti (after obtaining pesto);
+  note right: Other extracted transitions: n7 -> n5
+  stop
+@enduml

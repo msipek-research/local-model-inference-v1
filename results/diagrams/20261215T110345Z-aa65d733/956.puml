@@ -1,0 +1,41 @@
+@startuml
+start
+:Begin New Resupply Cycle;
+:Check Levels of Inventory;
+if (Inventory <= Min) then (Yes)
+  :Generate Equal to or below minimum Report;
+else (No)
+  :Generate Above Minimum Report;
+endif
+if (Report = "Equal to or below") then (Yes)
+  :Create Purchase Orders (POs);
+else (No)
+  :End Process;
+endif
+:Reserve Funds for Released POs;
+:mail POs to Supplier;
+if (Funds Reserved) then (Yes)
+  :Receive Packing Slip;
+else (No)
+  :Do not receive Packing Slip;
+endif
+:mail POs to Supplier;
+if (POs mailed) then (Yes)
+  :Receive Inventory;
+else (No)
+  :Skip Receive Inventory;
+endif
+:Receive Packing Slip;
+:Proceed to Receive Invoice;
+:Receive Invoice;
+:Three-way Match;
+if (Three-way Match Successful) then (Yes)
+  :Release Funds;
+  :Issue Payment;
+  :Complete Resupply Cycle;
+  stop
+else (No)
+  :Continue? (Not specified, assume end)
+  stop
+end
+@enduml

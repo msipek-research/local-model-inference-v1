@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-0B73B7D1-B355-4A3D-AF94-1E11CD44AA97">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Investigate case</data>
+</node>
+<node id="sid-70E6651A-90D6-44C9-BA8A-881D8DD5C53F">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Set case to the 'Solved' state</data>
+</node>
+<node id="sid-91176EA1-EFB8-49E2-8D27-244AEFBC5063">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Communicate with the customer</data>
+</node>
+<node id="sid-B7CE4165-6608-4B6C-A914-8B0F6EDBC80B">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Set case to the 'In progress' status</data>
+</node>
+<node id="sid-DD5F076D-C7DC-40EF-9EC0-61C17D06AA89">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-F618F6D6-4211-4481-A196-756DFC7F4314">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<edge source="sid-0B73B7D1-B355-4A3D-AF94-1E11CD44AA97" target="sid-91176EA1-EFB8-49E2-8D27-244AEFBC5063"/>
+<edge source="sid-70E6651A-90D6-44C9-BA8A-881D8DD5C53F" target="sid-F618F6D6-4211-4481-A196-756DFC7F4314"/>
+<edge source="sid-91176EA1-EFB8-49E2-8D27-244AEFBC5063" target="sid-70E6651A-90D6-44C9-BA8A-881D8DD5C53F"/>
+<edge source="sid-B7CE4165-6608-4B6C-A914-8B0F6EDBC80B" target="sid-0B73B7D1-B355-4A3D-AF94-1E11CD44AA97"/>
+<edge source="sid-DD5F076D-C7DC-40EF-9EC0-61C17D06AA89" target="sid-B7CE4165-6608-4B6C-A914-8B0F6EDBC80B"/>
+</graph></graphml>

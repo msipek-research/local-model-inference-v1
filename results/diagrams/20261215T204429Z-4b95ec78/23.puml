@@ -1,0 +1,28 @@
+@startuml
+' Partial diagram
+  start
+  :Start the process at 8:00 am;
+  :Empty the mailbox;
+  if (Is the mailbox empty?) then (mailbox_not_empty)
+    :Continue the process;
+  else (mailbox_empty)
+    :Process ends;
+  endif
+  if (Is the mailbox empty?) then (information_complete)
+  else (information_incomplete)
+    :Make a telephone call to the sender;
+    :Complete the data by adding the incoming mail number, date, and record it in the letter book;
+  endif
+  :Verify if the information is complete;
+  if (Is the information complete?) then (applicant_member)
+    :Stamp 'new Member' on the letter and write the date on it;
+    :Calculate the fee and hand the letter to Charles;
+  else (applicant_not_member)
+    :Write to them and inform them of the decision;
+  endif
+  :Ask Charles to write the amount in the register;
+  :Print the membership card with all the data and send it to the new member;
+  :Hand the letter to Charles and add the new member to the register;
+  :Prepare an invoice for the new members and continue the process;
+  stop
+@enduml

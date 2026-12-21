@@ -1,0 +1,8 @@
+@startuml
+' Partial diagram
+  start
+  :Fill in the passenger information;
+  :INN320-Assignment 1-Payment V.1;
+  note right: Other extracted nodes: n2: Once passenger information is filled\nOther extracted transitions: n3 -> n1
+  stop
+@enduml

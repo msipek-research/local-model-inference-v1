@@ -1,0 +1,8 @@
+@startuml
+' Partial diagram
+  start
+  :Receive the customer request;
+  :Enter the sales order;
+  note right: Other extracted nodes: n3: Check item availability, n4: Confirm the sales order, n5: Move to outbound delivery, n6: Proceed to picking, n7: Move to packing, n8: Post the goods issue, n9: Update inventory, n10: Update the G/L accounts, n11: Consider COGS and inventory when updating G/L accounts, n13: Consider revenue and discounts when updating G/L accounts\nOther extracted transitions: n3 -> n4, n4 -> n5, n5 -> n6, n6 -> n7, n7 -> n8, n8 -> n9, n9 -> n10, n10 -> n11, n11 -> n13, n13 -> n5
+  stop
+@enduml

@@ -1,0 +1,18 @@
+@startuml
+' Partial diagram
+  start
+  if (Check if process started) then (Process has started)
+    :Verify invoice completeness;
+    if (Is invoice marked 'Uncompleted'?) then (Uncompleted)
+      :Return via postal mail;
+    else (Completed)
+      :Continue process;
+    endif
+    :Receive completed invoices;
+    :Mark invoice entry form;
+    while (Check process completion) is (Process not completed)
+    endwhile (Process completed)
+  else (Process has not started)
+  endif
+  stop
+@enduml

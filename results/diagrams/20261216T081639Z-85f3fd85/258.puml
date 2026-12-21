@@ -1,0 +1,19 @@
+@startuml
+  start
+  :Understand the BPMN model;
+  :Write a failing test;
+  :Extend BPMN/mocks;
+  if (Check if the level satisfies the project requirements) then (satisfies requirement?)
+    :Continue the process;
+  else (does not satisfy requirement?)
+    :Upgrade the test level;
+  endif
+  if (Check if the level satisfies the project requirements again) then (level satisfies requirement?)
+    :End the process (if satisfied);
+  else (does not satisfy requirement?)
+    :Upgrade the test level again (if needed);
+    while (Check if the level satisfies the project requirements after second upgrade) is (level satisfies requirement after second upgrade?)
+    endwhile (does not satisfy requirement after second upgrade?)
+  endif
+  stop
+@enduml

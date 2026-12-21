@@ -1,0 +1,38 @@
+@startuml
+start
+:Receive Gross pathology request;
+fork
+  :Proceed with Registration gross pathology request;
+  :Create barcode scan;
+fork again
+  :Assign container to the request;
+  :Start Specimen description;
+  :Scan start;
+  :Scan end;
+  :Scan start again for Registration gross pathology request (cont.);
+end fork
+  :Write Macroscopic description;
+  :Complete Tissue processing;
+  if (Digitalization? is required?) then (yes)
+    :Proceed with Digitalization;
+  else (no)
+    skip Digitalization;
+  endif
+  if (Digitalization? is required?) then (yes)
+    :Proceed with Digitalization;
+  else (no)
+    skip Digitalization;
+  endif
+  :Assign cases to the pathologist;
+  :Start Microscopic examination and diagnosis;
+end fork
+  :Write pathology report;
+  :Confirm the pathology report;
+  :Deliver the pathology report;
+  :Proceed with post-report processing;
+end fork
+:Close the pathology procedure;
+:Deliver the pathology report;
+:Complete post-report processing;
+stop
+@enduml

@@ -1,0 +1,17 @@
+@startuml
+' Partial diagram
+  start
+  :Identify the need for a new client;
+  :Prepare a portfolio presentation;
+  :Send an offer to the potential client;
+  :Inform management about the potential client's responses;
+  :Analyze responses and start negotiations;
+  :Detail the offer according to client's preferences;
+  if (Decision: Receive response) then (Response outcome)
+    :Prepare a contract for signing;
+  else (Negative response)
+    :Analyze reasons for rejection and learn from experience;
+  endif
+  :Sign the contract;
+  stop
+@enduml

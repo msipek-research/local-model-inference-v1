@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  :Loan Application;
+  :Receive Loan Application;
+  :Check Banking Privilege Status;
+  while (Construct Error Response?) is (No Construct Error Response)
+    :Retrieve Customer Information;
+    :Check fulfillment of loan conditions;
+  endwhile (Construct Error Response)
+  :Error Message;
+  stop
+@enduml

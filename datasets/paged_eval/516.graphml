@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-0447EFE0-1F4C-4118-A334-C6F3F75CCE5B">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-05CB82BB-1F7A-4B17-AA97-AD66848748B6">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">booking tickets</data>
+</node>
+<node id="sid-1207FFE6-ED8F-4974-B792-43A5EF744CD6">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">deciding to go on vacation</data>
+</node>
+<node id="sid-32CA8A41-ABFB-4B00-B4E5-A2D1CD505608">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">luggage packed</data>
+</node>
+<node id="sid-3DD6780B-6F16-43F2-8EA9-A4A15FCE4571">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">choosing travel method</data>
+</node>
+<node id="sid-76DB89E5-681A-4A0E-AB76-1321A4CAC5A7">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-7DA01984-0859-487E-B43C-0ACCEB4470D7">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">booking hotel</data>
+</node>
+<node id="sid-8667F719-8A54-4338-9C90-DA07DAFD4DCC">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">tickets booked</data>
+</node>
+<node id="sid-8CBB6EBA-A1F6-4443-BDC3-4C62757BC248">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-94C8116E-E4CE-4FEB-B4E1-D1E8671165C0">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">resigning job</data>
+</node>
+<node id="sid-B53AB745-ED1E-491B-87EF-1D2647590137">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">hotel booked</data>
+</node>
+<node id="sid-BC5E8E30-4553-4CEB-AFEB-3219386CD40B">
+  <data key="d0">decision</data>
+  <data key="d1">OR</data>
+</node>
+<node id="sid-DE8E54E7-5125-47A4-A60C-A49E88C67587">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-EA7F021C-B69F-4F12-9400-8EB0B720D8AB">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">taking luggage to car</data>
+</node>
+<node id="sid-EE746D94-FE17-4C1C-BCF1-A07FFAAF1758">
+  <data key="d0">merge</data>
+  <data key="d1">OR</data>
+</node>
+<node id="sid-F217D4C6-2FF8-48D0-B128-6D3348C587CE">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">packing luggage</data>
+</node>
+<edge source="sid-05CB82BB-1F7A-4B17-AA97-AD66848748B6" target="sid-8667F719-8A54-4338-9C90-DA07DAFD4DCC"/>
+<edge source="sid-1207FFE6-ED8F-4974-B792-43A5EF744CD6" target="sid-76DB89E5-681A-4A0E-AB76-1321A4CAC5A7"/>
+<edge source="sid-32CA8A41-ABFB-4B00-B4E5-A2D1CD505608" target="sid-EA7F021C-B69F-4F12-9400-8EB0B720D8AB"/>
+<edge source="sid-3DD6780B-6F16-43F2-8EA9-A4A15FCE4571" target="sid-BC5E8E30-4553-4CEB-AFEB-3219386CD40B"/>
+<edge source="sid-76DB89E5-681A-4A0E-AB76-1321A4CAC5A7" target="sid-3DD6780B-6F16-43F2-8EA9-A4A15FCE4571">
+  <data key="d3">decided yes</data>
+</edge>
+<edge source="sid-76DB89E5-681A-4A0E-AB76-1321A4CAC5A7" target="sid-94C8116E-E4CE-4FEB-B4E1-D1E8671165C0">
+  <data key="d3">decided no</data>
+</edge>
+<edge source="sid-7DA01984-0859-487E-B43C-0ACCEB4470D7" target="sid-B53AB745-ED1E-491B-87EF-1D2647590137"/>
+<edge source="sid-8667F719-8A54-4338-9C90-DA07DAFD4DCC" target="sid-EE746D94-FE17-4C1C-BCF1-A07FFAAF1758"/>
+<edge source="sid-8CBB6EBA-A1F6-4443-BDC3-4C62757BC248" target="sid-1207FFE6-ED8F-4974-B792-43A5EF744CD6"/>
+<edge source="sid-94C8116E-E4CE-4FEB-B4E1-D1E8671165C0" target="sid-DE8E54E7-5125-47A4-A60C-A49E88C67587"/>
+<edge source="sid-B53AB745-ED1E-491B-87EF-1D2647590137" target="sid-EE746D94-FE17-4C1C-BCF1-A07FFAAF1758"/>
+<edge source="sid-BC5E8E30-4553-4CEB-AFEB-3219386CD40B" target="sid-05CB82BB-1F7A-4B17-AA97-AD66848748B6">
+  <data key="d3">plane chosen</data>
+</edge>
+<edge source="sid-BC5E8E30-4553-4CEB-AFEB-3219386CD40B" target="sid-7DA01984-0859-487E-B43C-0ACCEB4470D7">
+  <data key="d3">car chosen</data>
+</edge>
+<edge source="sid-EA7F021C-B69F-4F12-9400-8EB0B720D8AB" target="sid-0447EFE0-1F4C-4118-A334-C6F3F75CCE5B"/>
+<edge source="sid-EE746D94-FE17-4C1C-BCF1-A07FFAAF1758" target="sid-F217D4C6-2FF8-48D0-B128-6D3348C587CE"/>
+<edge source="sid-F217D4C6-2FF8-48D0-B128-6D3348C587CE" target="sid-32CA8A41-ABFB-4B00-B4E5-A2D1CD505608"/>
+</graph></graphml>

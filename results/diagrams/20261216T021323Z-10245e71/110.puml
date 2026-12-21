@@ -1,0 +1,8 @@
+@startuml
+  start
+  :Schedule a meeting;
+  while (Is the process complete?) is (Schedule additional meetings)
+    :Schedule additional meetings;
+  endwhile (Is the process complete?)
+  stop
+@enduml

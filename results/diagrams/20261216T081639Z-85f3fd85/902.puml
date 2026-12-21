@@ -1,0 +1,24 @@
+@startuml
+' Partial diagram
+  start
+  :Research schedule;
+  repeat
+    :After validating the schedule;
+    backward:Research schedule (if not satisfactory);
+  repeat while (Check if the schedule is satisfactory) is (schedule NOT satisfactory) not (schedule satisfactory?)
+  :Write a ticket order to SNCF (if schedule is satisfactory);
+  :Validate the ticket order;
+  if (Check if the ticket order is approved (first time)) then (approved?)
+    :Process ends (if not approved);
+  else (not approved)
+  endif
+  :Validate the ticket order (second time);
+  if (Check again if approved (second time)) then (not approved)
+    :Process ends (if not approved);
+  else (approved?)
+    :Validate the ticket order (third time);
+  endif
+  :Process ends (if not approved);
+  note right: Other extracted nodes: n15: Check once more if approved (third time)
+  stop
+@enduml

@@ -1,0 +1,12 @@
+@startuml
+' Partial diagram
+  start
+  if (Check rector's final year) then (rector has final year)
+    :Launch candidate proposal acceptance;
+    :Rector nominates self;
+    :Stop proposal acceptance;
+  else (rector does not have final year)
+  endif
+  note right: Other extracted nodes: n5: Check candidate criteria, n6: Include/Refuse candidate, n7: Form and publish candidate list, n8: fork\nOther extracted transitions: n5 -> n6, n6 -> n7, n7 -> n8
+  stop
+@enduml

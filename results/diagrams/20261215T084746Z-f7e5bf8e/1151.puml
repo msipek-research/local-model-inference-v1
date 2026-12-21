@@ -1,0 +1,11 @@
+@startuml
+start
+if (Is x greater than 2?) then (yes)
+  :Continue the process;
+else (no)
+  if (Is x less than 2?) then (yes)
+    :Continue the process;
+  endif
+endif
+stop
+@enduml

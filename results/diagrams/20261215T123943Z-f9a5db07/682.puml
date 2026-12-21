@@ -1,0 +1,18 @@
+@startuml
+start
+:Calculate Insurance;
+:Present Insurance Conditions;
+:Ask if you want insurance?;
+if (Is answer "no?") then (yes)
+  :Book Insurance;
+else (no)
+  :Ask if you want insurance?;
+  if (Is answer "yes?") then (yes)
+    :Book Insurance;
+    stop
+  else (no)
+    stop
+  endif
+endif
+stop
+@enduml

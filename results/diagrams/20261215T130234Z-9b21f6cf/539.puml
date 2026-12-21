@@ -1,0 +1,21 @@
+@startuml
+' Partial diagram
+  start
+  :Trigger Resupply Cycle;
+  if (Is Inventory > Minimum Level?) then (Inventory <= Minimum)
+    :Create Purchase Order;
+    repeat
+      :Review Purchase Order;
+      backward:Rework Purchase Order;
+    repeat while (Is Purchase Order rejected?) is (Purchase Order rejected) not (Purchase Order accepted)
+    :Reserve funds for payment;
+    fork
+      :Record Packing Slip;
+    fork again
+      :Record Invoice;
+    end fork
+    :Issue payment to Supplier;
+  else (Inventory > Minimum)
+  endif
+  stop
+@enduml

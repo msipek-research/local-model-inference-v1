@@ -1,0 +1,12 @@
+@startuml
+start
+:Review the incoming CV;
+if (Send negative email?) then (yes)
+  :End process;
+else (no)
+  :Invite the candidate;
+  :Schedule an interview;
+  :End process;
+endif;
+stop
+@enduml

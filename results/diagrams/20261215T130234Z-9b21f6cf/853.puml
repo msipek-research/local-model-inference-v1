@@ -1,0 +1,18 @@
+@startuml
+  start
+  :Inform customer about canceling order;
+  if (Is the order fulfilled?) then (order_fulfilled)
+    :Mark bag as returned in IS;
+  else (order_not_fulfilled)
+    :Mark scripts as declined in IS;
+  endif
+  if (Bag is returned (re-check)) then (bag_returned)
+    :Mark bag as returned (re-check);
+    :Return script bag;
+  else (bag_not_returned)
+    :Mark scripts as declined (re-check);
+    :Decline script order;
+  endif
+  :Process customer notification;
+  stop
+@enduml

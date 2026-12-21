@@ -1,0 +1,22 @@
+@startuml
+start
+:Pick up the order;
+if (Is stock available?) then (yes)
+  :Request a stock check;
+  :Check the inventory;
+  if (Is stock rejected?) then (yes)
+    stop
+  else (no)
+    :Request shipping details;
+    :Receive shipping details;
+    fork
+      :Send the goods;
+      :Send the invoice;
+    end fork
+    :Receive payment;
+    stop
+  endif
+else (no)
+  stop
+endif
+@enduml

@@ -1,0 +1,22 @@
+@startuml
+start
+:Receive and categorize the invoice;
+if (Is the instruction "Forward Invoice to Admin Officer"? ) then (yes)
+  :Sort the invoice;
+else (no)
+  if (Is the instruction "Reject invoice"? ) then (yes)
+    stop
+  else (no)
+    if (Is the instruction "Return invoice to client for completion"? ) then (yes)
+      :Receive and categorize the invoice again;
+    else (no)
+      if (Is the instruction "Process Invoice for SAP Entry"? ) then (yes)
+        :Forward the invoice for validation;
+        :Validate the invoice;
+        stop
+      endif
+    endif
+  endif
+endif
+stop
+@enduml

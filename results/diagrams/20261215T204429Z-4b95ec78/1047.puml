@@ -1,0 +1,20 @@
+@startuml
+' Partial diagram
+  start
+  :Rental Items are Returned to the Store;
+  :Count the items and compare to the original contract;
+  if (Is the Order complete and all items were returned?) then (Order is incomplete and items are missing)
+    :Email the customer about missing items and additional charges;
+    :Email the customer with replacement charges;
+    :Email the customer with replacement charges;
+  else (Order is complete and all items were returned)
+    if (Is the Order complete but items are damaged?) then (Items are packed for an existing order)
+      :Items are packed for an existing order;
+    else (Items are stored for future orders)
+      :Items are stored for future orders;
+    endif
+  endif
+  :Process is complete;
+  note right: Other extracted nodes: n2: Is the Customer returns the items to the store?
+  stop
+@enduml

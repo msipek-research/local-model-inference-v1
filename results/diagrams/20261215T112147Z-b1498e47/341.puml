@@ -1,0 +1,8 @@
+@startuml
+' Partial diagram
+  start
+  :Identify the need for a new client;
+  :Prepare a portfolio presentation;
+  note right: Other extracted nodes: n2: fork\nOther extracted transitions: n2 -> n3, n3 -> n2
+  stop
+@enduml

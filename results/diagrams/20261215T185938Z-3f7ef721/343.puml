@@ -1,0 +1,12 @@
+@startuml
+' Partial diagram
+  start
+  :Review the incoming CV;
+  if (Is the decision to send a negative email?) then (Invite the candidate)
+    :Invite the candidate;
+    :Schedule an interview;
+    :Conduct the interview;
+  else (Send a negative email)
+  endif
+  stop
+@enduml

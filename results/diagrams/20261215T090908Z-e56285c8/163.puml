@@ -1,0 +1,11 @@
+@startuml
+  start
+  repeat
+    :Receive applications;
+  repeat while (Verify the applications) is (Invalid) not (Valid)
+  :Produce application packs;
+  :Archive the applications;
+  :Dispose of the applications;
+  :End the process;
+  stop
+@enduml

@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-28582883-146D-4633-92B5-78BE53A7A31C">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+  <data key="d2">Evaluate Review Decision</data>
+</node>
+<node id="sid-479A1609-B69B-47EA-985B-B459814B6BB0">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Translate Receipts</data>
+</node>
+<node id="sid-47D62D08-9D3D-440E-AA7E-305EFC9C0096">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Confirm Receipts</data>
+</node>
+<node id="sid-7A690532-CCA5-4133-9933-3BA79961C6AB">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Process Expense</data>
+</node>
+<node id="sid-7D23F77D-A503-470E-AB10-2B1839DBA9DE">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-84FF4B3D-11D8-41CE-8C87-F57E7F3F7B16">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Edit Report</data>
+</node>
+<node id="sid-BA25BC9B-0FD7-45D3-8079-195192876650">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+  <data key="d2">Evaluate Expense</data>
+</node>
+<node id="sid-C9EAAC1E-7014-4AA8-AA38-A8E9668CDA7B">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Review Report</data>
+</node>
+<node id="sid-E5663E8E-3C41-4FFF-88C8-E81553B45AAD">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-E89E88FA-1B0B-4DF7-AC38-0706CF60696B">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+  <data key="d2">Evaluate Receipts Decision</data>
+</node>
+<node id="sid-F225984E-59C1-4CDC-B26C-8BFF2B28507F">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-F225984E-59C1-4CDC-B26C-8BFF2B28507F:split">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+  <data key="d2">Need translation?</data>
+</node>
+<edge source="sid-28582883-146D-4633-92B5-78BE53A7A31C" target="sid-84FF4B3D-11D8-41CE-8C87-F57E7F3F7B16">
+  <data key="d3">Rejected</data>
+</edge>
+<edge source="sid-28582883-146D-4633-92B5-78BE53A7A31C" target="sid-F225984E-59C1-4CDC-B26C-8BFF2B28507F">
+  <data key="d3">Approved</data>
+</edge>
+<edge source="sid-479A1609-B69B-47EA-985B-B459814B6BB0" target="sid-47D62D08-9D3D-440E-AA7E-305EFC9C0096"/>
+<edge source="sid-47D62D08-9D3D-440E-AA7E-305EFC9C0096" target="sid-E89E88FA-1B0B-4DF7-AC38-0706CF60696B"/>
+<edge source="sid-7A690532-CCA5-4133-9933-3BA79961C6AB" target="sid-7D23F77D-A503-470E-AB10-2B1839DBA9DE"/>
+<edge source="sid-84FF4B3D-11D8-41CE-8C87-F57E7F3F7B16" target="sid-BA25BC9B-0FD7-45D3-8079-195192876650"/>
+<edge source="sid-BA25BC9B-0FD7-45D3-8079-195192876650" target="sid-C9EAAC1E-7014-4AA8-AA38-A8E9668CDA7B">
+  <data key="d3">Expense &gt; 1000</data>
+</edge>
+<edge source="sid-BA25BC9B-0FD7-45D3-8079-195192876650" target="sid-F225984E-59C1-4CDC-B26C-8BFF2B28507F">
+  <data key="d3">Expense &lt;= 1000</data>
+</edge>
+<edge source="sid-C9EAAC1E-7014-4AA8-AA38-A8E9668CDA7B" target="sid-28582883-146D-4633-92B5-78BE53A7A31C"/>
+<edge source="sid-E5663E8E-3C41-4FFF-88C8-E81553B45AAD" target="sid-84FF4B3D-11D8-41CE-8C87-F57E7F3F7B16"/>
+<edge source="sid-E89E88FA-1B0B-4DF7-AC38-0706CF60696B" target="sid-7A690532-CCA5-4133-9933-3BA79961C6AB">
+  <data key="d3">Accepted</data>
+</edge>
+<edge source="sid-E89E88FA-1B0B-4DF7-AC38-0706CF60696B" target="sid-84FF4B3D-11D8-41CE-8C87-F57E7F3F7B16">
+  <data key="d3">Rejected</data>
+</edge>
+<edge source="sid-F225984E-59C1-4CDC-B26C-8BFF2B28507F" target="sid-F225984E-59C1-4CDC-B26C-8BFF2B28507F:split"/>
+<edge source="sid-F225984E-59C1-4CDC-B26C-8BFF2B28507F:split" target="sid-479A1609-B69B-47EA-985B-B459814B6BB0">
+  <data key="d3">Yes</data>
+</edge>
+<edge source="sid-F225984E-59C1-4CDC-B26C-8BFF2B28507F:split" target="sid-47D62D08-9D3D-440E-AA7E-305EFC9C0096">
+  <data key="d3">No</data>
+</edge>
+</graph></graphml>

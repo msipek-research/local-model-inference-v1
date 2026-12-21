@@ -1,0 +1,23 @@
+@startuml
+' Partial diagram
+  start
+  :Join the team and agree on the team's domain;
+  :Create a process model;
+  :Continue with the process;
+  :Fix them in the next session and extend the process to levels 2 and 3;
+  :If you need to analyze the field of study;
+  if (If the process is okay) then (issues_still_present)
+    :Check the progress and consult any problems that arise;
+    :Present it;
+  else (project_accepted)
+    if (If the project is accepted) then (issues_still_present)
+      :Continue working according to your role;
+      :Continue working according to your role;
+    else (project_accepted_again)
+      :Present it again;
+    endif
+  endif
+  :Process will come to an end;
+  note right: Other extracted nodes: n3: Check the process model, n4: Assign negative points, n6: Assign negative points again, n7: If the process is okay, n9: If there are any issues, n11: If you need to check the process and assign points, n13: Assign roles in the team, n15: Perform work according to your assigned role\nOther extracted transitions: n3 -> n4, n4 -> n6, n6 -> n8, n7 -> n9, n9 -> n11, n11 -> n13, n13 -> n15, n15 -> n16
+  stop
+@enduml

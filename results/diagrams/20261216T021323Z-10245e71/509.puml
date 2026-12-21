@@ -1,0 +1,9 @@
+@startuml
+  start
+  :Create the board;
+  :Place the monsters;
+  :Place items (chests, glyphs, doors);
+  :Give conquest tokens to HeroParty;
+  :Draw three overlord cards;
+  stop
+@enduml

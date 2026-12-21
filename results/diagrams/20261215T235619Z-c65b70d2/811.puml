@@ -1,0 +1,29 @@
+@startuml
+' Partial diagram
+  start
+  :Process incoming orders;
+  :Send the order list;
+  :Implement order data in database;
+  :Gather data in Excel;
+  :Check order details;
+  if (Is 'permit data' selected?) then (permit data selected)
+    :Permit the data;
+  else (not permit data selected)
+  endif
+  :Implement data in database;
+  :Release data or contact agency;
+  :Check order worth;
+  if (Are orders to be released?) then (orders to be released)
+    :Continue with process;
+    :Continue with process;
+    :Collect order and start production;
+    :Send memorandum & invoice;
+    :Check production quality;
+    :Send memo & collect goods;
+    :Sign off memo & pick goods;
+    :Send goods to complete;
+  else (orders not to be released)
+    :Cancel order;
+  endif
+  stop
+@enduml

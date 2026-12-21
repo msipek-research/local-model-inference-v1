@@ -1,0 +1,118 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-071CF7A3-DA2C-4E8F-8F77-1333577E2D0C">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Send offer to potential client</data>
+</node>
+<node id="sid-2483BB8B-3AF9-4767-B104-EAFF9BBCC390">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-29CF8F40-C4A5-4C33-9EF0-8C0941B82A73">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Analyze reasons and learn a lesson</data>
+</node>
+<node id="sid-3C9E5784-860D-44BF-B835-B831E9D891CF">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Prepare contract for sign</data>
+</node>
+<node id="sid-3E19DF42-EB9D-470A-95CE-94AC60EB51A4">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Analyze market</data>
+</node>
+<node id="sid-417C3062-8FCF-45FE-B9D3-CC5A61E1BE82">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">detail offer according the client</data>
+</node>
+<node id="sid-619458D3-8C18-46EF-B35E-69705EDE127A">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">New client needed</data>
+</node>
+<node id="sid-61C05B64-7737-4022-A662-197518B0246B">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-7049E048-225C-4A23-9036-40C3069E67F1">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">offer response</data>
+</node>
+<node id="sid-7183CFBF-F230-4DA9-A966-3DD72B312FC8">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-754D9F07-4E28-4E1C-89B2-9E03B2CCA14C">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Inform management about potential client's responses</data>
+</node>
+<node id="sid-AA24124A-6771-4DD6-9D26-73C7DA26D94E">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Analyze responses and start negotiation</data>
+</node>
+<node id="sid-B2C24C29-BD19-4DF2-8CF0-D2077048922F">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Sign contract</data>
+</node>
+<node id="sid-BDA1A06B-4E4D-45AC-A748-FE8F57235DF4">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Prepare portfolio presentation</data>
+</node>
+<node id="sid-D4A2F0A7-10E6-4248-A35D-C55A178DD2EC">
+  <data key="d0">join</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-E9112260-254E-4628-AF2E-A4E9D3205D72">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">receive client response</data>
+</node>
+<node id="sid-EBCCC4D0-8746-432C-82AC-4F76283EC5DC">
+  <data key="d0">fork</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-ECEF4B33-F897-454A-A890-351F926B40F3">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">offer</data>
+</node>
+<node id="sid-F390FA2F-2DCA-4550-93D4-FD3FD834BA82">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<edge source="sid-071CF7A3-DA2C-4E8F-8F77-1333577E2D0C" target="sid-ECEF4B33-F897-454A-A890-351F926B40F3"/>
+<edge source="sid-2483BB8B-3AF9-4767-B104-EAFF9BBCC390" target="sid-29CF8F40-C4A5-4C33-9EF0-8C0941B82A73">
+  <data key="d3">unsuccess</data>
+</edge>
+<edge source="sid-2483BB8B-3AF9-4767-B104-EAFF9BBCC390" target="sid-3C9E5784-860D-44BF-B835-B831E9D891CF">
+  <data key="d3">success</data>
+</edge>
+<edge source="sid-29CF8F40-C4A5-4C33-9EF0-8C0941B82A73" target="sid-7183CFBF-F230-4DA9-A966-3DD72B312FC8"/>
+<edge source="sid-3C9E5784-860D-44BF-B835-B831E9D891CF" target="sid-B2C24C29-BD19-4DF2-8CF0-D2077048922F"/>
+<edge source="sid-3E19DF42-EB9D-470A-95CE-94AC60EB51A4" target="sid-D4A2F0A7-10E6-4248-A35D-C55A178DD2EC"/>
+<edge source="sid-417C3062-8FCF-45FE-B9D3-CC5A61E1BE82" target="sid-E9112260-254E-4628-AF2E-A4E9D3205D72"/>
+<edge source="sid-619458D3-8C18-46EF-B35E-69705EDE127A" target="sid-EBCCC4D0-8746-432C-82AC-4F76283EC5DC"/>
+<edge source="sid-61C05B64-7737-4022-A662-197518B0246B" target="sid-619458D3-8C18-46EF-B35E-69705EDE127A"/>
+<edge source="sid-7049E048-225C-4A23-9036-40C3069E67F1" target="sid-754D9F07-4E28-4E1C-89B2-9E03B2CCA14C"/>
+<edge source="sid-754D9F07-4E28-4E1C-89B2-9E03B2CCA14C" target="sid-AA24124A-6771-4DD6-9D26-73C7DA26D94E"/>
+<edge source="sid-AA24124A-6771-4DD6-9D26-73C7DA26D94E" target="sid-417C3062-8FCF-45FE-B9D3-CC5A61E1BE82"/>
+<edge source="sid-B2C24C29-BD19-4DF2-8CF0-D2077048922F" target="sid-F390FA2F-2DCA-4550-93D4-FD3FD834BA82"/>
+<edge source="sid-BDA1A06B-4E4D-45AC-A748-FE8F57235DF4" target="sid-D4A2F0A7-10E6-4248-A35D-C55A178DD2EC"/>
+<edge source="sid-D4A2F0A7-10E6-4248-A35D-C55A178DD2EC" target="sid-071CF7A3-DA2C-4E8F-8F77-1333577E2D0C"/>
+<edge source="sid-E9112260-254E-4628-AF2E-A4E9D3205D72" target="sid-2483BB8B-3AF9-4767-B104-EAFF9BBCC390"/>
+<edge source="sid-EBCCC4D0-8746-432C-82AC-4F76283EC5DC" target="sid-3E19DF42-EB9D-470A-95CE-94AC60EB51A4"/>
+<edge source="sid-EBCCC4D0-8746-432C-82AC-4F76283EC5DC" target="sid-BDA1A06B-4E4D-45AC-A748-FE8F57235DF4"/>
+<edge source="sid-ECEF4B33-F897-454A-A890-351F926B40F3" target="sid-7049E048-225C-4A23-9036-40C3069E67F1"/>
+</graph></graphml>

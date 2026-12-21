@@ -1,0 +1,17 @@
+@startuml
+' Partial diagram
+  start
+  :Request information about the organization;
+  :Schedule an appointment;
+  if (Proceed with Control and measurement (if Intake)) then (Is customer a Potential client?)
+    while (End process (if Potential client)) is (Customer is Potential client)
+    endwhile (Not potential client, not Intake)
+  else (Is customer in Intake?)
+  endif
+  :Revisit after two weeks;
+  while (End process (if target reached)) is (Target achieved)
+  endwhile (Customer dissatisfied or other issues)
+  while (End process (if dissatisfied/other reasons)) is (Dissatisfaction or other reasons)
+  endwhile (None)
+  stop
+@enduml

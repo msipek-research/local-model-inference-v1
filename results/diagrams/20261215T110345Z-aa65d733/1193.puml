@@ -1,0 +1,22 @@
+@startuml
+start
+:Place an order;
+check (Customer eligibility?);
+if (No) then :Inform customer they are not eligible to order;
+else :Open new order in ERP system;
+end if
+:Check product availability;
+if (Not available) then :Start producing missing parts;
+else :Continue process;
+end if
+:Prepare products for shipment;
+ship products;
+send invoice;
+check (Payment received?);
+if (Yes) then :Close order;
+else :Send reminder;
+reminders += 1;
+if (Reminders < 3) then :Continue process;
+else :Inform lawyer and end process;
+end if
+@enduml

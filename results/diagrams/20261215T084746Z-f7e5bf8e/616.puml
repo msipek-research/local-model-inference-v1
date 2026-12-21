@@ -1,0 +1,9 @@
+@startuml
+start
+:Initiate production according to instructions and terms in work order and contract;
+if (Production is triggered?) then (yes)
+  :Process the manufacturing work order notification;
+  :Send a confirmation;
+endif
+stop
+@enduml

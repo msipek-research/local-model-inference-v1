@@ -1,0 +1,10 @@
+@startuml
+  start
+  :CC.CC;
+  :CD.CD;
+  :CE.CE;
+  :CI.CI;
+  :CK.CK;
+  :CL.CL;
+  stop
+@enduml

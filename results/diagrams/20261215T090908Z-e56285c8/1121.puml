@@ -1,0 +1,9 @@
+@startuml
+  start
+  repeat
+    :Fill in the passenger information;
+  repeat while (Is the passenger information filled?) is (Passenger information not filled) not (Passenger information filled)
+  :Proceed to the payment page;
+  :Complete with INN320-Assignment 1-Payment V.1;
+  stop
+@enduml

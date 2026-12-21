@@ -1,0 +1,12 @@
+@startuml
+' Partial diagram
+  start
+  :Check freight readiness and ship the freight;
+  :Deliver the freight;
+  if (Request for merchandise return lodged) then (Request for merchandise return not lodged)
+  else (Request for merchandise return lodged)
+  endif
+  :Accept the merchandise return;
+  note right: Other extracted nodes: n2: fork, n4: Notify the delivery, n7: 5 days have passed, n8: Return is accepted, n9: Return is rejected, n10: Return is accepted (duplicate), n14: Reject the merchandise return\nOther extracted transitions: n2 -> n4, n4 -> n7, n7 -> n6, n8 -> n10, n9 -> n8, n10 -> n14, n10 -> n8, n14 -> end
+  stop
+@enduml

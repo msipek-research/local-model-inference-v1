@@ -1,0 +1,18 @@
+@startuml
+' Partial diagram
+  start
+  :Create P.R.;
+  :Submit P.O.;
+  :Ship Material;
+  if (Is shipment okay?) then (Shipment is okay)
+    :Send Payment;
+  else (Shipment is not okay)
+    repeat
+      :Communicate shipment problems;
+      backward:Communicate shipment problems (again);
+    repeat while (Is shipment okay (after communication)?) is (Shipment is not okay after communication) not (Shipment is okay after communication)
+    :Send Payment (after communication);
+  endif
+  note right: Other extracted nodes: n1: Low Inventory
+  stop
+@enduml

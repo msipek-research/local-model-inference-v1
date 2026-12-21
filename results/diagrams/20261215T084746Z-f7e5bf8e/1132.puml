@@ -1,0 +1,15 @@
+@startuml
+start
+if (Is availability "nok") then (yes)
+  :End booking process;
+else (no)
+  if (Is availability "ok") then (yes)
+    :Book the bus;
+    :Receive necessary information;
+    :End booking process;
+  else (no)
+    :End booking process;
+  endif
+endif
+stop
+@enduml

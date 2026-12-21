@@ -1,0 +1,23 @@
+@startuml
+start
+:Receive purchase order;
+if (Is product in stock?) then (no)
+  :Acquire raw materials;
+endif
+if (Is product in stock?) then (yes)
+  :Retrieve product from warehouse;
+endif
+:Acquire raw materials; // repeated for both stock conditions
+:Manufacture product;
+:Retrieve product from warehouse;
+:Confirm order;
+:Manufacture product;
+:Confirm order;
+:Ship order;
+:Invoice order;
+:Ship order;
+:Invoice order;
+:Archive order;
+:Archive order;
+stop
+@enduml

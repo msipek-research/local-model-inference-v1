@@ -1,0 +1,134 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-0DBAC253-5EE7-4014-A989-495746C074C3">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Enter customer details</data>
+</node>
+<node id="sid-14649384-7E0C-4C36-AADD-D6E8BC42A953">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Clicked "Continue"</data>
+</node>
+<node id="sid-3711A37E-7F96-4634-9BE0-778E17F67F33">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Clicked on "Sign in using our secure server"</data>
+</node>
+<node id="sid-434B9729-4DE0-4C01-9814-1AB09AC4ECFC">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Enter shipping details</data>
+</node>
+<node id="sid-4AC738F5-0573-45BF-BFAE-F110A8959C6B">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-6714A561-A1DB-437F-8BF8-C5539D9A3BC4">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Choose billing address</data>
+</node>
+<node id="sid-69D6CDDC-3831-4D0C-8173-CD69A7C9A11C">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Select payment method</data>
+</node>
+<node id="sid-6BC18D71-3E03-4B83-BB03-16B0B97EF97D">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Enter credit card details</data>
+</node>
+<node id="sid-6CBD4463-508E-480C-84DE-90AD720E3BAB">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Clicked on the link for used books "22 used"</data>
+</node>
+<node id="sid-70508D05-9091-411A-AAC4-1AE8494D8F52">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-72D3DCA1-8EDF-4F97-A1F6-049BAFB352F0">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Enter email address and select "I am a new customer"</data>
+</node>
+<node id="sid-7D47C950-8C06-4FEE-936B-0BFF6A4D7A3F">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Select shipping options</data>
+</node>
+<node id="sid-7EC1160C-BDF9-4454-9B2A-A3F4148AD39A">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Selected "Use this address"</data>
+</node>
+<node id="sid-983DA94A-0F5A-4D4A-AE3D-423B4FF26970">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Clicked "Create account"</data>
+</node>
+<node id="sid-9F8AAF03-6BC2-4220-B234-D1E6EF270E7D">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Clicked "Continue"</data>
+</node>
+<node id="sid-A240A61A-5E82-462A-9E84-7F4542F47B32">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Clicked on "Proceed to Checkout" button</data>
+</node>
+<node id="sid-A8BD3597-B805-448F-86AE-1F5A30426AC6">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Clicked on "Add to Cart" for the second book on the list</data>
+</node>
+<node id="sid-C0ACA7A4-ABFC-4EE8-8CEC-08A16D76B6C9">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Clicked on "Add your card"</data>
+</node>
+<node id="sid-C14C2961-FA14-4A26-8CF7-F7EE338F03CB">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Search for book</data>
+</node>
+<node id="sid-C8B3BEB0-00AE-487F-9868-01195E06352A">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Clicked "Place your order in AUD"</data>
+</node>
+<node id="sid-E0A399CA-7063-4EF2-92A9-ADF5A87372F2">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Go to Amazon Homepage</data>
+</node>
+<node id="sid-E77C33E4-8D6B-4191-A29E-84AF82C18930">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Clicked "Continue"</data>
+</node>
+<edge source="sid-0DBAC253-5EE7-4014-A989-495746C074C3" target="sid-983DA94A-0F5A-4D4A-AE3D-423B4FF26970"/>
+<edge source="sid-14649384-7E0C-4C36-AADD-D6E8BC42A953" target="sid-7D47C950-8C06-4FEE-936B-0BFF6A4D7A3F"/>
+<edge source="sid-3711A37E-7F96-4634-9BE0-778E17F67F33" target="sid-0DBAC253-5EE7-4014-A989-495746C074C3"/>
+<edge source="sid-434B9729-4DE0-4C01-9814-1AB09AC4ECFC" target="sid-14649384-7E0C-4C36-AADD-D6E8BC42A953"/>
+<edge source="sid-6714A561-A1DB-437F-8BF8-C5539D9A3BC4" target="sid-7EC1160C-BDF9-4454-9B2A-A3F4148AD39A"/>
+<edge source="sid-69D6CDDC-3831-4D0C-8173-CD69A7C9A11C" target="sid-6BC18D71-3E03-4B83-BB03-16B0B97EF97D"/>
+<edge source="sid-6BC18D71-3E03-4B83-BB03-16B0B97EF97D" target="sid-C0ACA7A4-ABFC-4EE8-8CEC-08A16D76B6C9"/>
+<edge source="sid-6CBD4463-508E-480C-84DE-90AD720E3BAB" target="sid-A8BD3597-B805-448F-86AE-1F5A30426AC6"/>
+<edge source="sid-70508D05-9091-411A-AAC4-1AE8494D8F52" target="sid-E0A399CA-7063-4EF2-92A9-ADF5A87372F2"/>
+<edge source="sid-72D3DCA1-8EDF-4F97-A1F6-049BAFB352F0" target="sid-3711A37E-7F96-4634-9BE0-778E17F67F33"/>
+<edge source="sid-7D47C950-8C06-4FEE-936B-0BFF6A4D7A3F" target="sid-E77C33E4-8D6B-4191-A29E-84AF82C18930"/>
+<edge source="sid-7EC1160C-BDF9-4454-9B2A-A3F4148AD39A" target="sid-C8B3BEB0-00AE-487F-9868-01195E06352A"/>
+<edge source="sid-983DA94A-0F5A-4D4A-AE3D-423B4FF26970" target="sid-434B9729-4DE0-4C01-9814-1AB09AC4ECFC"/>
+<edge source="sid-9F8AAF03-6BC2-4220-B234-D1E6EF270E7D" target="sid-6714A561-A1DB-437F-8BF8-C5539D9A3BC4"/>
+<edge source="sid-A240A61A-5E82-462A-9E84-7F4542F47B32" target="sid-72D3DCA1-8EDF-4F97-A1F6-049BAFB352F0"/>
+<edge source="sid-A8BD3597-B805-448F-86AE-1F5A30426AC6" target="sid-A240A61A-5E82-462A-9E84-7F4542F47B32"/>
+<edge source="sid-C0ACA7A4-ABFC-4EE8-8CEC-08A16D76B6C9" target="sid-9F8AAF03-6BC2-4220-B234-D1E6EF270E7D"/>
+<edge source="sid-C14C2961-FA14-4A26-8CF7-F7EE338F03CB" target="sid-6CBD4463-508E-480C-84DE-90AD720E3BAB"/>
+<edge source="sid-C8B3BEB0-00AE-487F-9868-01195E06352A" target="sid-4AC738F5-0573-45BF-BFAE-F110A8959C6B"/>
+<edge source="sid-E0A399CA-7063-4EF2-92A9-ADF5A87372F2" target="sid-C14C2961-FA14-4A26-8CF7-F7EE338F03CB"/>
+<edge source="sid-E77C33E4-8D6B-4191-A29E-84AF82C18930" target="sid-69D6CDDC-3831-4D0C-8173-CD69A7C9A11C"/>
+</graph></graphml>

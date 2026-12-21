@@ -1,0 +1,24 @@
+@startuml
+' Partial diagram
+  start
+  :Search for an item;
+  if (Choose 'Add item to cart') then (Add item to cart)
+    :Proceed to checkout;
+  else (Continue Shopping)
+  endif
+  :Enter address;
+  :Enter payment information;
+  :Authorize the credit card;
+  :Check inventory levels;
+  if (Credit card approved and inventory in stock) then (Credit card approved and inventory in stock)
+    :Continue with the process;
+  else (Credit card denied or no inventory)
+  endif
+  :Display order confirmation number;
+  :Show final order to the customer;
+  :Confirm the order;
+  :Email confirmation notice;
+  :End process;
+  note right: Other extracted nodes: n6: Choose 'Continue Shopping', n14: Credit card denied or no inventory
+  stop
+@enduml

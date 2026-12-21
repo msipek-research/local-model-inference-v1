@@ -1,0 +1,33 @@
+@startuml
+start
+:Customer gathers required items;
+:Customer inquires about product availability;
+if (Are the products available?) then (yes)
+  :Send inquiry;
+else (no)
+  :Contact supplier for alternative;
+endif
+if (Is the inquiry response received?) then (yes)
+  :Wait for invoice;
+endif
+if (Is the invoice received?) then (yes)
+  :Review pricing and terms;
+endif
+if (Are pricing and terms acceptable?) then (yes)
+  :Send purchase requisition;
+endif
+if (Is the requisition sent?) then (yes)
+  :Wait for purchase invoice;
+endif
+if (Is the purchase invoice received?) then (yes)
+  :Wait for shipment;
+endif
+if (Is the shipment received?) then (yes)
+  :Receive invoice;
+endif
+if (Is the invoice received?) then (yes)
+  :Make payment;
+endif
+:Transaction complete;
+stop
+@enduml

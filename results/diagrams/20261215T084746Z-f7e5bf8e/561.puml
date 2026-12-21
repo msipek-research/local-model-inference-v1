@@ -1,0 +1,34 @@
+@startuml
+start
+:Password Verification;
+:Verify Password;
+if (Select Cancel?) then (yes)
+  :Go to iforgot.apple.com;
+elseif (Select Cancel?) then (no)
+  if (Select Reset password?) then (yes)
+    :Go to iforgot.apple.com;
+    :Retry;
+      :Re-enter password;
+      :Verify password;
+    :Proceed to Reset Password on iforgot.apple.com;
+    :Verify password again on iforgot.apple.com;
+  endif
+elseif (Select Reset password?) then (yes)
+  :Go to iforgot.apple.com;
+  :Proceed to Reset Password on iforgot.apple.com;
+  :Verify password on iforgot.apple.com;
+endif
+if (Enter Password?) then (yes)
+  :Verify password;
+elseif (Enter Apple ID?) then (yes)
+  :Enter password;
+endif
+:Return to iTunes purchases page;
+:Select the price of the item;
+if (Prompt Enter Password?) then (yes)
+  :Verify password;
+elseif (Prompt Enter Apple ID?) then (yes)
+  :Enter password;
+endif
+stop
+@enduml

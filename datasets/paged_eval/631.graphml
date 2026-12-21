@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-38055AC8-999C-4A7B-90F8-870C29BBBC43">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-5A2F161A-CC5E-4943-9A02-17D8D7B7BF6D">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-6230F4E0-48DB-44B7-B02D-600F810E7B78">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">User Task</data>
+</node>
+<node id="sid-6E733D37-9C24-4319-ABD8-BC75347F2414">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-7418C2DD-BFAD-4707-BFEE-BDFC03E8F0AC">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-A9D1076B-E4E2-47B7-B133-9A44BBE2249E">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Manual Task</data>
+</node>
+<edge source="sid-38055AC8-999C-4A7B-90F8-870C29BBBC43" target="sid-6230F4E0-48DB-44B7-B02D-600F810E7B78"/>
+<edge source="sid-5A2F161A-CC5E-4943-9A02-17D8D7B7BF6D" target="sid-A9D1076B-E4E2-47B7-B133-9A44BBE2249E"/>
+<edge source="sid-6230F4E0-48DB-44B7-B02D-600F810E7B78" target="sid-7418C2DD-BFAD-4707-BFEE-BDFC03E8F0AC"/>
+<edge source="sid-7418C2DD-BFAD-4707-BFEE-BDFC03E8F0AC" target="sid-5A2F161A-CC5E-4943-9A02-17D8D7B7BF6D">
+  <data key="d3">Service Task 1 | Service Task 2</data>
+</edge>
+<edge source="sid-7418C2DD-BFAD-4707-BFEE-BDFC03E8F0AC" target="sid-6E733D37-9C24-4319-ABD8-BC75347F2414">
+  <data key="d3">Service Task 3</data>
+</edge>
+<edge source="sid-A9D1076B-E4E2-47B7-B133-9A44BBE2249E" target="sid-6E733D37-9C24-4319-ABD8-BC75347F2414"/>
+</graph></graphml>

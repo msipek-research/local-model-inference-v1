@@ -1,0 +1,10 @@
+@startuml
+  start
+  :Fill in information;
+  if (Is information filled?) then (information filled)
+    :Submit the information;
+    :Book the flight;
+  else (information not filled)
+  endif
+  stop
+@enduml

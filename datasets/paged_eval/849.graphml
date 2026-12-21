@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-034F28AB-5EBC-4336-82BD-4FE7A525CCE2">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Send acceptance pack</data>
+</node>
+<node id="sid-20D0C5DD-04D9-41F8-ABCE-EBCD778C0286">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Assess eligibility</data>
+</node>
+<node id="sid-56D218FC-CD2C-4790-BA36-6EAEF9F02C72">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Assess loan risk</data>
+</node>
+<node id="sid-5B223415-80B9-41F6-BECB-D8D724DDB9F5">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-5CEDFABE-7E6F-450C-B84E-11C9917AB563">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Reject application</data>
+</node>
+<node id="sid-5F41467B-D724-4658-BAC8-A04E5B77DFC9">
+  <data key="d0">join</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-61E1E83A-D8E1-4173-A1FA-9AF85851CAC3">
+  <data key="d0">fork</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-79AFF435-717A-4C1E-87FA-D002372D2251">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-8BCCD9BA-2B23-44CA-BB32-4988807D3161">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Check credit history</data>
+</node>
+<node id="sid-BA8B9C72-48FE-4FF1-A2F9-DE78C836A612">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Prepare acceptance pack</data>
+</node>
+<node id="sid-EE04FB14-B985-4938-8312-44743D30C3A1">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-F48A9B5E-671A-42C9-82FB-7A3F231E7876">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<edge source="sid-034F28AB-5EBC-4336-82BD-4FE7A525CCE2" target="sid-EE04FB14-B985-4938-8312-44743D30C3A1"/>
+<edge source="sid-20D0C5DD-04D9-41F8-ABCE-EBCD778C0286" target="sid-79AFF435-717A-4C1E-87FA-D002372D2251"/>
+<edge source="sid-56D218FC-CD2C-4790-BA36-6EAEF9F02C72" target="sid-5F41467B-D724-4658-BAC8-A04E5B77DFC9"/>
+<edge source="sid-5B223415-80B9-41F6-BECB-D8D724DDB9F5" target="sid-61E1E83A-D8E1-4173-A1FA-9AF85851CAC3"/>
+<edge source="sid-5CEDFABE-7E6F-450C-B84E-11C9917AB563" target="sid-F48A9B5E-671A-42C9-82FB-7A3F231E7876"/>
+<edge source="sid-5F41467B-D724-4658-BAC8-A04E5B77DFC9" target="sid-20D0C5DD-04D9-41F8-ABCE-EBCD778C0286"/>
+<edge source="sid-61E1E83A-D8E1-4173-A1FA-9AF85851CAC3" target="sid-56D218FC-CD2C-4790-BA36-6EAEF9F02C72"/>
+<edge source="sid-61E1E83A-D8E1-4173-A1FA-9AF85851CAC3" target="sid-8BCCD9BA-2B23-44CA-BB32-4988807D3161"/>
+<edge source="sid-79AFF435-717A-4C1E-87FA-D002372D2251" target="sid-5CEDFABE-7E6F-450C-B84E-11C9917AB563">
+  <data key="d3">applicant not eligible</data>
+</edge>
+<edge source="sid-79AFF435-717A-4C1E-87FA-D002372D2251" target="sid-BA8B9C72-48FE-4FF1-A2F9-DE78C836A612">
+  <data key="d3">applicant eligible</data>
+</edge>
+<edge source="sid-8BCCD9BA-2B23-44CA-BB32-4988807D3161" target="sid-5F41467B-D724-4658-BAC8-A04E5B77DFC9"/>
+<edge source="sid-BA8B9C72-48FE-4FF1-A2F9-DE78C836A612" target="sid-034F28AB-5EBC-4336-82BD-4FE7A525CCE2"/>
+</graph></graphml>

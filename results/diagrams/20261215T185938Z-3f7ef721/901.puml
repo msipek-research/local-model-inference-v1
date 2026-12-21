@@ -1,0 +1,22 @@
+@startuml
+' Partial diagram
+  start
+  :Trigger the Resupply Cycle;
+  if (Check the inventory level) then (Inventory low)
+    :Create a purchase order;
+    if (Is the purchase order good?) then (Purchase order is not good)
+      :Reject the purchase order;
+      :Rework the purchase order;
+      :Review the reworked purchase order;
+    else (Purchase order is good)
+    endif
+    :Approve the purchase order;
+    :Reserve funds for the purchase;
+    :Record the packing slip;
+    :Record the invoice;
+    :Release funds for payment;
+    :Issue the payment;
+  else (Inventory sufficient)
+  endif
+  stop
+@enduml

@@ -1,0 +1,7 @@
+@startuml
+  start
+  :Initiate the process (make a Service Call);
+  :Obtain the call description;
+  :Register the service call;
+  stop
+@enduml

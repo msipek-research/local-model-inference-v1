@@ -1,0 +1,14 @@
+@startuml
+  start
+  :Identify periodic planning needs and demand impacting events;
+  :Develop sales and operation plan;
+  :Create operations plan;
+  :Proceed to disaggregation stage;
+  :Address planned independent requirements (PIR);
+  :Adjust MRP elements for changes;
+  :Perform material requirements planning (MRP);
+  :Generate purchase requisitions;
+  :Create planned orders;
+  :Handle dependent requirements;
+  stop
+@enduml

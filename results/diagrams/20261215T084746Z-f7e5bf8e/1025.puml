@@ -1,0 +1,44 @@
+@startuml
+start
+if (Is the customer a registered customer?) then (yes)
+  if (Is the customer's payment morale good?) then (yes)
+    :Enter registered customer data;
+    :Check availability of items;
+    if (Items are out of stock?) then (yes)
+      :Start production;
+    else (no)
+      :Send order confirmation;
+    endif
+  else (no)
+    :Reject the order;
+    stop
+  endif
+else (no)
+  if (Is the customer a wholesaler?) then (yes)
+    :Enter wholesaler data and take the order;
+    :Check availability of items;
+    if (Items are out of stock?) then (yes)
+      :Start production;
+      :Produce the article;
+      :Send order confirmation;
+      :Send invoice;
+      :Deliver the product;
+      if (Payment received?) then (yes)
+        :Close the order;
+      else (no)
+        if (Number of reminders > 3?) then (yes)
+          :Engage a lawyer;
+        else (no)
+          :Send a reminder;
+        endif
+      endif
+    else (no)
+      :Send order confirmation;
+    endif
+  else (no)
+    :Reject the order;
+    stop
+  endif
+endif
+stop
+@enduml

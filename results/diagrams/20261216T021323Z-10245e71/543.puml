@@ -1,0 +1,10 @@
+@startuml
+' Partial diagram
+  start
+  if (Is the amount less than 200 €?) then (amount < 200 €)
+    :Approve the expense report;
+  else (amount ≥ 200 €)
+  endif
+  note right: Other extracted nodes: fork1: fork, n6: Is the expense report acceptable?, join1: join\nOther extracted transitions: fork1 -> n6, fork1 -> join1, n6 -> join1, n6 -> end, join1 -> end
+  stop
+@enduml

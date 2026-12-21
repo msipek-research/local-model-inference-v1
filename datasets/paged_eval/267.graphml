@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-36681A23-B821-4301-A752-AD304708B99D">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Complete Referee Report</data>
+</node>
+<node id="sid-40E7A3A9-1952-404F-877C-D3610602AC9F">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Forward Referee Report</data>
+</node>
+<node id="sid-65DE97C0-0A73-4967-9C0B-D7B14F9F4030">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Receive Request for Information</data>
+</node>
+<node id="sid-840BA0D1-D9AF-424E-8550-16EE28A40020">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-DE1FC90D-14DD-429A-850D-09EE990C32A1">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<edge source="sid-36681A23-B821-4301-A752-AD304708B99D" target="sid-40E7A3A9-1952-404F-877C-D3610602AC9F"/>
+<edge source="sid-40E7A3A9-1952-404F-877C-D3610602AC9F" target="sid-840BA0D1-D9AF-424E-8550-16EE28A40020"/>
+<edge source="sid-65DE97C0-0A73-4967-9C0B-D7B14F9F4030" target="sid-36681A23-B821-4301-A752-AD304708B99D"/>
+<edge source="sid-DE1FC90D-14DD-429A-850D-09EE990C32A1" target="sid-65DE97C0-0A73-4967-9C0B-D7B14F9F4030"/>
+</graph></graphml>

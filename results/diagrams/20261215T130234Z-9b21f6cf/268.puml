@@ -1,0 +1,19 @@
+@startuml
+' Partial diagram
+  start
+  :Feel hungry;
+  :Go shopping;
+  if (Choose salad?) then (Choose salad)
+    :Continue with salad;
+  else (Skip salad)
+    if (Choose meat/sausages?) then (Choose meat/sausages)
+      :Continue with meat/sausages;
+    else (Skip meat/sausages)
+    endif
+  endif
+  :Pay for products;
+  :Check if enough to eat;
+  :End process;
+  note right: Other extracted nodes: n7: fork
+  stop
+@enduml

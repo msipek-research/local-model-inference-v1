@@ -1,0 +1,12 @@
+@startuml
+' Partial diagram
+  start
+  :Place an Order;
+  :Check the Customer;
+  :Verify End Customer availability;
+  :Check Credit;
+  :Enroll Customer;
+  :End process;
+  note right: Other extracted nodes: n3: Is the customer available?\nOther extracted transitions: n3 -> n4, n3 -> n5, n7 -> n7, n8 -> n3
+  stop
+@enduml

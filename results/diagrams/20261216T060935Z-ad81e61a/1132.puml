@@ -1,0 +1,8 @@
+@startuml
+' Partial diagram
+  start
+  :Book the bus;
+  :Check availability;
+  :Receive info after check;
+  stop
+@enduml

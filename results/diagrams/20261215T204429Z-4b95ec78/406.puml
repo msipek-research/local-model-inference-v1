@@ -1,0 +1,12 @@
+@startuml
+' Partial diagram
+  start
+  :Make an appointment at the hairdresser's;
+  repeat
+    :Go to the hairdresser's;
+  repeat while (Do you need your hair washed?) is (skip) not (wash)
+  :Continue with the process;
+  :Continue with the process;
+  :Pay the hairdresser;
+  stop
+@enduml

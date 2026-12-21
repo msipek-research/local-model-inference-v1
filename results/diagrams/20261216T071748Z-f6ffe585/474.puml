@@ -1,0 +1,18 @@
+@startuml
+' Partial diagram
+  start
+  :Make travel approval request;
+  :Receive travel offer;
+  :Assess proposal;
+  :Obtain another travel offer (if changes);
+  :Continue process (no changes);
+  :Carry out check;
+  :Make travel approval request (if not granted);
+  :Proceed after director approval;
+  :Send purchase request to travel agency;
+  :Send travel documents to traveler;
+  :Confirm receipt of documents;
+  :End process (documents received);
+  note right: Other extracted nodes: n6: Check approval
+  stop
+@enduml

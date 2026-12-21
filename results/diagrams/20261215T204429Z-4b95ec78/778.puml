@@ -1,0 +1,23 @@
+@startuml
+' Partial diagram
+  start
+  :Register your participation for the event;
+  if (Is there no fee?) then (no_fee)
+    :Proceed to register a post-seminar request;
+  else (fee)
+    if (Is there a fee?) then (no_fee)
+      :Create a purchase request;
+    else (fee)
+      :Register a post-seminar request;
+    endif
+    :Check if the purchase request has been approved;
+    if (Is the purchase request approved?) then (approved)
+      :Receive an approved notification;
+      :Register a post-seminar request;
+    else (rejected)
+      :Receive a rejection notification;
+    endif
+  endif
+  :Process ends;
+  stop
+@enduml

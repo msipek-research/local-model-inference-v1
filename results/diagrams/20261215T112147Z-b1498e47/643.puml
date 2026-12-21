@@ -1,0 +1,7 @@
+@startuml
+' Partial diagram
+  start
+  :Choose destination and calculate distance;
+  note right: Other extracted nodes: n2: Check if I need to book a train or flight?, n3: Book a train, n5: Code available within 24h?, n6: Call travel agency, n7: Hotel reservation, n8: Cancel journey\nOther extracted transitions: n2 -> n3, n2 -> n6, n2 -> n7, n2 -> n8, n3 -> n5, n5 -> n6, n6 -> n7, n7 -> end, n8 -> end
+  stop
+@enduml

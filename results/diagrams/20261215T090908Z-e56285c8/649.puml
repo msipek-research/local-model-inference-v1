@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  :Develop sales and operations plan;
+  :Develop operations plan;
+  :Enter disaggregation stage;
+  :Address planned independent requirements (PIR);
+  :Adjust MRP elements for PIR changes;
+  :Perform material requirements planning (MRP);
+  :Generate purchase requisitions, planned orders, and dependent requirements;
+  note right: Other extracted nodes: n1: Identify periodic planning needs and demand impacts
+  stop
+@enduml

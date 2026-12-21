@@ -1,0 +1,12 @@
+@startuml
+' Partial diagram
+  start
+  if (Is stock below threshold?) then (stock_below_threshold)
+    fork
+      :Replenish stock (all products);
+    fork again
+    end fork
+  else (stock_at_or_above_threshold)
+  endif
+  stop
+@enduml

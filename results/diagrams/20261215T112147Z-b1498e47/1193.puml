@@ -1,0 +1,16 @@
+@startuml
+' Partial diagram
+  start
+  :Place the order;
+  :Inform the customer they are not eligible to order;
+  :Perform availability check on product;
+  if (Is the product available?) then (product available?)
+    :Start producing missing parts;
+  else (product available?)
+  endif
+  :Continue the process;
+  :Prepare the products for shipment;
+  :Ship the products and send the invoice;
+  note right: Other extracted nodes: n12: fork\nOther extracted transitions: n13 -> n12
+  stop
+@enduml

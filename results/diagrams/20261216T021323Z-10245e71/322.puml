@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  :Bill for Purchased Goods/Services;
+  :Receive Invoice;
+  :Continue process;
+  :Continue process;
+  :Resolve non-compliance;
+  note right: Other extracted nodes: n4: Is the invoice incomplete?, n6: Is the invoice complete?, n8: Is the invoice non-compliant?, n5: Return invoice, n15: Return invoice, n9: Conduct further checks, n10: Is the invoice compliant?, n12: Can issue be resolved with a phone call?, n14: Requires mail back?\nOther extracted transitions: n4 -> n5, n6 -> n8, n13 -> n11, n8 -> n9, n8 -> n10, n5 -> n3, n15 -> n3, n9 -> n8, n10 -> n11, n10 -> n12, n12 -> n14, n14 -> n15, n14 -> n11
+  stop
+@enduml

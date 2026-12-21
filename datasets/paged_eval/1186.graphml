@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-1B6F663B-DCB4-4F4D-9247-A1321BB30D30">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Linking to a designated DS and sending the query</data>
+</node>
+<node id="sid-20CCB86D-AE9E-4E24-9F77-4BE16A7FDB48">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">ONS-Resolving URN to a domain-name</data>
+</node>
+<node id="sid-20D492F9-BAB9-44A9-90AF-2A90AE13BC92">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-534DEB0A-C0D0-458C-ABF1-2E6F4863EB9C">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Receiving a list of URLs in return</data>
+</node>
+<node id="sid-92DC2653-5CA3-43DD-96D0-202E24313414">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-F792B821-8D3E-4A4D-A423-42E05DC65B18">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Sending a DNS query</data>
+</node>
+<edge source="sid-1B6F663B-DCB4-4F4D-9247-A1321BB30D30" target="sid-20D492F9-BAB9-44A9-90AF-2A90AE13BC92"/>
+<edge source="sid-20CCB86D-AE9E-4E24-9F77-4BE16A7FDB48" target="sid-F792B821-8D3E-4A4D-A423-42E05DC65B18"/>
+<edge source="sid-534DEB0A-C0D0-458C-ABF1-2E6F4863EB9C" target="sid-1B6F663B-DCB4-4F4D-9247-A1321BB30D30"/>
+<edge source="sid-92DC2653-5CA3-43DD-96D0-202E24313414" target="sid-20CCB86D-AE9E-4E24-9F77-4BE16A7FDB48"/>
+<edge source="sid-F792B821-8D3E-4A4D-A423-42E05DC65B18" target="sid-534DEB0A-C0D0-458C-ABF1-2E6F4863EB9C"/>
+</graph></graphml>

@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  :New Resupply Cycle;
+  :Check Levels of Inventory;
+  if (Inventory > Minimum) then (Inventory > Minimum)
+    :Generate Above Minimum Report → End Resupply Cycle;
+  else (Inventory > Minimum)
+  endif
+  stop
+@enduml

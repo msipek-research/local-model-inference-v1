@@ -1,0 +1,6 @@
+@startuml
+  start
+  :Request reimbursement;
+  :Submit form and receipts;
+  stop
+@enduml

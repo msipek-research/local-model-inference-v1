@@ -1,0 +1,12 @@
+@startuml
+' Partial diagram
+  start
+  :Enter the metadata;
+  :Proceed to IN-Patient step;
+  :Send data to suppliers;
+  :Extract data from suppliers;
+  :Transfer data to doctor's phone;
+  :Confirm GOP;
+  :Conclude the process;
+  stop
+@enduml

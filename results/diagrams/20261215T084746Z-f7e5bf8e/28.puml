@@ -1,0 +1,37 @@
+@startuml
+start
+:Click "Start";
+:Select "Edit Report";
+if (Expense > 1000?) then (yes)
+  :Review the report;
+  if (Review decision?) then (rejected)
+    :Edit the report;
+  else (approved)
+    :Check for translation need;
+    if (Translation needed?) then (yes)
+      :Translate the receipts;
+      if (Review decision?) then (rejected)
+        :Edit the report;
+      else (approved)
+        :Confirm the receipts;
+      endif
+    else (no)
+      :Confirm the receipts;
+    endif
+  endif
+else (no)
+  :Check for translation need;
+  if (Translation needed?) then (yes)
+    :Translate the receipts;
+    if (Receipts decision?) then (rejected)
+      :Edit the report;
+    else (accepted)
+      :Process the expense;
+    endif
+  else (no)
+    :Edit the report;
+  endif
+endif
+:Process the expense;
+stop
+@enduml

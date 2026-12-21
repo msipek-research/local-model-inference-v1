@@ -1,0 +1,6 @@
+@startuml
+start
+:IDIS continuously calculates needs;
+:Order spare parts via SAP ET 2000;
+stop
+@enduml

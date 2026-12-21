@@ -1,0 +1,14 @@
+@startuml
+' Partial diagram
+  start
+  :Check purchase authority;
+  if (Is response 'okay'?) then (response == 'okay')
+    :Verify item availability;
+    if (Is item in stock?) then (item not in stock)
+    else (item in stock)
+    endif
+  else (response != 'okay')
+  endif
+  note right: Other extracted nodes: n6: join
+  stop
+@enduml

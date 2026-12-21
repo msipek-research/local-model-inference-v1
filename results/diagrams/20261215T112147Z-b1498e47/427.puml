@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  if (Check if answer is 'No') then (Only if previous check was 'No' and still 'No')
+    :Look up Vendor on SAP;
+  else (If prior answers were 'No' but now 'Yes', prioritize n3)
+  endif
+  :Lookup Vendor = Yes → enter invoice;
+  :Enter invoice in SAP;
+  :Place entered invoices in Outbox;
+  note right: Other extracted nodes: n2: Re-check if answer is 'No', n3: Answer is 'Yes' → prioritize invoice entry, n5: Vendor lookup fails → need Vendor master record, n6: End process after Vendor master record needed, n8: Lookup Vendor = No → need Vendor master record\nOther extracted transitions: n2 -> n5, n2 -> n6, n3 -> n8, n5 -> n6, n6 -> n5, n8 -> n6
+  stop
+@enduml

@@ -1,0 +1,8 @@
+@startuml
+  start
+  repeat
+    :Check the incoming order;
+  repeat while (Is the customer valid?) is (customer_invalid) not (customer_valid)
+  :End the process;
+  stop
+@enduml

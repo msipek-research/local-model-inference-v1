@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  :Check if the order has been received.;
+  :Compute a discount of 2% (sum 500–999).;
+  :Re-check the sum of the order.;
+  :If previously > 2000, compute discount 4%; else if 1000–1500, 3%; else if 500–999, 2%; else none.;
+  :Create the bill.;
+  note right: Other extracted nodes: n2: Is the sum of the order less than 500?, n3: Continue with the process (sum < 500)., n4: Compute a discount of 4% (sum > 2000)., n5: Re-check the sum of the order., n6: Is the sum of the order less than 500?, n7: Continue with the process (sum < 500)., n8: Compute a discount of 3% (sum 1000–1500)., n9: Re-check the sum of the order., n10: Is the sum of the order less than 500?, n11: Continue with the process (sum < 500).\nOther extracted transitions: n2 -> n3, n2 -> n8, n2 -> n4, n3 -> n5, n4 -> n5, n5 -> n6, n6 -> n7, n6 -> n12, n7 -> n5, n8 -> n9, n9 -> n10, n10 -> n11, n10 -> n12, n11 -> n5
+  stop
+@enduml

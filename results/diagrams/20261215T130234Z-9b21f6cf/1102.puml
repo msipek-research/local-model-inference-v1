@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  :Set case to 'In progress';
+  repeat
+    :Investigate the case;
+    :Communicate with the customer;
+  repeat while (Is communication complete?) is (communication_not_complete) not (communication_complete)
+  :Set case to 'Solved';
+  stop
+@enduml

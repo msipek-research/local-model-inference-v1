@@ -1,0 +1,14 @@
+@startuml
+' Partial diagram
+  start
+  :Register participation for the event;
+  if (Is there no fee?) then (no fee)
+    :Proceed to register post-seminar request;
+    :Register post-seminar request;
+  else (fee)
+    :Create purchase request;
+    :Receive rejection notification;
+  endif
+  note right: Other extracted nodes: n6: Is purchase request approved?, n7: Receive approved notification\nOther extracted transitions: n6 -> n7, n7 -> n9
+  stop
+@enduml

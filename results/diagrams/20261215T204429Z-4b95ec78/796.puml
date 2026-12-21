@@ -1,0 +1,14 @@
+@startuml
+' Partial diagram
+  start
+  :Sell cars;
+  if (Is there a bonus?) then (bonus)
+    :Continue the process;
+  else (no_bonus)
+  endif
+  :Continue the process;
+  :Pay the bill;
+  :Process ends;
+  note right: Other extracted nodes: n4: Is there a paycheck?
+  stop
+@enduml

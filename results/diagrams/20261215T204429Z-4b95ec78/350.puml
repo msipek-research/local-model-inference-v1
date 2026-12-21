@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  :Note the vendor number on the Invoice entry form;
+  :Proceed with the process;
+  :Enter the invoice data;
+  :Tick 'invoice entered' on the Invoice entry form;
+  :Place the invoice batch in the Urgent Outbox;
+  :Wait for hourly collection;
+  :Continue with the process;
+  note right: Other extracted nodes: n2: Choose to 'Sort Invoice by vendor'
+  stop
+@enduml

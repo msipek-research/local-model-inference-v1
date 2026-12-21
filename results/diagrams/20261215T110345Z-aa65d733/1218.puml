@@ -1,0 +1,7 @@
+@startuml
+start
+:Prepare the shipment;
+:Bill the customer;
+join
+stop
+@enduml

@@ -1,0 +1,17 @@
+@startuml
+' Partial diagram
+  start
+  :Pick up the order;
+  :Request a stock check;
+  :Check the stock;
+  if (Stock rejected?) then (stock rejected?)
+    :End process;
+  else (stock accepted (implicitly))
+    :Request shipping details;
+    :Receive shipping details;
+    :Send the goods;
+    :Send the invoice;
+    :End process;
+  endif
+  stop
+@enduml

@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-277F4529-BE8B-4C6B-ABB1-68589D93E0CB">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Upgrade Test Level</data>
+</node>
+<node id="sid-2DF6E786-5C77-4568-A632-5AC76F3341B4">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+  <data key="d2">Level satisfies project requirements?</data>
+</node>
+<node id="sid-4AADC008-E0B3-4D32-AB2F-93A0262EB1FB">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-4C1DB243-68D7-4B7D-9E21-DC22BBF31166">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Write a failing test</data>
+</node>
+<node id="sid-860D172E-77C2-4C4C-B287-5932F47866A2">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-B3DBC2D3-06E1-429E-845A-7A065C7F381E">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-B4288A8D-8566-435C-A455-5A1024102D5A">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-C442EFED-889B-4117-B0D1-94BFCAE76D9D">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+  <data key="d2">Test green?</data>
+</node>
+<node id="sid-D14B4EBF-C078-4C27-8632-FAA098F49245">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Understand BPMN Model</data>
+</node>
+<node id="sid-D46743FA-07BC-45FF-9B60-8FC8361C25DC">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Extend BPMN/mocks to make test pass</data>
+</node>
+<edge source="sid-277F4529-BE8B-4C6B-ABB1-68589D93E0CB" target="sid-B3DBC2D3-06E1-429E-845A-7A065C7F381E"/>
+<edge source="sid-2DF6E786-5C77-4568-A632-5AC76F3341B4" target="sid-277F4529-BE8B-4C6B-ABB1-68589D93E0CB">
+  <data key="d3">no</data>
+</edge>
+<edge source="sid-2DF6E786-5C77-4568-A632-5AC76F3341B4" target="sid-4AADC008-E0B3-4D32-AB2F-93A0262EB1FB">
+  <data key="d3">yes</data>
+</edge>
+<edge source="sid-4C1DB243-68D7-4B7D-9E21-DC22BBF31166" target="sid-860D172E-77C2-4C4C-B287-5932F47866A2"/>
+<edge source="sid-860D172E-77C2-4C4C-B287-5932F47866A2" target="sid-D46743FA-07BC-45FF-9B60-8FC8361C25DC"/>
+<edge source="sid-B3DBC2D3-06E1-429E-845A-7A065C7F381E" target="sid-4C1DB243-68D7-4B7D-9E21-DC22BBF31166"/>
+<edge source="sid-B4288A8D-8566-435C-A455-5A1024102D5A" target="sid-D14B4EBF-C078-4C27-8632-FAA098F49245"/>
+<edge source="sid-C442EFED-889B-4117-B0D1-94BFCAE76D9D" target="sid-2DF6E786-5C77-4568-A632-5AC76F3341B4">
+  <data key="d3">yes</data>
+</edge>
+<edge source="sid-C442EFED-889B-4117-B0D1-94BFCAE76D9D" target="sid-860D172E-77C2-4C4C-B287-5932F47866A2">
+  <data key="d3">no</data>
+</edge>
+<edge source="sid-D14B4EBF-C078-4C27-8632-FAA098F49245" target="sid-B3DBC2D3-06E1-429E-845A-7A065C7F381E"/>
+<edge source="sid-D46743FA-07BC-45FF-9B60-8FC8361C25DC" target="sid-C442EFED-889B-4117-B0D1-94BFCAE76D9D"/>
+</graph></graphml>

@@ -1,0 +1,14 @@
+@startuml
+  start
+  :Sell cars;
+  if (Get a bonus?) then (get a bonus)
+    :Continue the process;
+  else (skip)
+  endif
+  if (Get a paycheck?) then (get a paycheck)
+    :Continue the process;
+  else (skip)
+  endif
+  :Pay the bill;
+  stop
+@enduml

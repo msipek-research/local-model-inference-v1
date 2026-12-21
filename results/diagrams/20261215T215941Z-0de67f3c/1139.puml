@@ -1,0 +1,15 @@
+@startuml
+' Partial diagram
+  start
+  :Request information about the organization;
+  :Schedule an appointment;
+  if (Is customer in 'Intake' stage?) then (Yes)
+    :Control and measurement;
+    if (Target reached) then (Target reached)
+    else (No)
+    endif
+  else (No)
+  endif
+  note right: Other extracted nodes: n5: End process (Potential client), n6: Revisit after 2 weeks, n8: End process (dissatisfaction), n9: fork, n11: Re-evaluate customer status\nOther extracted transitions: n5 -> n9, n6 -> n8, n6 -> n11, n8 -> end, n8 -> n9, n9 -> n6, n11 -> n6, n11 -> end
+  stop
+@enduml

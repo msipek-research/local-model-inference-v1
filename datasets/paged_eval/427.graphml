@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-6796C721-FB9B-4679-B7B4-93097FFC5E3A">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Look up Vendor on SAP</data>
+</node>
+<node id="sid-A306FABA-D852-45F6-8AA4-0E7E809D40CF">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-AECFC035-4BE4-4597-B1F0-393A9C18A98F">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Invoice entered in SAP</data>
+</node>
+<node id="sid-B3D83D0B-28C7-487D-9D80-AB8FBC1C51CA">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-CEA0F007-ECE5-4B69-8678-F3B15E11901C">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-DD85FEB0-BB61-4071-BD6F-23AD8C35E0CC">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-E432AC70-2D05-44A7-B15A-303E55BA1EFB">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-EE6955EC-4FC5-425F-A82F-76D9C0ED6037">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-F701DD85-130B-46B9-A829-B24FF2D5542B">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Give priority</data>
+</node>
+<edge source="sid-6796C721-FB9B-4679-B7B4-93097FFC5E3A" target="sid-E432AC70-2D05-44A7-B15A-303E55BA1EFB"/>
+<edge source="sid-AECFC035-4BE4-4597-B1F0-393A9C18A98F" target="sid-A306FABA-D852-45F6-8AA4-0E7E809D40CF"/>
+<edge source="sid-B3D83D0B-28C7-487D-9D80-AB8FBC1C51CA" target="sid-6796C721-FB9B-4679-B7B4-93097FFC5E3A"/>
+<edge source="sid-CEA0F007-ECE5-4B69-8678-F3B15E11901C" target="sid-B3D83D0B-28C7-487D-9D80-AB8FBC1C51CA">
+  <data key="d3">No</data>
+</edge>
+<edge source="sid-CEA0F007-ECE5-4B69-8678-F3B15E11901C" target="sid-F701DD85-130B-46B9-A829-B24FF2D5542B">
+  <data key="d3">Yes</data>
+</edge>
+<edge source="sid-DD85FEB0-BB61-4071-BD6F-23AD8C35E0CC" target="sid-CEA0F007-ECE5-4B69-8678-F3B15E11901C"/>
+<edge source="sid-E432AC70-2D05-44A7-B15A-303E55BA1EFB" target="sid-AECFC035-4BE4-4597-B1F0-393A9C18A98F">
+  <data key="d3">Yes</data>
+</edge>
+<edge source="sid-E432AC70-2D05-44A7-B15A-303E55BA1EFB" target="sid-EE6955EC-4FC5-425F-A82F-76D9C0ED6037">
+  <data key="d3">No</data>
+</edge>
+<edge source="sid-F701DD85-130B-46B9-A829-B24FF2D5542B" target="sid-B3D83D0B-28C7-487D-9D80-AB8FBC1C51CA"/>
+</graph></graphml>

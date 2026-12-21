@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-013AC8A9-0573-4F27-B72E-608397C48EB5">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-1298DAD5-A58A-42C6-A47B-75E5F1E68E99">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Check the qulifications</data>
+</node>
+<node id="sid-2A8F1AF8-D676-41E1-8B9F-9740532E282C">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Record candidate name in temporary file</data>
+</node>
+<node id="sid-4DE2C57E-E6B0-4D38-92CA-FE9420D9B693">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Inform candidate of the non-acceptance</data>
+</node>
+<node id="sid-698B6DC6-7264-4A05-BCBB-F8B1E5C822B7">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Check application information</data>
+</node>
+<node id="sid-6B33465B-F5CA-462B-823D-16A6B1A75038">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-774CCCD8-D8EC-461B-838E-CDF05704A366">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-9A1D639E-2B78-4711-B495-3CB28679A174">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-D5EEEC44-8863-4B25-91D2-0B7A50337C5C">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-E7ADBC88-11BC-4F93-9D28-E1B2FE56BF08">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Enter data to central lecturer database</data>
+</node>
+<edge source="sid-1298DAD5-A58A-42C6-A47B-75E5F1E68E99" target="sid-6B33465B-F5CA-462B-823D-16A6B1A75038"/>
+<edge source="sid-2A8F1AF8-D676-41E1-8B9F-9740532E282C" target="sid-698B6DC6-7264-4A05-BCBB-F8B1E5C822B7"/>
+<edge source="sid-4DE2C57E-E6B0-4D38-92CA-FE9420D9B693" target="sid-013AC8A9-0573-4F27-B72E-608397C48EB5"/>
+<edge source="sid-698B6DC6-7264-4A05-BCBB-F8B1E5C822B7" target="sid-774CCCD8-D8EC-461B-838E-CDF05704A366"/>
+<edge source="sid-6B33465B-F5CA-462B-823D-16A6B1A75038" target="sid-4DE2C57E-E6B0-4D38-92CA-FE9420D9B693">
+  <data key="d3">Candidate not qualified</data>
+</edge>
+<edge source="sid-6B33465B-F5CA-462B-823D-16A6B1A75038" target="sid-E7ADBC88-11BC-4F93-9D28-E1B2FE56BF08">
+  <data key="d3">Candidate qualified</data>
+</edge>
+<edge source="sid-774CCCD8-D8EC-461B-838E-CDF05704A366" target="sid-1298DAD5-A58A-42C6-A47B-75E5F1E68E99">
+  <data key="d3">correct</data>
+</edge>
+<edge source="sid-774CCCD8-D8EC-461B-838E-CDF05704A366" target="sid-4DE2C57E-E6B0-4D38-92CA-FE9420D9B693">
+  <data key="d3">Incorrect</data>
+</edge>
+<edge source="sid-9A1D639E-2B78-4711-B495-3CB28679A174" target="sid-2A8F1AF8-D676-41E1-8B9F-9740532E282C"/>
+<edge source="sid-E7ADBC88-11BC-4F93-9D28-E1B2FE56BF08" target="sid-D5EEEC44-8863-4B25-91D2-0B7A50337C5C"/>
+</graph></graphml>

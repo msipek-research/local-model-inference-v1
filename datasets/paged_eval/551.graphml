@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="addDescription">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">addImagedescription</data>
+</node>
+<node id="endevent1">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="errorFlickrUpload">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="exclusivegateway1">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+  <data key="d2">Image upload successful</data>
+</node>
+<node id="exclusivegateway2">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+  <data key="d2">try again</data>
+</node>
+<node id="exclusivegateway3">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="startevent1">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="tryAgain">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">try again</data>
+</node>
+<node id="uploadImage">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">upload Image</data>
+</node>
+<edge source="addDescription" target="exclusivegateway3"/>
+<edge source="exclusivegateway1" target="endevent1">
+  <data key="d3">yes</data>
+</edge>
+<edge source="exclusivegateway1" target="tryAgain">
+  <data key="d3">no</data>
+</edge>
+<edge source="exclusivegateway2" target="errorFlickrUpload">
+  <data key="d3">no</data>
+</edge>
+<edge source="exclusivegateway2" target="exclusivegateway3">
+  <data key="d3">yes</data>
+</edge>
+<edge source="exclusivegateway3" target="uploadImage"/>
+<edge source="startevent1" target="addDescription"/>
+<edge source="tryAgain" target="exclusivegateway2"/>
+<edge source="uploadImage" target="exclusivegateway1"/>
+</graph></graphml>

@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-94F70E92-30C8-4FE2-ACE4-2B1A49348586">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Run Automated Payment Process</data>
+</node>
+<node id="sid-A80F9C88-2AAC-4BF4-B216-6AE484C66369">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-B882AAF9-5932-4F75-9B90-E8B64C6095FA">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-DC7E858D-B404-462F-8BCF-21CE79F09ED6">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Generate Payment Reports</data>
+</node>
+<edge source="sid-94F70E92-30C8-4FE2-ACE4-2B1A49348586" target="sid-DC7E858D-B404-462F-8BCF-21CE79F09ED6"/>
+<edge source="sid-B882AAF9-5932-4F75-9B90-E8B64C6095FA" target="sid-94F70E92-30C8-4FE2-ACE4-2B1A49348586"/>
+<edge source="sid-DC7E858D-B404-462F-8BCF-21CE79F09ED6" target="sid-A80F9C88-2AAC-4BF4-B216-6AE484C66369"/>
+</graph></graphml>

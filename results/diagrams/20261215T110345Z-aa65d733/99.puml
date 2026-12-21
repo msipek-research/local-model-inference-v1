@@ -1,0 +1,8 @@
+@startuml
+start
+:Update the member file;
+:Update the BNFC account receivable file;
+:Process the order;
+scan (processed order);
+stop
+@enduml

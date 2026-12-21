@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  :Start with Low Inventory;
+  :Create P.R.;
+  :Create P.R. (again);
+  :Submit P.O.;
+  :Send Payment;
+  note right: Other extracted nodes: n5: Check shipment status, n6: Shipment is okay?, n7: Shipment has problems?\nOther extracted transitions: n5 -> n7, n6 -> n5, n7 -> n5, n7 -> n6
+  stop
+@enduml

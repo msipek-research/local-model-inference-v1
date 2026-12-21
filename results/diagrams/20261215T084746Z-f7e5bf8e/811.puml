@@ -1,0 +1,40 @@
+@startuml
+start
+:Process incoming orders;
+if (Is order received?) then (yes)
+  :Send collected order list;
+  if (Order list collected?) then (yes)
+    :Implement in database;
+    if (Data implemented?) then (yes)
+      :Gather information in Excel file;
+      if (Information gathered?) then (yes)
+        :Check order and customer details;
+        if (Permit data option selected?) then (yes)
+          :Permit the data;
+        else (no)
+          :Do not permit the data;
+        endif
+        if (Data permitted?) then (yes)
+          :Release the data;
+        else (no)
+          :Contact selling agency;
+        endif
+        if (Orders to be released?) then (yes)
+          :Continue process;
+        else (no)
+          :Process ends;
+        endif
+      else (no)
+        :Continue process;
+      endif
+    else (no)
+      :Continue process;
+    endif
+  else (no)
+    :Continue process;
+  endif
+else (no)
+  :Continue process;
+endif
+stop
+@enduml

@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-4A41B6DD-4B64-4663-B654-597AD25FE33E">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Patient admission (T2)</data>
+</node>
+<node id="sid-5370532E-3DCC-4CD5-B074-F01ACF8C45BB">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-54E1E7CD-7915-4118-8046-50087F1FC5AD">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-6D2A8B95-FF4D-4A02-8F7B-FFAF5079E924">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Discharge (T4)</data>
+</node>
+<node id="sid-70BB2486-BADD-4E6C-B680-1D34CD44BC0B">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Pre-admission (T1)</data>
+</node>
+<node id="sid-8B8219A0-D9FE-4F52-A38D-654E52901E22">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Detection and treatment (T3)</data>
+</node>
+<node id="sid-C010EED5-0CAD-4F4B-829D-E669C090A3A3">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Follow up (T5)</data>
+</node>
+<edge source="sid-4A41B6DD-4B64-4663-B654-597AD25FE33E" target="sid-8B8219A0-D9FE-4F52-A38D-654E52901E22"/>
+<edge source="sid-5370532E-3DCC-4CD5-B074-F01ACF8C45BB" target="sid-70BB2486-BADD-4E6C-B680-1D34CD44BC0B"/>
+<edge source="sid-6D2A8B95-FF4D-4A02-8F7B-FFAF5079E924" target="sid-C010EED5-0CAD-4F4B-829D-E669C090A3A3"/>
+<edge source="sid-70BB2486-BADD-4E6C-B680-1D34CD44BC0B" target="sid-4A41B6DD-4B64-4663-B654-597AD25FE33E"/>
+<edge source="sid-8B8219A0-D9FE-4F52-A38D-654E52901E22" target="sid-6D2A8B95-FF4D-4A02-8F7B-FFAF5079E924"/>
+<edge source="sid-C010EED5-0CAD-4F4B-829D-E669C090A3A3" target="sid-54E1E7CD-7915-4118-8046-50087F1FC5AD"/>
+</graph></graphml>

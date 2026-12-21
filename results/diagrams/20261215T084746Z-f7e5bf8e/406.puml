@@ -1,0 +1,19 @@
+@startuml
+start
+:Make an appointment at the hairdresser's;
+if (Do you need your hair washed?) then (yes)
+  :Go to the hairdresser's;
+else (no)
+  if (Do you want your hair dyed?) then (yes)
+    :Go to the hairdresser's;
+  else (no)
+    if (Do you need a haircut?) then (yes)
+      :Go to the hairdresser's;
+    else (no)
+      exit (Process ends);
+    endif
+  endif
+endif
+:Pay the hairdresser;
+stop
+@enduml

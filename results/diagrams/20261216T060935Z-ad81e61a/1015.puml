@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  :Select the departure city;
+  :Select the destination city;
+  :Select the class;
+  :Choose your seat;
+  :Enter passenger type and number;
+  :Proceed to flight selection;
+  :End process;
+  note right: Other extracted nodes: n2: Select option (one way or return)
+  stop
+@enduml

@@ -1,0 +1,7 @@
+@startuml
+' Partial diagram
+  start
+  :Proceed with automatic handling;
+  note right: Other extracted nodes: n2: Is the request automatic?
+  stop
+@enduml

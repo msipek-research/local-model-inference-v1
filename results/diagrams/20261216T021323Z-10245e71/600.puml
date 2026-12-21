@@ -1,0 +1,22 @@
+@startuml
+  start
+  :Check rector's final year;
+  :Launch candidate proposal acceptance;
+  :Rector nominates self as candidate;
+  :Stop proposal acceptance;
+  if (Check candidate criteria) then (Candidate meets criteria)
+    :Include candidate in list;
+    :Promote candidate ideas;
+    :Organize public meeting;
+    repeat
+      :Conduct election;
+      :Count votes;
+      backward:Conduct another election;
+    repeat while (Check voting success) is (Voting failed) not (Voting successful)
+    :Announce election result;
+    :Conclude meeting and inform results;
+  else (Candidate does not meet criteria)
+    :Inform refusal and end process;
+  endif
+  stop
+@enduml

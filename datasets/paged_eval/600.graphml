@@ -1,0 +1,134 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-0247F113-08CE-42F3-B1C6-489169FFB696">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Reveal a list of candidates to public</data>
+</node>
+<node id="sid-3CB5CC6C-5259-4B34-BF10-8DA2ECD6F9D4">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-3D5CC583-B725-4728-9EA4-C99B05611AC2">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-4EAD1FE7-CF11-4DC2-88BC-2E80BE5F5C5E">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">promotes his or hers ideas to public</data>
+</node>
+<node id="sid-56A905E1-01CF-4A19-94C6-881863D2C769">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-5FC2B711-6E8B-419A-AFDE-B6097B8CCE0C">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">end the public meeting</data>
+</node>
+<node id="sid-6A1E10B1-FA49-46C2-AE76-03A4113D404C">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Launch accepting proposals of candidates for the position of rector</data>
+</node>
+<node id="sid-6B4C9D1F-4C36-4C2B-9C98-F73CC7EF06D1">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Form a list of candidates</data>
+</node>
+<node id="sid-6DDC4427-3A94-4BA3-9659-CDE8AB65F702">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">nominates himself or herself as a candidate for the given position</data>
+</node>
+<node id="sid-7BBAE98D-0E11-4579-984B-E42627968D98">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">announce the result of an election</data>
+</node>
+<node id="sid-80B8FA65-4FA6-4B73-911E-D3AFDD2E5D56">
+  <data key="d0">fork</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-8698992B-16E5-479B-B2B1-D35AAED5598E">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">start the public meeting</data>
+</node>
+<node id="sid-8894E369-55F3-4E64-8DC7-9E4B392D87BC">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">organise public meeting of Academic Senate</data>
+</node>
+<node id="sid-8EE5370D-939B-4BB1-94B0-4D1BA9F020C9">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">perform an election</data>
+</node>
+<node id="sid-9BD731E6-71A4-4655-AF11-7D3614F96655">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-9FD610CA-736E-4205-92E9-02F16B1CE6A4">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Check if members are able to vote a new rector</data>
+</node>
+<node id="sid-BE4A3544-F843-4C1B-9E78-67F13CDE338D">
+  <data key="d0">join</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-CC23698C-AF04-4863-8BCD-390766ECE4F9">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Let candides promotes their ideas to public</data>
+</node>
+<node id="sid-E78C020A-8DBD-4FC3-9657-A71A38C4CFC2">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Stop accepting proposals</data>
+</node>
+<node id="sid-F4841AF6-D686-4189-9CB1-FBE1F63C9C72">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-F708FE00-CDDC-4B9C-B745-3712382EF1C9">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">count votes</data>
+</node>
+<edge source="sid-0247F113-08CE-42F3-B1C6-489169FFB696" target="sid-80B8FA65-4FA6-4B73-911E-D3AFDD2E5D56"/>
+<edge source="sid-3CB5CC6C-5259-4B34-BF10-8DA2ECD6F9D4" target="sid-6B4C9D1F-4C36-4C2B-9C98-F73CC7EF06D1">
+  <data key="d3">candidates satisfies criteria</data>
+</edge>
+<edge source="sid-3CB5CC6C-5259-4B34-BF10-8DA2ECD6F9D4" target="sid-F4841AF6-D686-4189-9CB1-FBE1F63C9C72">
+  <data key="d3">candidate does not satisfy a criteria</data>
+</edge>
+<edge source="sid-4EAD1FE7-CF11-4DC2-88BC-2E80BE5F5C5E" target="sid-BE4A3544-F843-4C1B-9E78-67F13CDE338D"/>
+<edge source="sid-56A905E1-01CF-4A19-94C6-881863D2C769" target="sid-7BBAE98D-0E11-4579-984B-E42627968D98">
+  <data key="d3">voting was successful</data>
+</edge>
+<edge source="sid-56A905E1-01CF-4A19-94C6-881863D2C769" target="sid-8EE5370D-939B-4BB1-94B0-4D1BA9F020C9">
+  <data key="d3">voting failed</data>
+</edge>
+<edge source="sid-5FC2B711-6E8B-419A-AFDE-B6097B8CCE0C" target="sid-3D5CC583-B725-4728-9EA4-C99B05611AC2"/>
+<edge source="sid-6A1E10B1-FA49-46C2-AE76-03A4113D404C" target="sid-6DDC4427-3A94-4BA3-9659-CDE8AB65F702"/>
+<edge source="sid-6B4C9D1F-4C36-4C2B-9C98-F73CC7EF06D1" target="sid-0247F113-08CE-42F3-B1C6-489169FFB696"/>
+<edge source="sid-6DDC4427-3A94-4BA3-9659-CDE8AB65F702" target="sid-E78C020A-8DBD-4FC3-9657-A71A38C4CFC2"/>
+<edge source="sid-7BBAE98D-0E11-4579-984B-E42627968D98" target="sid-5FC2B711-6E8B-419A-AFDE-B6097B8CCE0C"/>
+<edge source="sid-80B8FA65-4FA6-4B73-911E-D3AFDD2E5D56" target="sid-4EAD1FE7-CF11-4DC2-88BC-2E80BE5F5C5E"/>
+<edge source="sid-80B8FA65-4FA6-4B73-911E-D3AFDD2E5D56" target="sid-CC23698C-AF04-4863-8BCD-390766ECE4F9"/>
+<edge source="sid-8698992B-16E5-479B-B2B1-D35AAED5598E" target="sid-9FD610CA-736E-4205-92E9-02F16B1CE6A4"/>
+<edge source="sid-8894E369-55F3-4E64-8DC7-9E4B392D87BC" target="sid-8698992B-16E5-479B-B2B1-D35AAED5598E"/>
+<edge source="sid-8EE5370D-939B-4BB1-94B0-4D1BA9F020C9" target="sid-F708FE00-CDDC-4B9C-B745-3712382EF1C9"/>
+<edge source="sid-9BD731E6-71A4-4655-AF11-7D3614F96655" target="sid-6A1E10B1-FA49-46C2-AE76-03A4113D404C"/>
+<edge source="sid-9FD610CA-736E-4205-92E9-02F16B1CE6A4" target="sid-8EE5370D-939B-4BB1-94B0-4D1BA9F020C9"/>
+<edge source="sid-BE4A3544-F843-4C1B-9E78-67F13CDE338D" target="sid-8894E369-55F3-4E64-8DC7-9E4B392D87BC"/>
+<edge source="sid-CC23698C-AF04-4863-8BCD-390766ECE4F9" target="sid-BE4A3544-F843-4C1B-9E78-67F13CDE338D"/>
+<edge source="sid-E78C020A-8DBD-4FC3-9657-A71A38C4CFC2" target="sid-3CB5CC6C-5259-4B34-BF10-8DA2ECD6F9D4"/>
+<edge source="sid-F708FE00-CDDC-4B9C-B745-3712382EF1C9" target="sid-56A905E1-01CF-4A19-94C6-881863D2C769"/>
+</graph></graphml>

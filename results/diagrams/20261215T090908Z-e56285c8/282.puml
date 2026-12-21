@@ -1,0 +1,7 @@
+@startuml
+' Partial diagram
+  start
+  :Refuse to fulfill the order and end;
+  note right: Other extracted nodes: n1: Check authority to make a purchase, n2: Is response 'okay'? (decision), n3: Verify the availability, n5: Check if item is in stock, n6: Process ends\nOther extracted transitions: n1 -> n2, n2 -> n3, n2 -> n1, n3 -> n5, n5 -> n6, n5 -> end, n6 -> end
+  stop
+@enduml

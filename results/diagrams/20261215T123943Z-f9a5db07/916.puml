@@ -1,0 +1,30 @@
+@startuml
+start
+:Orders Required?;
+:Place Bulk Order?;
+if ("Order with prior internal credit allowance") then (yes)
+  :Process Order for Delivery?;
+else (no)
+  if (Order exceeds purchaser's credit allowance?) then (yes)
+    :Outstanding Balance?;
+    :New Order Placed?;
+    :Record in Accounts Receivable?;
+    :Process ends at Warehouse?;
+  else (no)
+    :Payments Received?;
+    if (Payments Received?) then (yes)
+      :Continue Process?;
+    else (no)
+      :Order Dropped?;
+    endif
+  endif
+endif
+:Identify Order for Installation?;
+if (Installation Required?) then (yes)
+  :Schedule Installation?;
+  :Assign Installer?;
+else (no)
+  :Pack for Delivery?;
+endif
+stop
+@enduml

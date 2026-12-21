@@ -1,0 +1,16 @@
+@startuml
+' Partial diagram
+  start
+  :Continue the process (returned items).;
+  :Count and compare items to original contract.;
+  if (If 'Order is complete and all items were returned,', then proceed.) then (Order is complete and all items were returned)
+    :Order complete and items returned -> proceed.;
+  else (Order is incomplete and items are missing)
+    :Order incomplete/missing -> continue.;
+    :Email customer about missing items and replacement charges.;
+  endif
+  :Order complete & damaged -> email customer.;
+  :Temporarily take items out of inventory (damaged).;
+  note right: Other extracted nodes: n12: If 'Order is complete but items are damaged,', email customer about damage and additional charges.\nOther extracted transitions: n12 -> n11, n14 -> n11
+  stop
+@enduml

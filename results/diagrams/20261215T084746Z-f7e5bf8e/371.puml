@@ -1,0 +1,10 @@
+@startuml
+start
+:Doctor receives a request;
+:Doctor sends an appointment;
+:Doctor receives the symptoms;
+:Doctor sends a prescription pickup;
+:Doctor receives a medicine request;
+:Doctor sends the medicine;
+stop
+@enduml

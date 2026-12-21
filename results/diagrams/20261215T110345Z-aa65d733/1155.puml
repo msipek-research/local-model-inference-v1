@@ -1,0 +1,20 @@
+@startuml
+start
+check (Sum of order < 500)?
+if yes then (continue) else (compute discounts)
+  if (Sum > 2000) then (discount 4%)
+    :Compute discount 4%
+  else (Sum between 1000 and 1500) then (discount 3%)
+    :Compute discount 3%
+  else (Sum between 500 and 999) then (discount 2%)
+    :Compute discount 2%
+  endif
+  if (Sum < 500) then (continue)
+  else (compute appropriate discount based on range)
+    :Compute discount
+  endif
+end if
+create bill
+:Create the bill;
+process ends
+@enduml

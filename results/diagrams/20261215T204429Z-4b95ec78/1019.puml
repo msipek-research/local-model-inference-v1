@@ -1,0 +1,52 @@
+@startuml
+' Partial diagram
+  start
+  :Advise unsuccessful candidates;
+  if (Are there no more candidates?) then (no more candidates)
+    :Re-advertise the position;
+  else (there are more candidates)
+    :Sort out terms and conditions of the offer;
+    if (Has candidate accepted voluntary redundancy?) then (candidate has not accepted)
+      :Candidate has not accepted;
+    else (candidate has accepted)
+      :Candidate has accepted;
+    endif
+  endif
+  :Send Appointment Approval form;
+  :Received by next level manager;
+  if (Is approver an external resource?) then (approver is existing employee)
+    :Process continues;
+  else (approver is external resource)
+  endif
+  :Send form and other documentation to client HR;
+  :HR scans completed form and records position;
+  if (Are there any variations?) then (there are any variations)
+    :Variations require complete business case;
+  else (no variations)
+  endif
+  :No variations, process continues;
+  :Appointment Approval is carried forward;
+  if (Position requires medical assessment?) then (position requires medical assessment)
+    :Requires 12% rate;
+    :Medical assessment applicable for 12 days;
+  else (position does not require medical assessment)
+  endif
+  :Inform recruitment manager of Preferred Candidate's medical assessments;
+  :Liaise with HR representative to confirm offer;
+  :Assessment is not satisfactory;
+  :Contact next candidate on shortlist;
+  :Assessment is satisfactory;
+  :Process continues;
+  :Make formal verbal offer of employment to candidate;
+  :Candidate accepts;
+  :Create formal written offer;
+  :Send commencement pack and letter of appointment to candidate;
+  if (Is 40% rate applicable?) then (40% rate applicable)
+    :Renegotiation required;
+  else (40% rate not applicable)
+  endif
+  :Renegotiation unsuccessful;
+  :Identify next candidate on shortlist;
+  note right: Other extracted transitions: n36 -> n3
+  stop
+@enduml

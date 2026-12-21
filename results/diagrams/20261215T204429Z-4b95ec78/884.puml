@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  :Provide the requested shipping information;
+  :Determine the shipping details;
+  :Confirm the shipping address and ensure it is correct;
+  :Select the desired shipping speed;
+  :Process comes to an end;
+  note right: Other extracted nodes: n3: Is a 'Saved shipping address' selected?, n4: Is a 'New shipping address' entered?\nOther extracted transitions: n3 -> n4, n4 -> n5, n4 -> n3
+  stop
+@enduml

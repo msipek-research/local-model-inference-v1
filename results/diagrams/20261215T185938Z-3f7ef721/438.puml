@@ -1,0 +1,15 @@
+@startuml
+' Partial diagram
+  start
+  repeat
+    :Prepare Invoice for verification;
+  repeat while (Is Invoice ready?) is (Invoice ready) not (Invoice not ready)
+  :Check Invoice completeness;
+  :Check SLA;
+  :Check invoice compliance;
+  :Allocate to Data Entry Officer;
+  :Process invoice batch;
+  :Move to outbox;
+  :Clear outbox;
+  stop
+@enduml

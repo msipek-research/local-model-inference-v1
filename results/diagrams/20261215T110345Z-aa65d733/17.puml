@@ -1,0 +1,6 @@
+@startuml
+start
+:Register for classes and obtain an invoice;
+:Fill out and submit the Educational Assistance Form;
+stop
+@enduml

@@ -1,0 +1,29 @@
+@startuml
+start
+:Receive the form;
+:Check if it is complete?;
+if (Is complete?) then (no)
+  :Send back;
+  stop
+else (yes)
+endif
+:Check if income needs verification?;
+if (Income needs verification?) then (yes)
+  :Check deductibles;
+  :Check the house;
+  :Make decision?;
+  if (Need to check declaration?) then (yes)
+    :End process;
+    stop
+  else (no)
+    :Invite declarant?;
+    if (Invite required?) then (yes)
+      :End process;
+      stop
+    else (no)
+    endif
+  endif
+else (no)
+endif
+stop
+@enduml

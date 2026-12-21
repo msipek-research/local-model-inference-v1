@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  :ONS-Resolving URN to a domain-name;
+  :ONS-Resolving URN to a domain-name;
+  :Send DNS query;
+  :Link to designated DS;
+  :Process ends;
+  note right: Other extracted nodes: n1: Is the input a 'URN'? , n3: Proceed with URL as is, n4: Check if input is a 'URN' or 'URL' again\nOther extracted transitions: n1 -> n3, n3 -> n4, n4 -> n1, n4 -> n5
+  stop
+@enduml

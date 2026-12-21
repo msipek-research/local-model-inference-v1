@@ -1,0 +1,11 @@
+@startuml
+  start
+  if (Is the input a 'URN'?) then (is_URN_true)
+    :ONS-Resolving URN to domain-name;
+  else (is_URN_false)
+    :Continue with URL handling;
+  endif
+  :Send DNS query;
+  :Link to designated DS;
+  stop
+@enduml

@@ -1,0 +1,9 @@
+@startuml
+  start
+  :Begin the process on stockdooWeb;
+  :Like the Company;
+  while (Check if the user has already liked the company) is (not liked)
+  endwhile (already liked)
+  :Save the action;
+  stop
+@enduml

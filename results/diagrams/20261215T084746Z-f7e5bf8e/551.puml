@@ -1,0 +1,15 @@
+@startuml
+start
+:Upload the image;
+if (Is the message "Image upload successful"?) then (yes)
+  :End the process;
+else (no)
+  if (Is the upload successful?) then (yes)
+    :Try again;
+  else (no)
+    :Error occurred;
+    :End the process;
+  endif
+endif
+stop
+@enduml

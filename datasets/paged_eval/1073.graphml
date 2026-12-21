@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-C3AE506E-9E77-430D-9262-463CD5952577">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-E57EAD52-E5D3-4D15-B081-A8D374D5B0A7">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Check customer</data>
+</node>
+<node id="sid-FFAB558D-8429-45A9-8E0F-DC04D3B6FF22">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<edge source="sid-C3AE506E-9E77-430D-9262-463CD5952577" target="sid-E57EAD52-E5D3-4D15-B081-A8D374D5B0A7"/>
+<edge source="sid-E57EAD52-E5D3-4D15-B081-A8D374D5B0A7" target="sid-FFAB558D-8429-45A9-8E0F-DC04D3B6FF22"/>
+</graph></graphml>

@@ -1,0 +1,17 @@
+@startuml
+' Partial diagram
+  start
+  :Place an Order;
+  :Check Customer's Credit Limit;
+  :Check Availability of Article;
+  :Collect Goods;
+  fork
+    :Ship Goods;
+  fork again
+    :Send Invoice;
+  end fork
+  :Send Order Confirmation;
+  :Check Payment Status;
+  :Close Order (payment received);
+  stop
+@enduml

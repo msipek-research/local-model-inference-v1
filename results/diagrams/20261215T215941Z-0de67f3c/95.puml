@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  :Send the form;
+  :Receive approval;
+  :Clarify timing with TS;
+  :Check approval;
+  :Authorize (internal);
+  :Send docs to HR;
+  :Send to HR services;
+  note right: Other extracted nodes: n11: Are there variations?\nOther extracted transitions: n9 -> n11, n11 -> n9
+  stop
+@enduml

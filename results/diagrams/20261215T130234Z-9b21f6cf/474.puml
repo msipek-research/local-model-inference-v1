@@ -1,0 +1,25 @@
+@startuml
+' Partial diagram
+  start
+  :Make travel approval request;
+  repeat
+    :Receive travel offer;
+    :Assess proposal;
+    backward:Request travel offer for changes;
+  repeat while (Continue to approval check) is (Changes requested) not (No changes requested)
+  :Check approval;
+  fork
+    :Create purchase request;
+  fork again
+  end fork
+  if (Director approval decision) then (Director Rejection)
+    :End process (Director Rejection);
+  else (Director Approval)
+    :Continue process (Director Approval);
+    :Send purchase request to agency;
+    :Send travel documents;
+    :Receive travel documents;
+    :Confirm receipt;
+  endif
+  stop
+@enduml

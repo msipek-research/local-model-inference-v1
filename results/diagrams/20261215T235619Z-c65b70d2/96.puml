@@ -1,0 +1,8 @@
+@startuml
+' Partial diagram
+  start
+  :Start and enter metadata;
+  :Proceed to IN-Patient step;
+  :Confirm GOP;
+  stop
+@enduml

@@ -1,0 +1,34 @@
+@startuml
+start
+:Check answer (first)?
+if (Yes) then (Yes)
+  :Give priority;
+  :Look up Vendor in SAP;
+  if (Vendor exists?) then (Yes)
+    :Enter invoice in SAP;
+    :Place in Outbox;
+    stop
+  else (No)
+    :Need Vendor master record;
+    stop
+  endif
+else (No)
+  :Continue process;
+endif
+:Check answer (second)?
+if (Yes) then (Yes)
+  :Give priority;
+  :Look up Vendor in SAP;
+  if (Vendor exists?) then (Yes)
+    :Enter invoice in SAP;
+    :Place in Outbox;
+    stop
+  else (No)
+    :Need Vendor master record;
+    stop
+  endif
+else (No)
+  :Continue process;
+endif
+stop
+@enduml

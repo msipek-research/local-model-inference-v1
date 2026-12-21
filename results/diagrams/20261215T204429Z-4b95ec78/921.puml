@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  :Start the process for ACME;
+  :Begin with the New Resupply Cycle;
+  :Check Levels of Inventory;
+  :Generate an Above Minimum Report;
+  :End Resupply Cycle;
+  note right: Other extracted nodes: n4: Is inventory greater than the minimum?, n6: Is inventory below or equal to the minimum?, n7: Generate an Equal to or below minimum Report, n8: Is an Above Minimum Report generated?, n10: Create POs, n11: Is an Equal to or below minimum Report generated?, n12: POs Review, n13: Is POs rejected?, n14: Rework POs, n15: Is POs approved?, n16: Print and release POs in the system\nOther extracted transitions: n4 -> n6, n6 -> n7, n6 -> n4, n7 -> n11, n8 -> n4, n10 -> n12, n11 -> n13, n11 -> n15, n12 -> n13, n13 -> n14, n13 -> n15, n14 -> n10, n15 -> n16, n15 -> end, n16 -> end
+  stop
+@enduml

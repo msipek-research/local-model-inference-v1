@@ -1,0 +1,7 @@
+@startuml
+' Partial diagram
+  start
+  :Receive applications;
+  note right: Other extracted nodes: n2: fork, n3: Provide evaluation sheet, n4: join, n5: Consolidate ranking sheet, n6: Distribute consolidated ranking sheet, n7: Schedule panel meeting session\nOther extracted transitions: n2 -> n3, n2 -> n4, n3 -> n4, n4 -> n5, n5 -> n6, n6 -> n7, n7 -> end
+  stop
+@enduml

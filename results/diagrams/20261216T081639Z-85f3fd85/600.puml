@@ -1,0 +1,23 @@
+@startuml
+  start
+  :Begin with the rector's final year;
+  :Acceptance of proposals for candidates;
+  :Rector nominates themselves as a candidate;
+  :Stop acceptance of proposals after nominations;
+  while (If candidate meets criteria (include in list)) is (meets criteria -> include; else -> n6)
+  endwhile (does not meet criteria)
+  :Inform candidate of refusal (if not meet criteria);
+  :Form the list of candidates;
+  :Make the list of candidates public;
+  :Candidates promote ideas to the public;
+  :Organize a public meeting of the Academic Senate;
+  :Conclude the public meeting;
+  :Vote for a new rector at the meeting;
+  :Election conducted;
+  :Count the votes;
+  while (If voting fails (another election needed)) is (fails -> another election (n15))
+  endwhile (succeeds -> announce (n16))
+  :If voting succeeds (announce result);
+  :Inform candidate of election results;
+  stop
+@enduml

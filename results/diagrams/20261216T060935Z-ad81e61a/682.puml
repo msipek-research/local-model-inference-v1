@@ -1,0 +1,15 @@
+@startuml
+' Partial diagram
+  start
+  :Calculate Insurance;
+  :Present Insurance Conditions;
+  if (Ask if you want insurance?) then (Guard for decision outcomes: 'yes' -> n5; 'no' -> n4)
+    :Continue the process (if no);
+  else (Yes outcome leads to n5.)
+    :Book Insurance (if yes);
+  endif
+  :Continue the process (if no again);
+  :Book Insurance (final, ends process);
+  note right: Other extracted transitions: n7 -> n5
+  stop
+@enduml

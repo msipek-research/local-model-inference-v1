@@ -1,0 +1,18 @@
+@startuml
+  start
+  :Verify the amount;
+  if (Is the amount less than 200 €?) then (amount < 200 €)
+    :Approve the expense report;
+  else (amount >= 200 €)
+    if (Is the amount 200 € or more?) then (expense report is acceptable)
+      :Evaluate the expense report;
+      if (Is the expense report acceptable?) then (expense report is acceptable)
+        :Approve and end the process;
+      else (expense report is not acceptable)
+      endif
+    else (expense report is not acceptable)
+    endif
+  endif
+  :End the process;
+  stop
+@enduml

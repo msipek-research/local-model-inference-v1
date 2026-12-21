@@ -1,0 +1,12 @@
+@startuml
+  start
+  :Obtain raw material;
+  if (Is raw material available in stock?) then (raw_material_not_available)
+    :Select a supplier;
+    :Send purchase order;
+    :Check raw material (after order sent);
+  else (raw_material_available)
+    :Check raw material;
+  endif
+  stop
+@enduml

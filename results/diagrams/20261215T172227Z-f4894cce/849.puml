@@ -1,0 +1,21 @@
+@startuml
+  start
+  :Receive the loan application;
+  fork
+    :Assess the loan risk;
+  fork again
+    :Check the credit history;
+  end fork
+  repeat
+    :Assess the applicant's eligibility;
+    if (Is the applicant eligible?) then (eligible)
+      :Prepare the acceptance pack;
+    else (not_eligible)
+    endif
+    :Reject the application;
+  repeat while (Is the application rejected?) is (not_rejected) not (rejected)
+  :End the loan application process;
+  :Send the prepared acceptance pack;
+  :Process ends;
+  stop
+@enduml

@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  :Low Inventory;
+  :Create P.R.;
+  :Submit P.O.;
+  repeat
+    :Ship Material;
+    backward:Communicate shipment problems;
+  repeat while (Check if shipment is okay?) is (shipment is not okay) not (shipment is okay)
+  :Send Payment;
+  stop
+@enduml

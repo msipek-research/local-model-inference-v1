@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  :Add the image description and upload the image;
+  if (Check if 'Image upload successful' message appears) then (image upload successful)
+    :End the process (successful upload);
+  else (image upload failed/unsuccessful)
+    :Try again (re-upload);
+    :Error occurs (unsuccessful upload) - end;
+  endif
+  note right: Other extracted nodes: n7: Option to try again selected?, n8: Option to try again not selected?\nOther extracted transitions: n7 -> n8, n8 -> n7, n8 -> n9
+  stop
+@enduml

@@ -1,0 +1,13 @@
+@startuml
+  start
+  :Create the offer;
+  :Prepare a message;
+  while (Is the address okay?) is (address is not okay)
+    :Request a valid address;
+  endwhile (address is okay)
+  if (Is a response received?) then (response received)
+    :Await an answer;
+  else (uncertainty)
+  endif
+  stop
+@enduml

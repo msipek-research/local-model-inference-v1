@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  if (Check stock levels) then (n2)
+    if (Is stock below threshold?) then (stock_below_threshold)
+      :Replenish stock;
+    else (stock_above_threshold)
+    endif
+  else (stock_above_threshold)
+  endif
+  note right: Other extracted nodes: n4: All products processed?, n5: End process\nOther extracted transitions: n4 -> n5, n4 -> n4, n5 -> end
+  stop
+@enduml

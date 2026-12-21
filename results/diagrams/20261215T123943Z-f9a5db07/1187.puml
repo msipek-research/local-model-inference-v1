@@ -1,0 +1,21 @@
+@startuml
+start
+:Customer makes an enquiry;
+fork
+  :Check if article is in stock;
+  if (Is article available?) then (yes)
+    :Continue with process;
+  else (no)
+    :Abort enquiry;
+    stop
+  endif
+end fork
+fork again
+  :Reserve the article;
+  :Calculate the price;
+end fork
+:Send the offer;
+:Wait for customer acceptance;
+:Dispatch the article;
+stop
+@enduml

@@ -1,0 +1,20 @@
+@startuml
+' Partial diagram
+  start
+  :Informational meeting;
+  :Work on the storyboard;
+  fork
+    :Site design (10 days);
+  fork again
+    :Prepare the content;
+  end fork
+  :Site development (2 days);
+  :Review the site (1 day);
+  if (Is the review successful?) then (review_successful)
+    :Approval stage (half a day);
+  else (review_failed)
+    :Rebuild the site (3 days);
+  endif
+  note right: Other extracted nodes: n19: Is the rebuild rejected?
+  stop
+@enduml

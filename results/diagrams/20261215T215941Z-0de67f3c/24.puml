@@ -1,0 +1,15 @@
+@startuml
+  start
+  :Request authorisation;
+  if (Is authorisation given?) then (authorisation_given)
+    :Obtain Parts from stock;
+    :End process;
+  else (authorisation_not_given)
+    :Stop work until Parts arrive;
+    while (Are Parts arrived?) is (parts_not_arrived)
+    endwhile (null)
+    :Resume work;
+    :End process;
+  endif
+  stop
+@enduml

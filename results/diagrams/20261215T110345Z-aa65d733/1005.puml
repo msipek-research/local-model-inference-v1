@@ -1,0 +1,5 @@
+@startuml
+@startuml
+begin
+    I_Start --> I_Task1 --> I_Timer --> I_End
+@enduml

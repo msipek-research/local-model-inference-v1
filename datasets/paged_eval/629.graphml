@@ -1,0 +1,120 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-008FC6BB-611C-41DD-A798-370FBBCC317D">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-1B1DF1B6-5049-4E0B-9644-D839424E6939">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Assign container to gross pathology request</data>
+</node>
+<node id="sid-208A50CB-514E-4F42-8024-BB07EFAA9D70">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Specimen description</data>
+</node>
+<node id="sid-2652CFB2-2362-415E-AA69-78AFF3A8949B">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Write pathology report</data>
+</node>
+<node id="sid-3B7D3804-8E33-40A1-AA33-34CA1D3157D3">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-56F5B4F1-22A4-4898-B0B2-C7605477A8E6">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Confirmation pathology report</data>
+</node>
+<node id="sid-76907378-2381-4D4D-B82A-8AB9C9466D5D">
+  <data key="d0">join</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-787E46E3-D5FB-431A-86C5-A3456E517D9C">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Assign cases to pathologist</data>
+</node>
+<node id="sid-7E5F1324-0FE8-47EC-99F4-AA101E5FAD35">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Post report processing</data>
+</node>
+<node id="sid-8D60B96F-5022-4AAF-9D5E-E8610485167A">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+  <data key="d2">Digitalization?</data>
+</node>
+<node id="sid-A9A85007-AE64-4405-80D9-B785988AF114">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Macroscopic description writing</data>
+</node>
+<node id="sid-B3117DE0-41FA-455B-AA72-CA42B08166B3">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Microscopic examination and diagnosis</data>
+</node>
+<node id="sid-B4C39054-DACF-402E-B780-C8CDF792007E">
+  <data key="d0">fork</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-BA968854-90AD-4CDB-ABB0-3D19F59157D6">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Digitalization</data>
+</node>
+<node id="sid-BD8A00D5-EF22-49A5-A584-5936DA67E97C">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Tissue processing</data>
+</node>
+<node id="sid-C8B4FE55-0E25-4F21-BC43-71FC3F92AA0C">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Registration gross pathology request (cont.)</data>
+</node>
+<node id="sid-D6CE2FAB-7E98-477D-8D47-AC079A315CDC">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Delivery pathology report</data>
+</node>
+<node id="sid-E6B21523-F3B0-4A2D-84D7-7FB654AF6AED">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-EB193EC8-8F4D-4428-9D3B-97E4468D8EC3">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Registration gross pathology request</data>
+</node>
+<edge source="sid-008FC6BB-611C-41DD-A798-370FBBCC317D" target="sid-76907378-2381-4D4D-B82A-8AB9C9466D5D"/>
+<edge source="sid-1B1DF1B6-5049-4E0B-9644-D839424E6939" target="sid-208A50CB-514E-4F42-8024-BB07EFAA9D70"/>
+<edge source="sid-208A50CB-514E-4F42-8024-BB07EFAA9D70" target="sid-B4C39054-DACF-402E-B780-C8CDF792007E"/>
+<edge source="sid-2652CFB2-2362-415E-AA69-78AFF3A8949B" target="sid-56F5B4F1-22A4-4898-B0B2-C7605477A8E6"/>
+<edge source="sid-3B7D3804-8E33-40A1-AA33-34CA1D3157D3" target="sid-EB193EC8-8F4D-4428-9D3B-97E4468D8EC3"/>
+<edge source="sid-56F5B4F1-22A4-4898-B0B2-C7605477A8E6" target="sid-D6CE2FAB-7E98-477D-8D47-AC079A315CDC"/>
+<edge source="sid-76907378-2381-4D4D-B82A-8AB9C9466D5D" target="sid-787E46E3-D5FB-431A-86C5-A3456E517D9C"/>
+<edge source="sid-787E46E3-D5FB-431A-86C5-A3456E517D9C" target="sid-B3117DE0-41FA-455B-AA72-CA42B08166B3"/>
+<edge source="sid-7E5F1324-0FE8-47EC-99F4-AA101E5FAD35" target="sid-E6B21523-F3B0-4A2D-84D7-7FB654AF6AED"/>
+<edge source="sid-8D60B96F-5022-4AAF-9D5E-E8610485167A" target="sid-008FC6BB-611C-41DD-A798-370FBBCC317D">
+  <data key="d3">no</data>
+</edge>
+<edge source="sid-8D60B96F-5022-4AAF-9D5E-E8610485167A" target="sid-BA968854-90AD-4CDB-ABB0-3D19F59157D6">
+  <data key="d3">yes</data>
+</edge>
+<edge source="sid-A9A85007-AE64-4405-80D9-B785988AF114" target="sid-76907378-2381-4D4D-B82A-8AB9C9466D5D"/>
+<edge source="sid-B3117DE0-41FA-455B-AA72-CA42B08166B3" target="sid-2652CFB2-2362-415E-AA69-78AFF3A8949B"/>
+<edge source="sid-B4C39054-DACF-402E-B780-C8CDF792007E" target="sid-BD8A00D5-EF22-49A5-A584-5936DA67E97C"/>
+<edge source="sid-B4C39054-DACF-402E-B780-C8CDF792007E" target="sid-C8B4FE55-0E25-4F21-BC43-71FC3F92AA0C"/>
+<edge source="sid-BA968854-90AD-4CDB-ABB0-3D19F59157D6" target="sid-008FC6BB-611C-41DD-A798-370FBBCC317D"/>
+<edge source="sid-BD8A00D5-EF22-49A5-A584-5936DA67E97C" target="sid-8D60B96F-5022-4AAF-9D5E-E8610485167A"/>
+<edge source="sid-C8B4FE55-0E25-4F21-BC43-71FC3F92AA0C" target="sid-A9A85007-AE64-4405-80D9-B785988AF114"/>
+<edge source="sid-D6CE2FAB-7E98-477D-8D47-AC079A315CDC" target="sid-7E5F1324-0FE8-47EC-99F4-AA101E5FAD35"/>
+<edge source="sid-EB193EC8-8F4D-4428-9D3B-97E4468D8EC3" target="sid-1B1DF1B6-5049-4E0B-9644-D839424E6939"/>
+</graph></graphml>

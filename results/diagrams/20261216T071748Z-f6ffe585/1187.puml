@@ -1,0 +1,15 @@
+@startuml
+' Partial diagram
+  start
+  :Customer makes an enquiry;
+  if (Check if the article is in stock) then (if available then continue else abort)
+    if (Article is available) then (only if n2 was available)
+    else (after reservation)
+      :Calculate the price;
+    endif
+  else (if not available then stop)
+  endif
+  :Reserve the article;
+  note right: Other extracted nodes: n4: Article is not available, n5: fork\nOther extracted transitions: n4 -> n7, n5 -> n7, n6 -> n5
+  stop
+@enduml

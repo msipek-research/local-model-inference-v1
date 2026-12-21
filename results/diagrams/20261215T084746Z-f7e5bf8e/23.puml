@@ -1,0 +1,32 @@
+@startuml
+start
+:Start the process at 8:00 am;
+:Empty the mailbox;
+if (Is the mailbox empty?) then (no)
+  :Continue the process;
+else (yes)
+  stop
+endif
+if (Is the information complete?) then (yes)
+  :Add incoming mail number, date, and record in the letter book;
+else (no)
+  :Make a telephone call to the sender;
+  :Add incoming mail number, date, and record in the letter book;
+endif
+loop Every Wednesday evening
+  :Take the letter book and member register to Miranda;
+stop
+if (Applicant becomes a member?) then (yes)
+  :Stamp "new Member" on the letter and write the date;
+  :Write the data;
+  :Calculate the fee and hand the letter to Charles;
+  :Charles writes the amount in the register;
+  :Print the membership card with all the data and send it to the new member;
+stop
+if (Applicant cannot become a member?) then (yes)
+  :Write to them informing the decision;
+stop
+:Hand the letter to Charles and add the new member to the register;
+:Prepare an invoice for the new members;
+stop
+@enduml

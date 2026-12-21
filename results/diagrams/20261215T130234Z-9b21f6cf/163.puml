@@ -1,0 +1,10 @@
+@startuml
+' Partial diagram
+  start
+  :Receive applications;
+  :Verify applications;
+  :Produce application packs;
+  :Archive applications;
+  :Dispose of applications;
+  stop
+@enduml

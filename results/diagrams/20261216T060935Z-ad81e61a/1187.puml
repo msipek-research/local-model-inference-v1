@@ -1,0 +1,16 @@
+@startuml
+' Partial diagram
+  start
+  :Customer makes an enquiry;
+  if (Article is available) then (reserved)
+    :Reserve the article;
+  else (after_reserve)
+    :Calculate the price;
+  endif
+  :Send the offer;
+  :Wait for customer acceptance;
+  :Dispatch the article;
+  :Process ends;
+  note right: Other extracted nodes: n2: Check if the article is in stock, n4: Article is not available\nOther extracted transitions: n2 -> n4, n4 -> n4
+  stop
+@enduml

@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  :Make a purchase;
+  :Connect to the website;
+  :Search for course books;
+  if (Choose to 'Add Items to cart') then (Add Items to cart)
+    :Go to check out;
+  else (Skip to Continue Shopping)
+    :Continue shopping;
+  endif
+  stop
+@enduml

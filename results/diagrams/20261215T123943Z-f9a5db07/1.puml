@@ -1,0 +1,40 @@
+@startuml
+start
+:Ensure Freights are ready to be shipped;
+:Ship the freight;
+fork
+  :Deliver the freight;
+  :Notify the delivery;
+end fork
+
+:Check if merchandise return request is lodged;
+if (Yes) then (Yes)
+  :Continue with the process;
+else (No)
+  stop
+endif
+
+if (5 days have passed) then (Yes)
+  :Invoice the customer;
+  stop
+else (No)
+  if (Return is accepted) then (Yes)
+    :Accept the merchandise return;
+    fork
+      :Return the merchandise;
+    end fork
+  else (No)
+    if (Return is rejected) then (Yes)
+      :Reject the merchandise return;
+      stop
+    else (No)
+      if (Loss claim report is lodged) then (Yes)
+        :Approve the loss claim;
+        stop
+      else (No)
+        stop
+      endif
+    endif
+  endif
+endif
+@enduml

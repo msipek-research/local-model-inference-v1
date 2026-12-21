@@ -1,0 +1,7 @@
+@startuml
+  start
+  :Calculate needs with IDIS;
+  :Order spare parts with SAP ET 2000;
+  :End process;
+  stop
+@enduml

@@ -1,0 +1,25 @@
+@startuml
+start
+:Trigger Resupply Cycle;
+:Check Inventory Level;
+if (Is Inventory > Minimum Level?) then (yes)
+  stop
+else (no)
+  :Create Purchase Order;
+  fork
+    :Review Purchase Order;
+    if (Is Purchase Order rejected?) then (yes)
+      :Rework Purchase Order;
+    else (no)
+      :Reserve funds for payment;
+    endif
+  end fork
+  :Send Purchase Order to Supplier;
+  :Receive Packing Slip;
+  :Record Packing Slip;
+  :Receive Invoice;
+  :Record Invoice;
+  :Release funds for payment;
+  :Issue payment to Supplier;
+stop
+@enduml

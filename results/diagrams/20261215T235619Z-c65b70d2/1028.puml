@@ -1,0 +1,14 @@
+@startuml
+' Partial diagram
+  start
+  :Receive the form;
+  if (Is the form complete?) then (form_incomplete)
+  else (form_complete)
+    if (Is declaration needed?) then (declaration_needed)
+    else (declaration_not_needed)
+      :Invite declarant;
+    endif
+  endif
+  note right: Other extracted nodes: n2a: End if form incomplete, n5: Check income needs verification?, n6: fork, n8: Check deductibles, n9: Check the house, n10: join, n12: End if declaration needed\nOther extracted transitions: n5 -> n6, n6 -> n8, n6 -> n9, n8 -> n10, n9 -> n10
+  stop
+@enduml

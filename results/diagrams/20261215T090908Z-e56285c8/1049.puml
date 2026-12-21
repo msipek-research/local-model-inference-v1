@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  :Receive the order;
+  fork
+    :Send the invoice;
+  fork again
+    :Ship the products;
+  end fork
+  :Receive the payment;
+  :End the process;
+  stop
+@enduml

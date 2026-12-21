@@ -1,0 +1,33 @@
+@startuml
+' Partial diagram
+  start
+  :New Resupply Cycle;
+  :Check Levels of Inventory;
+  if (Inventory Below/Equal to Minimum?) then (Inventory <= Minimum)
+    :Generate Equal to or below minimum Report;
+  else (Inventory > Minimum)
+    :Generate Above Minimum Report;
+  endif
+  if (Report Condition Check) then (Report <= Minimum)
+    repeat
+      :Create Purchase Orders (POs);
+      backward:Rework PO;
+    repeat while (PO Status Check) is (PO Rejected) not (PO Approved)
+    :Print and Release PO;
+    fork
+      :Reserve Funds;
+      :Receive Packing Slip;
+    fork again
+      :Mail POs to Supplier;
+      :Receive Inventory;
+    end fork
+    :Receive Invoice;
+    :Proceed to Three-way Match;
+    if (Three-way Match Successful?) then (Match Successful)
+      :Issue Payment;
+    else (Match Failed)
+    endif
+  else (Report > Minimum)
+  endif
+  stop
+@enduml

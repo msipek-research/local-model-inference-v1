@@ -1,0 +1,9 @@
+@startuml
+' Partial diagram
+  start
+  :ONS-Resolving URN to a domain-name;
+  :Send a DNS query;
+  :Link to the designated DS;
+  :End process;
+  stop
+@enduml

@@ -1,0 +1,12 @@
+@startuml
+  start
+  :Start with CB;
+  :Proceed to CC.CC;
+  :Proceed to CD.CD;
+  :Proceed to CE.CE;
+  :Proceed to CI.CI;
+  :Proceed to CK.CK;
+  :Proceed to CL.CL;
+  :Conclude with CM;
+  stop
+@enduml

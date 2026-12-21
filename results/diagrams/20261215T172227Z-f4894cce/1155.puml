@@ -1,0 +1,20 @@
+@startuml
+' Partial diagram
+  start
+  while (Check if order has been received) is (order not received)
+  endwhile (order received)
+  if (Is sum < 500?) then (sum >= 500)
+    :Compute 4% discount (sum > 2000);
+  else (sum < 500)
+    if (Is sum still < 500?) then (sum >= 500)
+      :Compute 4% discount (sum > 2000) - repeat;
+    else (sum < 500)
+      if (Re-check if sum < 500?) then (sum >= 500)
+        :Compute 3% discount (1000 <= sum <= 1500) - repeat;
+      else (sum < 500)
+      endif
+    endif
+  endif
+  :Create the bill;
+  stop
+@enduml

@@ -1,0 +1,8 @@
+@startuml
+' Partial diagram
+  start
+  :Request userdata;
+  :End process;
+  note right: Other extracted nodes: n2: Is login successful?, n5: Request userdata (retry), n7: Abort process\nOther extracted transitions: n2 -> n5, n2 -> n7, n5 -> n1, n7 -> end
+  stop
+@enduml

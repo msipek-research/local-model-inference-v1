@@ -1,0 +1,14 @@
+@startuml
+' Partial diagram
+  start
+  :Pick up the order;
+  :Request stock check;
+  :Check inventory;
+  if (Is stock rejected?) then (stock_accepted)
+    :Send invoice;
+    :Receive payment;
+  else (stock_rejected)
+  endif
+  note right: Other extracted nodes: n5: fork, n7: Request shipping details, n8: Receive shipping details, n9: Send goods\nOther extracted transitions: n5 -> n7, n5 -> n9, n7 -> n8, n8 -> n9, n9 -> n10
+  stop
+@enduml

@@ -1,0 +1,21 @@
+@startuml
+' Partial diagram
+  start
+  :Make an appointment;
+  :Go to the hairdresser;
+  if (Is hair washing needed?) then (hair_washing_needed)
+    :Wash hair;
+  else (skip_washing)
+  endif
+  if (Is hair dye needed?) then (hair_dye_needed)
+    :Dye hair;
+  else (skip_dyeing)
+  endif
+  if (Is a haircut needed?) then (haircut_needed)
+    :Cut hair;
+  else (skip_haircut)
+  endif
+  :Pay the hairdresser;
+  note right: Other extracted nodes: n6: join, n10: join, n14: join
+  stop
+@enduml

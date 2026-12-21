@@ -1,0 +1,68 @@
+@startuml
+start
+:Receive the order;
+check (Is the order okay?);
+if (yes) then
+  :Check the customer;
+  if (customer permitted?) then
+    :Send a refusal;
+    break
+  else
+    :Refuse the order;
+    break
+  endif
+else
+  :Send a refusal;
+  break
+endif
+:Release the order;
+:Transfer the data in the database;
+check (Is the data transferred?);
+if (yes) then
+  :Check the worth of the order (> 10.000 €?);
+  if (greater than 10.000 €) then
+    :Sign off on the order;
+    :Forward it to production;
+  else
+    :Continue with the process;
+  endif
+else
+  :Archive the report;
+  archive;
+  stop
+endif
+:Start production;
+:Produce the product;
+create (material report)
+:Create material report;
+create (quality report)
+send (material report) to (warehouse);
+send (quality report) to (shipment);
+send (order) to (accounting);
+:After sending report to warehouse,
+:Create quality report and send product to shipment;
+:Also send order to accounting;
+archive (report);
+:Ship the product and send invoice;
+send (invoice);
+archive (report);
+check (Payment received?);
+if (yes) then
+  :Close the order;
+  close;
+  stop
+else
+  :Check if reminder sent > 3 times;
+  if (reminder count > 3) then
+    :Acquire a lawyer;
+    acquire (lawyer);
+    do (court proceedings);
+    send (reminder);
+  else
+    :Send a reminder;
+    send (reminder);
+  endif
+  :Send reminder;
+  send (reminder);
+end if
+@enduml

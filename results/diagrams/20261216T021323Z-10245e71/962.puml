@@ -1,0 +1,45 @@
+@startuml
+' Partial diagram
+  start
+  :Course registration;
+  if (Is an exception needed?) then (Yes, an exception is needed)
+    :Make a Request for the exception;
+  else (No, an exception is not needed)
+    :Continue;
+    if (Is an exception needed?) then (Yes, an exception is needed)
+      :Make a Request for the exception;
+    else (No, an exception is not needed)
+    endif
+  endif
+  if (Exception approved) then (Exception approved)
+    :Course enrollment;
+    :Seminar group enrollment;
+    if (Homework assignment started) then (Homework assignment started)
+      :Work on the homework;
+      :Turn in the homework;
+      if (Homework evaluated) then (Homework evaluated)
+        :Another homework assignment;
+      else (Last homework)
+      endif
+    else (Skip)
+    endif
+    :Continue;
+    fork
+      :Grant accreditation;
+    fork again
+      :Announce exam date;
+    end fork
+    :Sign up for the exam;
+    repeat
+      :Attend the exam;
+      backward:Sign up for the exam again;
+    repeat while (Exam evaluated) is (Exam failed) not (Exam passed)
+    if (Exam passed) then (Course passed)
+      :Course passed;
+    else (Continue)
+    endif
+  else (Exception not approved)
+  endif
+  note right: Other extracted nodes: n11: fork, n17: join\nOther extracted transitions: n11 -> n13
+  stop
+@enduml

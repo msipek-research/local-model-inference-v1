@@ -1,0 +1,34 @@
+@startuml
+' Partial diagram
+  start
+  :Receive the advertised vacant position profile;
+  :Start the recruitment process;
+  :Receive online applications;
+  :Receive referee reports;
+  :Archive the received information into the system;
+  :Compile the information online;
+  :Send compiled documents to the panelists;
+  :Archive the applications and referee reports;
+  :Compile all necessary documents;
+  :Send compiled documents to the panelists;
+  :Scan the interview notes and documents into the system;
+  :Inform the candidates;
+  :Inform the client to decide on the terms and conditions;
+  :Make a formal verbal offer to the candidate;
+  if (If the client does not agree) then (client_disagrees)
+    :Renegotiate the terms and conditions;
+  else (client_agrees)
+  endif
+  if (If the client still does not agree) then (client_disagrees_again)
+    :Send the commencement package via online;
+  else (client_agrees)
+  endif
+  :Close the vacancy;
+  if (If the candidate is willing) then (candidate_willing)
+    :Refer the candidate to the client's next level management;
+  else (candidate_unwilling)
+  endif
+  :Identify the next best candidate;
+  note right: Other extracted nodes: n22: If the candidate is unwilling
+  stop
+@enduml

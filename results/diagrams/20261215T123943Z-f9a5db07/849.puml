@@ -1,0 +1,16 @@
+@startuml
+start
+fork
+  :Receive the loan application;
+  :Assess the loan risk;
+  :Check the credit history;
+end fork
+:Assess the applicant's eligibility;
+if (Is the applicant eligible?) then (yes)
+  :Prepare the acceptance pack;
+  :Send the acceptance pack;
+else (no)
+  :Reject the application;
+endif
+stop
+@enduml

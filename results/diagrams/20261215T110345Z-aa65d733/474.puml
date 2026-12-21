@@ -1,0 +1,36 @@
+@startuml
+start
+:Make initial travel approval request;
+:Receive travel offer from agency;
+if (Travel offer received?) then (yes)
+  :Assess the proposal;
+  if (Changes requested?) then (yes)
+    :Obtain another travel offer;
+  else (no)
+  endif
+:Check approval status;
+if (Approved?) then (yes)
+  :Carry out the check;
+else (no)
+  :Make new travel approval request;
+endif
+if (Document finance rejection?) then (yes)
+  :End process;
+else (no)
+  if (Finance approval?) then (yes)
+    :Create purchase request;
+  else (no)
+    :End process;
+  endif
+  :Send purchase request to travel agency;
+  :Send travel documents to traveler;
+  if (Travel documents received?) then (yes)
+    :Confirm receipt;
+    stop
+  else (no)
+    :End process;
+  endif
+  :Continue after confirmation or end;
+  :End process;
+  stop
+@enduml

@@ -1,0 +1,8 @@
+@startuml
+  start
+  :Set the case to 'In progress' status;
+  :Investigate the case;
+  :Communicate with the customer;
+  :Set the case to 'Solved' state;
+  stop
+@enduml

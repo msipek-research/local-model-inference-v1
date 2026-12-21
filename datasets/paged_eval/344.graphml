@@ -1,0 +1,139 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-0BC5ADF0-73D6-4224-994D-4F8B87F45597">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-0C59B0B9-4CFE-401A-A169-7773AC7DF37F">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Relay Applicants Changes</data>
+</node>
+<node id="sid-240115F0-7C31-4C80-A502-729C0B180E63">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-299CDE06-2A30-49C5-B887-AC7CA4894280">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Modify Terms and Conditions</data>
+</node>
+<node id="sid-33336BAD-1850-42CA-9A12-8CBD11517A64">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Send Appointment Approval and Mandatory Documentation to HR Services</data>
+</node>
+<node id="sid-46981ED5-F109-4E05-9D02-723A1F53D369">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Discuss Terms and Conditions with Candidate</data>
+</node>
+<node id="sid-59CD842A-3682-4581-A61E-36F8F482EBB2">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+  <data key="d2">Changes Acceptable?</data>
+</node>
+<node id="sid-6248FCC4-50FD-49EA-B62D-9DA5A509D712">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+  <data key="d2">Client Accepts?</data>
+</node>
+<node id="sid-65AFFCB5-FC2B-4FAC-A3EC-770580E92A8C">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Seek Approval Offer</data>
+</node>
+<node id="sid-67549F63-78CE-4FEB-A550-9310A6B6ED68">
+  <data key="d0">join</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-6A074146-E86D-4C0A-8AC9-BC89FE298E25">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-84445DD2-AA6E-43A0-9939-A2EEDCF57C1F">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Make Formal Offer</data>
+</node>
+<node id="sid-9B7FD1BE-5A57-49F0-BC13-3CA65C7A8992">
+  <data key="d0">join</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-BC7E61AD-B67A-4A1B-BD71-0532422F5360">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Select New Applicant from List</data>
+</node>
+<node id="sid-CF5A73AB-CB26-408E-93D8-DF4E8DAC1EF3">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-E0DB5FB5-FFA0-4B74-A802-0975ED44C890">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Scan and Upload Completed Approval Form to Cloud Source</data>
+</node>
+<node id="sid-E867A420-D87F-4CAE-8329-99DF64959D0B">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Select New Candidate From List</data>
+</node>
+<node id="sid-F1B380B2-69CA-41AF-8C56-8B3A8B64BEC3">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+  <data key="d2">Discuss Terms and Conditions with Applicant?</data>
+</node>
+<node id="sid-F2D32124-48B7-47DF-9BDE-34FA4CF77B62">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+  <data key="d2">Change is within Set Client Limits?</data>
+</node>
+<node id="sid-FF593CDF-73C6-4548-88BB-6A037526217C">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+  <data key="d2">Applicant wished to modify Terms and Conditions?</data>
+</node>
+<edge source="sid-0BC5ADF0-73D6-4224-994D-4F8B87F45597" target="sid-299CDE06-2A30-49C5-B887-AC7CA4894280"/>
+<edge source="sid-0C59B0B9-4CFE-401A-A169-7773AC7DF37F" target="sid-59CD842A-3682-4581-A61E-36F8F482EBB2"/>
+<edge source="sid-240115F0-7C31-4C80-A502-729C0B180E63" target="sid-9B7FD1BE-5A57-49F0-BC13-3CA65C7A8992"/>
+<edge source="sid-299CDE06-2A30-49C5-B887-AC7CA4894280" target="sid-67549F63-78CE-4FEB-A550-9310A6B6ED68"/>
+<edge source="sid-33336BAD-1850-42CA-9A12-8CBD11517A64" target="sid-E0DB5FB5-FFA0-4B74-A802-0975ED44C890"/>
+<edge source="sid-46981ED5-F109-4E05-9D02-723A1F53D369" target="sid-FF593CDF-73C6-4548-88BB-6A037526217C"/>
+<edge source="sid-59CD842A-3682-4581-A61E-36F8F482EBB2" target="sid-0BC5ADF0-73D6-4224-994D-4F8B87F45597">
+  <data key="d3">Yes</data>
+</edge>
+<edge source="sid-59CD842A-3682-4581-A61E-36F8F482EBB2" target="sid-BC7E61AD-B67A-4A1B-BD71-0532422F5360">
+  <data key="d3">No</data>
+</edge>
+<edge source="sid-6248FCC4-50FD-49EA-B62D-9DA5A509D712" target="sid-CF5A73AB-CB26-408E-93D8-DF4E8DAC1EF3">
+  <data key="d3">Yes</data>
+</edge>
+<edge source="sid-6248FCC4-50FD-49EA-B62D-9DA5A509D712" target="sid-E867A420-D87F-4CAE-8329-99DF64959D0B">
+  <data key="d3">No</data>
+</edge>
+<edge source="sid-65AFFCB5-FC2B-4FAC-A3EC-770580E92A8C" target="sid-33336BAD-1850-42CA-9A12-8CBD11517A64"/>
+<edge source="sid-67549F63-78CE-4FEB-A550-9310A6B6ED68" target="sid-65AFFCB5-FC2B-4FAC-A3EC-770580E92A8C"/>
+<edge source="sid-84445DD2-AA6E-43A0-9939-A2EEDCF57C1F" target="sid-6248FCC4-50FD-49EA-B62D-9DA5A509D712"/>
+<edge source="sid-9B7FD1BE-5A57-49F0-BC13-3CA65C7A8992" target="sid-F1B380B2-69CA-41AF-8C56-8B3A8B64BEC3"/>
+<edge source="sid-BC7E61AD-B67A-4A1B-BD71-0532422F5360" target="sid-9B7FD1BE-5A57-49F0-BC13-3CA65C7A8992"/>
+<edge source="sid-E0DB5FB5-FFA0-4B74-A802-0975ED44C890" target="sid-84445DD2-AA6E-43A0-9939-A2EEDCF57C1F"/>
+<edge source="sid-E867A420-D87F-4CAE-8329-99DF64959D0B" target="sid-6A074146-E86D-4C0A-8AC9-BC89FE298E25"/>
+<edge source="sid-F1B380B2-69CA-41AF-8C56-8B3A8B64BEC3" target="sid-46981ED5-F109-4E05-9D02-723A1F53D369">
+  <data key="d3">Yes</data>
+</edge>
+<edge source="sid-F1B380B2-69CA-41AF-8C56-8B3A8B64BEC3" target="sid-67549F63-78CE-4FEB-A550-9310A6B6ED68"/>
+<edge source="sid-F2D32124-48B7-47DF-9BDE-34FA4CF77B62" target="sid-0BC5ADF0-73D6-4224-994D-4F8B87F45597">
+  <data key="d3">Yes</data>
+</edge>
+<edge source="sid-F2D32124-48B7-47DF-9BDE-34FA4CF77B62" target="sid-0C59B0B9-4CFE-401A-A169-7773AC7DF37F">
+  <data key="d3">No</data>
+</edge>
+<edge source="sid-FF593CDF-73C6-4548-88BB-6A037526217C" target="sid-67549F63-78CE-4FEB-A550-9310A6B6ED68"/>
+<edge source="sid-FF593CDF-73C6-4548-88BB-6A037526217C" target="sid-F2D32124-48B7-47DF-9BDE-34FA4CF77B62">
+  <data key="d3">Yes</data>
+</edge>
+</graph></graphml>

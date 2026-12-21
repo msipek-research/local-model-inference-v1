@@ -1,0 +1,7 @@
+@startuml
+' Partial diagram
+  start
+  :Calculate needs (IDIS);
+  :Order spare parts (SAP ET 2000);
+  stop
+@enduml

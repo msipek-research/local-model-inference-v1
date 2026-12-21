@@ -1,0 +1,14 @@
+@startuml
+' Partial diagram
+  start
+  :Make travel approval request;
+  :Receive travel offer;
+  :Assess proposal;
+  :Request travel offer for changes;
+  while (Continue to approval check) is (approval_rejected)
+    :Make travel approval request;
+  endwhile (approval_granted)
+  :Check approval;
+  :Create purchase request;
+  stop
+@enduml

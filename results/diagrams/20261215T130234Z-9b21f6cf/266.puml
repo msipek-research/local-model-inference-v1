@@ -1,0 +1,16 @@
+@startuml
+  start
+  :Start and request a quotation;
+  :Create the quotation;
+  :Compare prices;
+  :Create contract;
+  :Create purchase requisition;
+  :Assign to source;
+  :Create purchase order;
+  :Process inbound delivery;
+  :Post goods receipt;
+  :Verify invoice;
+  :Process blocked invoices;
+  :Make payment;
+  stop
+@enduml

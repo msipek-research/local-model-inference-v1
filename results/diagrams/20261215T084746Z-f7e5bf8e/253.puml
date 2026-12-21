@@ -1,0 +1,11 @@
+@startuml
+start
+:List;
+:Receive the Court Calendar;
+:Check the Availability of the P&E Judge (consider all judges);
+if (Is the P&E Judge Availability an issue?) then (yes)
+  :Resolve any issues with the P&E Judge Availability;
+endif
+:Make any necessary changes to the P&E Schedules;
+stop
+@enduml

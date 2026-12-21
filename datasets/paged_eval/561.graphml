@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-080DDD3A-B40F-4D3F-AF48-5052398F0E07">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Return to the iTunes purchases page</data>
+</node>
+<node id="sid-1810688E-7200-429A-9AA8-B20927F4E939">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Automatically directed to iforgot.apple.com</data>
+</node>
+<node id="sid-2FF6F145-8F81-446A-9E0A-4D07262316CE">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Reset Password</data>
+</node>
+<node id="sid-42223192-9C82-4D7D-BBFB-E386F53EC64D">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Enter Password</data>
+</node>
+<node id="sid-4463E503-3092-4A9F-A4C3-78438AE15DC8">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Verifiy Password</data>
+</node>
+<node id="sid-710E4D92-51DE-4F4D-A2DC-CB0717FD048E">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-A7D731F2-9DC0-4E2E-8DA2-DBE0CBC0382B">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-CAAE6C2D-04BE-4828-9AF3-C8C9ADF0A63F">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Go to: iforgot.apple.com</data>
+</node>
+<node id="sid-D671AA68-23AF-4DD4-84B4-A6C38E841BCA">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-E48A5B97-1C48-4D04-AECC-DB0EE638E9E3">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Re enter in password</data>
+</node>
+<node id="sid-ECB69961-86B6-4371-84E3-C703649C220B">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Select the price of the item</data>
+</node>
+<node id="sid-F0C07C28-4DA2-4825-9EDA-27381CBEE236">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-F6AB3B84-B1F6-4EF0-B191-BF46ACA6C620">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<edge source="sid-080DDD3A-B40F-4D3F-AF48-5052398F0E07" target="sid-ECB69961-86B6-4371-84E3-C703649C220B"/>
+<edge source="sid-1810688E-7200-429A-9AA8-B20927F4E939" target="sid-2FF6F145-8F81-446A-9E0A-4D07262316CE"/>
+<edge source="sid-2FF6F145-8F81-446A-9E0A-4D07262316CE" target="sid-080DDD3A-B40F-4D3F-AF48-5052398F0E07"/>
+<edge source="sid-42223192-9C82-4D7D-BBFB-E386F53EC64D" target="sid-4463E503-3092-4A9F-A4C3-78438AE15DC8"/>
+<edge source="sid-4463E503-3092-4A9F-A4C3-78438AE15DC8" target="sid-A7D731F2-9DC0-4E2E-8DA2-DBE0CBC0382B"/>
+<edge source="sid-710E4D92-51DE-4F4D-A2DC-CB0717FD048E" target="sid-42223192-9C82-4D7D-BBFB-E386F53EC64D">
+  <data key="d3">Enter Apple ID</data>
+</edge>
+<edge source="sid-710E4D92-51DE-4F4D-A2DC-CB0717FD048E" target="sid-4463E503-3092-4A9F-A4C3-78438AE15DC8">
+  <data key="d3">Enter Password</data>
+</edge>
+<edge source="sid-A7D731F2-9DC0-4E2E-8DA2-DBE0CBC0382B" target="sid-1810688E-7200-429A-9AA8-B20927F4E939">
+  <data key="d3">Select Reset password</data>
+</edge>
+<edge source="sid-A7D731F2-9DC0-4E2E-8DA2-DBE0CBC0382B" target="sid-CAAE6C2D-04BE-4828-9AF3-C8C9ADF0A63F">
+  <data key="d3">Select Cancel</data>
+</edge>
+<edge source="sid-A7D731F2-9DC0-4E2E-8DA2-DBE0CBC0382B" target="sid-D671AA68-23AF-4DD4-84B4-A6C38E841BCA"/>
+<edge source="sid-A7D731F2-9DC0-4E2E-8DA2-DBE0CBC0382B" target="sid-E48A5B97-1C48-4D04-AECC-DB0EE638E9E3">
+  <data key="d3">Select Retry</data>
+</edge>
+<edge source="sid-A7D731F2-9DC0-4E2E-8DA2-DBE0CBC0382B" target="sid-F6AB3B84-B1F6-4EF0-B191-BF46ACA6C620"/>
+<edge source="sid-CAAE6C2D-04BE-4828-9AF3-C8C9ADF0A63F" target="sid-2FF6F145-8F81-446A-9E0A-4D07262316CE"/>
+<edge source="sid-E48A5B97-1C48-4D04-AECC-DB0EE638E9E3" target="sid-4463E503-3092-4A9F-A4C3-78438AE15DC8"/>
+<edge source="sid-ECB69961-86B6-4371-84E3-C703649C220B" target="sid-710E4D92-51DE-4F4D-A2DC-CB0717FD048E"/>
+<edge source="sid-F0C07C28-4DA2-4825-9EDA-27381CBEE236" target="sid-4463E503-3092-4A9F-A4C3-78438AE15DC8"/>
+</graph></graphml>

@@ -1,0 +1,17 @@
+@startuml
+' Partial diagram
+  start
+  :Identify the vacancy;
+  if (Is there no suitable candidate?) then (No suitable candidate)
+    :Advertise the vacancy;
+    if (Is there still no suitable candidate?) then (Still no suitable candidate)
+      :Advertise the vacancy;
+    else (Suitable candidate found)
+    endif
+  else (Suitable candidate found)
+  endif
+  :Proceed with selecting the appropriate applicant;
+  :Candidate appointed;
+  note right: Other extracted nodes: n6: Is there a suitable candidate?\nOther extracted transitions: n6 -> n3
+  stop
+@enduml

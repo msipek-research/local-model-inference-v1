@@ -1,0 +1,24 @@
+@startuml
+start
+:Define the audience;
+:Develop a concept;
+:Determine the form or style;
+:Write the script;
+:fork - Create a storyboard
+:Create a storyboard;
+:Shoot the video;
+:fork - Record the narration
+:Record the narration;
+:Create the graphics;
+:fork - Find or create the music
+:Find or create the music;
+:capture the video to the computer;
+:fork - Import the audio
+:Import the audio (narration, music, sound effects);
+:Import the graphics;
+:fork - Create titles, subtitles, and credits
+:Create titles, subtitles, and credits;
+:Edit everything together;
+:Upload it to YouTube;
+:Stop
+@enduml

@@ -1,0 +1,15 @@
+@startuml
+' Partial diagram
+  start
+  :Receive the invoice;
+  if (Check the invoice for mismatches) then (Resend the invoice to the customer?)
+  else (No mismatches)
+  endif
+  :Continue the process;
+  :Continue the process;
+  :Continue the process;
+  :Park the invoice;
+  :End the process;
+  note right: Other extracted nodes: n3: Resend the invoice to the customer?, n5: Post the invoice?, n7: Block the invoice?
+  stop
+@enduml

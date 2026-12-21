@@ -1,0 +1,29 @@
+@startuml
+start
+:Understand the BPMN Model;
+:Write a failing test;
+:Extend BPMN/mocks;
+if (Is the test green?) then (yes)
+  :Check if the level satisfies project requirements;
+  if (Satisfies requirements?) then (yes)
+    :Process ends;
+  else (no)
+    :Upgrade test level;
+    :Check if the level satisfies project requirements;
+    if (Satisfies requirements?) then (yes)
+      :Process ends;
+    else (no)
+      :Upgrade test level;
+    endif
+  endif
+else (no)
+  :Upgrade test level;
+  :Check if the level satisfies project requirements;
+  if (Satisfies requirements?) then (yes)
+    :Process ends;
+  else (no)
+    :Upgrade test level;
+  endif
+endif
+stop
+@enduml

@@ -1,0 +1,14 @@
+@startuml
+' Partial diagram
+  start
+  :Receive request to purchase motorcycle;
+  if (Is a production order received?) then (production order received)
+    :Proceed with production order;
+  else (no production order received)
+    :Update sales information and dispatch;
+  endif
+  :Receive materials, issue goods, produce motorcycles;
+  :Update stock;
+  :Process ends;
+  stop
+@enduml

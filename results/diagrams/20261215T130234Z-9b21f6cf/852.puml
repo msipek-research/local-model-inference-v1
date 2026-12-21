@@ -1,0 +1,6 @@
+@startuml
+' Partial diagram
+  start
+  note right: Other extracted nodes: n1: Can we capture data from FMA?, n4: Can we capture data from Jamendo?, n2: fork, n5: Continue process (Jamendo), n6: Get music IDs for genre, n14: join, n15: Is sample missing?\nOther extracted transitions: n1 -> n5, n4 -> n2, n2 -> n6, n2 -> n14, n5 -> n14, n6 -> n15, n14 -> n15, n15 -> n6, n15 -> n15
+  stop
+@enduml

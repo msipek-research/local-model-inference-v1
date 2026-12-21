@@ -1,0 +1,19 @@
+@startuml
+start
+:Initial decision (ICT Logistics)?
+if (Is answer "yes") then (yes)
+  :Continue with the process;
+else (no)
+  :Acquire the pricing;
+  :Initial decision (ICT Logistics)?
+  if (Is answer "yes") then (yes)
+    :Continue with the process;
+  else (no)
+    :Acquire the pricing;
+  endif
+endif
+:Margin calculation;
+:Prepare the offer;
+:Calculate transport rate;
+stop
+@enduml

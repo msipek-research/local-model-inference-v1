@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  :Measuring Severity;
+  if (Quick Payment or Approval of operation) then (Quick Payment)
+    :Quick Payment;
+  else (Approval of operation)
+    :Approval of operation;
+  endif
+  stop
+@enduml

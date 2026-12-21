@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  :Continue the process;
+  if (Check if x > 2?) then (true)
+    :Continue the process (if true);
+  else (false)
+    :Continue the process (if false);
+  endif
+  stop
+@enduml

@@ -1,0 +1,19 @@
+@startuml
+start
+:Enter the kitchen;
+process
+  if (Is pesto available?) then (yes)
+    :Retrieve pesto from the cupboard;
+  else (no)
+    :Take tomato sauce from your roommate;
+  end
+  :Cook spaghetti;
+  if (Tomato sauce stolen?) then (yes)
+    :Cook tomato sauce;
+  else
+    :Use existing tomato sauce;
+  end
+  :Combine all meal components;
+  :Prepare the meal;
+stop
+@enduml

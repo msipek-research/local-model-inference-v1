@@ -1,0 +1,11 @@
+@startuml
+start
+:Receive customer order;
+:Send confirmation;
+:Send bill;
+while (Payment not received?)
+  :Await payment;
+endwhile
+:Mark payment as received;
+stop
+@enduml

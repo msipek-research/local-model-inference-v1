@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  :Enter expenses;
+  :Generate a spreadsheet;
+  repeat
+    :Approve the request;
+    :Pay out expenses;
+  repeat while (Check if the request is approved) is (approved) not (disapproved)
+  :Disapprove the request (loop);
+  note right: Other extracted nodes: n3: Is the request approved?, n4: Disapprove the request, n5: Enter expenses\nOther extracted transitions: n3 -> n4, n4 -> n5, n5 -> n2, n9 -> n5
+  stop
+@enduml

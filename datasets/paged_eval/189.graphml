@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-16C48C17-0408-44AF-960A-26BF9252A894">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">fetch sources</data>
+</node>
+<node id="sid-795853B6-AD3A-4400-9D2C-AD70340A2491">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-AA1AC98C-5DBC-4076-AEFE-D656D4C2F081">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">report results</data>
+</node>
+<node id="sid-E893D54C-D44A-4382-A398-960CE6D1CFB7">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-F183DF61-BBF8-4344-B00C-0D818D14D4DB">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">build deployment</data>
+</node>
+<node id="sid-FF549A79-01BB-4385-BCB9-B12F80106DA3">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">deploy and execute tests</data>
+</node>
+<edge source="sid-16C48C17-0408-44AF-960A-26BF9252A894" target="sid-F183DF61-BBF8-4344-B00C-0D818D14D4DB"/>
+<edge source="sid-AA1AC98C-5DBC-4076-AEFE-D656D4C2F081" target="sid-795853B6-AD3A-4400-9D2C-AD70340A2491"/>
+<edge source="sid-E893D54C-D44A-4382-A398-960CE6D1CFB7" target="sid-16C48C17-0408-44AF-960A-26BF9252A894"/>
+<edge source="sid-F183DF61-BBF8-4344-B00C-0D818D14D4DB" target="sid-FF549A79-01BB-4385-BCB9-B12F80106DA3"/>
+<edge source="sid-FF549A79-01BB-4385-BCB9-B12F80106DA3" target="sid-AA1AC98C-5DBC-4076-AEFE-D656D4C2F081"/>
+</graph></graphml>

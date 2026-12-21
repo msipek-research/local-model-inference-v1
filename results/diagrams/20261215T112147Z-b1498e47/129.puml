@@ -1,0 +1,18 @@
+@startuml
+' Partial diagram
+  start
+  :Receive the advertised vacant position profile;
+  :Start the recruitment process;
+  :Receive online applications and referee reports;
+  :Archive the received information into the system and compile it online;
+  :Archive the applications and referee reports;
+  :Send the compiled documents to the panelists;
+  :Distribute the compiled documents to the panelists and begin candidate selection;
+  :Scan the interview notes and documents into the system and inform the candidates;
+  :Interview notes and documents scanned (repetition);
+  :Inform the client about terms and conditions and make a formal verbal offer;
+  :Issue a formal written offer;
+  :Issue a formal written offer (after renegotiation);
+  note right: Other extracted transitions: n13 -> n11
+  stop
+@enduml

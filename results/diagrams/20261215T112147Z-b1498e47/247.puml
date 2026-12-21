@@ -1,0 +1,21 @@
+@startuml
+' Partial diagram
+  start
+  :Informational meeting;
+  :Work on the storyboard;
+  :Create the storyboard;
+  :Site design;
+  :Design the site;
+  :Prepare the content;
+  :Develop the site;
+  :Review process;
+  :Approval stage;
+  if (Approval complete) then (approval_rejected)
+    :Rebuild site;
+    while (Rebuild complete) is (rebuild_rejected)
+      :Rebuild again;
+    endwhile (rebuild_complete)
+  else (approval_complete)
+  endif
+  stop
+@enduml

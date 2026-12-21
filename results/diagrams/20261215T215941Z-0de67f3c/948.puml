@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  :Customer enters website;
+  :Search for item;
+  :Click item to enter page;
+  :View quantity;
+  :Return to item page;
+  :Add to cart;
+  :Return to item page;
+  note right: Other extracted transitions: n15 -> n3
+  stop
+@enduml

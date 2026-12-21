@@ -1,0 +1,26 @@
+@startuml
+' Partial diagram
+  start
+  repeat
+    :Look at the order;
+    backward:Continue;
+  repeat while (Is the order to be rejected?) is (Order to be rejected) not (Order to be accepted)
+  fork
+    :Prepare the assembling order;
+  fork again
+    :Check availability;
+  end fork
+  if (Is there a backorder?) then (No backorder)
+    :Check availability again;
+    if (Is the item reservable?) then (Item is reservable)
+      :Continue;
+      :Assemble the bike;
+      :Ship the product;
+    else (Item is not reservable)
+    endif
+  else (Backorder exists)
+    :End process;
+  endif
+  note right: Other extracted nodes: n4: Is the order to be accepted?
+  stop
+@enduml

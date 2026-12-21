@@ -1,0 +1,131 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-1AD57001-17C6-4406-96C7-60B0D19E2F97">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-1E34BC82-2285-41C5-832B-C2D7B7B979FA">
+  <data key="d0">fork</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-24FEB480-03BD-4B9C-B059-67503137866E">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">wait for the order</data>
+</node>
+<node id="sid-3950E1BB-D2D6-4F1C-8408-EEA8E3D58D1B">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">eat the tiramisu</data>
+</node>
+<node id="sid-3E9BF49A-4269-499B-9706-74D26767B093">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">order a tiramisu</data>
+</node>
+<node id="sid-40D02F08-31B4-4A99-8660-D623EB44E3D6">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">aks for the card</data>
+</node>
+<node id="sid-42BD7CDE-7F6E-4936-B718-CC97AC92C6C5">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">check the offer</data>
+</node>
+<node id="sid-45BCA1F8-97A9-4E9A-8D1E-A31855FA4717">
+  <data key="d0">join</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-46F492EC-6E20-4D03-BDD5-A6C8A7F9061A">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">be asked for an desert</data>
+</node>
+<node id="sid-560D1F1F-AA3F-4766-997C-C6B09B9BEACD">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">get the tiramisu</data>
+</node>
+<node id="sid-69A4EB67-E15A-4E4F-9D0C-757416EC4411">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">pay the bill</data>
+</node>
+<node id="sid-7F2FEFB9-3355-4CE9-AE60-685DE828BE58">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">order no desert</data>
+</node>
+<node id="sid-83681B71-C641-41F8-AA55-4E98170472FF">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">get the order</data>
+</node>
+<node id="sid-9037A978-64AB-4599-BB09-226C5AFF51DA">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">eat the salad / drink the wine</data>
+</node>
+<node id="sid-9A4680C7-D5B7-4CD9-8163-EC68B9468235">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">order a salad</data>
+</node>
+<node id="sid-A2827E2A-20FA-40B9-95F2-74B5967E6913">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-A69D70B2-EE8F-482B-B33B-82159B0D6557">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">order a glass of red wine</data>
+</node>
+<node id="sid-BF362107-F0FD-489C-8306-E617CF7B7110">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-C37AC058-96BA-430B-A3BD-F52BC4CA48EB">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">wait for the tiramisu</data>
+</node>
+<node id="sid-C92472D9-57AB-46BB-8D05-650F89B1D9CA">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-CB78A554-F77E-414B-998C-59B9F77CBCA8">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">ask for the bill</data>
+</node>
+<edge source="sid-1AD57001-17C6-4406-96C7-60B0D19E2F97" target="sid-3E9BF49A-4269-499B-9706-74D26767B093">
+  <data key="d3">tiramisu yes?</data>
+</edge>
+<edge source="sid-1AD57001-17C6-4406-96C7-60B0D19E2F97" target="sid-7F2FEFB9-3355-4CE9-AE60-685DE828BE58">
+  <data key="d3">tiramisu no?</data>
+</edge>
+<edge source="sid-1E34BC82-2285-41C5-832B-C2D7B7B979FA" target="sid-9A4680C7-D5B7-4CD9-8163-EC68B9468235"/>
+<edge source="sid-1E34BC82-2285-41C5-832B-C2D7B7B979FA" target="sid-A69D70B2-EE8F-482B-B33B-82159B0D6557"/>
+<edge source="sid-24FEB480-03BD-4B9C-B059-67503137866E" target="sid-83681B71-C641-41F8-AA55-4E98170472FF"/>
+<edge source="sid-3950E1BB-D2D6-4F1C-8408-EEA8E3D58D1B" target="sid-A2827E2A-20FA-40B9-95F2-74B5967E6913"/>
+<edge source="sid-3E9BF49A-4269-499B-9706-74D26767B093" target="sid-C37AC058-96BA-430B-A3BD-F52BC4CA48EB"/>
+<edge source="sid-40D02F08-31B4-4A99-8660-D623EB44E3D6" target="sid-42BD7CDE-7F6E-4936-B718-CC97AC92C6C5"/>
+<edge source="sid-42BD7CDE-7F6E-4936-B718-CC97AC92C6C5" target="sid-1E34BC82-2285-41C5-832B-C2D7B7B979FA"/>
+<edge source="sid-45BCA1F8-97A9-4E9A-8D1E-A31855FA4717" target="sid-24FEB480-03BD-4B9C-B059-67503137866E"/>
+<edge source="sid-46F492EC-6E20-4D03-BDD5-A6C8A7F9061A" target="sid-1AD57001-17C6-4406-96C7-60B0D19E2F97"/>
+<edge source="sid-560D1F1F-AA3F-4766-997C-C6B09B9BEACD" target="sid-3950E1BB-D2D6-4F1C-8408-EEA8E3D58D1B"/>
+<edge source="sid-69A4EB67-E15A-4E4F-9D0C-757416EC4411" target="sid-C92472D9-57AB-46BB-8D05-650F89B1D9CA"/>
+<edge source="sid-7F2FEFB9-3355-4CE9-AE60-685DE828BE58" target="sid-A2827E2A-20FA-40B9-95F2-74B5967E6913"/>
+<edge source="sid-83681B71-C641-41F8-AA55-4E98170472FF" target="sid-9037A978-64AB-4599-BB09-226C5AFF51DA"/>
+<edge source="sid-9037A978-64AB-4599-BB09-226C5AFF51DA" target="sid-46F492EC-6E20-4D03-BDD5-A6C8A7F9061A"/>
+<edge source="sid-9A4680C7-D5B7-4CD9-8163-EC68B9468235" target="sid-45BCA1F8-97A9-4E9A-8D1E-A31855FA4717"/>
+<edge source="sid-A2827E2A-20FA-40B9-95F2-74B5967E6913" target="sid-CB78A554-F77E-414B-998C-59B9F77CBCA8"/>
+<edge source="sid-A69D70B2-EE8F-482B-B33B-82159B0D6557" target="sid-45BCA1F8-97A9-4E9A-8D1E-A31855FA4717"/>
+<edge source="sid-BF362107-F0FD-489C-8306-E617CF7B7110" target="sid-40D02F08-31B4-4A99-8660-D623EB44E3D6"/>
+<edge source="sid-C37AC058-96BA-430B-A3BD-F52BC4CA48EB" target="sid-560D1F1F-AA3F-4766-997C-C6B09B9BEACD"/>
+<edge source="sid-CB78A554-F77E-414B-998C-59B9F77CBCA8" target="sid-69A4EB67-E15A-4E4F-9D0C-757416EC4411"/>
+</graph></graphml>

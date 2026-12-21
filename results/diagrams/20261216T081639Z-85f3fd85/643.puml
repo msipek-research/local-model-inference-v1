@@ -1,0 +1,14 @@
+@startuml
+' Partial diagram
+  start
+  :Choose your destination and calculate the distance.;
+  if (Check if I need to book a train or a flight (is there a code?).) then (yes)
+    :Book a flight.;
+  else (no)
+    :Book a train.;
+  endif
+  :If a code is available within 24 hours, end process.;
+  :Call a travel agency.;
+  note right: Other extracted nodes: n7: fork\nOther extracted transitions: n7 -> n6
+  stop
+@enduml

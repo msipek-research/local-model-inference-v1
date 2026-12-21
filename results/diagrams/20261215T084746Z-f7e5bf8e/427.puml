@@ -1,0 +1,32 @@
+@startuml
+start
+if (Is the answer "No"? ) then (yes)
+  :Continue the process;
+else if (Is the answer "Yes"? ) then (yes)
+  :Give it priority;
+  if (Do we look up the Vendor on SAP?) then (yes)
+    if (Is the lookup "No"? ) then (yes)
+      :Need a Vendor master record;
+      stop
+    else if (Is the lookup "Yes"? ) then (yes)
+      :Enter the invoice in SAP;
+      if (Do we need a Vendor master record?) then (yes)
+        :Process ends;
+      else (no)
+        stop
+      endif
+    endif
+  endif
+else (no)
+  stop
+endif
+else (no)
+  stop
+endif
+if (Is the invoice entered in SAP?) then (yes)
+  :Place the entered invoices in the normal Outbox;
+  stop
+elseif (Is the invoice entered in SAP?) then (no)
+  stop
+endif
+@enduml

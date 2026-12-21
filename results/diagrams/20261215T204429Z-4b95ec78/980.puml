@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  :Receive the application;
+  :Record the candidate's name in a temporary file;
+  if (Check the application information) then (information_correct)
+    :Inform the candidate of non-acceptance;
+  else (information_incorrect)
+    :Inform the candidate of non-acceptance;
+  endif
+  :End the process;
+  stop
+@enduml

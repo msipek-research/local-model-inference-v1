@@ -1,0 +1,26 @@
+@startuml
+' Partial diagram
+  start
+  :Send the letter;
+  repeat
+    :Check for correctness;
+    backward:Make a phone call;
+  repeat while (Is the answer 'no'?) is (no) not (yes)
+  :Add the mail number and date;
+  repeat
+    :Check for correctness;
+    backward:Make another phone call;
+  repeat while (Is the answer 'no'?) is (no) not (yes)
+  :Record and archive the letter;
+  :Transmit the letter;
+  :Register with Miranda;
+  if (Make a membership decision) then (yes)
+    :Stamp 'new member' and the date;
+    :Add the mail number and date;
+    :Check for membership;
+  else (no)
+    :Provide a negative answer;
+  endif
+  note right: Other extracted nodes: n18: Is the answer 'yes'?, n19: Stamp 'new member' and the date, n20: Provide a negative answer, n21: Transmit the letter to Charles, n22: Add the new member, n23: Calculate the membership fee, n24: Write down the amount, n25: Prepare the invoice at home\nOther extracted transitions: n18 -> n19, n19 -> n21, n20 -> n18, n21 -> n22, n22 -> n23, n23 -> n24, n24 -> n25, n25 -> end
+  stop
+@enduml

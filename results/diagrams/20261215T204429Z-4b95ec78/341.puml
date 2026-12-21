@@ -1,0 +1,17 @@
+@startuml
+' Partial diagram
+  start
+  :Identify the need for a new client;
+  :Prepare a portfolio presentation;
+  :Analyze the market;
+  :Send an offer to the potential client;
+  :Inform management about the potential client's responses;
+  :Analyze the responses;
+  :Begin negotiations;
+  :Detail the offer according to the client's preferences;
+  :Prepare a contract for signing;
+  :Sign the contract;
+  :End the process;
+  note right: Other extracted nodes: n9: Receive the client's response, n13: Analyze the reasons for the rejection, n14: Learn from the experience\nOther extracted transitions: n9 -> n13, n13 -> n14, n14 -> n5
+  stop
+@enduml

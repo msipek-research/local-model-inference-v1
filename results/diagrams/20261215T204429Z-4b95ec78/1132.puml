@@ -1,0 +1,9 @@
+@startuml
+' Partial diagram
+  start
+  :Book a bus;
+  :Proceed to book the bus;
+  :End the process;
+  note right: Other extracted nodes: n2: Check its availability, n4: Availability is 'nok', n5: End the process, n6: Availability is 'ok'\nOther extracted transitions: n2 -> n4, n4 -> n5, n4 -> n6, n5 -> end, n6 -> n7, n6 -> n5
+  stop
+@enduml

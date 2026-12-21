@@ -1,0 +1,17 @@
+@startuml
+  start
+  :Identify trip requirements;
+  if (Choose option?) then (Select one way)
+    :Select 'Select one way';
+  else (Select return)
+    :Select 'Select return';
+  endif
+  :Select departure city;
+  :Select destination city;
+  :Select class;
+  :Choose seat;
+  :Enter passenger type and number;
+  :Proceed to flight selection;
+  :Process completed;
+  stop
+@enduml

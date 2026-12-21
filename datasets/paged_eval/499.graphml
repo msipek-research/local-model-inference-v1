@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="anotherFilter">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">anotherFilter</data>
+</node>
+<node id="applyfilter">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">apply filter</data>
+</node>
+<node id="chooseFilter">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">choose filter</data>
+</node>
+<node id="endevent1">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="exclusivegateway1">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+  <data key="d2">submit?</data>
+</node>
+<node id="exclusivegateway2">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+  <data key="d2">another filter?</data>
+</node>
+<node id="exclusivegateway3">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="exclusivegateway4">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="filterStart">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="submition">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Submit</data>
+</node>
+<edge source="anotherFilter" target="exclusivegateway2"/>
+<edge source="applyfilter" target="submition"/>
+<edge source="chooseFilter" target="applyfilter"/>
+<edge source="exclusivegateway1" target="anotherFilter">
+  <data key="d3">false</data>
+</edge>
+<edge source="exclusivegateway1" target="exclusivegateway4">
+  <data key="d3">true</data>
+</edge>
+<edge source="exclusivegateway2" target="exclusivegateway3">
+  <data key="d3">yes</data>
+</edge>
+<edge source="exclusivegateway2" target="exclusivegateway4">
+  <data key="d3">no</data>
+</edge>
+<edge source="exclusivegateway3" target="chooseFilter"/>
+<edge source="exclusivegateway4" target="endevent1"/>
+<edge source="filterStart" target="exclusivegateway3"/>
+<edge source="submition" target="exclusivegateway1"/>
+</graph></graphml>

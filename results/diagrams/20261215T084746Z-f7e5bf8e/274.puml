@@ -1,0 +1,10 @@
+@startuml
+start
+:Start;
+:T1 - Pre-admission;
+:T2 - Patient admission;
+:T3 - Detection and treatment;
+:T4 - Discharge;
+:T5 - Follow up;
+stop
+@enduml

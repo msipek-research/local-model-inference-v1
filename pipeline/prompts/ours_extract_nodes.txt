@@ -1,0 +1,57 @@
+You extract nodes for a UML activity diagram from a natural-language process description.
+
+Return only a valid top-level JSON array. Use the following worked examples as a guide.
+
+Example 1 — Conditional skip
+
+Input: The clerk reviews the form. If the form is incomplete, the clerk requests the missing details. Either way, the clerk files the request.
+
+Output:
+```json
+[
+  {"reasoning": "Review is the first action.", "label": "Review the form", "type": "activity"},
+  {"reasoning": "Form completeness controls whether details are requested.", "label": "Is the form incomplete?", "type": "decision"},
+  {"reasoning": "Only an incomplete form triggers this action.", "label": "Request the missing details", "type": "activity"},
+  {"reasoning": "Both outcomes share this filing step.", "label": "File the request", "type": "activity"}
+]
+```
+
+Example 2 — Parallel flow introduced by “while”
+
+Input: A clerk opens an order. A warehouse worker packs the items while a clerk prints the shipping label. After both tasks are complete, a clerk dispatches the order.
+
+Output:
+```json
+[
+  {"reasoning": "Sentence 1, action 1: open the order.", "label": "Open the order", "type": "activity"},
+  {"reasoning": "Sentence 2 has two concurrent actions; this is their fork.", "label": null, "type": "fork"},
+  {"reasoning": "Sentence 2, action 1 of 2: pack the items.", "label": "Pack the items", "type": "activity"},
+  {"reasoning": "Sentence 2, action 2 of 2: print the shipping label.", "label": "Print the shipping label", "type": "activity"},
+  {"reasoning": "Both concurrent actions finish here.", "label": null, "type": "join"},
+  {"reasoning": "Sentence 3, action 1: dispatch the order.", "label": "Dispatch the order", "type": "activity"}
+]
+```
+
+Example 3 — Several actions in one sentence
+
+Input: A coordinator reserves a meeting room, sends the calendar invitation, and then posts the agenda.
+
+Output:
+```json
+[
+  {"reasoning": "Sentence 1 has three actions; action 1 is reserve.", "label": "Reserve the meeting room", "type": "activity"},
+  {"reasoning": "Sentence 1, action 2 of 3: send the invitation.", "label": "Send the calendar invitation", "type": "activity"},
+  {"reasoning": "Sentence 1, action 3: post the agenda.", "label": "Post the agenda", "type": "activity"}
+]
+```
+
+Rules:
+- Read every sentence and clause in order. Include all distinct operations, including prerequisites, passive actions and each step inside a branch. Use short verb-object labels for activities.
+- Performing a check is an activity. Only a condition that selects a route or controls repetition is a decision. Label it as a question. Include each condition once per point of execution.
+- Repeating earlier work is a transition. Include the loop condition and the original operations once each. Omit states, durations, branch outcomes and process boundaries. Keep actual work performed before termination.
+- Only concurrent work needs a fork and matching join, both with null labels. Include each branch's operations between them. Alternatives share their next step directly.
+- Give a short reasoning phrase identifying the supported operation or condition, then label and type. Return only the JSON array of supported nodes, without IDs.
+
+Input: $description
+
+Output:

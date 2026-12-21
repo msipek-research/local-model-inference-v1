@@ -1,0 +1,13 @@
+@startuml
+  start
+  :Request authorisation for extra Part(s);
+  if (Is authorisation given?) then (authorisation_given)
+    :Obtain the requested Part(s) from stock;
+  else (authorisation_not_given)
+    :Work stopped until parts arrive;
+    :Parts arrive;
+  endif
+  :Process ends;
+  :Process ends;
+  stop
+@enduml

@@ -1,0 +1,16 @@
+@startuml
+' Partial diagram
+  start
+  if (Check the answer) then (Answer is No)
+    :Process ends;
+    :Enter the invoice in SAP;
+  else (Answer is Yes)
+    :Give it priority;
+    :Look up the Vendor on SAP;
+  endif
+  :Process ends;
+  :Place the entered invoices in the normal Outbox;
+  :Process ends;
+  note right: Other extracted nodes: n2: Answer is No, n3: Continue the process, n4: Check the answer again, n5: Answer is No, n6: Continue the process, n7: Answer is Yes, n10: Check SAP answer, n11: Answer is No, n12: Need a Vendor master record, n14: Answer is Yes\nOther extracted transitions: n2 -> n3, n3 -> n4, n4 -> n5, n5 -> n6, n5 -> n13, n6 -> n7, n7 -> n13, n10 -> n11, n11 -> n12, n11 -> n13, n12 -> n13, n14 -> n15
+  stop
+@enduml

@@ -1,0 +1,10 @@
+@startuml
+' Partial diagram
+  start
+  :Return items to the store;
+  :Count and compare items;
+  :Pack items for existing order;
+  :Repair and add items to inventory;
+  note right: Other extracted nodes: n2: Is the return valid (Customer or Crew pickup)?, n4: Is the order complete?, n5: Email customer for damage + charges, n8: Email customer for missing items + charges, n9: Temporarily remove damaged items, n11: Customer does not return missing items\nOther extracted transitions: n4 -> n8, n4 -> n5, n5 -> n9, n8 -> n9, n9 -> n11, n11 -> n6, n12 -> n6
+  stop
+@enduml

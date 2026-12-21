@@ -1,0 +1,12 @@
+@startuml
+' Partial diagram
+  start
+  :Identify the vacancy;
+  :Develop or update the position profile;
+  :Determine terms and conditions;
+  :Complete requisition for staff and business case;
+  :Continue with the process;
+  :End the process;
+  note right: Other extracted nodes: n2: Consider options
+  stop
+@enduml

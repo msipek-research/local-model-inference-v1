@@ -1,0 +1,11 @@
+@startuml
+  start
+  :Receive the request;
+  :Send an appointment;
+  :Receive the symptoms;
+  :Send prescription pickup;
+  :Receive a medicine request;
+  :Send the medicine;
+  :End process;
+  stop
+@enduml

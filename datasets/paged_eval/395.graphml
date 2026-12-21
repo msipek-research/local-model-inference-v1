@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-1D4F3C2C-529E-4CF9-A9DB-50C93523A7E3">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-423539D0-DAC3-4E4F-AABD-1FF233DA8C63">
+  <data key="d0">join</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-8324934F-E71F-492A-B2EE-232733C5103F">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-8FC7F748-0CA5-4E11-9FA2-AEA9969F63B6">
+  <data key="d0">fork</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-928FA120-707E-4B15-AFEA-BABA48C6EAAA">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-C376D3D7-23FE-4CDE-85BF-F04F7372B9F0">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Check invoice data for errors</data>
+</node>
+<node id="sid-CA86B223-B108-44FC-BAA7-074F180D05BD">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Highlight errors on invoice entry form</data>
+</node>
+<node id="sid-DE94A95F-79F8-4033-A65A-1BED245F6302">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Tick box "invoice entered correctly"</data>
+</node>
+<node id="sid-E068C7FC-3871-4531-9008-704FBA53F88D">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-E22820B9-514B-4B88-B875-756AC0F974BA">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Keep performance record of DEO</data>
+</node>
+<edge source="sid-423539D0-DAC3-4E4F-AABD-1FF233DA8C63" target="sid-1D4F3C2C-529E-4CF9-A9DB-50C93523A7E3"/>
+<edge source="sid-8324934F-E71F-492A-B2EE-232733C5103F" target="sid-8FC7F748-0CA5-4E11-9FA2-AEA9969F63B6">
+  <data key="d3">Error found</data>
+</edge>
+<edge source="sid-8324934F-E71F-492A-B2EE-232733C5103F" target="sid-DE94A95F-79F8-4033-A65A-1BED245F6302">
+  <data key="d3">No error</data>
+</edge>
+<edge source="sid-8FC7F748-0CA5-4E11-9FA2-AEA9969F63B6" target="sid-CA86B223-B108-44FC-BAA7-074F180D05BD"/>
+<edge source="sid-8FC7F748-0CA5-4E11-9FA2-AEA9969F63B6" target="sid-E22820B9-514B-4B88-B875-756AC0F974BA"/>
+<edge source="sid-928FA120-707E-4B15-AFEA-BABA48C6EAAA" target="sid-C376D3D7-23FE-4CDE-85BF-F04F7372B9F0"/>
+<edge source="sid-C376D3D7-23FE-4CDE-85BF-F04F7372B9F0" target="sid-8324934F-E71F-492A-B2EE-232733C5103F"/>
+<edge source="sid-CA86B223-B108-44FC-BAA7-074F180D05BD" target="sid-423539D0-DAC3-4E4F-AABD-1FF233DA8C63"/>
+<edge source="sid-DE94A95F-79F8-4033-A65A-1BED245F6302" target="sid-E068C7FC-3871-4531-9008-704FBA53F88D"/>
+<edge source="sid-E22820B9-514B-4B88-B875-756AC0F974BA" target="sid-423539D0-DAC3-4E4F-AABD-1FF233DA8C63"/>
+</graph></graphml>

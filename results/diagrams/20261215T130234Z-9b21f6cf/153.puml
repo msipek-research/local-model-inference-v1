@@ -1,0 +1,8 @@
+@startuml
+  start
+  :Initiate Start;
+  :Move to First Task;
+  :Proceed to End;
+  :Signify conclusion;
+  stop
+@enduml

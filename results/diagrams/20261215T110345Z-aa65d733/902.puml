@@ -1,0 +1,44 @@
+@startuml
+start
+:If option "research schedule directly" is selected then (Research schedule) else (Provide indications);
+:Validate schedule;
+if (Schedule satisfactory?) then
+  :Write ticket order to SNCF;
+  :Validate ticket order;
+  if (Ticket order approved?) then
+    :Check approval status (Approved?);
+    if (Not approved?) then (End process)
+    else
+      :Re-validate ticket order;
+      if (Not approved?) then (End process)
+      else
+        :End process;
+      endif
+    endif
+  else
+    :Research schedule;
+  endif
+else
+  :Provide indications;
+  :Research schedule;
+  :Validate schedule;
+  if (Not satisfactory?) then
+    :Research schedule;
+    :Provide indications;
+  else
+    :Write ticket order to SNCF;
+    :Validate ticket order;
+    if (Not approved?) then
+      :End process;
+    else
+      :Validate ticket order;
+      if (Not approved?) then
+        :End process;
+      else
+        :End process;
+      endif
+    endif
+  endif
+fi
+stop
+@enduml

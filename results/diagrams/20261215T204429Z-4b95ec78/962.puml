@@ -1,0 +1,26 @@
+@startuml
+  start
+  :Course registration;
+  if (Is an exception needed?) then (exception_needed)
+    :Request for the exception;
+    :Exception is approved;
+  else (no_exception)
+  endif
+  :Course enrollment;
+  :Seminar group enrollment;
+  :Homework assignment started;
+  :Homework turned in;
+  :Homework evaluated;
+  if (Is it the last homework?) then (not_last_homework)
+    :Grant accreditation;
+  else (last_homework)
+  endif
+  :Announce exam date;
+  repeat
+    :Sign up for the exam;
+    :Exam attended;
+    :Exam evaluated;
+    backward:Another exam sign-up required;
+  repeat while (Is the exam passed?) is (exam_failed) not (exam_passed)
+  stop
+@enduml

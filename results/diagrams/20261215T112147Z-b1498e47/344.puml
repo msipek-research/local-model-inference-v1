@@ -1,0 +1,9 @@
+@startuml
+' Partial diagram
+  start
+  :Check if applicant wants to discuss terms and conditions;
+  :Discuss terms and conditions with candidate;
+  :Continue with process if not discussing;
+  note right: Other extracted transitions: n3 -> n1
+  stop
+@enduml

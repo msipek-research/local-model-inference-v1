@@ -1,0 +1,51 @@
+@startuml
+start
+:Rental Items are Returned to the Store;
+if (Customer returns the items to the store) then (yes)
+  :Continue the process;
+else (no)
+  :Delivery Crew picks-up items at the event site;
+endif
+:Count items and compare to original contract;
+if (Order is complete and all items were returned) then (yes)
+  :Proceed with the process;
+else (no)
+  if (Order is incomplete and items are missing) then (yes)
+    :Email customer about missing items;
+  else (no)
+  endif
+  if (Order is complete but items are damaged) then (yes)
+    :Email customer about damage and additional charges;
+    :Temporarily take items out of inventory;
+  else (no)
+  endif
+:Pack items for an existing order;
+if (Items are packed for an existing order) then (yes)
+  :Continue the process;
+else (no)
+  if (Items are stored for future orders) then (yes)
+    :Continue the process;
+  else (no)
+  endif
+end if
+if (Missing items and replacement charges) then (yes)
+  :Email customer about replacement charges;
+else (no)
+  end if
+:Repair items and add into inventory;
+if (Items are repaired and added into inventory) then (yes)
+  :Continue the process;
+else (no)
+  :Email customer with replacement charges;
+endif
+:Pack items for an existing order;
+if (Items are packed for an existing order) then (yes)
+  :Continue the process;
+else (no)
+  if (Items are stored for future orders) then (yes)
+    :Continue the process;
+  else (no)
+  endif
+end if
+stop
+@enduml

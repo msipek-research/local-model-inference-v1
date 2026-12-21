@@ -1,0 +1,7 @@
+@startuml
+' Partial diagram
+  start
+  :Check incoming request;
+  note right: Other extracted nodes: n2: Is request automatic?, n3: Proceed with automatic handling, n12: Is booking confirmed OK?, n13: Book the attraction, n19: Receive answer, n20: Send confirmation, n21: Cancel booking\nOther extracted transitions: n2 -> n3, n2 -> n12, n3 -> n12, n12 -> n13, n12 -> end, n13 -> n19, n19 -> n20, n19 -> n21, n20 -> end, n21 -> end
+  stop
+@enduml

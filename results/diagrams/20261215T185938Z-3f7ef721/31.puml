@@ -1,0 +1,20 @@
+@startuml
+' Partial diagram
+  start
+  :Conduct Quality control;
+  :Seal the script in a bag;
+  :Store the bags in alphabetical order;
+  :Wait for the customer to arrive;
+  fork
+    :Search for the correct bag;
+  fork again
+    :Verify the customer's identity;
+  end fork
+  if (Is the customer dissatisfied with complaints?) then (Customer has complaints)
+    :Resolve the complaints;
+  else (Customer is satisfied)
+  endif
+  :Collect the required payment from the customer;
+  :Happy customer leaves the process;
+  stop
+@enduml

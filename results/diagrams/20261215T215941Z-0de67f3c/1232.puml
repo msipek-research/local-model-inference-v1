@@ -1,0 +1,31 @@
+@startuml
+' Partial diagram
+  start
+  :Supply and document the requirement;
+  :Input order into Excel (mail/phone);
+  :Wait a week, then send Excel list to student;
+  :Type orders into MS-Access;
+  :Ensure database is completed;
+  :Control incoming order;
+  if (Is the order correct?) then (order_correct)
+    :Release the order (correct);
+  else (order_incorrect)
+    :Contact selling agency (incorrect);
+  endif
+  :Send for sign-off (>5,000 €);
+  :Contact client, release order (sign-off);
+  if (Can issue be solved?) then (issue_solved)
+    :Release the order (solved);
+    :Initiate production (PPC);
+    :Check quality of goods;
+    :Create and send quality report to finance;
+    :Release order via memo, ensure warehouse;
+    :Send invoice, report to finance;
+    :Commission goods, sign memo;
+    :Send goods, ensure logistics;
+  else (issue_unsolved)
+    :Cancel the order (unsolved);
+  endif
+  note right: Other extracted nodes: n2: Is order received via fax?, n3: Input order into Excel (fax), n4: fork, n6: join, n14: Is order worth <5,000 €?, n15: Release the order (<5,000 €)\nOther extracted transitions: n2 -> n3, n3 -> n4, n4 -> n5, n4 -> n6, n14 -> n15, n15 -> n12
+  stop
+@enduml

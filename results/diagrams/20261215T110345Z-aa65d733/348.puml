@@ -1,0 +1,37 @@
+@startuml
+start
+:Enter Mango;
+if (Check the clothes?) then (yes)
+  :Pick a skirt;
+else (no)
+  :Pick a dress;
+endif
+:Try on the chosen item;
+if (!Fits?) then (yes)
+  :Select another skirt;
+else (no)
+  :Continue with the process;
+endif
+repeat: Check if it fits?
+if (Fits?) then (yes)
+  :Continue with the process;
+else (no)
+  :Select another item;
+endif
+once (Found a skirt that fits?)
+:Continue with the process;
+if (Check if it fits again?) then (yes)
+  :Continue with the process;
+else (no)
+  :Select another item;
+endif
+end if
+if (Check if you have enough money?) then (yes)
+  :Take the dress;
+else (no)
+  :Take the skirt;
+endif
+:Pay for the item;
+:Leave Mango;
+stop
+@enduml

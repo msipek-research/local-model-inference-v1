@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  :Calculate Insurance;
+  :Present Insurance Conditions;
+  if (Ask if you want insurance) then (Answer is 'no')
+  else (Answer is 'yes')
+    :Book Insurance;
+  endif
+  :End process;
+  note right: Other extracted nodes: n4: Answer is 'no'
+  stop
+@enduml

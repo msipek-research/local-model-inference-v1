@@ -1,0 +1,14 @@
+@startuml
+' Partial diagram
+  start
+  :Trigger the Resupply Cycle;
+  :Check the inventory level;
+  :Create a purchase order;
+  :Reserve funds for the purchase (if approved);
+  :Review the purchase order again (after reworking);
+  :Send the purchase order to the supplier;
+  :Receive the packing slip;
+  :Record the packing slip;
+  note right: Other extracted nodes: n5: Reject the purchase order (if not good), n7: Approve the purchase order (if good)\nOther extracted transitions: n5 -> n5, n7 -> n5, n13 -> n3
+  stop
+@enduml

@@ -1,0 +1,17 @@
+@startuml
+  start
+  :Receive purchase order;
+  :Check stock availability;
+  if (Is the product in stock?) then (not in stock)
+    :Acquire raw materials (not in stock branch);
+  else (in stock)
+    :Retrieve product from warehouse (in stock branch);
+  endif
+  :Acquire raw materials (convergence);
+  :Manufacture the product;
+  :Retrieve product from warehouse (post-manufacture);
+  :Confirm the order;
+  :Ship and invoice the order;
+  :Archive the order;
+  stop
+@enduml

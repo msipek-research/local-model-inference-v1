@@ -1,0 +1,15 @@
+@startuml
+' Partial diagram
+  start
+  :Pick up the order;
+  :Request a stock check;
+  :Check inventory;
+  if (Stock rejected?) then (inventory accepted?)
+    :Request shipping details;
+    :Receive shipping details;
+  else (stock rejection?)
+  endif
+  :End process;
+  note right: Other extracted nodes: n8: Payment received?
+  stop
+@enduml

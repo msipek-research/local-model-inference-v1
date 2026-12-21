@@ -1,0 +1,26 @@
+@startuml
+' Partial diagram
+  start
+  :Receive the shipment documents;
+  :Verify the documents;
+  if (Is verification successful?) then (Verification failed)
+    :Send a request for missing documents;
+  else (Verification successful)
+  endif
+  fork
+    :Prepare the invoice;
+  fork again
+    :Send shipment documents to the client;
+  fork again
+    :Account for the invoice;
+  end fork
+  if (Is everything correct?) then (Errors found)
+    :Send a request for correction;
+    :Send electronic invoice and payment order;
+  else (Everything correct)
+  endif
+  :Wait for payment;
+  :Proceed with payment booking;
+  note right: Other extracted nodes: n12: join
+  stop
+@enduml

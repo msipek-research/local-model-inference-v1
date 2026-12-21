@@ -1,0 +1,11 @@
+@startuml
+start
+:Make a payment through the L2 bpmn process;
+:Receive an invoice;
+if (Invoice received?) then (yes)
+  :Receive the book;
+  :Leave Seller a feedback (consider Amazon user's record);
+else (no)
+endif
+stop
+@enduml

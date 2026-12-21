@@ -1,0 +1,11 @@
+@startuml
+start
+:Provide a detailed service;
+:Add any additional notes;
+:Record the materials used;
+:Record the hours worked;
+:Record the travel times;
+:Record when the job is finished;
+:End the process;
+stop
+@enduml

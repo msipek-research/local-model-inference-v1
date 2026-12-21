@@ -1,0 +1,28 @@
+@startuml
+  start
+  :Receive the contract;
+  :Take the contract to the department;
+  :Input customer's details;
+  if (Is customer's details missing?) then (customer details missing)
+    :Contact the customers;
+    :Receive additional customer details;
+  else (customer details ready)
+  endif
+  :Create the team;
+  :Check previous campaigns for reusable material;
+  if (reusable material found) then (reusable material found)
+    :Create a new concept;
+  elseif (skip (no reusable material)) then (skip (no reusable material))
+  else (no reusable material found)
+    :Skip reusable material check (no reusable material);
+  endif
+  :Integrate new ideas;
+  :Add further points;
+  :Integrate revised campaign into the database;
+  repeat
+    :Present the concept to the relevant party;
+    backward:Rework the concept;
+  repeat while (Is concept declined?) is (concept declined) not (concept accepted)
+  :Present to the customer;
+  stop
+@enduml

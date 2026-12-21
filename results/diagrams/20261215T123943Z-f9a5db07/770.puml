@@ -1,0 +1,19 @@
+@startuml
+start
+fork
+  :Check if pesto is available;
+  :Cook spaghetti;
+fork again
+  if (Is pesto available?) then (yes)
+    :Retrieve pesto from the cupboard;
+  else (no)
+    :Take tomato sauce from roommate;
+    if (Tomato sauce stolen?) then (yes)
+      :Cook tomato sauce;
+    endif
+  endif
+end fork
+:Combine all meal components;
+:Prepare the meal;
+stop
+@enduml

@@ -1,0 +1,20 @@
+@startuml
+start
+:Calculate Insurance;
+:Present Insurance Conditions;
+if (Are conditions presented?) then (yes)
+  :Ask if you want insurance;
+  :If answer is "no" -> Continue loop;
+  :If answer is "yes" -> Book Insurance;
+  :If after booking, answer is "no" -> Continue loop;
+  :Else (answer is "yes") -> Book Insurance;
+  stop
+else (no conditions presented?)
+  :Continue process? (loop)
+  :Yes -> Ask about insurance?
+  :No -> File/continue?
+endif
+loop (Continue asking or processing)
+:Book Insurance;
+stop
+@enduml

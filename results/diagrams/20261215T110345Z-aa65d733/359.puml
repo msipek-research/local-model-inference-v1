@@ -1,0 +1,22 @@
+@startuml
+start
+:Record the registration information;
+:Check for prerequisites;
+if (Prerequisites are met?) then (yes)
+  :Verify student's standing;
+  :Issue the bill for tuition and fees;
+else (no)
+  :Request details from student;
+endif
+:Verify payment of fees;
+if (Fee payment verified?) then (yes)
+  :Record the student as registered;
+else (no)
+  :Handle unpaid fees or notify student;
+  :End process? no
+  :Repeat verification?
+  (break if not applicable)
+  :Record the student as registered;
+endif
+stop
+@enduml

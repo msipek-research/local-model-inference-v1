@@ -1,0 +1,19 @@
+@startuml
+start
+:Receive the claim;
+:Create and record the claim;
+:Make a decision on the claim;
+if (Is the claim to be rejected?) then (yes)
+  :Reject the claim;
+  :Review the claim rejection;
+  :Operate outgoing payment;
+  :Close the claim;
+else (no)
+  :Offer the benefit;
+  :Prepare the claim discharge;
+  :Record the benefit payment;
+  :Operate outgoing payment;
+  :Close the claim;
+endif
+stop
+@enduml

@@ -1,0 +1,10 @@
+@startuml
+' Partial diagram
+  start
+  :Make a purchase and connect to the website;
+  :Search for an item;
+  :Add item to cart;
+  while (Continue shopping) is (credit_card_approved_and_inventory_available OR denied/out-of-stock? This is part of later decision n7/n8. Might treat n6->n7 or n8. Hard to map precisely. But we can generate simple linear chain plus branches at decision nodes n4,n7,n8. Let's design graph: start -> n1 -> n2 -> n3 (decision). From n3, two options: )
+  endwhile (Name each outcome with a short distinct guard.)
+  stop
+@enduml

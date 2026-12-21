@@ -1,0 +1,12 @@
+@startuml
+start
+:Begin process;
+if (x > 2) then (true)
+  :Continue process;
+else (false)
+  :Continue process;
+endif
+:End loop or continue?;
+:Repeat until condition met;
+stop
+@enduml

@@ -1,0 +1,25 @@
+@startuml
+start
+:Begin at rector's final year;
+:Launch acceptance of proposals for candidates;
+if (Rector nominates self? then yes else no) 
+  :Nominate self as candidate;
+  :Stop acceptance of proposals;
+  :Include qualified candidates in list;
+  :Inform non-qualified candidates of refusal;
+  :Make list of candidates public;
+  :Promote ideas publicly;
+  :Organize public meeting of Academic Senate;
+  :Start public meeting;
+  :Conduct election;
+  :Count votes;
+  if (Voting fails) then 
+    :Conduct another election;
+  else 
+    :Announce election result;
+    :Conclude public meeting;
+    :Inform candidate of results;
+  end
+endif
+stop
+@enduml

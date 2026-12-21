@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-01E7DDC8-18B2-446C-8F3D-6A7527C63046">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-1160A101-C09D-44CF-9D47-022AC9D70A53">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Clear customs</data>
+</node>
+<node id="sid-28130979-F752-4488-A533-F4B70D0A1158">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-9612E987-40C0-4CCE-8E11-EC494DA6BAB6">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Clear customs</data>
+</node>
+<node id="sid-A755C936-9917-4D22-ADDB-33A81A90585E">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Register spare parts</data>
+</node>
+<node id="sid-A867F7D7-578D-448D-8E30-1D9E9D0A7CDD">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-D2320875-A937-4AA4-BBAC-9763F1408EB5">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Receive sealed shipment</data>
+</node>
+<node id="sid-D647007F-8833-49AC-B00A-C6E3B2A9A8E8">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Receive sealed shipment</data>
+</node>
+<node id="sid-EB1BA212-0C3D-4775-8FFB-24EBDC35020C">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Register spare parts</data>
+</node>
+<edge source="sid-1160A101-C09D-44CF-9D47-022AC9D70A53" target="sid-01E7DDC8-18B2-446C-8F3D-6A7527C63046"/>
+<edge source="sid-28130979-F752-4488-A533-F4B70D0A1158" target="sid-D2320875-A937-4AA4-BBAC-9763F1408EB5">
+  <data key="d3">based on forecasting</data>
+</edge>
+<edge source="sid-28130979-F752-4488-A533-F4B70D0A1158" target="sid-D647007F-8833-49AC-B00A-C6E3B2A9A8E8">
+  <data key="d3">for customer order (emergency ordering)</data>
+</edge>
+<edge source="sid-9612E987-40C0-4CCE-8E11-EC494DA6BAB6" target="sid-A867F7D7-578D-448D-8E30-1D9E9D0A7CDD"/>
+<edge source="sid-A755C936-9917-4D22-ADDB-33A81A90585E" target="sid-9612E987-40C0-4CCE-8E11-EC494DA6BAB6"/>
+<edge source="sid-D2320875-A937-4AA4-BBAC-9763F1408EB5" target="sid-EB1BA212-0C3D-4775-8FFB-24EBDC35020C"/>
+<edge source="sid-D647007F-8833-49AC-B00A-C6E3B2A9A8E8" target="sid-A755C936-9917-4D22-ADDB-33A81A90585E"/>
+<edge source="sid-EB1BA212-0C3D-4775-8FFB-24EBDC35020C" target="sid-1160A101-C09D-44CF-9D47-022AC9D70A53"/>
+</graph></graphml>

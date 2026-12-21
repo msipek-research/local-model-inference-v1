@@ -1,0 +1,20 @@
+@startuml
+  start
+  :Receive the customer request;
+  repeat
+    :Enter the sales order;
+  repeat while (Is the sales order entered?) is (no) not (yes)
+  :Check the item availability;
+  :Confirm the sales order;
+  :Proceed to outbound delivery;
+  :Proceed to picking;
+  :Proceed to packing;
+  :Post the goods issue;
+  :Update the inventory;
+  :Update G/L accounts (consider COGS and inventory);
+  :Proceed to billing;
+  :Update the customer account;
+  :Post the payment receipt;
+  :Process ends;
+  stop
+@enduml

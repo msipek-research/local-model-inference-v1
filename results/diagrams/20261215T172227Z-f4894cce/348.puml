@@ -1,0 +1,14 @@
+@startuml
+' Partial diagram
+  start
+  :Enter Mango;
+  if (Choose item (skirt or dress)) then (skirt_choice)
+    :Try on skirt;
+  else (dress_choice)
+    :Try on dress;
+  endif
+  :Check fit;
+  :Select another skirt;
+  note right: Other extracted transitions: n6 -> n5
+  stop
+@enduml

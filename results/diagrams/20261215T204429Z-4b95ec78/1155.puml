@@ -1,0 +1,15 @@
+@startuml
+' Partial diagram
+  start
+  while (Check if the order has been received) is (order_not_received)
+  endwhile (order_received)
+  if (Is the sum of the order less than 500?) then (sum_less_than_500)
+    :Continue with the process;
+  else (sum_greater_than_500)
+    :Compute a discount of 2%;
+  endif
+  :Create the bill;
+  :Process will come to an end;
+  note right: Other extracted nodes: n4: Is the sum of the order greater than 2000?, n5: Compute a discount of 4%, n6: Is the sum of the order between 1000 and 1500?, n7: Compute a discount of 3%, n8: Is the sum of the order between 500 and 999?\nOther extracted transitions: n4 -> n5, n4 -> n6, n5 -> n7, n6 -> n7, n6 -> n5, n7 -> n9, n8 -> n4
+  stop
+@enduml

@@ -1,0 +1,9 @@
+@startuml
+' Partial diagram
+  start
+  :SAP Configuration;
+  :Deployment;
+  :Business Process Requirements;
+  note right: Other extracted transitions: n1 -> n2
+  stop
+@enduml

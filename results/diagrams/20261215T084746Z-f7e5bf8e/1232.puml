@@ -1,0 +1,57 @@
+@startuml
+start
+:Supply the requirement;
+:Document the requirement;
+if (Is the order received via fax?) then (yes)
+  :Input the order into an Excel file;
+elseif (Is the order received via mail or phone?) then (yes)
+  :Input the order into an Excel file;
+endif
+:Wait for a week for the Excel list to be complete;
+:Send the Excel list to the student;
+if (Receive the Excel list?) then (yes)
+  :Type the orders into the MS-Access database;
+endif
+if (Database is completed?) then (yes)
+  :Control the incoming order;
+  :Continue the check;
+  if (Order is correct?) then (yes)
+    :Release the order;
+  else (no)
+    :Contact the selling agency;
+    if (Order worth < 5.000 €?) then (yes)
+      :Release the order;
+    else (no)
+      :Send the order for sign off;
+      if (Issue can be solved?) then (yes)
+        :Contact the selling agency;
+        :Send the order for sign off;
+      else (no)
+        :Cancel the order;
+        stop;
+      endif
+    endif
+  endif
+endif
+if (Order received by PPC?) then (yes)
+  :Initiate production;
+  if (Order needs to be cancelled?) then (yes)
+    stop;
+  else (no)
+    :Check the quality of the goods;
+    :Create and send a quality report to the finance department;
+    :Release the order via memo;
+    if (Memo achieved in the warehouse?) then (yes)
+      :Send the invoice;
+      :Report achievement to the finance department;
+      :Commission the goods;
+      :Sign and send the memo;
+      :Send the goods;
+      :Ensure signed memo achieved in logistic department;
+      :Archive the memo;
+      :Close the order;
+    endif
+  endif
+endif
+stop
+@enduml

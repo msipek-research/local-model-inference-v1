@@ -1,0 +1,12 @@
+@startuml
+' Partial diagram
+  start
+  repeat
+    :Compare inventory levels in the spreadsheet with sales;
+  repeat while (Inventory level is high?) is (high) not (low)
+  :Manually count the inventory of items;
+  :Low stock items list;
+  :Select suppliers for needed products;
+  :Place the order(s);
+  stop
+@enduml

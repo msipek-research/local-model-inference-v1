@@ -1,0 +1,18 @@
+@startuml
+  start
+  :Verify Password;
+  :Verify Password;
+  :Go to iforgot.apple.com via Select Cancel;
+  :Auto redirect to iforgot.apple.com on Reset password selection;
+  :Re-enter password for Retry;
+  :Proceed with Reset Password at iforgot.apple.com;
+  :Proceed with Reset Password after auto redirect;
+  :Re-enter password and verify;
+  :Return to iTunes purchases page;
+  :Select price of the item;
+  :Verify password when prompted;
+  :Enter password for Apple ID;
+  :Enter and verify password;
+  :Continue normal flow;
+  stop
+@enduml

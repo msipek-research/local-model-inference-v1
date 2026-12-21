@@ -1,0 +1,25 @@
+@startuml
+  start
+  :Application Architecture;
+  :Student records;
+  :Mailing lists;
+  repeat
+    :Accounting;
+  repeat while (MYOB AccountRight Premier used) is (MYOB used) not (Other system)
+  :Program planning;
+  :Pricing;
+  repeat
+    :Booking;
+  repeat while (MS Excel Worksheet used) is (MS Excel used) not (Other tool)
+  :Annual Planning;
+  while (MS Project used) is (MS Project used)
+  endwhile (Other scheduling tool)
+  :Materials Lists;
+  while (MS Word used) is (MS Word used)
+  endwhile (Other document tool)
+  :Email;
+  while (Outlook used) is (Outlook used)
+  endwhile (Other email client)
+  :Student records and mailing lists managed using MS Access;
+  stop
+@enduml

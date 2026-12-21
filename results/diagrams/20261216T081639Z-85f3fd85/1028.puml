@@ -1,0 +1,17 @@
+@startuml
+  start
+  :Receive the form;
+  if (Check if the form is complete?) then (complete?)
+    :End the process (if not complete);
+  else (income?)
+    :Check the income;
+    :Complete the deductibles;
+    :Check the house;
+    if (Decision: Check the declaration?) then (declaration?)
+      :End the process (if declare needed);
+    else (invite?)
+      :Invite the declarant;
+    endif
+  endif
+  stop
+@enduml

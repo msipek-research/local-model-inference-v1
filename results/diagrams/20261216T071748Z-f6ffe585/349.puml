@@ -1,0 +1,10 @@
+@startuml
+  start
+  :Make payment (L2);
+  :Receive invoice;
+  :Proceed with remaining steps;
+  :Receive the book and leave seller feedback;
+  :Give feedback;
+  :Consider Amazon user's record;
+  stop
+@enduml

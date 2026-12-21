@@ -1,0 +1,15 @@
+@startuml
+' Partial diagram
+  start
+  :Receive the customer request;
+  if (Check inventory level) then (inventory <= min)
+    :Accept the customer request;
+    :Create purchase order;
+    :Review the purchase order;
+    :Reserve the funds;
+    :Release the reserved funds;
+    :Issue the payment;
+  else (inventory > min)
+  endif
+  stop
+@enduml

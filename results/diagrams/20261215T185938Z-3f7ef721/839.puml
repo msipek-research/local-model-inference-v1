@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  :Initiate Start command;
+  :Receive sealed shipment;
+  :Register spare parts;
+  :Use barcode scanners;
+  :Clear customs;
+  :Enter information into IT system;
+  stop
+@enduml

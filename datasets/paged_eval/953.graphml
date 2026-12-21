@@ -1,0 +1,134 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-13FD57BA-7C3A-4CEE-A505-0AAD431B858E">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Assess the Change Request</data>
+</node>
+<node id="sid-1B056373-2EC2-410F-A5CA-9177549CD7A6">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Check affected systems for impacts to business unit</data>
+</node>
+<node id="sid-2AE9B335-8622-40B0-9EA6-3B6C39282E80">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Determine if change will be acceptable if more information provided</data>
+</node>
+<node id="sid-33E06088-A66F-4887-8A91-5140575EBB12">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">3 business days</data>
+</node>
+<node id="sid-398CC39E-4C7A-4AC3-AEAD-CB5A18E6D86D">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Inquiry from CAB</data>
+</node>
+<node id="sid-4105C613-5CE5-43D6-AB37-00BC61B3B8A3">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Approve Change Request</data>
+</node>
+<node id="sid-496E5471-799D-48E4-9293-DECB2B7D0755">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-4E79C3C5-80B9-4C46-8606-9483EBC9F5AC">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Determine if the Change Request should be Approved</data>
+</node>
+<node id="sid-56386CA0-A126-4328-B749-BC2C375955C8">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Forward inquires to Change Requester</data>
+</node>
+<node id="sid-57DC115E-8E16-441C-A11A-FBDF7BF54731">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-57E51E45-3998-4CDF-AF96-FE30E664CA84">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Update approval register</data>
+</node>
+<node id="sid-63B03FAD-EA9D-4759-8447-13DA6ADFAAD9">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Forward Response to CAB</data>
+</node>
+<node id="sid-665DD532-8C3E-44CD-BFE2-7574E3A41EEF">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Response from Requester</data>
+</node>
+<node id="sid-6C9171B7-242C-4FDE-9BF1-E24D31943178">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Reject change</data>
+</node>
+<node id="sid-7AB27440-6CDB-428A-A0EF-6897AC130CB3">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Email enquiry to Change Co-ordinator</data>
+</node>
+<node id="sid-8C8C877A-F159-4DBB-AAF0-27A48E34D588">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-AA15658D-C8D3-4AD5-B279-794330AAEECE">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">1-3 business day</data>
+</node>
+<node id="sid-ABA74340-CC90-4753-A84A-C2A3B63513BA">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Change Approved</data>
+</node>
+<node id="sid-B4904E1C-E46F-4406-9A08-7D27FB40A147">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-D5FF51FD-FBAE-4C2C-AD08-C80304CB0036">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Request for information from Change Co-ordinator</data>
+</node>
+<node id="sid-E5126E0A-776F-4BDB-BA2A-5FE0CBF892D7">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<edge source="sid-13FD57BA-7C3A-4CEE-A505-0AAD431B858E" target="sid-1B056373-2EC2-410F-A5CA-9177549CD7A6"/>
+<edge source="sid-1B056373-2EC2-410F-A5CA-9177549CD7A6" target="sid-4E79C3C5-80B9-4C46-8606-9483EBC9F5AC"/>
+<edge source="sid-2AE9B335-8622-40B0-9EA6-3B6C39282E80" target="sid-496E5471-799D-48E4-9293-DECB2B7D0755"/>
+<edge source="sid-33E06088-A66F-4887-8A91-5140575EBB12" target="sid-57DC115E-8E16-441C-A11A-FBDF7BF54731"/>
+<edge source="sid-398CC39E-4C7A-4AC3-AEAD-CB5A18E6D86D" target="sid-AA15658D-C8D3-4AD5-B279-794330AAEECE"/>
+<edge source="sid-4105C613-5CE5-43D6-AB37-00BC61B3B8A3" target="sid-ABA74340-CC90-4753-A84A-C2A3B63513BA"/>
+<edge source="sid-496E5471-799D-48E4-9293-DECB2B7D0755" target="sid-6C9171B7-242C-4FDE-9BF1-E24D31943178">
+  <data key="d3">Change unacceppable</data>
+</edge>
+<edge source="sid-496E5471-799D-48E4-9293-DECB2B7D0755" target="sid-D5FF51FD-FBAE-4C2C-AD08-C80304CB0036"/>
+<edge source="sid-4E79C3C5-80B9-4C46-8606-9483EBC9F5AC" target="sid-8C8C877A-F159-4DBB-AAF0-27A48E34D588"/>
+<edge source="sid-56386CA0-A126-4328-B749-BC2C375955C8" target="sid-398CC39E-4C7A-4AC3-AEAD-CB5A18E6D86D"/>
+<edge source="sid-57E51E45-3998-4CDF-AF96-FE30E664CA84" target="sid-33E06088-A66F-4887-8A91-5140575EBB12"/>
+<edge source="sid-63B03FAD-EA9D-4759-8447-13DA6ADFAAD9" target="sid-4E79C3C5-80B9-4C46-8606-9483EBC9F5AC"/>
+<edge source="sid-665DD532-8C3E-44CD-BFE2-7574E3A41EEF" target="sid-63B03FAD-EA9D-4759-8447-13DA6ADFAAD9"/>
+<edge source="sid-6C9171B7-242C-4FDE-9BF1-E24D31943178" target="sid-E5126E0A-776F-4BDB-BA2A-5FE0CBF892D7"/>
+<edge source="sid-7AB27440-6CDB-428A-A0EF-6897AC130CB3" target="sid-56386CA0-A126-4328-B749-BC2C375955C8"/>
+<edge source="sid-8C8C877A-F159-4DBB-AAF0-27A48E34D588" target="sid-2AE9B335-8622-40B0-9EA6-3B6C39282E80">
+  <data key="d3">Change Request should not be approved in current state</data>
+</edge>
+<edge source="sid-8C8C877A-F159-4DBB-AAF0-27A48E34D588" target="sid-4105C613-5CE5-43D6-AB37-00BC61B3B8A3">
+  <data key="d3">Change Request should be approved in current state</data>
+</edge>
+<edge source="sid-AA15658D-C8D3-4AD5-B279-794330AAEECE" target="sid-665DD532-8C3E-44CD-BFE2-7574E3A41EEF"/>
+<edge source="sid-ABA74340-CC90-4753-A84A-C2A3B63513BA" target="sid-E5126E0A-776F-4BDB-BA2A-5FE0CBF892D7"/>
+<edge source="sid-B4904E1C-E46F-4406-9A08-7D27FB40A147" target="sid-13FD57BA-7C3A-4CEE-A505-0AAD431B858E"/>
+<edge source="sid-D5FF51FD-FBAE-4C2C-AD08-C80304CB0036" target="sid-7AB27440-6CDB-428A-A0EF-6897AC130CB3"/>
+<edge source="sid-E5126E0A-776F-4BDB-BA2A-5FE0CBF892D7" target="sid-57E51E45-3998-4CDF-AF96-FE30E664CA84"/>
+</graph></graphml>

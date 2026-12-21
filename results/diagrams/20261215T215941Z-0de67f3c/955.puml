@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  :Fill in information;
+  if (Is information filled?) then (information_filled)
+    :Submit the information;
+  else (skip_submission)
+  endif
+  :Book the flight;
+  stop
+@enduml

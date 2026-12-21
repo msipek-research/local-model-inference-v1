@@ -1,0 +1,6 @@
+@startuml
+  start
+  :Produce end product;
+  :Move to inventory;
+  stop
+@enduml

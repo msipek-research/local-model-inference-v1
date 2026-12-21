@@ -1,0 +1,16 @@
+@startuml
+start
+if (Is the loan application rejected?) then (yes)
+  :End the process;
+else (no)
+  if (Are special terms agreed upon?) then (yes)
+    :Continue the process;
+  else (no)
+    :End the process;
+  endif
+endif
+if (Are the funds disbursed?) then (yes)
+  :End the process;
+endif
+stop
+@enduml

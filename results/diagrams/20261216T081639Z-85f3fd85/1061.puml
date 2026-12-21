@@ -1,0 +1,10 @@
+@startuml
+' Partial diagram
+  start
+  :Request material;
+  :Manage inventory (check stock) (if in stock);
+  :Manage transfers of material (if in stock);
+  :Manage transfers of material (if not in stock again);
+  note right: Other extracted nodes: n2: Check if material is in stock, n3: Place orders to suppliers (if not in stock), n6: Place orders to suppliers (if not in stock again)\nOther extracted transitions: n2 -> n3, n3 -> n6, n6 -> n3, n7 -> n6
+  stop
+@enduml

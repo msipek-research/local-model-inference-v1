@@ -1,0 +1,18 @@
+@startuml
+start
+:Review the received application;
+:Load the case data;
+:Review the case;
+if (Are there any new findings?) then (yes)
+  :Recalculate the refund;
+else (no)
+  :Send a letter of denial;
+endif
+if (Are there any new findings?) then (yes)
+  :Recalculate the refund;
+else (no)
+  :Send another letter of denial;
+endif
+:Write back the case data;
+stop
+@enduml

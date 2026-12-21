@@ -1,0 +1,12 @@
+@startuml
+start
+:Wake up;
+if (Am I hungry?) then (yes)
+  :Take a shower;
+else (no)
+  :Have breakfast;
+endif
+:Get on the bus;
+:Process complete;
+stop
+@enduml

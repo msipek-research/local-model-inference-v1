@@ -1,0 +1,15 @@
+@startuml
+' Partial diagram
+  start
+  :Password Verification;
+  :Verify Password;
+  :Go to iforgot.apple.com (Cancel branch);
+  :Reset Password;
+  :Re-enter password;
+  :Verify re-entered password;
+  :Return to iTunes purchases page;
+  :Select the price of the item;
+  :Enter and verify password (Password prompt);
+  :Enter password for Apple ID (Apple ID prompt);
+  stop
+@enduml

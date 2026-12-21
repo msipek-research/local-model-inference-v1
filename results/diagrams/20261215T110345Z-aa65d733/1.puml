@@ -1,0 +1,29 @@
+@startuml
+start
+:Make sure the Freights are ready to be shipped;
+:Ship the freight;
+deliver freight
+:Notify the delivery;
+if (Request for merchandise return is lodged) then (yes)
+  :Continue with the process;
+else (no)
+  :Complete the remaining steps;
+endif
+if (It has been 5 days) then (yes)
+  :Invoice the customer;
+  stop
+else
+  :Accept the merchandise return;
+  :Proceed with accepting the merchandise return;
+  :Reject the merchandise return;
+  :Reject the merchandise return;
+  :Return the merchandise;
+  stop
+endif
+:If a loss claim report is lodged;
+:Approve the loss claim;
+:Process ends;
+:Invoice the customer;
+:Process ends with the customer being invoiced;
+end if
+@enduml

@@ -1,0 +1,121 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-1EAD159A-BA97-4191-860D-3F6F9D9AF57F">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">create one process model</data>
+</node>
+<node id="sid-42F82F45-0EF8-4312-A648-A127819A014C">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-47908D2E-A7DA-4C31-8DD5-759B283503CC">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-4AA4BFCD-1D14-4E8D-9985-1712C41B0E71">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-502E7928-9E64-477B-ACAB-E3405D816057">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">agree on team domain</data>
+</node>
+<node id="sid-61BDA9E4-6F3E-4D34-880D-F578763BFADA">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">check the progress and consult problems</data>
+</node>
+<node id="sid-6243FED5-42BE-4E4F-AA64-AECFEDC1DD92">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">present the project</data>
+</node>
+<node id="sid-6BFD05D0-7AAC-409D-9799-44D7C353B330">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">extend the process to L2,3</data>
+</node>
+<node id="sid-90E0EE09-1843-4E53-8C03-288D18EA7EC7">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-9A46F44B-A889-4C57-8407-AC629E7CC4CC">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">fix the problem at the next seasion</data>
+</node>
+<node id="sid-A4A45B81-DF54-456A-9149-3300C6548925">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-A7277764-47A9-4BD7-BCF7-4B575499083D">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-AFD1A48A-177E-4FB3-97F1-29E3B0F1976C">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">assign roles in the tem</data>
+</node>
+<node id="sid-B5BB5F68-3793-438E-9FE0-880D83BC9B26">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">assign negative points</data>
+</node>
+<node id="sid-E1BAABB8-3657-4693-88C9-C22F57D74B37">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">check process model</data>
+</node>
+<node id="sid-E1E1FF28-CBF9-44C4-8503-73C65A1E6745">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">perform work according to role</data>
+</node>
+<node id="sid-EA7B10AF-9BD4-4FFD-945A-20A78506998F">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">join team</data>
+</node>
+<node id="sid-F6E539E3-4498-4CA3-9A61-B1952D8B301E">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<edge source="sid-1EAD159A-BA97-4191-860D-3F6F9D9AF57F" target="sid-E1BAABB8-3657-4693-88C9-C22F57D74B37"/>
+<edge source="sid-42F82F45-0EF8-4312-A648-A127819A014C" target="sid-A4A45B81-DF54-456A-9149-3300C6548925">
+  <data key="d3">proscess is ok</data>
+</edge>
+<edge source="sid-42F82F45-0EF8-4312-A648-A127819A014C" target="sid-B5BB5F68-3793-438E-9FE0-880D83BC9B26">
+  <data key="d3">NOT OK</data>
+</edge>
+<edge source="sid-47908D2E-A7DA-4C31-8DD5-759B283503CC" target="sid-AFD1A48A-177E-4FB3-97F1-29E3B0F1976C">
+  <data key="d3">analyse the field of study</data>
+</edge>
+<edge source="sid-47908D2E-A7DA-4C31-8DD5-759B283503CC" target="sid-F6E539E3-4498-4CA3-9A61-B1952D8B301E">
+  <data key="d3">check the process and assign points</data>
+</edge>
+<edge source="sid-4AA4BFCD-1D14-4E8D-9985-1712C41B0E71" target="sid-6243FED5-42BE-4E4F-AA64-AECFEDC1DD92">
+  <data key="d3">project accepted</data>
+</edge>
+<edge source="sid-4AA4BFCD-1D14-4E8D-9985-1712C41B0E71" target="sid-E1E1FF28-CBF9-44C4-8503-73C65A1E6745">
+  <data key="d3">project not accepted</data>
+</edge>
+<edge source="sid-502E7928-9E64-477B-ACAB-E3405D816057" target="sid-1EAD159A-BA97-4191-860D-3F6F9D9AF57F"/>
+<edge source="sid-61BDA9E4-6F3E-4D34-880D-F578763BFADA" target="sid-4AA4BFCD-1D14-4E8D-9985-1712C41B0E71"/>
+<edge source="sid-6243FED5-42BE-4E4F-AA64-AECFEDC1DD92" target="sid-90E0EE09-1843-4E53-8C03-288D18EA7EC7"/>
+<edge source="sid-6BFD05D0-7AAC-409D-9799-44D7C353B330" target="sid-47908D2E-A7DA-4C31-8DD5-759B283503CC"/>
+<edge source="sid-9A46F44B-A889-4C57-8407-AC629E7CC4CC" target="sid-A4A45B81-DF54-456A-9149-3300C6548925"/>
+<edge source="sid-A4A45B81-DF54-456A-9149-3300C6548925" target="sid-6BFD05D0-7AAC-409D-9799-44D7C353B330"/>
+<edge source="sid-A7277764-47A9-4BD7-BCF7-4B575499083D" target="sid-EA7B10AF-9BD4-4FFD-945A-20A78506998F"/>
+<edge source="sid-AFD1A48A-177E-4FB3-97F1-29E3B0F1976C" target="sid-F6E539E3-4498-4CA3-9A61-B1952D8B301E"/>
+<edge source="sid-B5BB5F68-3793-438E-9FE0-880D83BC9B26" target="sid-9A46F44B-A889-4C57-8407-AC629E7CC4CC"/>
+<edge source="sid-E1BAABB8-3657-4693-88C9-C22F57D74B37" target="sid-42F82F45-0EF8-4312-A648-A127819A014C"/>
+<edge source="sid-E1E1FF28-CBF9-44C4-8503-73C65A1E6745" target="sid-61BDA9E4-6F3E-4D34-880D-F578763BFADA"/>
+<edge source="sid-EA7B10AF-9BD4-4FFD-945A-20A78506998F" target="sid-502E7928-9E64-477B-ACAB-E3405D816057"/>
+<edge source="sid-F6E539E3-4498-4CA3-9A61-B1952D8B301E" target="sid-E1E1FF28-CBF9-44C4-8503-73C65A1E6745"/>
+</graph></graphml>

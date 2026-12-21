@@ -1,0 +1,14 @@
+@startuml
+start
+:Send email to SA requesting upp info;
+wait (Wait for message to collect upp info);
+:Collect upp info;
+:Send collected upp info back to Point Sec Admin;
+wait (Wait for consolidation from SA Managers);
+:Consolidate upp info from SA Managers;
+:Enter info into Point Sec share point;
+wait (Wait for export);
+:Export info into Excel spreadsheet;
+:Create Market Place request (11545);
+stop
+@enduml

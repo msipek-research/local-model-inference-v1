@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-083C4161-B90F-4849-A7EE-67599669FB12">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-2AE82BE4-A1DC-432C-890D-D5B2F0D20C65">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Write back case data</data>
+</node>
+<node id="sid-2FD14380-52EF-4B88-865B-68E551DCCA79">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+  <data key="d2">New findings?</data>
+</node>
+<node id="sid-3F9C2725-76F1-473F-91CA-FA4F59338D31">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Review case</data>
+</node>
+<node id="sid-424B1B39-4114-4F49-B400-E71FE60524CA">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Send letter of denial</data>
+</node>
+<node id="sid-6EC5B822-D92F-40B2-9E18-1CF74BD54A3A">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-809750CE-72BB-44BD-9BA6-F02C17F14D6F">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Recalculate refund</data>
+</node>
+<node id="sid-C5E2DC56-5181-4AB0-A143-9157E9D66032">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-C758B648-28FF-480D-949D-7DFBC5F5E038">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Load case data</data>
+</node>
+<edge source="sid-083C4161-B90F-4849-A7EE-67599669FB12" target="sid-C758B648-28FF-480D-949D-7DFBC5F5E038"/>
+<edge source="sid-2AE82BE4-A1DC-432C-890D-D5B2F0D20C65" target="sid-C5E2DC56-5181-4AB0-A143-9157E9D66032"/>
+<edge source="sid-2FD14380-52EF-4B88-865B-68E551DCCA79" target="sid-424B1B39-4114-4F49-B400-E71FE60524CA">
+  <data key="d3">No</data>
+</edge>
+<edge source="sid-2FD14380-52EF-4B88-865B-68E551DCCA79" target="sid-809750CE-72BB-44BD-9BA6-F02C17F14D6F">
+  <data key="d3">Yes</data>
+</edge>
+<edge source="sid-3F9C2725-76F1-473F-91CA-FA4F59338D31" target="sid-2FD14380-52EF-4B88-865B-68E551DCCA79"/>
+<edge source="sid-424B1B39-4114-4F49-B400-E71FE60524CA" target="sid-C5E2DC56-5181-4AB0-A143-9157E9D66032"/>
+<edge source="sid-809750CE-72BB-44BD-9BA6-F02C17F14D6F" target="sid-2AE82BE4-A1DC-432C-890D-D5B2F0D20C65"/>
+<edge source="sid-C5E2DC56-5181-4AB0-A143-9157E9D66032" target="sid-6EC5B822-D92F-40B2-9E18-1CF74BD54A3A"/>
+<edge source="sid-C758B648-28FF-480D-949D-7DFBC5F5E038" target="sid-3F9C2725-76F1-473F-91CA-FA4F59338D31"/>
+</graph></graphml>

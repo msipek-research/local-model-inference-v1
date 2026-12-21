@@ -1,0 +1,17 @@
+@startuml
+' Partial diagram
+  start
+  :Food Preparation;
+  fork
+    :Employee Checks Food for Any Problems;
+  fork again
+    :Employee Readies Ovens/Stoves;
+  end fork
+  if (Is the Food OK for Trays?) then (Food is OK for Trays)
+    :Employee Places Food Into Appropriate Trays;
+    :Service Processing;
+  else (Food Has Some Type of Problem)
+    :Contaminated/Out of Date Food is Composted;
+  endif
+  stop
+@enduml

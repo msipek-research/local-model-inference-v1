@@ -1,0 +1,12 @@
+@startuml
+' Partial diagram
+  start
+  :Check the order received;
+  if (Check article availability) then (Article not available?)
+  else (Article available?)
+  endif
+  :Complete financial settlement;
+  :Receive payment;
+  note right: Other extracted nodes: n3: Article not available?, n4: Article available?, n5: Check article availability (post-ship), n6: Article still not available?, n7: Article available after recheck?\nOther extracted transitions: n4 -> n5, n4 -> n6, n5 -> n6, n6 -> n3, n6 -> n4, n7 -> n6
+  stop
+@enduml

@@ -1,0 +1,7 @@
+@startuml
+start
+:Fill in the necessary information;
+:Submit the information;
+:Book the flight;
+stop
+@enduml

@@ -1,0 +1,29 @@
+@startuml
+start
+:Begin with Gross pathology request;
+:Register Gross pathology request;
+assign Container to Gross pathology request;
+:Create barcode scan;
+:Specimen description - Scan Start;
+:Specimen description - Scan End;
+:Specimen description - Scan Start (cont.);
+:Macroscopic description writing;
+if (Check "Digitalization?") then (yes)
+  :Proceed without digitalization;
+else (no)
+  :Perform Digitalization;
+endif;
+if (Check "Digitalization?") then (yes)
+  :Proceed without digitalization;
+else (no)
+  :Perform Digitalization;
+endif;
+assign Cases to pathologist;
+:Microscopic examination and diagnosis;
+:Write pathology report;
+confirm Pathology report;
+:Deliver Pathology report;
+postReport Processing;
+close Process;
+deliver Pathology report;
+@enduml

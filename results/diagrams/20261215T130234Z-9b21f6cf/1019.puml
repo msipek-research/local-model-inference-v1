@@ -1,0 +1,19 @@
+@startuml
+' Partial diagram
+  start
+  :Advise unsuccessful candidates;
+  :Continue process;
+  :Send Appointment Approval form;
+  :Receive form from next level manager;
+  :Contact next candidate on shortlist;
+  :Continue process;
+  :Inform recruitment manager;
+  :Confirm offer to candidate;
+  :Make formal verbal offer;
+  :Create formal written offer;
+  :Send commencement pack and letter of appointment;
+  :Candidate receives documents;
+  :Continue process;
+  note right: Other extracted nodes: n2: Are there no more candidates?, n3: Re-advertise the position, n31: Renegotiation required?, n33: Identify next candidate\nOther extracted transitions: n2 -> n3, n3 -> n1, n28 -> n29, n31 -> n33, n33 -> n1
+  stop
+@enduml

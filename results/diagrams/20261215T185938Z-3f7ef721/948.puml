@@ -1,0 +1,21 @@
+@startuml
+  start
+  :Enter the website;
+  :Search for desired item;
+  repeat
+    :Click on desired item;
+    if (Choose an action) then (view_quantity)
+      :View quantity amount;
+    else (enter_quantity)
+      :Enter quantity amount;
+    endif
+    :Return to item page;
+    :Add to cart;
+    backward:Continue shopping;
+  repeat while (Choose another action) is (continue_shopping) not (check_out_item)
+  :Check out item;
+  :Proceed to checkout page;
+  :Enter billing information;
+  :Process ends;
+  stop
+@enduml

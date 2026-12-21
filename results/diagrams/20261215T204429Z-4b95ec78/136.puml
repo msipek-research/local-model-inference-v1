@@ -1,0 +1,15 @@
+@startuml
+' Partial diagram
+  start
+  :Wake up;
+  if (Are you hungry?) then (not_hungry)
+    :Take a shower;
+    :Take a shower;
+  else (hungry)
+    :Have breakfast;
+    :Have breakfast;
+  endif
+  :Get on the bus;
+  note right: Other extracted nodes: n5: Are you still not hungry?\nOther extracted transitions: n5 -> n6
+  stop
+@enduml

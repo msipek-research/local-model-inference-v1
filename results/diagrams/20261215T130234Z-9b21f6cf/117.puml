@@ -1,0 +1,9 @@
+@startuml
+' Partial diagram
+  start
+  :Loan Application;
+  :Receive Loan Application;
+  :Check Banking Privilege Status;
+  note right: Other extracted nodes: n4: Check for Error Response, n5: Retrieve Customer Information, n6: Check for Error Response (2nd), n7: Calculate threshold amount, n8: Check Creditworthiness, n9: Initialize Loan Form, n10: Check for Approve Response\nOther extracted transitions: n4 -> n5, n5 -> n6, n5 -> n7, n6 -> n4, n6 -> end, n6 -> n7, n7 -> n8, n8 -> n9, n8 -> n8, n9 -> n10, n10 -> end
+  stop
+@enduml

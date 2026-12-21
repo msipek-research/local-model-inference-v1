@@ -1,0 +1,8 @@
+@startuml
+' Partial diagram
+  start
+  :Receive the order;
+  :Send refusal;
+  note right: Other extracted nodes: n3: Is the order okay?, n6: Send refusal, n2: fork, n4: Continue with process\nOther extracted transitions: n3 -> n4, n3 -> n5, n6 -> end, n2 -> n3, n2 -> n4, n4 -> n6
+  stop
+@enduml

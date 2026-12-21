@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-00EF8E89-6263-4177-AD94-10E183979ECD">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-01E7DDC8-18B2-446C-8F3D-6A7527C63046">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Enter into IT system</data>
+</node>
+<node id="sid-1160A101-C09D-44CF-9D47-022AC9D70A53">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Clear customs</data>
+</node>
+<node id="sid-20772168-5BFB-4A0F-A107-78E4EB750098">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-D2320875-A937-4AA4-BBAC-9763F1408EB5">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Receive sealed shipment</data>
+</node>
+<node id="sid-EB1BA212-0C3D-4775-8FFB-24EBDC35020C">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Register spare parts</data>
+</node>
+<edge source="sid-00EF8E89-6263-4177-AD94-10E183979ECD" target="sid-D2320875-A937-4AA4-BBAC-9763F1408EB5"/>
+<edge source="sid-01E7DDC8-18B2-446C-8F3D-6A7527C63046" target="sid-20772168-5BFB-4A0F-A107-78E4EB750098"/>
+<edge source="sid-1160A101-C09D-44CF-9D47-022AC9D70A53" target="sid-01E7DDC8-18B2-446C-8F3D-6A7527C63046"/>
+<edge source="sid-D2320875-A937-4AA4-BBAC-9763F1408EB5" target="sid-EB1BA212-0C3D-4775-8FFB-24EBDC35020C"/>
+<edge source="sid-EB1BA212-0C3D-4775-8FFB-24EBDC35020C" target="sid-1160A101-C09D-44CF-9D47-022AC9D70A53"/>
+</graph></graphml>

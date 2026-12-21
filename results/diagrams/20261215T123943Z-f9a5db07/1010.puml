@@ -1,0 +1,19 @@
+@startuml
+start
+if (Do you desire new hair?) then (yes)
+  :Visit the hairdresser;
+  if (Do you want your hair washed?) then (yes)
+    :Have it washed;
+  else (no)
+    if (Do you want your hair cut?) then (yes)
+      :Have it cut;
+    else (no)
+      if (Do you want your hair dried?) then (yes)
+        :Have it dried;
+      endif
+    endif
+  endif
+endif
+:Obtain new hair;
+stop
+@enduml

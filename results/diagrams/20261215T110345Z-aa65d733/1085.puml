@@ -1,0 +1,39 @@
+@startuml
+start
+ask "1st Level Support" if (Is there an issue?) then (Yes)
+  :Provide feedback for the account manager;
+else (No)
+  :Ask the developer for assistance;
+  if (Developer resolves) then (Yes)
+    :Provide feedback for the account manager;
+  else (No)
+    :Ask the developer for help;
+  endif
+  :Provide feedback for the account manager;
+  :End the process;
+endif
+ask "Developer" if (Issue resolved?) then (Yes)
+  :Provide feedback for the account manager;
+else (No)
+  :Ask the developer for help;
+  if (Help obtained?) then (Yes)
+    :Provide feedback for the account manager;
+  else (No)
+    :Continue to ask 1st Level Support again? (Loop back to first ask 1st Level Support);
+  endif
+  :Provide feedback for the 1st Level support;
+  :End the process;
+endif
+ask "1st Level Support" if (Issue resolved?) then (Yes)
+  :Provide feedback for the account manager;
+else (No)
+  :Ask the developer for assistance;
+  if (Developer resolves) then (Yes)
+    :Provide feedback for the account manager;
+  else (No)
+    :Ask the developer for help;
+  endif
+  :Provide feedback for the 1st Level support;
+  :End the process;
+endif
+@enduml

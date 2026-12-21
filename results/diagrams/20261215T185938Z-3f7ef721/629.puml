@@ -1,0 +1,20 @@
+@startuml
+' Partial diagram
+  start
+  :Begin with Gross pathology request;
+  :Register gross pathology request;
+  :Assign container to request;
+  :Create barcode scan at registration start;
+  :Proceed to Specimen description;
+  :Scan end for Specimen description;
+  :Digitalization decision;
+  :Assign cases to pathologist;
+  :Proceed to Microscopic examination;
+  :Write pathology report;
+  :Confirm pathology report;
+  :Deliver pathology report;
+  :Post-report processing;
+  :Close pathology procedure;
+  note right: Other extracted nodes: n6: Scan start for Specimen description, n8: Scan start again for Registration, n9: Check Digitalization requirement
+  stop
+@enduml

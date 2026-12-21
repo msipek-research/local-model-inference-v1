@@ -1,0 +1,20 @@
+@startuml
+start
+:Receive shipment documents;
+:Verify documents;
+if (Verification success?) then (yes)
+  :Proceed with next steps;
+  :Prepare invoice;
+  :Send shipment documents to client;
+  :Account for invoice;
+  :Next steps;
+else (no)
+  :Send request for missing documents;
+  :Wait for documents;
+  :Continue process;
+endif
+:Send electronic invoice and payment order;
+:Wait for payment;
+:Book payment;
+stop
+@enduml

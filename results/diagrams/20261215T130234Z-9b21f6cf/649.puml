@@ -1,0 +1,15 @@
+@startuml
+  start
+  :Periodic planning needs;
+  :Sales and operations plan;
+  :Operations plan;
+  :Disaggregation stage;
+  :Planned independent requirements (PIR);
+  if (Check changes to MRP elements) then (No changes detected)
+  else (Changes detected)
+    :Handle changes to MRP elements;
+  endif
+  :Material requirements planning (MRP);
+  :Purchase requisitions, planned orders, dependent requirements;
+  stop
+@enduml

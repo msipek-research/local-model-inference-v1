@@ -1,0 +1,16 @@
+@startuml
+start
+if (Is the answer "no"? ) then (yes)
+  :Acquire the pricing;
+endif
+if (Is the answer "yes"? ) then (yes)
+  :Continue with the process;
+endif
+if (Is the answer "no"? ) then (yes)
+  :Acquire the pricing;
+endif
+:Perform margin calculation;
+:Prepare the offer;
+:Calculate the transport rate;
+stop
+@enduml

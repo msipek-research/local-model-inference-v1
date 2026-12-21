@@ -1,0 +1,24 @@
+@startuml
+start
+:Check the authority to make a purchase;
+if (Authority response = "okay") then
+    :Verify the availability;
+    if (Item is in stock) then
+        :End the process;
+    else
+        :(Not applicable, since we went through verification);
+    endif
+else
+    :Refuse to fulfill the order;
+    stop
+endif
+end if
+:Verify the availability;
+:Check if the item is in stock;
+if (Item is in stock) then
+    :End the process;
+else
+    :(Not applicable, since we verified availability already);
+endif
+stop
+@enduml

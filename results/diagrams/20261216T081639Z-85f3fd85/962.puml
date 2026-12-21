@@ -1,0 +1,21 @@
+@startuml
+' Partial diagram
+  start
+  :Request for the exception;
+  :Course enrollment;
+  :Seminar group enrollment;
+  :Homework assignment;
+  :Turn in homework;
+  :Evaluate homework;
+  :Another homework assignment (if not last);
+  :Last homework submitted (continue);
+  :Granting accreditation;
+  :Announce exam date;
+  :Sign up for the exam;
+  :Attend the exam;
+  :Exam evaluation;
+  :Re-sign up for exam (if failed);
+  :Re-sign up for exam (if failed);
+  note right: Other extracted nodes: n17: Passed?
+  stop
+@enduml

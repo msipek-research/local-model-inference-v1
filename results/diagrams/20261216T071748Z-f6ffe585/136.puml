@@ -1,0 +1,9 @@
+@startuml
+' Partial diagram
+  start
+  :Take a shower;
+  :Have breakfast;
+  :Get on the bus;
+  note right: Other extracted nodes: n2: Are you hungry?
+  stop
+@enduml

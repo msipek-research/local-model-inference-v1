@@ -1,0 +1,25 @@
+@startuml
+start
+:Trigger the resupply cycle;
+:Check the current inventory level;
+if (Inventory level > Minimum) then (yes)
+  :End the process;
+else (no)
+  :Create a purchase order;
+  if (Purchase order is rejected) then (yes)
+    :Rework the purchase order;
+  else (no)
+    :Continue the process;
+  endif
+  :Reserve funds for the purchase;
+  :Send the purchase order to the supplier;
+  if (Packing slip is received) then (yes)
+    :Release the reserved funds;
+    :End the process;
+  else (no)
+    ; Continue after receiving packing slip? Not specified; assume loop or next step not needed here.
+  endif
+  :Complete the remaining steps (review purchase order again);
+  :Review the purchase order again;
+  stop
+@enduml

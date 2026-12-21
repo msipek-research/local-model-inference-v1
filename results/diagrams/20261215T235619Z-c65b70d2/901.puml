@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  :Trigger Resupply Cycle;
+  :Check inventory level;
+  :Create purchase order;
+  :Approve purchase order;
+  :Reserve funds;
+  :Receive packing slip;
+  :Record packing slip;
+  note right: Other extracted nodes: n4: Is purchase order good?, n5: Reject purchase order, n6: Rework purchase order, n9: fork, n11: Receive invoice, n12: join, n14: Record invoice\nOther extracted transitions: n4 -> n5, n4 -> n6, n5 -> n6, n6 -> n4, n9 -> n11, n11 -> n14, n12 -> n13, n13 -> n12, n14 -> n12
+  stop
+@enduml

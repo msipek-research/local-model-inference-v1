@@ -1,0 +1,18 @@
+@startuml
+' Partial diagram
+  start
+  :Gross pathology request;
+  :Create barcode scan;
+  :Assign container;
+  :Specimen description;
+  :Scan start (Specimen description);
+  :Scan end (Specimen description);
+  :Scan start (Registration);
+  :Continue (no Digitalization) → Macroscopic description writing;
+  :Assign cases to pathologist;
+  :Microscopic examination and diagnosis;
+  :Write pathology report;
+  :Confirm pathology report;
+  note right: Other extracted nodes: n8: fork, n9: Check 'Digitalization?' (Tissue processing), n11: Digitalization (Tissue processing), n12: Check 'Digitalization?' (Macroscopic description), n13: Continue (no Digitalization) → Assign cases to pathologist, n14: Digitalization (Macroscopic description)\nOther extracted transitions: n8 -> n9, n9 -> n10, n9 -> n11, n11 -> n12, n12 -> n13, n12 -> n14, n13 -> n15, n14 -> n15
+  stop
+@enduml

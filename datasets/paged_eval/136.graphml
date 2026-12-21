@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-0C060346-0531-492D-8805-58AB7842956C">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">have shower</data>
+</node>
+<node id="sid-2685F5B0-6060-4756-94D0-C8C48BF9425A">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-2DA20B26-5716-49BF-B58F-D1D1B6A0C2C2">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-6A965C77-B7A1-4A00-9E3B-19DEF4D3752C">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-9C769CBE-53BC-468B-B9DE-6A51F190BCE0">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">breakfast</data>
+</node>
+<node id="sid-BAAB2583-927E-4DD9-AED3-1A92C3FD3651">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Get up</data>
+</node>
+<node id="sid-C8B4D503-1C61-49CC-8B41-E1A9A0B46945">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">get on bus</data>
+</node>
+<node id="sid-E9CDAA42-E457-4327-B648-07A7840E39E3">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<edge source="sid-0C060346-0531-492D-8805-58AB7842956C" target="sid-2685F5B0-6060-4756-94D0-C8C48BF9425A"/>
+<edge source="sid-2685F5B0-6060-4756-94D0-C8C48BF9425A" target="sid-C8B4D503-1C61-49CC-8B41-E1A9A0B46945"/>
+<edge source="sid-2DA20B26-5716-49BF-B58F-D1D1B6A0C2C2" target="sid-BAAB2583-927E-4DD9-AED3-1A92C3FD3651"/>
+<edge source="sid-6A965C77-B7A1-4A00-9E3B-19DEF4D3752C" target="sid-0C060346-0531-492D-8805-58AB7842956C">
+  <data key="d3">not hungry</data>
+</edge>
+<edge source="sid-6A965C77-B7A1-4A00-9E3B-19DEF4D3752C" target="sid-9C769CBE-53BC-468B-B9DE-6A51F190BCE0">
+  <data key="d3">hungry</data>
+</edge>
+<edge source="sid-9C769CBE-53BC-468B-B9DE-6A51F190BCE0" target="sid-2685F5B0-6060-4756-94D0-C8C48BF9425A"/>
+<edge source="sid-BAAB2583-927E-4DD9-AED3-1A92C3FD3651" target="sid-6A965C77-B7A1-4A00-9E3B-19DEF4D3752C"/>
+<edge source="sid-C8B4D503-1C61-49CC-8B41-E1A9A0B46945" target="sid-E9CDAA42-E457-4327-B648-07A7840E39E3"/>
+</graph></graphml>

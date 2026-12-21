@@ -1,0 +1,326 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-0D105CF7-B83D-4391-929D-772A0A6550E3">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">next level manager receives form</data>
+</node>
+<node id="sid-0F58F1A2-BB17-497E-845E-085E335E05A3">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Appointment Approval carried forward</data>
+</node>
+<node id="sid-100F4599-74CC-496C-8B8F-F017C5B372AA">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-26752CE1-1C40-4C75-823F-E12E31988A10">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-27FEE793-B315-42CD-8138-E6AACD808A92">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-2EC5CE6E-2DC3-46E6-A0FA-9FF3BFBE1EAC">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">RM creates formal written offer to candidate</data>
+</node>
+<node id="sid-371997D3-FC4A-41E0-B0BA-ABEE7665BC22">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">approve form</data>
+</node>
+<node id="sid-4B3F4426-B160-4FD9-8753-D0775DC34285">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">RM sends form and other documentation</data>
+</node>
+<node id="sid-575D38AC-F2B3-40E5-9C3A-6AC09029C989">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-5DE31EF3-79E1-4C6A-A3F0-31AE55609FE0">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">medical assessment not applicable</data>
+</node>
+<node id="sid-6132067C-0216-4955-96FF-F9A10A4E4C47">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">identify next candidate on shortlist</data>
+</node>
+<node id="sid-62029291-2F86-4583-A283-98B25BA9334C">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-636B993B-F801-42F9-BB40-9150EBEF71B6">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">candidate receives documents</data>
+</node>
+<node id="sid-64A1F4A7-6BA9-4C76-BF63-4A3C4BE925F3">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">TS HR co-ordinator informs RM</data>
+</node>
+<node id="sid-66C65CF3-B413-4C8E-9586-8798FDB2066D">
+  <data key="d0">fork</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-6716D35F-DD59-42B9-84B0-CD9D72039820">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-67C9583B-4BE8-4349-85D4-B7F397658753">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-741307F9-B7A5-491A-BCE9-FC55B21334AA">
+  <data key="d0">join</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-751F2235-0DEA-45FB-8C37-6FDD220181F5">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">contact next on shortlist</data>
+</node>
+<node id="sid-764B7359-4BA2-4BAF-9E71-826074E6C17F">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-773F7731-ACD3-4BB7-80A1-089B4D9C65F8">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">complete business case</data>
+</node>
+<node id="sid-7838EB45-407D-4B37-A5C7-26BE726A697F">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-79117A68-481B-456D-A839-54E050926B47">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">commencement pack is sent</data>
+</node>
+<node id="sid-799C2E94-8C92-4CBB-B887-07B6361D2F8E">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">scan completed form</data>
+</node>
+<node id="sid-7F9D2D12-AB37-494E-9D72-1483A99E1168">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">record position against stored position in GovSource</data>
+</node>
+<node id="sid-80BFB85B-62CE-4C7C-B11D-897CC323AAE5">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">recruitment manager sends Appointment Approval form</data>
+</node>
+<node id="sid-839B3F48-1E3B-4112-8488-20BEB02360F4">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">RM liases with HR rep to confirm offer to candidate</data>
+</node>
+<node id="sid-844119A1-891D-4AFF-8BD3-F3ED94C39D90">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">letter of appointment sent</data>
+</node>
+<node id="sid-897231CD-D9A3-4786-9F15-4A697D0C1D8A">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">check if candidate has accepted a voluntarily redundancy</data>
+</node>
+<node id="sid-8B680B58-5EEF-467E-B9F7-16D82B690942">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">re-advertise position</data>
+</node>
+<node id="sid-8BA9B7BA-71EE-4D17-8CCB-8A294FEEE3CE">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">advise unsuccessful candidates</data>
+</node>
+<node id="sid-915160FB-E37B-4B4C-BC03-E9FF9BEA5BF2">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-9371F365-E259-4399-9208-A819F5A3456E">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-99156F10-B520-4ADE-B2F6-AF20A3AECD70">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-9E416267-A24E-4D9B-AD72-47BE13BE788C">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-A021A405-3DA7-4ED3-BC24-523A4AB10A79">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">may not authorise</data>
+</node>
+<node id="sid-A5AE5858-15B2-4376-A0F9-E87FC00DB915">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">medical assessment applicable</data>
+</node>
+<node id="sid-ABB67163-A0A7-45B6-A55F-3674F7649627">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">accepts</data>
+</node>
+<node id="sid-AD95EB2D-116B-487D-B098-3BAAB2474A58">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">contacts RM for further details</data>
+</node>
+<node id="sid-B215919F-0783-4E49-9484-1841FCD92830">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">client HR receive forms</data>
+</node>
+<node id="sid-B2A40E20-5C1E-4FEB-9533-957D6C61D2CC">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">RM makes formal verbal offer of emplyoment</data>
+</node>
+<node id="sid-B47852A6-467F-4DC4-90DF-7F7C92D58AB2">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">pass to next level manager</data>
+</node>
+<node id="sid-BDE728B0-BEDB-4994-840E-C560D600FD77">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-C6ACCF07-C167-4963-ABB3-3C24776F48A8">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-D4EBD3A7-5103-420C-A847-855822006385">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-D6C0646B-B04B-4787-A7B5-167C013463DD">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-D865F39E-B305-497E-9DD2-9208B9C42172">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">renegotioates</data>
+</node>
+<node id="sid-E3B78C3A-6E95-447A-961D-FB2973F890D9">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">investigate details</data>
+</node>
+<node id="sid-EA87EA41-FC04-4B46-A8EF-DE979140CBC3">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-FC7D9DA6-6965-48D0-A98C-267DC0B3E265">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Preferred Candidate's medical assessments</data>
+</node>
+<edge source="sid-0D105CF7-B83D-4391-929D-772A0A6550E3" target="sid-AD95EB2D-116B-487D-B098-3BAAB2474A58"/>
+<edge source="sid-0F58F1A2-BB17-497E-845E-085E335E05A3" target="sid-D4EBD3A7-5103-420C-A847-855822006385"/>
+<edge source="sid-100F4599-74CC-496C-8B8F-F017C5B372AA" target="sid-0F58F1A2-BB17-497E-845E-085E335E05A3"/>
+<edge source="sid-26752CE1-1C40-4C75-823F-E12E31988A10" target="sid-100F4599-74CC-496C-8B8F-F017C5B372AA">
+  <data key="d3">no variations</data>
+</edge>
+<edge source="sid-26752CE1-1C40-4C75-823F-E12E31988A10" target="sid-773F7731-ACD3-4BB7-80A1-089B4D9C65F8">
+  <data key="d3">variations</data>
+</edge>
+<edge source="sid-27FEE793-B315-42CD-8138-E6AACD808A92" target="sid-80BFB85B-62CE-4C7C-B11D-897CC323AAE5"/>
+<edge source="sid-2EC5CE6E-2DC3-46E6-A0FA-9FF3BFBE1EAC" target="sid-66C65CF3-B413-4C8E-9586-8798FDB2066D"/>
+<edge source="sid-371997D3-FC4A-41E0-B0BA-ABEE7665BC22" target="sid-4B3F4426-B160-4FD9-8753-D0775DC34285"/>
+<edge source="sid-4B3F4426-B160-4FD9-8753-D0775DC34285" target="sid-B215919F-0783-4E49-9484-1841FCD92830"/>
+<edge source="sid-575D38AC-F2B3-40E5-9C3A-6AC09029C989" target="sid-64A1F4A7-6BA9-4C76-BF63-4A3C4BE925F3"/>
+<edge source="sid-5DE31EF3-79E1-4C6A-A3F0-31AE55609FE0" target="sid-575D38AC-F2B3-40E5-9C3A-6AC09029C989"/>
+<edge source="sid-6132067C-0216-4955-96FF-F9A10A4E4C47" target="sid-915160FB-E37B-4B4C-BC03-E9FF9BEA5BF2"/>
+<edge source="sid-62029291-2F86-4583-A283-98B25BA9334C" target="sid-6132067C-0216-4955-96FF-F9A10A4E4C47">
+  <data key="d3">unsuccessful renegotiation</data>
+</edge>
+<edge source="sid-62029291-2F86-4583-A283-98B25BA9334C" target="sid-99156F10-B520-4ADE-B2F6-AF20A3AECD70">
+  <data key="d3">successful renegotiation</data>
+</edge>
+<edge source="sid-636B993B-F801-42F9-BB40-9150EBEF71B6" target="sid-BDE728B0-BEDB-4994-840E-C560D600FD77"/>
+<edge source="sid-64A1F4A7-6BA9-4C76-BF63-4A3C4BE925F3" target="sid-839B3F48-1E3B-4112-8488-20BEB02360F4"/>
+<edge source="sid-66C65CF3-B413-4C8E-9586-8798FDB2066D" target="sid-79117A68-481B-456D-A839-54E050926B47"/>
+<edge source="sid-66C65CF3-B413-4C8E-9586-8798FDB2066D" target="sid-844119A1-891D-4AFF-8BD3-F3ED94C39D90"/>
+<edge source="sid-6716D35F-DD59-42B9-84B0-CD9D72039820" target="sid-897231CD-D9A3-4786-9F15-4A697D0C1D8A">
+  <data key="d3">sort out terms and conditions of offer for candidate</data>
+</edge>
+<edge source="sid-6716D35F-DD59-42B9-84B0-CD9D72039820" target="sid-8B680B58-5EEF-467E-B9F7-16D82B690942">
+  <data key="d3">no more candidates</data>
+</edge>
+<edge source="sid-67C9583B-4BE8-4349-85D4-B7F397658753" target="sid-8BA9B7BA-71EE-4D17-8CCB-8A294FEEE3CE"/>
+<edge source="sid-741307F9-B7A5-491A-BCE9-FC55B21334AA" target="sid-636B993B-F801-42F9-BB40-9150EBEF71B6"/>
+<edge source="sid-751F2235-0DEA-45FB-8C37-6FDD220181F5" target="sid-915160FB-E37B-4B4C-BC03-E9FF9BEA5BF2"/>
+<edge source="sid-773F7731-ACD3-4BB7-80A1-089B4D9C65F8" target="sid-100F4599-74CC-496C-8B8F-F017C5B372AA"/>
+<edge source="sid-7838EB45-407D-4B37-A5C7-26BE726A697F" target="sid-2EC5CE6E-2DC3-46E6-A0FA-9FF3BFBE1EAC">
+  <data key="d3">candidate accepts</data>
+</edge>
+<edge source="sid-7838EB45-407D-4B37-A5C7-26BE726A697F" target="sid-915160FB-E37B-4B4C-BC03-E9FF9BEA5BF2">
+  <data key="d3">candidate declines</data>
+</edge>
+<edge source="sid-79117A68-481B-456D-A839-54E050926B47" target="sid-741307F9-B7A5-491A-BCE9-FC55B21334AA"/>
+<edge source="sid-799C2E94-8C92-4CBB-B887-07B6361D2F8E" target="sid-7F9D2D12-AB37-494E-9D72-1483A99E1168"/>
+<edge source="sid-7F9D2D12-AB37-494E-9D72-1483A99E1168" target="sid-26752CE1-1C40-4C75-823F-E12E31988A10"/>
+<edge source="sid-80BFB85B-62CE-4C7C-B11D-897CC323AAE5" target="sid-0D105CF7-B83D-4391-929D-772A0A6550E3"/>
+<edge source="sid-839B3F48-1E3B-4112-8488-20BEB02360F4" target="sid-B2A40E20-5C1E-4FEB-9533-957D6C61D2CC"/>
+<edge source="sid-844119A1-891D-4AFF-8BD3-F3ED94C39D90" target="sid-741307F9-B7A5-491A-BCE9-FC55B21334AA"/>
+<edge source="sid-897231CD-D9A3-4786-9F15-4A697D0C1D8A" target="sid-EA87EA41-FC04-4B46-A8EF-DE979140CBC3"/>
+<edge source="sid-8B680B58-5EEF-467E-B9F7-16D82B690942" target="sid-9E416267-A24E-4D9B-AD72-47BE13BE788C"/>
+<edge source="sid-8BA9B7BA-71EE-4D17-8CCB-8A294FEEE3CE" target="sid-915160FB-E37B-4B4C-BC03-E9FF9BEA5BF2"/>
+<edge source="sid-915160FB-E37B-4B4C-BC03-E9FF9BEA5BF2" target="sid-6716D35F-DD59-42B9-84B0-CD9D72039820"/>
+<edge source="sid-9371F365-E259-4399-9208-A819F5A3456E" target="sid-575D38AC-F2B3-40E5-9C3A-6AC09029C989">
+  <data key="d3">assessment is fine</data>
+</edge>
+<edge source="sid-9371F365-E259-4399-9208-A819F5A3456E" target="sid-751F2235-0DEA-45FB-8C37-6FDD220181F5">
+  <data key="d3">assessment is not satisfactory</data>
+</edge>
+<edge source="sid-99156F10-B520-4ADE-B2F6-AF20A3AECD70" target="sid-764B7359-4BA2-4BAF-9E71-826074E6C17F"/>
+<edge source="sid-A021A405-3DA7-4ED3-BC24-523A4AB10A79" target="sid-B47852A6-467F-4DC4-90DF-7F7C92D58AB2"/>
+<edge source="sid-A5AE5858-15B2-4376-A0F9-E87FC00DB915" target="sid-FC7D9DA6-6965-48D0-A98C-267DC0B3E265"/>
+<edge source="sid-ABB67163-A0A7-45B6-A55F-3674F7649627" target="sid-99156F10-B520-4ADE-B2F6-AF20A3AECD70"/>
+<edge source="sid-AD95EB2D-116B-487D-B098-3BAAB2474A58" target="sid-D6C0646B-B04B-4787-A7B5-167C013463DD"/>
+<edge source="sid-B215919F-0783-4E49-9484-1841FCD92830" target="sid-799C2E94-8C92-4CBB-B887-07B6361D2F8E"/>
+<edge source="sid-B2A40E20-5C1E-4FEB-9533-957D6C61D2CC" target="sid-7838EB45-407D-4B37-A5C7-26BE726A697F"/>
+<edge source="sid-B47852A6-467F-4DC4-90DF-7F7C92D58AB2" target="sid-C6ACCF07-C167-4963-ABB3-3C24776F48A8"/>
+<edge source="sid-BDE728B0-BEDB-4994-840E-C560D600FD77" target="sid-ABB67163-A0A7-45B6-A55F-3674F7649627"/>
+<edge source="sid-BDE728B0-BEDB-4994-840E-C560D600FD77" target="sid-D865F39E-B305-497E-9DD2-9208B9C42172">
+  <data key="d3">40%</data>
+</edge>
+<edge source="sid-C6ACCF07-C167-4963-ABB3-3C24776F48A8" target="sid-371997D3-FC4A-41E0-B0BA-ABEE7665BC22"/>
+<edge source="sid-D4EBD3A7-5103-420C-A847-855822006385" target="sid-5DE31EF3-79E1-4C6A-A3F0-31AE55609FE0"/>
+<edge source="sid-D4EBD3A7-5103-420C-A847-855822006385" target="sid-A5AE5858-15B2-4376-A0F9-E87FC00DB915">
+  <data key="d3">12%</data>
+</edge>
+<edge source="sid-D6C0646B-B04B-4787-A7B5-167C013463DD" target="sid-A021A405-3DA7-4ED3-BC24-523A4AB10A79">
+  <data key="d3">manager is external resource</data>
+</edge>
+<edge source="sid-D6C0646B-B04B-4787-A7B5-167C013463DD" target="sid-C6ACCF07-C167-4963-ABB3-3C24776F48A8">
+  <data key="d3">approver is existing employee of client</data>
+</edge>
+<edge source="sid-D865F39E-B305-497E-9DD2-9208B9C42172" target="sid-62029291-2F86-4583-A283-98B25BA9334C"/>
+<edge source="sid-E3B78C3A-6E95-447A-961D-FB2973F890D9" target="sid-27FEE793-B315-42CD-8138-E6AACD808A92"/>
+<edge source="sid-EA87EA41-FC04-4B46-A8EF-DE979140CBC3" target="sid-27FEE793-B315-42CD-8138-E6AACD808A92">
+  <data key="d3">has not</data>
+</edge>
+<edge source="sid-EA87EA41-FC04-4B46-A8EF-DE979140CBC3" target="sid-E3B78C3A-6E95-447A-961D-FB2973F890D9">
+  <data key="d3">has</data>
+</edge>
+<edge source="sid-FC7D9DA6-6965-48D0-A98C-267DC0B3E265" target="sid-9371F365-E259-4399-9208-A819F5A3456E"/>
+</graph></graphml>

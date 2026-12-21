@@ -1,0 +1,14 @@
+@startuml
+  start
+  :Commence the reference check;
+  :Check the applicants' referees;
+  if (Is the Referee Report Incomplete?) then (Incomplete)
+    :End due to incomplete report;
+  else (Complete)
+    :Obtain Complete Referee Report;
+    :Send to archive applications;
+    :Evaluate and rank the candidates;
+    :Process concludes;
+  endif
+  stop
+@enduml

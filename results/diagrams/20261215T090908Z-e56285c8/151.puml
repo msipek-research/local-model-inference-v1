@@ -1,0 +1,10 @@
+@startuml
+  start
+  repeat
+    :Check departing flight availability;
+  repeat while (Is departing flight available?) is (departing flight not available) not (departing flight available)
+  :Select the return flight;
+  :Complete the flight selection;
+  :End the process;
+  stop
+@enduml

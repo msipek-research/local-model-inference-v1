@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  :Understand the BPMN Model;
+  :Write a failing test;
+  :Extend BPMN/mocks to make the test pass;
+  while (Check if the level satisfies the project requirements) is (does_not_satisfy)
+    :Continue the process;
+    :Upgrade the test level;
+  endwhile (satisfies)
+  :Process ends;
+  stop
+@enduml

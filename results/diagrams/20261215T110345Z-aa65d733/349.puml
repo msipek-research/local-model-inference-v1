@@ -1,0 +1,14 @@
+@startuml
+start
+:Make a payment via L2;
+:Receive an invoice;
+if (Invoice received?) then (yes)
+  :Proceed with the rest of the process;
+  :Receive the book;
+  :Leave feedback for the seller;
+else (no)
+  :Wait? (implied);
+endif
+:Conclude process;
+stop
+@enduml

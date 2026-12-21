@@ -1,0 +1,9 @@
+@startuml
+  start
+  :Assess seizure/hemorrhage/respiratory distress;
+  if (Is assessment complete?) then (Assessment complete)
+    :Administer midazolam 10 mg;
+  else (Skip (assessment not complete))
+  endif
+  stop
+@enduml

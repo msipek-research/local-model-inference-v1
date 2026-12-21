@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  :Receive purchase order;
+  :Check stock availability;
+  if (Is the product in stock?) then (Product in stock)
+  else (Product not in stock)
+    :Acquire raw materials;
+  endif
+  :Retrieve product from warehouse;
+  note right: Other extracted nodes: n4: fork\nOther extracted transitions: n4 -> n5, n6 -> n4
+  stop
+@enduml

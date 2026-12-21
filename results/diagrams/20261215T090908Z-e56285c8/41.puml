@@ -1,0 +1,19 @@
+@startuml
+' Partial diagram
+  start
+  repeat
+    :Enter and ask for the menu;
+  repeat while (Check the offers) is (repeat) not (ordered)
+  fork
+    :Order a glass of red wine;
+  fork again
+    :Order a salad;
+  end fork
+  :Wait for the order to arrive;
+  :Enjoy the salad and wine;
+  :Ask for the bill;
+  :Pay the bill;
+  :Leave the restaurant;
+  note right: Other extracted nodes: n8: Ask if you would like dessert, n9: fork, n10: Order tiramisu, n11: Wait for tiramisu to be served, n12: Enjoy tiramisu\nOther extracted transitions: n8 -> n9, n9 -> n10, n9 -> n8, n10 -> n11, n11 -> n12, n12 -> n14
+  stop
+@enduml

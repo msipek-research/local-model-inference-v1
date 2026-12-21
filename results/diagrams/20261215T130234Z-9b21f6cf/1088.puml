@@ -1,0 +1,8 @@
+@startuml
+' Partial diagram
+  start
+  :Produce end product;
+  :Move to inventory;
+  note right: Other extracted nodes: n3: Is product in inventory?
+  stop
+@enduml

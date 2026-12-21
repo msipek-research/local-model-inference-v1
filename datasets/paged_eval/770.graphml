@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-006937ED-6F9E-4C1E-844C-094EC49D53D5">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">pesto picked</data>
+</node>
+<node id="sid-149A0571-383A-401F-A5C5-E3B6C42F07E8">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">combine meal components</data>
+</node>
+<node id="sid-159CB2E4-E5FF-400E-8CA5-AE42A6DF3E0F">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-292FE12A-4428-45CB-9762-788802A8C800">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">cook spaghetti</data>
+</node>
+<node id="sid-3B116DE9-66F8-42A6-8474-D1C156610DC4">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">check pesto availability</data>
+</node>
+<node id="sid-6A9A1F0C-4A4F-469B-9158-AD9216A9150A">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-9AC102C7-9B36-4401-94D7-BE28C6612A39">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-A3D535D5-C376-40DC-8267-7929F21CED40">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">cook sauce</data>
+</node>
+<node id="sid-BD0C63FF-E348-4B31-BF18-15FDD78BB153">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">spaghetti cooked</data>
+</node>
+<node id="sid-C3A7DDE7-3068-4E01-B785-632CB8B2173A">
+  <data key="d0">fork</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-DB17DCC0-4324-4880-98E5-6A4A77B5C4B2">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">sauce stolen</data>
+</node>
+<node id="sid-DB6B20C1-7699-408C-A02A-40F448FD920F">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-DF136E0C-78AE-4976-8618-49FD38C9C887">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">steal tomato sauce from roommate</data>
+</node>
+<node id="sid-F2C9052E-87BF-4391-B27E-2C21E1228EE6">
+  <data key="d0">join</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-F9D8C64E-19F4-4796-85CA-A6969930BEC3">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">sauce cooked</data>
+</node>
+<node id="sid-FC276E74-42EC-4EBE-BC87-89D38BD1EBCF">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">get pesto from cupboard</data>
+</node>
+<edge source="sid-006937ED-6F9E-4C1E-844C-094EC49D53D5" target="sid-9AC102C7-9B36-4401-94D7-BE28C6612A39"/>
+<edge source="sid-149A0571-383A-401F-A5C5-E3B6C42F07E8" target="sid-6A9A1F0C-4A4F-469B-9158-AD9216A9150A"/>
+<edge source="sid-159CB2E4-E5FF-400E-8CA5-AE42A6DF3E0F" target="sid-DF136E0C-78AE-4976-8618-49FD38C9C887">
+  <data key="d3">pesto was not available</data>
+</edge>
+<edge source="sid-159CB2E4-E5FF-400E-8CA5-AE42A6DF3E0F" target="sid-FC276E74-42EC-4EBE-BC87-89D38BD1EBCF">
+  <data key="d3">pesto was available</data>
+</edge>
+<edge source="sid-292FE12A-4428-45CB-9762-788802A8C800" target="sid-BD0C63FF-E348-4B31-BF18-15FDD78BB153"/>
+<edge source="sid-3B116DE9-66F8-42A6-8474-D1C156610DC4" target="sid-159CB2E4-E5FF-400E-8CA5-AE42A6DF3E0F"/>
+<edge source="sid-9AC102C7-9B36-4401-94D7-BE28C6612A39" target="sid-F2C9052E-87BF-4391-B27E-2C21E1228EE6"/>
+<edge source="sid-A3D535D5-C376-40DC-8267-7929F21CED40" target="sid-F9D8C64E-19F4-4796-85CA-A6969930BEC3"/>
+<edge source="sid-BD0C63FF-E348-4B31-BF18-15FDD78BB153" target="sid-F2C9052E-87BF-4391-B27E-2C21E1228EE6"/>
+<edge source="sid-C3A7DDE7-3068-4E01-B785-632CB8B2173A" target="sid-292FE12A-4428-45CB-9762-788802A8C800"/>
+<edge source="sid-C3A7DDE7-3068-4E01-B785-632CB8B2173A" target="sid-3B116DE9-66F8-42A6-8474-D1C156610DC4"/>
+<edge source="sid-DB17DCC0-4324-4880-98E5-6A4A77B5C4B2" target="sid-A3D535D5-C376-40DC-8267-7929F21CED40"/>
+<edge source="sid-DB6B20C1-7699-408C-A02A-40F448FD920F" target="sid-C3A7DDE7-3068-4E01-B785-632CB8B2173A"/>
+<edge source="sid-DF136E0C-78AE-4976-8618-49FD38C9C887" target="sid-DB17DCC0-4324-4880-98E5-6A4A77B5C4B2"/>
+<edge source="sid-F2C9052E-87BF-4391-B27E-2C21E1228EE6" target="sid-149A0571-383A-401F-A5C5-E3B6C42F07E8"/>
+<edge source="sid-F9D8C64E-19F4-4796-85CA-A6969930BEC3" target="sid-9AC102C7-9B36-4401-94D7-BE28C6612A39"/>
+<edge source="sid-FC276E74-42EC-4EBE-BC87-89D38BD1EBCF" target="sid-006937ED-6F9E-4C1E-844C-094EC49D53D5"/>
+</graph></graphml>

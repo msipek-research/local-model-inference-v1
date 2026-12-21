@@ -1,0 +1,12 @@
+@startuml
+' Partial diagram
+  start
+  :Select a filter;
+  :Apply the filter;
+  :Click on Submit;
+  :Continue with the process (after filter check);
+  repeat
+  repeat while (Is the option to submit set to 'true'?) is (submit_false_final) not (submit_true_final)
+  note right: Other extracted nodes: n4: Is the option to submit set to 'false'?, n5: Apply another filter, n6: fork, n7: Check if there is another filter to apply, n10: join\nOther extracted transitions: n4 -> n5, n5 -> n2, n6 -> n7, n7 -> n5, n7 -> n9
+  stop
+@enduml

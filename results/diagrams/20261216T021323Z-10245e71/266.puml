@@ -1,0 +1,17 @@
+@startuml
+' Partial diagram
+  start
+  :Request a quotation;
+  :Create the quotation;
+  :Compare prices;
+  :Create the contract;
+  :Create a purchase requisition;
+  :Assign to a source;
+  :Create a purchase order;
+  :Process inbound delivery;
+  :Post goods receipt;
+  :Verify the invoice;
+  :Process blocked invoices;
+  :Make the payment;
+  stop
+@enduml

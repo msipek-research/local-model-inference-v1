@@ -1,0 +1,12 @@
+@startuml
+  start
+  :Check the inventory;
+  repeat
+    :Compare inventory levels;
+  repeat while (Is the inventory level high?) is (inventory level is high) not (inventory level is low)
+  :Count the inventory manually;
+  :List low-stock items;
+  :Select suppliers and place order(s);
+  :Receive the order;
+  stop
+@enduml

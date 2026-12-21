@@ -1,0 +1,19 @@
+@startuml
+' Partial diagram
+  start
+  if (Is the meeting successful?) then (Check success status)
+    :Work on the storyboard;
+    :Create the storyboard;
+  else (Check failure status)
+  endif
+  :Site design;
+  :Design the site;
+  :Prepare the content;
+  :Develop the site;
+  :Review process;
+  :Approval stage;
+  :Rebuild site;
+  :Rebuild again;
+  note right: Other extracted nodes: n5: Meeting not successful, n12: Approval complete, n14: Rebuild complete\nOther extracted transitions: n15 -> n14
+  stop
+@enduml

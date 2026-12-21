@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-0875836A-CA36-462C-9529-73DDBD22C8B8">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-0DDAEE52-AEB4-40B3-A454-81A1C2A055D7">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-1E0FF27D-60A0-4B3C-99DE-1F4F5C4F6A88">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-46FFADEF-1662-40E6-AA0F-46ACD6AFC618">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Check deductibles</data>
+</node>
+<node id="sid-5A488D56-C4BA-4C8C-80A8-B42F91CC1CD3">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Check complete</data>
+</node>
+<node id="sid-6360E22D-9D80-4A53-94DB-F495539A1053">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-7DE8D664-7A92-4FAE-A06C-5471C58FC37B">
+  <data key="d0">fork</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-BA3DC79C-B878-4F89-801F-308B65C12911">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Receive form</data>
+</node>
+<node id="sid-C3D7AAD3-ABE9-4C95-9E40-6951C8FD885D">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Make decision</data>
+</node>
+<node id="sid-CB1AA802-1B31-447A-8941-16087ABC1BA4">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-D494CB8F-8133-47DB-A0C0-5B8D608AD074">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-EF30312E-0D17-43DB-A1A3-12D26FB896E8">
+  <data key="d0">join</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-F3A390FE-BF9B-4EB2-9283-315F5CFBC2CF">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Check house</data>
+</node>
+<edge source="sid-0DDAEE52-AEB4-40B3-A454-81A1C2A055D7" target="sid-6360E22D-9D80-4A53-94DB-F495539A1053">
+  <data key="d3">Invite declarant</data>
+</edge>
+<edge source="sid-0DDAEE52-AEB4-40B3-A454-81A1C2A055D7" target="sid-CB1AA802-1B31-447A-8941-16087ABC1BA4">
+  <data key="d3">Check declaration</data>
+</edge>
+<edge source="sid-1E0FF27D-60A0-4B3C-99DE-1F4F5C4F6A88" target="sid-BA3DC79C-B878-4F89-801F-308B65C12911"/>
+<edge source="sid-46FFADEF-1662-40E6-AA0F-46ACD6AFC618" target="sid-EF30312E-0D17-43DB-A1A3-12D26FB896E8"/>
+<edge source="sid-5A488D56-C4BA-4C8C-80A8-B42F91CC1CD3" target="sid-D494CB8F-8133-47DB-A0C0-5B8D608AD074"/>
+<edge source="sid-7DE8D664-7A92-4FAE-A06C-5471C58FC37B" target="sid-46FFADEF-1662-40E6-AA0F-46ACD6AFC618"/>
+<edge source="sid-7DE8D664-7A92-4FAE-A06C-5471C58FC37B" target="sid-F3A390FE-BF9B-4EB2-9283-315F5CFBC2CF"/>
+<edge source="sid-BA3DC79C-B878-4F89-801F-308B65C12911" target="sid-5A488D56-C4BA-4C8C-80A8-B42F91CC1CD3"/>
+<edge source="sid-C3D7AAD3-ABE9-4C95-9E40-6951C8FD885D" target="sid-0DDAEE52-AEB4-40B3-A454-81A1C2A055D7"/>
+<edge source="sid-D494CB8F-8133-47DB-A0C0-5B8D608AD074" target="sid-0875836A-CA36-462C-9529-73DDBD22C8B8">
+  <data key="d3">Send back</data>
+</edge>
+<edge source="sid-D494CB8F-8133-47DB-A0C0-5B8D608AD074" target="sid-7DE8D664-7A92-4FAE-A06C-5471C58FC37B">
+  <data key="d3">Check income</data>
+</edge>
+<edge source="sid-EF30312E-0D17-43DB-A1A3-12D26FB896E8" target="sid-C3D7AAD3-ABE9-4C95-9E40-6951C8FD885D"/>
+<edge source="sid-F3A390FE-BF9B-4EB2-9283-315F5CFBC2CF" target="sid-EF30312E-0D17-43DB-A1A3-12D26FB896E8"/>
+</graph></graphml>

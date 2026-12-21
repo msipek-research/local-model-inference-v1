@@ -1,0 +1,9 @@
+@startuml
+' Partial diagram
+  start
+  :Send a letter;
+  :Make a phone call;
+  :Add mail number and date;
+  note right: Other extracted nodes: n5: Check for correctness again\nOther extracted transitions: n5 -> n2, n5 -> n3, n2 -> n1, n4 -> n5
+  stop
+@enduml

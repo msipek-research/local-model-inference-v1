@@ -1,0 +1,10 @@
+@startuml
+  start
+  :Write the monthly report;
+  :Verify the financial report;
+  if (Is the financial report verified?) then (Yes)
+    :End process;
+  else (No)
+  endif
+  stop
+@enduml

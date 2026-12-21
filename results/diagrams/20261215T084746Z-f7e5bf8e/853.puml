@@ -1,0 +1,22 @@
+@startuml
+start
+:Inform customer about canceling the order;
+if (Is the order already fulfilled?) then (yes)
+  :Mark the bag as returned in IS;
+  :Return the script bag;
+stop
+else (no)
+  :Mark the script(s) as declined by the customer in IS;
+stop
+endif
+if (Is the bag returned?) then (yes)
+  :Mark the bag as returned in IS;
+  :Return the script bag;
+stop
+else (no)
+  :Mark the script(s) as declined by the customer in IS;
+stop
+endif
+:Process customer notification;
+stop
+@enduml

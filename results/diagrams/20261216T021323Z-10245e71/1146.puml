@@ -1,0 +1,17 @@
+@startuml
+' Partial diagram
+  start
+  :Place an Order;
+  :Check the Customer's Credit Limit;
+  :Denial to the Customer;
+  :Send an Order Confirmation;
+  fork
+    :Ship the Goods;
+  fork again
+    :Send the Invoice;
+  end fork
+  :Check the Payment status;
+  :Close the Order;
+  note right: Other extracted nodes: n3: Is the response 'Okay'?, n4: fork, n5: Check the Availability of the Article, n24: Is the payment received?\nOther extracted transitions: n3 -> n5, n4 -> n5, n5 -> n3
+  stop
+@enduml

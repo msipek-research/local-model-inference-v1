@@ -1,0 +1,12 @@
+@startuml
+' Partial diagram
+  start
+  :Receive and categorize the invoice;
+  if (Is the instruction to 'Forward Invoice to Admin Officer'?) then (forward_to_admin)
+    :Sort the invoice;
+    :Validate the invoice;
+  else (reject_invoice)
+  endif
+  note right: Other extracted nodes: n6: Is the instruction to 'Return invoice to client for completion'?, n7: fork, n8: Forward for validation\nOther extracted transitions: n6 -> n1, n7 -> n8, n7 -> n1, n8 -> n9
+  stop
+@enduml

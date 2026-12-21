@@ -1,0 +1,19 @@
+@startuml
+start
+:User Begin Creating Account;
+:User Create Account;
+:Enter Country;
+if (Account Verified?) then (yes)
+  :Enter Credit Card and Bank Details;
+  :Enter Personal Details;
+  :Verify Personal Account;
+  stop
+else (no)
+  :Account Creation is rejected;
+  stop
+endif
+else (no)
+  :Account Creation is confirmed;
+  stop
+endif
+@enduml

@@ -1,0 +1,21 @@
+@startuml
+  start
+  :Start with Orders Required;
+  :Place a Bulk order;
+  if (Is the condition 'Order with prior internal credit allowance'?) then (Condition met)
+    :Process the order for delivery;
+    :Record in Accounts Receivable;
+    if (Are Payments Received?) then (Payments received)
+      :Process continues;
+      :Identify the order for installation;
+      :Assign an Installer;
+      :Pack for delivery;
+    else (No payments received)
+      :Order is dropped;
+    endif
+  else (Condition not met)
+    :There will be an Outstanding Balance;
+    :Place a new order and end at Warehouse;
+  endif
+  stop
+@enduml

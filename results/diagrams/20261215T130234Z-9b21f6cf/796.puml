@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  :Sell cars;
+  if (Do you get a bonus?) then (get_bonus)
+    :Continue (bonus case);
+    :Continue (paycheck case);
+    :Pay the bill;
+  else (no_bonus)
+  endif
+  note right: Other extracted nodes: n4: Do you get a paycheck?, fork1: fork\nOther extracted transitions: n4 -> n5, fork1 -> n5
+  stop
+@enduml

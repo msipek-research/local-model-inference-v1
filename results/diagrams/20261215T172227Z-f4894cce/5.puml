@@ -1,0 +1,24 @@
+@startuml
+  start
+  :Receive the customer request;
+  if (Check inventory level) then (inventory_at_or_below_minimum)
+    :Inventory at or below minimum;
+    :Create a purchase order;
+    if (Purchase order rejected) then (purchase_order_approved)
+      :Purchase order approved;
+      :Purchase order needs rework;
+      :Send the purchase order;
+      fork
+        :Record packing slip;
+      fork again
+      end fork
+      :Record invoice;
+      :Release funds and issue payment;
+      :Process ends;
+    else (purchase_order_rejected)
+    endif
+  else (inventory_above_minimum)
+    :Inventory above minimum;
+  endif
+  stop
+@enduml

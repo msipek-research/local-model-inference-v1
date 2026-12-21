@@ -1,0 +1,15 @@
+@startuml
+' Partial diagram
+  start
+  :Receive the invoice;
+  if (re-send) then (re-send)
+    :Re-send the invoice to the customer;
+  elseif (post) then (post)
+    :Post the invoice;
+  else (block)
+  endif
+  :Park the invoice;
+  :End the process;
+  note right: Other extracted nodes: n5: Block the invoice\nOther extracted transitions: n5 -> n3, n5 -> n4
+  stop
+@enduml

@@ -1,0 +1,9 @@
+@startuml
+' Partial diagram
+  start
+  :Choose a book;
+  :View book details;
+  :View list of new copies;
+  :Select a copy and end;
+  stop
+@enduml

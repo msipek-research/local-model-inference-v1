@@ -1,0 +1,26 @@
+@startuml
+' Partial diagram
+  start
+  :Receive the form;
+  if (Is the form complete?) then (Form is complete)
+    fork
+      :End process;
+    fork again
+      :Check income;
+      :Check deductibles;
+      :Check the house;
+      fork
+        if (Is the declaration needed?) then (Declaration needed)
+          :End process;
+        else (Declaration not needed)
+          :Invite the declarant;
+        endif
+      fork again
+        :End process;
+      end fork
+    end fork
+  else (Form is incomplete)
+    :Send back the form;
+  endif
+  stop
+@enduml

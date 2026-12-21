@@ -1,0 +1,14 @@
+@startuml
+start
+:Invoice arrives;
+:Ask client for payment confirmation?;
+if (Is payment possible?) then (yes)
+  :Add relevant costs center to invoice;
+  :Process complete;
+else (no)
+  :Reject invoice;
+  :Return invoice to client;
+  :Process ends;
+endif
+stop
+@enduml

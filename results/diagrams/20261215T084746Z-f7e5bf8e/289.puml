@@ -1,0 +1,42 @@
+@startuml
+start
+:Check the incoming request;
+if (Is the request indicating automatic handling?) then (yes)
+  :Proceed with automatic handling;
+  if (Is the booking confirmed as OK?) then (yes)
+    :Book the attraction;
+    if (Is the attraction confirmed as OK?) then (yes)
+      :Receive the answer as OK;
+      :Send a confirmation;
+      :End the process;
+    else (no)
+      :Receive the answer as NOK;
+      :Cancel the booking;
+      :End the process;
+    endif
+  else (no)
+    :End the process;
+  endif
+else (no)
+  if (Is the request indicating manual handling?) then (yes)
+    :Proceed with manual handling;
+    if (Is the booking confirmed as OK?) then (yes)
+      :Book the attraction;
+      if (Is the attraction confirmed as OK?) then (yes)
+        :Receive the answer as OK;
+        :Send a confirmation;
+        :End the process;
+      else (no)
+        :Receive the answer as NOK;
+        :Cancel the booking;
+        :End the process;
+      endif
+    else (no)
+      :End the process;
+    endif
+  else (no)
+    :End the process;
+  endif
+endif
+stop
+@enduml

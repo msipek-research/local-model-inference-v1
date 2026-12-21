@@ -1,0 +1,19 @@
+@startuml
+' Partial diagram
+  start
+  :Assess the change request;
+  :Check affected systems;
+  if (Determine approval) then (should be approved)
+    :Implement the change;
+  else (should not be approved)
+    :Request more info;
+    :Email enquiry to Change Coordinator;
+    :Update approval register;
+  endif
+  if (Check for CAB inquiries) then (CAB inquiries present)
+    :Forward response to CAB;
+  else (no further inquiries)
+  endif
+  note right: Other extracted nodes: n9: join, n12: Final approval determination\nOther extracted transitions: n12 -> n4
+  stop
+@enduml

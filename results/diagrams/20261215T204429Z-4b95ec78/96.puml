@@ -1,0 +1,6 @@
+@startuml
+' Partial diagram
+  start
+  note right: Other extracted nodes: n3: fork, n6: join, n10: fork, n1: join\nOther extracted transitions: n3 -> n6, n6 -> n1, n10 -> n1, n10 -> n6, n1 -> end
+  stop
+@enduml

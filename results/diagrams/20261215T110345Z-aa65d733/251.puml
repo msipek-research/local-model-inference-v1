@@ -1,0 +1,19 @@
+@startuml
+start
+:Receive the invoice;
+:Check the invoice for mismatches;
+if (Are there mismatches?) then (yes)
+  :Re-send the invoice to the customer;
+else (no)
+endif
+if (Should post the invoice?) then (yes)
+  :Post the invoice;
+else (no)
+endif
+if (Should block the invoice?) then (yes)
+  :Block the invoice;
+else (no)
+endif
+:Park the invoice;
+stop
+@enduml

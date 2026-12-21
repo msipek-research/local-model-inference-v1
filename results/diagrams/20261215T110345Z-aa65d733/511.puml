@@ -1,0 +1,23 @@
+@startuml
+start
+rectangle "Look at the order" [Order]
+if (Is the order to be rejected?) then (yes)
+  :Continue processing;
+else (no)
+endif
+process "Prepare the assembling order"
+:Check availability
+if (Backorder) then (yes)
+  :Check availability again;
+  if (Availability? yes) then (yes)
+    :Reserve item;
+    stop
+  else (no)
+  end
+  :End process;
+else (no)
+endif
+:Assemble the bike;
+:Ship the product;
+stop
+@enduml

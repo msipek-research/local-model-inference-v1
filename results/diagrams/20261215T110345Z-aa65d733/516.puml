@@ -1,0 +1,22 @@
+@startuml
+start
+:Decide to go on vacation;
+if (Yes) then
+  :Choose travel method - Plane;
+  :Book tickets via plane;
+  :Successfully booked tickets;
+else
+  :Resign from job;
+  :End process;
+end
+if (Plane chosen) then
+  :Book a hotel via car? (No, but here we assume car for hotel booking)
+  :Book a hotel via car;
+  :Successfully booked hotel;
+  :Pack luggage;
+  :Take luggage to car;
+  :End process;
+endif
+:Take luggage to car;
+stop
+@enduml

@@ -1,0 +1,7 @@
+@startuml
+  start
+  :Request the reimbursement;
+  :Bring the form and receipts to the Secretary;
+  :Process concludes;
+  stop
+@enduml

@@ -1,0 +1,16 @@
+@startuml
+' Partial diagram
+  start
+  :Proceed to checkout;
+  :Verify login details;
+  :Select shipping option;
+  :Continue with process;
+  :Enter payment method details;
+  :Click Confirm;
+  :Review the order;
+  :Confirm the order;
+  :Receive confirmation email;
+  :Send results to Amazon;
+  note right: Other extracted nodes: n4: Choose payment method option
+  stop
+@enduml

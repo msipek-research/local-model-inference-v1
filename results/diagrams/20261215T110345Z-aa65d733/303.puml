@@ -1,0 +1,25 @@
+@startuml
+start
+check if process started?
+if (Yes) then
+    :Verify completeness of invoices;
+    if (Invoice status = "Uncompleted") then
+        :Return to client via postal mail;
+    else
+        :Continue process;
+    endif
+    if (Postal mail return received?)
+    then
+        :Mark relevant box on invoice entry form;
+    else
+        :Re-check status;
+    end
+    :Check if process completed?
+    if (No) then
+        :Return to client via postal mail;
+    else
+        :Receive completed invoices;
+    end
+    stop
+endif
+@enduml

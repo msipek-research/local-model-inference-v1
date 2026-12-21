@@ -1,0 +1,9 @@
+@startuml
+start
+:Use the Risk Index;
+:Evaluate the Calculated Risk Index;
+then (Calculated Risk Index evaluated?)
+:Request the Sales Department to generate contract options for the evaluated RI;
+:Generate contract options for the evaluated RI;
+stop
+@enduml

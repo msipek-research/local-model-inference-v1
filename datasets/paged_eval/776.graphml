@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-25C7242B-F0D8-4F3B-92E4-D3D8F7A4E598">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-3901CA4C-08BF-4466-B733-C49A17384B2B">
+  <data key="d0">fork</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-8B77FFE5-6641-4BAE-B859-7B4213CA9432">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">hold the banana</data>
+</node>
+<node id="sid-ADB11B70-EA19-4C85-9FC4-FE437F6ED35C">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-B959C988-A9E5-466F-B453-639A0CCB5108">
+  <data key="d0">join</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-C664A3B0-38B5-4297-8403-39B39B50EB05">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">cut the banana</data>
+</node>
+<edge source="sid-25C7242B-F0D8-4F3B-92E4-D3D8F7A4E598" target="sid-3901CA4C-08BF-4466-B733-C49A17384B2B"/>
+<edge source="sid-3901CA4C-08BF-4466-B733-C49A17384B2B" target="sid-8B77FFE5-6641-4BAE-B859-7B4213CA9432"/>
+<edge source="sid-3901CA4C-08BF-4466-B733-C49A17384B2B" target="sid-C664A3B0-38B5-4297-8403-39B39B50EB05"/>
+<edge source="sid-8B77FFE5-6641-4BAE-B859-7B4213CA9432" target="sid-B959C988-A9E5-466F-B453-639A0CCB5108"/>
+<edge source="sid-B959C988-A9E5-466F-B453-639A0CCB5108" target="sid-ADB11B70-EA19-4C85-9FC4-FE437F6ED35C"/>
+<edge source="sid-C664A3B0-38B5-4297-8403-39B39B50EB05" target="sid-B959C988-A9E5-466F-B453-639A0CCB5108"/>
+</graph></graphml>

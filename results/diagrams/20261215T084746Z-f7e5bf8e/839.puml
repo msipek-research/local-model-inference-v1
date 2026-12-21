@@ -1,0 +1,15 @@
+@startuml
+start
+:Initiate the Start command;
+:Receive the sealed shipment;
+:Register the spare parts;
+if (Barcode scanner used?) then (yes)
+  :Proceed with registration;
+else (no)
+  :Handle barcode scanner issue;
+endif
+:Clear customs;
+:Enter information into the IT system;
+:Product made available in the central warehouse;
+stop
+@enduml

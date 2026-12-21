@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-19BC4CF8-7652-40A8-9765-73F65698A685">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-778E137C-ADE9-45E1-9C10-F05C18233C0F">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Complete purchase</data>
+</node>
+<node id="sid-DBA1DFCB-EAC1-4BD7-8A0A-EEC5F6CD986D">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-E3F0B4DD-D388-4ABD-87D2-B8C94013864F">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Add a used copy to cart</data>
+</node>
+<node id="sid-E402BEE3-27FB-492E-B341-6EDBF76ECEDB">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Visit Amazon.com Market place</data>
+</node>
+<node id="sid-EC588262-BE7D-46EE-9C0B-34D74A7B36CF">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Search for a book</data>
+</node>
+<edge source="sid-778E137C-ADE9-45E1-9C10-F05C18233C0F" target="sid-19BC4CF8-7652-40A8-9765-73F65698A685"/>
+<edge source="sid-DBA1DFCB-EAC1-4BD7-8A0A-EEC5F6CD986D" target="sid-E402BEE3-27FB-492E-B341-6EDBF76ECEDB"/>
+<edge source="sid-E3F0B4DD-D388-4ABD-87D2-B8C94013864F" target="sid-778E137C-ADE9-45E1-9C10-F05C18233C0F"/>
+<edge source="sid-E402BEE3-27FB-492E-B341-6EDBF76ECEDB" target="sid-EC588262-BE7D-46EE-9C0B-34D74A7B36CF"/>
+<edge source="sid-EC588262-BE7D-46EE-9C0B-34D74A7B36CF" target="sid-E3F0B4DD-D388-4ABD-87D2-B8C94013864F"/>
+</graph></graphml>

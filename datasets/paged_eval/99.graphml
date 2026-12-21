@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-4D453AC5-8E9E-4CC9-B8C7-2710C69073C9">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Update BNFC account reveivable file</data>
+</node>
+<node id="sid-7B14D0BB-13E0-4CEA-BDD6-A91F1F29FD13">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-82925FE7-9363-4861-80C0-A114F6E3802D">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Process order</data>
+</node>
+<node id="sid-ED7F5FF3-188E-4226-9A26-5BC91E169B22">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<edge source="sid-4D453AC5-8E9E-4CC9-B8C7-2710C69073C9" target="sid-82925FE7-9363-4861-80C0-A114F6E3802D"/>
+<edge source="sid-82925FE7-9363-4861-80C0-A114F6E3802D" target="sid-7B14D0BB-13E0-4CEA-BDD6-A91F1F29FD13"/>
+<edge source="sid-ED7F5FF3-188E-4226-9A26-5BC91E169B22" target="sid-4D453AC5-8E9E-4CC9-B8C7-2710C69073C9"/>
+</graph></graphml>

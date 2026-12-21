@@ -1,0 +1,8 @@
+@startuml
+' Partial diagram
+  start
+  :Sell cars;
+  :Pay the bill;
+  note right: Other extracted nodes: n2: Get a bonus?, n3: Get a paycheck?
+  stop
+@enduml

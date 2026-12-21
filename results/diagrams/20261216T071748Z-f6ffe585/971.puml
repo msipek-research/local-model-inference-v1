@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  if (Acquire pricing (if no)) then (answer is 'yes')
+  else (answer is 'no')
+  endif
+  :Acquire pricing (if no again);
+  :Calculate transport rate;
+  note right: Other extracted nodes: n2: Continue process (if yes)
+  stop
+@enduml

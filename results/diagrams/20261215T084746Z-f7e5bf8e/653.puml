@@ -1,0 +1,26 @@
+@startuml
+start
+:Receive the customer request;
+:Enter the sales order;
+:Check the item availability;
+if (Item availability is sufficient?) then (yes)
+  :Confirm the sales order;
+else (no)
+  :Handle item unavailability (e.g., backorder or cancel);
+endif
+:Proceed to outbound delivery;
+:Perform picking;
+:Complete packing;
+:Post the goods issue;
+:Update the inventory;
+:Update G/L accounts (consider COGS and inventory);
+:Process billing;
+if (Billing successful?) then (yes)
+  :Update the customer account;
+  :Update G/L accounts (consider revenue, discounts, etc.);
+else (no)
+  :Handle billing errors (e.g., revert changes, notify);
+endif
+:Post the payment receipt;
+stop
+@enduml

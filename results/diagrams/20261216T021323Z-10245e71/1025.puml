@@ -1,0 +1,36 @@
+@startuml
+' Partial diagram
+  start
+  :Check customer's order;
+  if (Is customer a new customer?) then (Is customer an end customer?)
+    :Reject the order;
+    :End the process;
+  else (Is customer a wholesaler?)
+    :Enter customer data;
+    fork
+      :Check item availability;
+      if (Is stock out of items?) then (Is stock out of items?)
+        :Start production;
+        :Produce the article;
+      else (Items in stock)
+      endif
+    fork again
+    end fork
+    :Send order confirmation;
+    :Send invoice;
+    :Deliver the product;
+    :Check payment status;
+    if (Is payment received?) then (Is payment received?)
+      :Close the order;
+    else (No payment received)
+      :Check reminders;
+      if (Is more than three reminders?) then (Is more than three reminders?)
+        :Engage a lawyer;
+      else (Three or fewer reminders)
+        :Send reminder;
+      endif
+    endif
+  endif
+  note right: Other extracted nodes: n2: Is customer registered?, n3: Check payment morale, n4: Is payment morale good?\nOther extracted transitions: n2 -> n3, n3 -> n4, n4 -> n16, n4 -> n5
+  stop
+@enduml

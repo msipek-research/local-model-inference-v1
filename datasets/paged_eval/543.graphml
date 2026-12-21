@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-3FB708DD-B23A-49B1-9F59-CA2F3FBEBC53">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">evaluate expense report</data>
+</node>
+<node id="sid-4DBA9103-35EF-4A4F-885D-D9549575CF36">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-5D627107-8D83-40E5-A1FB-05DA02C9E237">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-6399B558-518C-4506-809F-5B5EEF82CB36">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-6F5B6D38-82F1-49E4-9F59-62CEBF383FA5">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-8F414233-23B9-4325-B596-0AB76D3A1140">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-DD8D53A7-E444-4C99-8522-1143C8C63BE7">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">approve expense report</data>
+</node>
+<node id="sid-EEC16F9D-40CB-4D79-8E80-DCF8923C4EF3">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">check amount</data>
+</node>
+<edge source="sid-3FB708DD-B23A-49B1-9F59-CA2F3FBEBC53" target="sid-6399B558-518C-4506-809F-5B5EEF82CB36"/>
+<edge source="sid-5D627107-8D83-40E5-A1FB-05DA02C9E237" target="sid-3FB708DD-B23A-49B1-9F59-CA2F3FBEBC53">
+  <data key="d3">&gt;= 200 €</data>
+</edge>
+<edge source="sid-5D627107-8D83-40E5-A1FB-05DA02C9E237" target="sid-DD8D53A7-E444-4C99-8522-1143C8C63BE7">
+  <data key="d3">&lt; 200 €</data>
+</edge>
+<edge source="sid-6399B558-518C-4506-809F-5B5EEF82CB36" target="sid-4DBA9103-35EF-4A4F-885D-D9549575CF36">
+  <data key="d3">expense report is OK</data>
+</edge>
+<edge source="sid-6399B558-518C-4506-809F-5B5EEF82CB36" target="sid-8F414233-23B9-4325-B596-0AB76D3A1140">
+  <data key="d3">expense report is not ok</data>
+</edge>
+<edge source="sid-6F5B6D38-82F1-49E4-9F59-62CEBF383FA5" target="sid-EEC16F9D-40CB-4D79-8E80-DCF8923C4EF3"/>
+<edge source="sid-DD8D53A7-E444-4C99-8522-1143C8C63BE7" target="sid-4DBA9103-35EF-4A4F-885D-D9549575CF36"/>
+<edge source="sid-EEC16F9D-40CB-4D79-8E80-DCF8923C4EF3" target="sid-5D627107-8D83-40E5-A1FB-05DA02C9E237"/>
+</graph></graphml>

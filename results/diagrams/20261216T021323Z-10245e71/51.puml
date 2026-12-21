@@ -1,0 +1,31 @@
+@startuml
+  start
+  :Check Referee Reports;
+  :Monitor completion of Referee Reports;
+  if (Is Referee Reports completed?) then (Yes)
+  else (No)
+    fork
+      repeat
+        :Flag and send reminder;
+        :Check again if Referee Reports are completed;
+      repeat while (Is Referee Reports completed?) is (No) not (Yes)
+    fork again
+    end fork
+  endif
+  :Proceed with process;
+  :Organize interviews for top candidates;
+  :Receive feedback from candidates;
+  if (Check if Psychometric Test is required) then (Yes)
+    if (Check if HR Specialist is required) then (Yes)
+      if (Is HR Specialist required?) then (Yes)
+        :Schedule test with third party;
+      else (No)
+      endif
+    else (No)
+    endif
+  else (No)
+  endif
+  :Complete Psychometric Test;
+  :Request final candidate ranking;
+  stop
+@enduml

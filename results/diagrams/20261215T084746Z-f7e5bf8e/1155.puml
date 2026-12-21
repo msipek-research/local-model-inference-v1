@@ -1,0 +1,18 @@
+@startuml
+start
+:Check if the order has been received;
+if (Is the order sum < 500?) then (yes)
+  :Continue with the process;
+else (no)
+  :Compute discount = 0% (no further discount specified for < 500);
+endif
+if (Is the order sum > 2000?) then (yes)
+  :Compute discount = 4%;
+elseif (Is the order sum between 1000 and 1499?) then (yes)
+  :Compute discount = 3%;
+elseif (Is the order sum between 500 and 999?) then (yes)
+  :Compute discount = 2%;
+endif
+:Create the bill;
+stop
+@enduml

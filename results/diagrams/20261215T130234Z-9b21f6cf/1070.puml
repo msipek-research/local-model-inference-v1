@@ -1,0 +1,13 @@
+@startuml
+  start
+  repeat
+    :Identify the vacancy;
+  repeat while (Is there no suitable candidate?) is (retry_check) not (no_candidate)
+  repeat
+    :Advertise the vacancy;
+    backward:Advertise the vacancy (loop);
+  repeat while (Is there a suitable candidate?) is (no_candidate_after_advertising) not (suitable_candidate)
+  :Select the appropriate applicant;
+  :Appoint the candidate;
+  stop
+@enduml

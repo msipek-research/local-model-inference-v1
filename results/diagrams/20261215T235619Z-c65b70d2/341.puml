@@ -1,0 +1,21 @@
+@startuml
+' Partial diagram
+  start
+  :Identify client need;
+  fork
+    :Prepare portfolio presentation;
+  fork again
+    :Analyze the market;
+  end fork
+  :Send offer to client;
+  :Inform management of responses;
+  :Analyze responses;
+  :Start negotiations;
+  :Detail offer according to preferences;
+  if (Receive client response) then (response_positive)
+    :Prepare contract for signing;
+  else (response_negative)
+    :Analyze rejection reasons;
+  endif
+  stop
+@enduml

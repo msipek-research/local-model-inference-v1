@@ -1,0 +1,18 @@
+@startuml
+  start
+  :Identify need for new client;
+  fork
+    :Prepare portfolio presentation;
+  fork again
+    :Analyze the market;
+  end fork
+  :Send offer to potential client;
+  :Inform management about responses;
+  while (Analyze client responses) is (Response is negative)
+    :Response is negative;
+  endwhile (Response is positive)
+  :Response is positive;
+  :Prepare contract for signing;
+  :Sign contract;
+  stop
+@enduml

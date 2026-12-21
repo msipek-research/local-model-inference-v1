@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-0E6B7155-4CA5-46B6-8281-7BA6991EE71D">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Retrieve part from local inventory</data>
+</node>
+<node id="sid-21FE753D-4EAA-429A-A244-68C4253935C6">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Record customer details</data>
+</node>
+<node id="sid-2DD4A405-4DDD-4F53-8404-826E924C4CF7">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-3416CAA9-FD44-49A8-BDC9-6CC1B4C724ED">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Order part from Disuki</data>
+</node>
+<node id="sid-3F40CA7C-1E80-4ACA-B97E-060CFAA0E384">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-9B2BA0D1-E0A7-4C05-89B6-7320157A4F6B">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Gather information about the part from the customer (i.e, make, model, year)</data>
+</node>
+<node id="sid-B20A9934-6D03-45C3-9C48-2590C547B3FE">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Check availability in local inventory</data>
+</node>
+<node id="sid-C35E4B0E-0695-47BE-B816-210F4E448D2E">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<edge source="sid-0E6B7155-4CA5-46B6-8281-7BA6991EE71D" target="sid-2DD4A405-4DDD-4F53-8404-826E924C4CF7"/>
+<edge source="sid-21FE753D-4EAA-429A-A244-68C4253935C6" target="sid-3416CAA9-FD44-49A8-BDC9-6CC1B4C724ED"/>
+<edge source="sid-3416CAA9-FD44-49A8-BDC9-6CC1B4C724ED" target="sid-2DD4A405-4DDD-4F53-8404-826E924C4CF7"/>
+<edge source="sid-3F40CA7C-1E80-4ACA-B97E-060CFAA0E384" target="sid-9B2BA0D1-E0A7-4C05-89B6-7320157A4F6B">
+  <data key="d3">customer requests part</data>
+</edge>
+<edge source="sid-9B2BA0D1-E0A7-4C05-89B6-7320157A4F6B" target="sid-B20A9934-6D03-45C3-9C48-2590C547B3FE"/>
+<edge source="sid-B20A9934-6D03-45C3-9C48-2590C547B3FE" target="sid-C35E4B0E-0695-47BE-B816-210F4E448D2E"/>
+<edge source="sid-C35E4B0E-0695-47BE-B816-210F4E448D2E" target="sid-0E6B7155-4CA5-46B6-8281-7BA6991EE71D">
+  <data key="d3">part is available locally</data>
+</edge>
+<edge source="sid-C35E4B0E-0695-47BE-B816-210F4E448D2E" target="sid-21FE753D-4EAA-429A-A244-68C4253935C6">
+  <data key="d3">part is not available locally</data>
+</edge>
+</graph></graphml>

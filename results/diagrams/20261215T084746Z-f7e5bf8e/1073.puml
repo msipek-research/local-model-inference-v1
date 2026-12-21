@@ -1,0 +1,6 @@
+@startuml
+start
+:Check the incoming order;
+:Check the customer;
+stop
+@enduml

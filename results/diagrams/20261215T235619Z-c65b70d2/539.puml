@@ -1,0 +1,7 @@
+@startuml
+' Partial diagram
+  start
+  :Trigger Resupply Cycle;
+  :Check Inventory Level;
+  stop
+@enduml

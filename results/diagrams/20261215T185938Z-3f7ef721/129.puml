@@ -1,0 +1,22 @@
+@startuml
+' Partial diagram
+  start
+  :Receive the advertised vacant position profile;
+  :Start the recruitment process;
+  repeat
+    :Receive online applications and referee reports;
+    :Archive applications and referee reports;
+    :Send compiled documents to panelists;
+    :Scan interview notes and documents;
+    :Inform the client about terms and conditions;
+    if (Client agrees?) then (ClientAgrees)
+      :Issue formal written offer after renegotiation;
+    else (ClientDisagrees)
+      :Send commencement package;
+    endif
+    :Close the vacancy;
+    backward:Identify next best candidate;
+  repeat while (Candidate willing?) is (CandidateUnwilling) not (CandidateWilling)
+  :Refer candidate to next level management;
+  stop
+@enduml

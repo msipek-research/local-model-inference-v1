@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-39224A5B-841D-4666-8E0D-0BC0E87B519E">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Lymphknotenstatus N3</data>
+</node>
+<node id="sid-6D479C4B-B5D8-4656-9540-3CF1F9E94AF4">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-CB9E443F-6E03-4493-898D-19264AE5C38C">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Fernmetastasen M0</data>
+</node>
+<node id="sid-E874BE22-E392-465A-8E14-0478B895CAF3">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-FD6D91D6-7DA2-47BF-AD59-9DBCC012D221">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Primärtumor alle T</data>
+</node>
+<edge source="sid-39224A5B-841D-4666-8E0D-0BC0E87B519E" target="sid-CB9E443F-6E03-4493-898D-19264AE5C38C"/>
+<edge source="sid-CB9E443F-6E03-4493-898D-19264AE5C38C" target="sid-6D479C4B-B5D8-4656-9540-3CF1F9E94AF4"/>
+<edge source="sid-E874BE22-E392-465A-8E14-0478B895CAF3" target="sid-FD6D91D6-7DA2-47BF-AD59-9DBCC012D221"/>
+<edge source="sid-FD6D91D6-7DA2-47BF-AD59-9DBCC012D221" target="sid-39224A5B-841D-4666-8E0D-0BC0E87B519E"/>
+</graph></graphml>

@@ -1,0 +1,15 @@
+@startuml
+  start
+  :Create User Task;
+  if (Is the task Service Task 1 or 2?) then (Service Task 1)
+    :Proceed after Service Task 1;
+  else (Service Task 2)
+    :Proceed after Service Task 2;
+  endif
+  :End after Service Task 3;
+  if (Is there a Manual Task?) then (Manual Task exists)
+    :End after Manual Task;
+  else (No Manual Task)
+  endif
+  stop
+@enduml

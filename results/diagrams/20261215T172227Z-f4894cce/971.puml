@@ -1,0 +1,10 @@
+@startuml
+' Partial diagram
+  start
+  :Acquire the pricing (second occurrence);
+  :Prepare the offer;
+  :Calculate the transport rate;
+  :Process ends;
+  note right: Other extracted nodes: n1: Is the answer 'no'? (first occurrence), n2: Acquire the pricing, n3: Continue with the process (first 'yes'), n4: Is the answer 'no' again?, n6: Continue with the process (second 'yes')\nOther extracted transitions: n1 -> n2, n2 -> n3, n3 -> n4, n4 -> n6, n4 -> n5, n6 -> n7
+  stop
+@enduml

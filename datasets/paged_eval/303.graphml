@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-01614DE3-812E-4F25-B26E-E05CC89A1E8F">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-1E5EA80E-85B4-4E98-9DCA-C53CB195CD23">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Return to client via postal mail</data>
+</node>
+<node id="sid-25270568-25DA-4D4E-8607-70A4C288477E">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Check completeness of invoices</data>
+</node>
+<node id="sid-341A14A2-8E66-481E-928F-22A0AF147DA6">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-5B84FA4D-E3BF-402C-8804-406AE3136EC0">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Receive completed invoices</data>
+</node>
+<node id="sid-D2EA77A4-62B1-45A4-92F0-F36B1E76FF6A">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-D9C38414-3E99-41DD-AA36-7E55CE6BE598">
+  <data key="d0">merge</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-FEA8FA03-64B8-4033-8742-1B5CFCB1D3B0">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Tick the relevant box on the invoice entry form</data>
+</node>
+<edge source="sid-01614DE3-812E-4F25-B26E-E05CC89A1E8F" target="sid-25270568-25DA-4D4E-8607-70A4C288477E"/>
+<edge source="sid-1E5EA80E-85B4-4E98-9DCA-C53CB195CD23" target="sid-5B84FA4D-E3BF-402C-8804-406AE3136EC0"/>
+<edge source="sid-25270568-25DA-4D4E-8607-70A4C288477E" target="sid-341A14A2-8E66-481E-928F-22A0AF147DA6"/>
+<edge source="sid-341A14A2-8E66-481E-928F-22A0AF147DA6" target="sid-1E5EA80E-85B4-4E98-9DCA-C53CB195CD23">
+  <data key="d3">Uncompleted</data>
+</edge>
+<edge source="sid-341A14A2-8E66-481E-928F-22A0AF147DA6" target="sid-D9C38414-3E99-41DD-AA36-7E55CE6BE598">
+  <data key="d3">Completed</data>
+</edge>
+<edge source="sid-5B84FA4D-E3BF-402C-8804-406AE3136EC0" target="sid-D9C38414-3E99-41DD-AA36-7E55CE6BE598"/>
+<edge source="sid-D9C38414-3E99-41DD-AA36-7E55CE6BE598" target="sid-FEA8FA03-64B8-4033-8742-1B5CFCB1D3B0"/>
+<edge source="sid-FEA8FA03-64B8-4033-8742-1B5CFCB1D3B0" target="sid-D2EA77A4-62B1-45A4-92F0-F36B1E76FF6A"/>
+</graph></graphml>

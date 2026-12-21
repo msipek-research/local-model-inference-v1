@@ -1,0 +1,20 @@
+@startuml
+start
+:Feeling stressed?;
+if (Decide to go on vacation?) then (yes)
+  :Choose travel method;
+  if (Choose plane?) then (yes)
+    :Book tickets;
+    :Tickets booked successfully?;
+  else (no)
+    :Book hotel;
+    :Hotel booked successfully?;
+  endif
+  :Pack luggage;
+  :Take luggage to car;
+else (no)
+  :Resign from job;
+  stop
+endif
+stop
+@enduml

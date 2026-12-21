@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-0940DF8F-9268-4D08-8487-9398130A3A1F">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-0F95A2AE-9AF0-414D-B6D2-6715C46D3FEA">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">check loan application</data>
+</node>
+<node id="sid-31E7A0FB-3F6F-406A-9093-02B3B685BB08">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-422D1CBC-9B0B-444E-9705-5A73BDA7B7F3">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-5D5B36F8-F8D6-4EA0-ABE0-8F5A9C9215D3">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-638E3383-0D6E-466A-867A-3A163B8A453F">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">disburse funds</data>
+</node>
+<node id="sid-FAB32A57-6BAB-4C61-97AD-E60E19E6BA54">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<edge source="sid-0940DF8F-9268-4D08-8487-9398130A3A1F" target="sid-5D5B36F8-F8D6-4EA0-ABE0-8F5A9C9215D3">
+  <data key="d3">agree on special terms</data>
+</edge>
+<edge source="sid-0940DF8F-9268-4D08-8487-9398130A3A1F" target="sid-FAB32A57-6BAB-4C61-97AD-E60E19E6BA54">
+  <data key="d3">reject application</data>
+</edge>
+<edge source="sid-0F95A2AE-9AF0-414D-B6D2-6715C46D3FEA" target="sid-0940DF8F-9268-4D08-8487-9398130A3A1F"/>
+<edge source="sid-31E7A0FB-3F6F-406A-9093-02B3B685BB08" target="sid-0F95A2AE-9AF0-414D-B6D2-6715C46D3FEA"/>
+<edge source="sid-5D5B36F8-F8D6-4EA0-ABE0-8F5A9C9215D3" target="sid-638E3383-0D6E-466A-867A-3A163B8A453F"/>
+<edge source="sid-638E3383-0D6E-466A-867A-3A163B8A453F" target="sid-422D1CBC-9B0B-444E-9705-5A73BDA7B7F3"/>
+</graph></graphml>

@@ -1,0 +1,34 @@
+@startuml
+start
+:Check Referee Reports status;
+:Monitor if Referee Reports are completed?;
+if (Are they completed?) then (yes)
+  :Proceed with the process;
+else (no)
+  :Flag incomplete reports;
+  :Send reminder;
+  :Check again if Referee Reports are completed?;
+  if (Are they completed?) then (yes)
+    :Proceed with the process;
+  else (no)
+    :Flag again;
+    :Send another reminder;
+  endif
+endif
+:Organize interviews for Selection Panel with top candidates;
+:Receive feedback from interview candidates;
+:Check if Psychometric Test is required?;
+if (Is Psychometric Test required?) then (yes)
+  :Check if HR Specialist is required?;
+  if (Is HR Specialist required?) then (yes)
+    :Schedule test with a third party;
+  else (no)
+    :Proceed to complete Psychometric Test;
+  endif
+else (no)
+  :Proceed to coordinate second round of selection;
+endif
+:Request final candidate ranking;
+:Continue with the process;
+stop
+@enduml

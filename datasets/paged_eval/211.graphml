@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-010F8263-E6B0-4740-924D-248E7409E717">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Give midazolam 10 mg stat PRN</data>
+</node>
+<node id="sid-01591311-20ED-46E1-81B2-0921D53B6EFA">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-BD5AE6D0-BF30-481A-8120-B2A3700CB9D1">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-D1CA17A6-58AA-46C1-92D0-6668C8089403">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Check potential for seizure or significant haermorrhage or acute respitory distress</data>
+</node>
+<edge source="sid-010F8263-E6B0-4740-924D-248E7409E717" target="sid-BD5AE6D0-BF30-481A-8120-B2A3700CB9D1"/>
+<edge source="sid-01591311-20ED-46E1-81B2-0921D53B6EFA" target="sid-D1CA17A6-58AA-46C1-92D0-6668C8089403"/>
+<edge source="sid-D1CA17A6-58AA-46C1-92D0-6668C8089403" target="sid-010F8263-E6B0-4740-924D-248E7409E717"/>
+</graph></graphml>

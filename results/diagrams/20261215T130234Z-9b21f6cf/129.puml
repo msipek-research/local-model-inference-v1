@@ -1,0 +1,23 @@
+@startuml
+' Partial diagram
+  start
+  :Receive position profile;
+  :Start recruitment process;
+  :Receive online applications and referee reports;
+  :Archive information into system;
+  :Compile documents online;
+  :Archive applications and referee reports;
+  :Compile documents;
+  :Distribute documents to panelists;
+  :Scan interview notes and documents;
+  :Inform client about terms;
+  if (Client agrees?) then (agree)
+    :Issue formal written offer;
+  else (disagree)
+    :Renegotiate terms;
+    :Issue formal written offer (after renegotiation);
+  endif
+  :Send commencement package;
+  :Close vacancy;
+  stop
+@enduml

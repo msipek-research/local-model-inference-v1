@@ -1,0 +1,12 @@
+@startuml
+  start
+  if (Check if x > 2) then (x > 2)
+    :Continue process (if true);
+    if (Check if x < 2) then (x < 2)
+      :Continue process (if true);
+    else (x >= 2)
+    endif
+  else (x <= 2)
+  endif
+  stop
+@enduml

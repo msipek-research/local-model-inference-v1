@@ -1,0 +1,18 @@
+@startuml
+start
+:Buyers make payment through L2 bpmn process;
+:Receive invoice;
+if (Invoice received?) then (yes)
+  :Proceed with receiving the book;
+  :Leave seller feedback;
+  if (Feedback given?) then (yes)
+    :Process concludes;
+  else (no)
+    :Consider Amazon user's record;
+    :Re-evaluate feedback;
+  endif
+else (no)
+  :Re-check payment status;
+endif
+stop
+@enduml

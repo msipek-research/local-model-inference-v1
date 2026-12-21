@@ -1,0 +1,7 @@
+@startuml
+start
+:Pick flowers for Person F;
+:Create a bouquet;
+:Give the bouquet to Auntie;
+stop
+@enduml

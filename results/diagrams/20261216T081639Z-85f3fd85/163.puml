@@ -1,0 +1,10 @@
+@startuml
+  start
+  :Receive applications;
+  :Verify applications;
+  :Produce application packs;
+  :Archive the applications;
+  :Dispose of the applications;
+  :End process;
+  stop
+@enduml

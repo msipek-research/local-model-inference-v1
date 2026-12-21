@@ -1,0 +1,12 @@
+@startuml
+start
+:Start Purchase Order-to-Delivery phase;
+:Review purchase invoice for accuracy;
+if (Is invoice amount > $5000?) then (yes)
+  :Approve the purchase invoice;
+else (no)
+  :Continue with the process;
+endif
+:Trigger payment;
+stop
+@enduml

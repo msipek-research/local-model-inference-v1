@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-34C6CFAA-AF82-4292-9780-CD030352D711">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-6B6C47E8-7325-411E-A567-3DF78A9F1CB4">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Review CV</data>
+</node>
+<node id="sid-6DF170B0-1161-4392-B3AA-F43D2682BE2A">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-6E50D765-0E82-48FC-9DEF-38F63F8E60F3">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-E39D1693-E9C7-4BBF-9DC3-35FE394357A7">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Interview</data>
+</node>
+<edge source="sid-34C6CFAA-AF82-4292-9780-CD030352D711" target="sid-6DF170B0-1161-4392-B3AA-F43D2682BE2A">
+  <data key="d3">Send negative email</data>
+</edge>
+<edge source="sid-34C6CFAA-AF82-4292-9780-CD030352D711" target="sid-E39D1693-E9C7-4BBF-9DC3-35FE394357A7">
+  <data key="d3">Invite</data>
+</edge>
+<edge source="sid-6B6C47E8-7325-411E-A567-3DF78A9F1CB4" target="sid-34C6CFAA-AF82-4292-9780-CD030352D711"/>
+<edge source="sid-6E50D765-0E82-48FC-9DEF-38F63F8E60F3" target="sid-6B6C47E8-7325-411E-A567-3DF78A9F1CB4"/>
+<edge source="sid-E39D1693-E9C7-4BBF-9DC3-35FE394357A7" target="sid-6DF170B0-1161-4392-B3AA-F43D2682BE2A"/>
+</graph></graphml>

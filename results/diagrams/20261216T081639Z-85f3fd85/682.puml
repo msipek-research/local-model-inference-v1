@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  :Present Insurance Conditions;
+  while (Ask if you want insurance?) is (no)
+    :Continue the process (if no);
+  endwhile (yes)
+  :Book Insurance;
+  :End process (if yes);
+  stop
+@enduml

@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  :Prepare the shipment;
+  fork
+  fork again
+  end fork
+  :Process ends;
+  note right: Other extracted nodes: n4: join
+  stop
+@enduml

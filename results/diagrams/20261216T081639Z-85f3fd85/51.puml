@@ -1,0 +1,10 @@
+@startuml
+' Partial diagram
+  start
+  :Check the Referee Reports;
+  :Re-check if Referee Reports are completed;
+  :Proceed with process after completion;
+  :Organize interviews for Selection Panel with top candidates;
+  :Receive feedback from interview candidates;
+  stop
+@enduml

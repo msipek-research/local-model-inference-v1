@@ -1,0 +1,18 @@
+@startuml
+' Partial diagram
+  start
+  :Check the incoming request;
+  if (Is the request choosing automatic handling?) then (automatic)
+    :Proceed with automatic handling;
+  else (manual)
+    :Otherwise, choose manual handling;
+    :Proceed with manual handling;
+  endif
+  :Booking is confirmed as OK;
+  :Attraction is confirmed as OK;
+  :Receive answer as OK;
+  :However, if attraction is not confirmed as OK, receive answer as NOK;
+  :In any other case, if booking is not confirmed as OK, process ends;
+  :After sending the confirmation, if booking is confirmed as OK, process ends.;
+  stop
+@enduml

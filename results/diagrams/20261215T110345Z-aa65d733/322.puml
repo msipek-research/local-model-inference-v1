@@ -1,0 +1,42 @@
+@startuml
+start
+:Bill for Purchased Goods/Services;
+:Receive Invoice;
+if (Is invoice incomplete?) then (yes)
+  :Return invoice;
+else (no)
+endif
+:Check invoice compliance;
+if (Non-compliant) then (yes)
+  :Conduct further checks;
+  if (Can resolve via phone call) then (yes)
+    :Resolve non-compliance via phone call;
+  else
+    :Return invoice via mail back;
+  endif
+else (Compliant)
+  :Proceed to next step;
+endif
+if (Issue resolvable by phone call) then (yes)
+  :Resolve non-compliance via phone call;
+else
+  :Return invoice via mail back;
+endif
+:Pay invoice;
+if (Invoice returned?) then (yes)
+  :Resolve non-compliance;
+else
+  :Notify client of payment;
+  wait 10 days (No response);
+  :Send reminder after 10 days;
+  stop
+endif
+:Bill Client;
+if (Client response?) then (yes)
+  :Notify about payment;
+else (no)
+  wait 10 days;
+endif
+:Payment discrepancy resolution if unsatisfied;
+:Continue if satisfied;
+@enduml

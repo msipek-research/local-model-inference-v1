@@ -1,0 +1,36 @@
+@startuml
+start
+join the team;
+agree on the team's domain;
+create a process model;
+check the process model;
+if (process model is "NOT OK") then (assign negative points);
+else (process model is okay) then
+    continue with the process;
+end if;
+if (process model is "NOT OK") then
+    assign negative points again;
+else
+    continue with the process;
+end if;
+check for issues;
+analyze the field of study;
+assign roles in the team;
+if (process is okay) then
+    perform work according to assigned role;
+end if;
+check the progress;
+consult problems that arise;
+if (project is accepted) then
+    present it;
+else
+    continue working according to your role;
+end if;
+if (project is accepted) then
+    present it again;
+else
+    continue working according to your role;
+end if;
+present the project;
+end
+@enduml

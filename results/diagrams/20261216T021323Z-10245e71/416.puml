@@ -1,0 +1,8 @@
+@startuml
+' Partial diagram
+  start
+  :Provide userdata for flickr;
+  :End process;
+  note right: Other extracted nodes: n2: Is login successful?, n4: Login fails, n5: Provide userdata for flickr, n7: Choose to abort\nOther extracted transitions: n2 -> n4, n4 -> n5, n4 -> n7, n5 -> n2, n7 -> end, n7 -> n5
+  stop
+@enduml

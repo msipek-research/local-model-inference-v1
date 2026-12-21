@@ -1,0 +1,24 @@
+@startuml
+' Partial diagram
+  start
+  :Receive purchase request;
+  if (Is a production order received?) then (production_order_received)
+    :Update sales information;
+  else (no_production_order)
+    :Proceed to order dispatch;
+  endif
+  if (Check for unavailable materials) then (unavailable_materials)
+    :Order materials from supplier;
+  else (available_materials)
+    :Place manufacturing order;
+  endif
+  :Receive materials from supplier;
+  fork
+    :Issue goods;
+  fork again
+    :Begin motorcycle production;
+  end fork
+  :Update stock and dispatch motorcycles;
+  :Update stock and end process;
+  stop
+@enduml

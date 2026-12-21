@@ -1,0 +1,14 @@
+@startuml
+' Partial diagram
+  start
+  :Select and apply a filter;
+  :Click Submit;
+  if (Is submit option set to 'false'?) then (submit_option_false)
+    :Apply another filter;
+  else (submit_option_true)
+  endif
+  :Continue with the process;
+  :Continue with the process;
+  note right: Other extracted nodes: n5: Check for another filter
+  stop
+@enduml

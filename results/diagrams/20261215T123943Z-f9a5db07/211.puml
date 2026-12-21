@@ -1,0 +1,6 @@
+@startuml
+start
+:Assess for seizure, hemorrhage, or acute respiratory distress;
+:Administer midazolam 10 mg as needed;
+stop
+@enduml

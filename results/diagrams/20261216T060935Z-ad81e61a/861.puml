@@ -1,0 +1,13 @@
+@startuml
+' Partial diagram
+  start
+  :Review the incoming CV;
+  if (Decide to send a negative email?) then (negative email vs invite)
+    :End the process (send negative email);
+  else (invite outcome)
+    :Schedule an interview;
+    :Interview completed;
+  endif
+  note right: Other extracted nodes: n4: Invite the candidate?
+  stop
+@enduml

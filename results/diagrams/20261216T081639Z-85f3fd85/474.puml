@@ -1,0 +1,26 @@
+@startuml
+' Partial diagram
+  start
+  :Make a travel request;
+  :Receive travel offer from agency;
+  :Assess the proposal;
+  if (Check for changes (request new offer)) then (changes_requested)
+    :Obtain another travel offer;
+  else (no_changes)
+  endif
+  :Process continues (no changes);
+  if (Check approval status) then (approved)
+    :Carry out the check;
+  else (not_approved)
+  endif
+  :Reject check → make travel approval request;
+  if (Document finance rejection → end) then (finance_approval)
+    :Finance approval → create purchase request;
+    :Send purchase request to travel agency;
+    :Send travel documents to traveler;
+    :Receive travel documents → confirm receipt;
+    :End process;
+  else (finance_rejection)
+  endif
+  stop
+@enduml

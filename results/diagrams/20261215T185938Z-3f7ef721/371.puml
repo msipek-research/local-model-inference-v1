@@ -1,0 +1,11 @@
+@startuml
+' Partial diagram
+  start
+  :Receive the request;
+  :Send the appointment;
+  :Receive the symptoms;
+  :Send the prescription pickup;
+  :Receive the medicine request;
+  :Send the medicine;
+  stop
+@enduml

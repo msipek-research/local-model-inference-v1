@@ -1,0 +1,14 @@
+@startuml
+  start
+  if (Presence of Primärtumor alle T) then (if Lymphknotenstatus is N3)
+    if (Lymphknotenstatus N3) then (if Fernmetastasen is M0)
+      if (Fernmetastasen M0) then (process ends)
+        :Process ends;
+      else (if any other condition applies)
+      endif
+    else (if Fernmetastasen is not M0)
+    endif
+  else (if Lymphknotenstatus is not N3)
+  endif
+  stop
+@enduml

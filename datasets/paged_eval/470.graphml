@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-086A9D2A-07A8-4506-99EF-D455A90BA495">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-1F0EEEEB-CAD7-448D-89CE-BBD6F741DCFF">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Provide evaluation sheet</data>
+</node>
+<node id="sid-396D9C51-F60A-46A3-A211-5CC4258C5F84">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">set panel meeting session to select top 20 candidates</data>
+</node>
+<node id="sid-692B9CD6-33CF-4DD8-AF15-0D3C53375B68">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Receive filled evaluation sheet</data>
+</node>
+<node id="sid-8CAE5ADF-794E-448D-BBC3-6F0A705D395A">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Distribute the applications</data>
+</node>
+<node id="sid-B9C6E23E-DE4C-4814-8BE8-B677EFEDA176">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Distribute consolidated ranking sheet</data>
+</node>
+<node id="sid-C410D7ED-A9B4-4718-99E9-8CEABD5376A2">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-C72928E6-D1EC-4C8B-ACD2-D2BD5CE1D73D">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Consolidate ranking sheet</data>
+</node>
+<edge source="sid-086A9D2A-07A8-4506-99EF-D455A90BA495" target="sid-8CAE5ADF-794E-448D-BBC3-6F0A705D395A"/>
+<edge source="sid-1F0EEEEB-CAD7-448D-89CE-BBD6F741DCFF" target="sid-692B9CD6-33CF-4DD8-AF15-0D3C53375B68"/>
+<edge source="sid-396D9C51-F60A-46A3-A211-5CC4258C5F84" target="sid-C410D7ED-A9B4-4718-99E9-8CEABD5376A2"/>
+<edge source="sid-692B9CD6-33CF-4DD8-AF15-0D3C53375B68" target="sid-C72928E6-D1EC-4C8B-ACD2-D2BD5CE1D73D"/>
+<edge source="sid-8CAE5ADF-794E-448D-BBC3-6F0A705D395A" target="sid-1F0EEEEB-CAD7-448D-89CE-BBD6F741DCFF"/>
+<edge source="sid-B9C6E23E-DE4C-4814-8BE8-B677EFEDA176" target="sid-396D9C51-F60A-46A3-A211-5CC4258C5F84"/>
+<edge source="sid-C72928E6-D1EC-4C8B-ACD2-D2BD5CE1D73D" target="sid-B9C6E23E-DE4C-4814-8BE8-B677EFEDA176"/>
+</graph></graphml>

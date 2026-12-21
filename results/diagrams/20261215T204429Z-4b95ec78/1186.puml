@@ -1,0 +1,9 @@
+@startuml
+  start
+  :Resolve the ONS-Resolving URN to a domain-name;
+  :Send a DNS query;
+  :Receive a list of URLs;
+  :Link to a designated DS and send the query;
+  :Process ends;
+  stop
+@enduml

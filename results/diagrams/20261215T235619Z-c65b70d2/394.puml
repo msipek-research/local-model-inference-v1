@@ -1,0 +1,21 @@
+@startuml
+' Partial diagram
+  start
+  :Send the letter;
+  if (Is the answer correct?) then (answer_no)
+    :Make a phone call;
+  else (answer_yes)
+    :Add mail number and date;
+  endif
+  if (Is the answer correct?) then (answer_no)
+    :Make another phone call;
+    :Add mail number and date;
+  else (answer_yes)
+    :Record and archive the letter;
+  endif
+  :Record and archive the letter;
+  :Transmit the letter and register;
+  :Provide negative answer;
+  note right: Other extracted nodes: n11: Make a membership decision, n12: Stamp 'new member' and date\nOther extracted transitions: n11 -> n12, n12 -> n8
+  stop
+@enduml

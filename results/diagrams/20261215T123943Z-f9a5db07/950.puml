@@ -1,0 +1,24 @@
+@startuml
+start
+:Identify the business need for J&J local contacts;
+:Gather business requirements;
+:Create the RFP;
+fork
+  :Create a scorecard using business requirements;
+end fork
+:Submit RFP to vendors;
+:Score proposals received from vendors;
+:Request vendor responses by a set date;
+:Downselect vendors based on scored proposals;
+:Receive proposals from vendors;
+:Score proposals again;
+:Attend presentations and rescore based on Q&A;
+if (Pricing/scope adjustments needed?) then (yes)
+  :Request pricing/scope adjustments;
+  :Review and rescore updated proposals;
+else (no)
+endif
+:Notify vendors of selection based on final scores;
+:Create contract based on winning proposal;
+stop
+@enduml

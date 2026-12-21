@@ -1,0 +1,9 @@
+@startuml
+  start
+  repeat
+    :Fill in the necessary information;
+  repeat while (Is the information filled?) is (information_not_filled) not (information_filled)
+  :Submit the information;
+  :Book the flight;
+  stop
+@enduml

@@ -1,0 +1,24 @@
+@startuml
+' Partial diagram
+  start
+  :Receive contract;
+  :Take to department;
+  :Input customer details;
+  if (Are customer details missing?) then (missing_details)
+    :Contact customers;
+    :Receive additional details;
+  else (details_ready)
+  endif
+  :Create team;
+  :Check previous campaigns;
+  :Create new concept;
+  :Integrate new ideas;
+  :Integrate into database;
+  :Present to relevant party;
+  if (Is concept declined?) then (declined)
+    :Rework concept;
+  else (accepted)
+  endif
+  :Present to customer;
+  stop
+@enduml

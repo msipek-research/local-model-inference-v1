@@ -1,0 +1,10 @@
+@startuml
+  start
+  :Record registration information;
+  :Check for prerequisites;
+  :Verify student is in good standing;
+  :Issue tuition and fees bill;
+  :Verify payment of fees;
+  :Record student as registered;
+  stop
+@enduml

@@ -1,0 +1,20 @@
+@startuml
+start
+:Proceed to checkout;
+:Verify login details;
+:Select shipping option;
+:Select payment method;
+if (Is payment method credit card?) then (yes)
+  :Enter credit card details;
+else (no)
+  if (Is payment method Amazon gift card?) then (yes)
+    :Enter gift card details;
+  endif
+endif
+:Click "Confirm";
+:Review the order;
+:Confirm the order;
+:Receive confirmation email;
+:Send results to Amazon;
+stop
+@enduml

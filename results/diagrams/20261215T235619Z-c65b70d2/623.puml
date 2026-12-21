@@ -1,0 +1,20 @@
+@startuml
+' Partial diagram
+  start
+  :Resupply Cycle Triggered;
+  :Check Inventory Level;
+  :Create Purchase Order;
+  repeat
+    :Reviewing the Purchase Order;
+    backward:Rework Purchase Order;
+  repeat while (Is Purchase Order approved?) is (Purchase Order Rejected) not (Purchase Order Approved)
+  :Reserve funds for purchase;
+  :Send Order to Suppliers;
+  fork
+    :Record Packing Slip;
+  fork again
+    :Record Invoice;
+  end fork
+  :Release Funds & Issue Payment;
+  stop
+@enduml

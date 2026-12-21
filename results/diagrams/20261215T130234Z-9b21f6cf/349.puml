@@ -1,0 +1,9 @@
+@startuml
+' Partial diagram
+  start
+  :Make a payment;
+  :Receive an invoice;
+  :Receive the book;
+  :Leave feedback for the seller;
+  stop
+@enduml

@@ -1,0 +1,10 @@
+@startuml
+' Partial diagram
+  start
+  :Fill in the necessary information;
+  :Submit the information;
+  :Book their flight;
+  :End of process;
+  note right: Other extracted nodes: n2: Information filled?
+  stop
+@enduml

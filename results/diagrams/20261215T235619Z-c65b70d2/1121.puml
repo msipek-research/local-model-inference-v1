@@ -1,0 +1,7 @@
+@startuml
+  start
+  :Fill passenger information;
+  :Proceed to payment page;
+  :Complete payment process;
+  stop
+@enduml

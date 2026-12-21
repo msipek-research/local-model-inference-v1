@@ -1,0 +1,14 @@
+@startuml
+' Partial diagram
+  start
+  :Commence the reference check;
+  :Check the applicants' referees;
+  if (If 'Incomplete Referee Report' is received, end the process (report not finished)) then (Incomplete Referee Report)
+    :End due to incomplete report;
+  else (Complete Referee Report)
+  endif
+  :Send the Complete Referee Report to archive applications;
+  :After sending to archive, evaluate and rank the candidates;
+  :Process concludes;
+  stop
+@enduml

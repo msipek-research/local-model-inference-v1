@@ -1,0 +1,9 @@
+@startuml
+start
+if (Are the SLA details known from memory?) then (yes)
+  :Enter required processing date from SLA into invoice entry form;
+else (no)
+  :Look up SLA details;
+endif
+stop
+@enduml

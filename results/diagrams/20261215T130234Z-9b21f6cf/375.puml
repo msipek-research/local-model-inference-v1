@@ -1,0 +1,16 @@
+@startuml
+' Partial diagram
+  start
+  :Perform Once a Week task;
+  :Run Automated Payment Process;
+  if (Complete Automated Payment Process?) then (Complete Automated Payment Process?)
+    :Generate Payment Reports;
+    if (Payment Reports generated?) then (Payment Reports generated?)
+      :Pay Invoices;
+      :End process;
+    else (Not generated (no action specified))
+    endif
+  else (Not completed (no action specified))
+  endif
+  stop
+@enduml

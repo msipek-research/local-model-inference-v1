@@ -1,0 +1,9 @@
+@startuml
+' Partial diagram
+  start
+  :Enter Mango and check the clothes;
+  :Try on the skirt;
+  :Pay for the item and leave;
+  note right: Other extracted nodes: n2: Check if it fits, n4: Choose skirt or dress, n5: Check if it fits, n6: Select another skirt, n8: Continue with process after fitting skirt, n9: Check fit again / select another item, n10: Continue with process, n11: Check money availability, n12: Take the dress, n13: Take the skirt\nOther extracted transitions: n2 -> n4, n4 -> n5, n4 -> n6, n4 -> n8, n4 -> n9, n4 -> n10, n4 -> n11, n4 -> n12, n5 -> n2, n6 -> n5, n8 -> n10, n9 -> n5, n10 -> n11, n11 -> n12, n11 -> n13, n11 -> n14, n12 -> n14, n13 -> n14
+  stop
+@enduml

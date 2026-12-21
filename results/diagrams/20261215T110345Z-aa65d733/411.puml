@@ -1,0 +1,25 @@
+@startuml
+start
+:Receive the claim;
+:Create the claim;
+:Record it;
+if (Decision on the claim) then
+  (Reject)
+    :Reject the claim;
+  else
+    (Accept)
+    :Offer the benefit;
+    :Prepare the claim discharge;
+    :Record the benefit payment;
+  endif
+  :Operate outgoing payment;
+  :Close the claim;
+end
+:Continue the process;
+if (Claim rejection is accepted) then
+  :Continue the process;
+else
+  :Also continue the process;
+endif
+stop
+@enduml

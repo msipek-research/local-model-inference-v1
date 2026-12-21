@@ -1,0 +1,21 @@
+@startuml
+' Partial diagram
+  start
+  :Bill for Purchased Goods/Services;
+  :Receive Invoice;
+  if (Is the invoice incomplete?) then (invoice_incomplete)
+    :Return the invoice;
+  else (invoice_complete)
+    :Conduct further checks;
+    :Pay the invoice;
+    repeat
+      :Notify the client of payment;
+      :Bill Client;
+    repeat while (No response from client) is (response_from_client) not (no_response_from_client)
+    :Wait 10 days;
+    :Wait 10 days;
+  endif
+  :End the process;
+  note right: Other extracted nodes: n5: Is the invoice compliant?, n7: Resolve non-compliance with phone call, n8: Resolve non-compliance with mail back\nOther extracted transitions: n5 -> n7, n7 -> n8, n8 -> n4
+  stop
+@enduml

@@ -1,0 +1,13 @@
+@startuml
+  start
+  :User Begin Creating Account;
+  :User Create Account;
+  :Enter Country;
+  :Enter Credit Card and Bank Details;
+  :Enter Personal Details;
+  :Verify Personal Account;
+  :Account Creation Rejected;
+  :Account Creation Confirmed;
+  :Account Successfully Created;
+  stop
+@enduml

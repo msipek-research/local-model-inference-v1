@@ -1,0 +1,9 @@
+@startuml
+' Partial diagram
+  start
+  :Receive the expense report;
+  :Verify the account and review the report;
+  :End the process (rejected case);
+  note right: Other extracted nodes: n3: Is the report accepted?, n4: Process the reimbursement, n7: Proceed with the payment, n8: End the process (completed case)\nOther extracted transitions: n3 -> n4, n3 -> n7, n3 -> n8, n4 -> n7, n7 -> n8, n8 -> end
+  stop
+@enduml

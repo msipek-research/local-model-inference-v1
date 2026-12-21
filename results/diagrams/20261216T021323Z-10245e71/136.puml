@@ -1,0 +1,15 @@
+@startuml
+' Partial diagram
+  start
+  :Wake up;
+  if (Is hungry?) then (hungry)
+    :Have breakfast;
+  else (not hungry)
+    :Take a shower;
+  endif
+  fork
+    :Get on the bus;
+  fork again
+  end fork
+  stop
+@enduml

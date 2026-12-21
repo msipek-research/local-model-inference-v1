@@ -1,0 +1,14 @@
+@startuml
+' Partial diagram
+  start
+  :Check inventory;
+  :Compare inventory and sales;
+  if (Is inventory level high?) then (inventory_low)
+    :Manually count inventory;
+  else (inventory_high)
+  endif
+  :Create list of low-stock items;
+  :Select suppliers and place order(s);
+  :Receive order;
+  stop
+@enduml

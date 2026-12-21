@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-088E6661-C05D-4B6F-B882-7B054F28A64C">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Check P&amp;E Judge Availability</data>
+</node>
+<node id="sid-332153CE-0711-4BE2-A73C-401E379038F9">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-75E2C41B-8DE8-429E-81FA-FCF18D3120B4">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Receive Court Calendar</data>
+</node>
+<node id="sid-9216C3CF-9D86-4478-BB72-12D43A901836">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-C2FDA8A5-7C8D-44BB-8F05-18A4C82DCB0F">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Resolve P&amp;E Judge Availability</data>
+</node>
+<node id="sid-E478D1AE-C009-430B-867F-3621200B366F">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Change P&amp;E Schedules</data>
+</node>
+<edge source="sid-088E6661-C05D-4B6F-B882-7B054F28A64C" target="sid-C2FDA8A5-7C8D-44BB-8F05-18A4C82DCB0F"/>
+<edge source="sid-75E2C41B-8DE8-429E-81FA-FCF18D3120B4" target="sid-088E6661-C05D-4B6F-B882-7B054F28A64C"/>
+<edge source="sid-9216C3CF-9D86-4478-BB72-12D43A901836" target="sid-75E2C41B-8DE8-429E-81FA-FCF18D3120B4"/>
+<edge source="sid-C2FDA8A5-7C8D-44BB-8F05-18A4C82DCB0F" target="sid-E478D1AE-C009-430B-867F-3621200B366F"/>
+<edge source="sid-E478D1AE-C009-430B-867F-3621200B366F" target="sid-332153CE-0711-4BE2-A73C-401E379038F9"/>
+</graph></graphml>

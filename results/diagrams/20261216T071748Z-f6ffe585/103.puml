@@ -1,0 +1,14 @@
+@startuml
+' Partial diagram
+  start
+  :Trigger the resupply cycle;
+  :Create the purchase order;
+  fork
+    :Receive the packing slip;
+  fork again
+  end fork
+  :Record the packing slip;
+  :Receive the invoice;
+  :Record the invoice;
+  stop
+@enduml

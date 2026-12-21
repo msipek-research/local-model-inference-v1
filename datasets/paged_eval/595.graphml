@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="paged_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="sid-16051DF7-3F53-4D4D-8919-A11140099EE4">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-1A88AD00-3912-4599-A6FD-F678894277B1">
+  <data key="d0">decision</data>
+  <data key="d1">XOR</data>
+</node>
+<node id="sid-446B1275-7864-4159-8D76-26933C65D764">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-4E3B1E52-79B8-41A5-AE1C-65F35FA44D2C">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Dispatch motorcycle</data>
+</node>
+<node id="sid-53695EE0-58CD-4EBB-AF58-6FC72477AD7D">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Order to dispatch</data>
+</node>
+<node id="sid-66374428-1B92-4DD6-B2C3-B06E1CF511FC">
+  <data key="d0">stop</data>
+  <data key="d1">EndNode</data>
+</node>
+<node id="sid-75E7F713-09C0-4A71-80CB-72A62FED7D30">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Request for Purchase of motorcycle</data>
+</node>
+<node id="sid-9B6309D4-57FA-4010-B5EB-9B544DB22E49">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Goods issue</data>
+</node>
+<node id="sid-C621199D-7C42-4BBC-AB8D-236ADB63C544">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Receive materials from supplier</data>
+</node>
+<node id="sid-D62D1D51-6CE0-4EFF-A3AE-81096B520822">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Update stock</data>
+</node>
+<node id="sid-DF2CB8A9-FE96-4D1D-BC05-D7892BDFB764">
+  <data key="d0">start</data>
+  <data key="d1">StartNode</data>
+</node>
+<node id="sid-E0512D87-8FE5-4D23-8949-0B4060E9946D">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Produce Motorcycles</data>
+</node>
+<node id="sid-E5553A2F-F57F-4F0D-BECE-910F64F59677">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Receive request</data>
+</node>
+<node id="sid-ECB6704E-DCFA-4ECB-A6B8-5EA14D214400">
+  <data key="d0">fork</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-F1BFC6C9-6C0D-448C-9B0B-961B852BE445">
+  <data key="d0">fork</data>
+  <data key="d1">AND</data>
+</node>
+<node id="sid-F2D9FA16-7D5A-45F5-8381-CBB7D836036B">
+  <data key="d0">action</data>
+  <data key="d1">Activity</data>
+  <data key="d2">Manufacturing order</data>
+</node>
+<edge source="sid-16051DF7-3F53-4D4D-8919-A11140099EE4" target="sid-C621199D-7C42-4BBC-AB8D-236ADB63C544">
+  <data key="d3">Order unavailable materials</data>
+</edge>
+<edge source="sid-16051DF7-3F53-4D4D-8919-A11140099EE4" target="sid-F2D9FA16-7D5A-45F5-8381-CBB7D836036B">
+  <data key="d3">Send available goods for production</data>
+</edge>
+<edge source="sid-1A88AD00-3912-4599-A6FD-F678894277B1" target="sid-16051DF7-3F53-4D4D-8919-A11140099EE4">
+  <data key="d3">receive production order</data>
+</edge>
+<edge source="sid-1A88AD00-3912-4599-A6FD-F678894277B1" target="sid-53695EE0-58CD-4EBB-AF58-6FC72477AD7D">
+  <data key="d3">Update sales Info</data>
+</edge>
+<edge source="sid-4E3B1E52-79B8-41A5-AE1C-65F35FA44D2C" target="sid-446B1275-7864-4159-8D76-26933C65D764"/>
+<edge source="sid-53695EE0-58CD-4EBB-AF58-6FC72477AD7D" target="sid-ECB6704E-DCFA-4ECB-A6B8-5EA14D214400"/>
+<edge source="sid-75E7F713-09C0-4A71-80CB-72A62FED7D30" target="sid-E5553A2F-F57F-4F0D-BECE-910F64F59677"/>
+<edge source="sid-9B6309D4-57FA-4010-B5EB-9B544DB22E49" target="sid-E0512D87-8FE5-4D23-8949-0B4060E9946D"/>
+<edge source="sid-C621199D-7C42-4BBC-AB8D-236ADB63C544" target="sid-9B6309D4-57FA-4010-B5EB-9B544DB22E49"/>
+<edge source="sid-D62D1D51-6CE0-4EFF-A3AE-81096B520822" target="sid-66374428-1B92-4DD6-B2C3-B06E1CF511FC"/>
+<edge source="sid-DF2CB8A9-FE96-4D1D-BC05-D7892BDFB764" target="sid-75E7F713-09C0-4A71-80CB-72A62FED7D30"/>
+<edge source="sid-E0512D87-8FE5-4D23-8949-0B4060E9946D" target="sid-F1BFC6C9-6C0D-448C-9B0B-961B852BE445"/>
+<edge source="sid-E5553A2F-F57F-4F0D-BECE-910F64F59677" target="sid-1A88AD00-3912-4599-A6FD-F678894277B1"/>
+<edge source="sid-ECB6704E-DCFA-4ECB-A6B8-5EA14D214400" target="sid-4E3B1E52-79B8-41A5-AE1C-65F35FA44D2C"/>
+<edge source="sid-ECB6704E-DCFA-4ECB-A6B8-5EA14D214400" target="sid-D62D1D51-6CE0-4EFF-A3AE-81096B520822"/>
+<edge source="sid-F1BFC6C9-6C0D-448C-9B0B-961B852BE445" target="sid-53695EE0-58CD-4EBB-AF58-6FC72477AD7D">
+  <data key="d3">Update sales Info</data>
+</edge>
+<edge source="sid-F1BFC6C9-6C0D-448C-9B0B-961B852BE445" target="sid-D62D1D51-6CE0-4EFF-A3AE-81096B520822"/>
+<edge source="sid-F2D9FA16-7D5A-45F5-8381-CBB7D836036B" target="sid-E0512D87-8FE5-4D23-8949-0B4060E9946D"/>
+</graph></graphml>

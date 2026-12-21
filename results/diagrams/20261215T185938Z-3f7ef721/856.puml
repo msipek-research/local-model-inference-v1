@@ -1,0 +1,12 @@
+@startuml
+  start
+  :Acquire a new customer;
+  repeat
+    :Take the contract to Ms. Hannover;
+    :Input contract into the database;
+    backward:Contact the customer directly;
+  repeat while (Is the contract deemed okay?) is (contract_missing) not (contract_okay)
+  :Organize a suitable team;
+  :End the process;
+  stop
+@enduml

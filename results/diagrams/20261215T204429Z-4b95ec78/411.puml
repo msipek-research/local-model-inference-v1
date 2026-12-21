@@ -1,0 +1,20 @@
+@startuml
+' Partial diagram
+  start
+  :Receive the claim;
+  :Create the claim and record it;
+  if (Is the claim to be rejected?) then (rejected)
+    :Reject the claim;
+    :Review the claim rejection;
+    :Continue the process;
+  else (accepted)
+    :Offer the benefit;
+    :Prepare the claim discharge;
+    :Record the benefit payment;
+    :Operate outgoing payment;
+    :Close the claim;
+  endif
+  :End the process;
+  note right: Other extracted nodes: n7: Is the claim to be accepted?\nOther extracted transitions: n7 -> n4
+  stop
+@enduml

@@ -1,0 +1,10 @@
+@startuml
+' Partial diagram
+  start
+  :Choose a book;
+  :View new copies;
+  :View new copies (after details);
+  :Select a copy;
+  note right: Other extracted nodes: n2: View book details?, n4: View used copies, n5: View book details, n8: Evaluate the list, n9: Select preferred copy\nOther extracted transitions: n2 -> n5, n2 -> n4, n4 -> n8, n5 -> n6, n8 -> n9, n9 -> end
+  stop
+@enduml

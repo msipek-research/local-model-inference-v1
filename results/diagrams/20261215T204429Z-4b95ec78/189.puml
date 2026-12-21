@@ -1,0 +1,11 @@
+@startuml
+  start
+  repeat
+    :Fetch sources;
+  repeat while (Is the deployment built?) is (not built) not (built)
+  :Deploy;
+  :Execute tests;
+  :Report results;
+  :End process;
+  stop
+@enduml

@@ -1,0 +1,9 @@
+@startuml
+start
+:Pre-admission;
+:Patient admission;
+:Detect and treat;
+:Discharge;
+:Follow up;
+stop
+@enduml

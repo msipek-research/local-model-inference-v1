@@ -1,0 +1,8 @@
+@startuml
+' Partial diagram
+  start
+  :Request authorisation;
+  :Obtain Part(s) from stock;
+  :End process;
+  stop
+@enduml

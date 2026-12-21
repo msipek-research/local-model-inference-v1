@@ -1,0 +1,12 @@
+@startuml
+' Partial diagram
+  start
+  :Request authorisation for extra Part(s);
+  if (Is authorisation given?) then (authorisation_given)
+    :Obtain the requested Part(s) from stock;
+  else (authorisation_not_given)
+    :Parts arrive, resume work and end process;
+  endif
+  note right: Other extracted nodes: n4: join, n5: fork\nOther extracted transitions: n5 -> n4, n5 -> n3
+  stop
+@enduml

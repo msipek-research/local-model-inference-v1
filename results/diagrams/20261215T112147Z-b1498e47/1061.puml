@@ -1,0 +1,14 @@
+@startuml
+' Partial diagram
+  start
+  :Request material;
+  if (Check if material is in stock) then (stock status)
+    :Place orders to suppliers (if out of stock);
+  else (stock status)
+    :Place orders to suppliers (if out of stock);
+  endif
+  :Place orders to suppliers and monitor PO progress;
+  :Monitor PO progress and receive incoming material;
+  :End process;
+  stop
+@enduml

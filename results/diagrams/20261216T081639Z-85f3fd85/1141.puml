@@ -1,0 +1,14 @@
+@startuml
+' Partial diagram
+  start
+  if (Select exit control check method) then (biometrics)
+    :Use biometrics;
+  else (ID documents)
+    :Use ID documents;
+  endif
+  :Exit control check (biometrics/ID);
+  :Leave the area (denied);
+  :Proceed to next step (allowed);
+  :Continue to next step (successful);
+  stop
+@enduml

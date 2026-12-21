@@ -1,0 +1,27 @@
+@startuml
+start
+:Loan Application;
+:Receive Loan Application;
+:Check Banking Privilege Status;
+if (Construct Error Response?) then (yes)
+  :Error Message;
+else (no)
+  :Retrieve Customer Information;
+  if (Construct Error Response?) then (yes)
+    :Error Message;
+  else (no)
+    :Calculate Threshold Amount;
+    :Check Creditworthiness;
+    :Designate Status;
+    :Initialize Loan Form;
+    if (Construct Approve Response?) then (yes)
+      :Approved Message;
+    else (no)
+      if (Construct Reject Response?) then (yes)
+        :Reject Message;
+      endif
+    endif
+  endif
+endif
+stop
+@enduml

@@ -1,0 +1,12 @@
+@startuml
+  start
+  :Periodic planning needs and events;
+  :Sales and operation plan;
+  :Operations plan;
+  :Disaggregation stage;
+  :Planned independent requirements (PIR);
+  :Changes to MRP elements;
+  :Material requirements planning (MRP);
+  :Purchase requisitions, planned orders, and dependent requirements;
+  stop
+@enduml

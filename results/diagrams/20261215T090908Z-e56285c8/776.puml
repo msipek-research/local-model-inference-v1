@@ -1,0 +1,11 @@
+@startuml
+  start
+  :Prepare yourself to cut the banana;
+  fork
+    :Hold the banana securely;
+    :Cut the banana;
+  fork again
+  end fork
+  :Process ends;
+  stop
+@enduml

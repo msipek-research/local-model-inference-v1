@@ -1,0 +1,19 @@
+@startuml
+' Partial diagram
+  start
+  :Claim the requested item;
+  if (Check insured status) then (insured)
+    :Evaluate the claim;
+    :Send relevant forms;
+    if (Check forms for completeness) then (complete)
+      :Register the claim;
+    else (incomplete)
+      :Inform claimant to complete details;
+    endif
+  else (not_insured)
+    :Reject the claim;
+    :Notify claimant;
+  endif
+  note right: Other extracted nodes: n8: Is the claim simple or complex?
+  stop
+@enduml
